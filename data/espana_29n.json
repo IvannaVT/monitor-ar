@@ -18,8 +18,8 @@
     },
     "vox": {
       "escanos": 52,
-      "pct_voto": null,
-      "votos": null,
+      "pct_voto": 16.1,
+      "votos": 4553390,
       "variacion_escanos": null
     },
     "frente_amplio": {
@@ -39,7 +39,14 @@
       "mayoria_absoluta": 176,
       "supera_mayoria": true
     },
-    "obs": "Resultados con el 99,80% del escrutinio. PP gana con 132 escaños, 16 más que el PSOE (116). El bloque PP+Vox (184) supera la mayoría absoluta de 176 por 8 escaños."
+    "obs": "Resultados con el 99,80% del escrutinio (Congreso) y 95% (Senado). PP gana con 132 escaños, 16 más que el PSOE (116). El bloque PP+Vox (184) supera la mayoría absoluta de 176 por 8 escaños. En el Senado, PP obtiene 128 senadores (+8 vs 2023).",
+    "senado": {
+      "pp": {
+        "senadores": 128,
+        "variacion": 8
+      },
+      "obs": "PP revalida mayoría absoluta en el Senado con 128 senadores electos, 8 más que en 2023. Escrutinio al 95%."
+    }
   },
   "encuestas": [
     {
