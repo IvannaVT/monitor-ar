@@ -29,6 +29,11 @@ def revisar(pagina, ancho, tema, errores):
         .map(n => n.textContent)""")
     if cortados:
         errores.append(f'{ancho}px {tema}: numeración cortada en {cortados}')
+    if pagina.evaluate("document.getElementById('posiciones-detalle').open"):
+        errores.append(f'{ancho}px {tema}: «Posiciones por bloque» debe iniciar plegada')
+    pagina.evaluate("location.hash='#posiciones'")
+    if not pagina.evaluate("document.getElementById('posiciones-detalle').open"):
+        errores.append(f'{ancho}px {tema}: el enlace #posiciones no abre «Posiciones por bloque»')
     total = pagina.locator('#tabla-bloques tbody tr').count()
     for filtro in FILTROS:
         pagina.locator(f'.filtros button[onclick*="\'{filtro}\'"]').click()

@@ -1,4 +1,5 @@
 """Render reviewed records using the visual structure of the supplied artifact."""
+import re
 from html import escape as e
 
 
@@ -80,11 +81,24 @@ def render_monitor(d):
         cells=''.join(f'<td data-label="{key}"><div>{value}</div></td>' for key,value in zip(['Bloque','Actor','Tema','Planteo','Fecha','Fuente'],values))
         questions+=f'<tr data-bloque="{e(row["filtro"])}">{cells}</tr>'
     questions+='</tbody></table></div>'
-    body += '<hr class="divider">'+section(4,'posiciones','Posiciones por bloque — Preguntas y reclamos', '<div id="preguntas">'+questions+'</div>')
+    resumen = f'Ver los {len(span)} planteos · {desde} al {hasta}'
+    body += '<hr class="divider">'+section(4,'posiciones','Posiciones por bloque — Preguntas y reclamos', f'<details id="posiciones-detalle" class="compact-details"><summary>{resumen}</summary><div id="preguntas">'+questions+'</div></details>')
 
-    following = ''
-    for row in d['seguimiento']:
-        following += f'<div class="pend-item pi-yellow"><span class="pend-ico" aria-hidden="true">◷</span><div class="pend-body"><strong>{e(row["titulo"])}</strong><span>{e(row["texto"])}</span><small class="sources">{refs(row)}</small></div></div>'
+    def lead_and_rest(text):
+        # Texto mínimo visible: una frase (dos si la primera es corta); el resto queda en «Ver detalle».
+        if len(text) <= 140:
+            return text, ''
+        parts = re.split(r'(?<=[.!?])\s+(?=[A-ZÁÉÍÓÚÑ¿¡])', text)
+        take = 2 if len(parts) > 1 and len(parts[0]) < 140 else 1
+        lead, rest = ' '.join(parts[:take]), ' '.join(parts[take:])
+        return (lead, rest) if f'{lead} {rest}'.strip() == text else (text, '')
+
+    def hito_tile(row):
+        lead, rest = lead_and_rest(row['texto'])
+        more = f'<details class="mas"><summary>Ver detalle</summary><p>{e(rest)}</p></details>' if rest else ''
+        return f'<div class="mtile mtile-{row["tipo"]}"><div class="tl">{e(row["titulo"])}</div>{e(lead)}{more}<small class="sources">{refs(row)}</small></div>'
+
+    following = '<div class="mosaico">'+''.join(map(hito_tile,d['seguimiento']))+'</div>'
     following += '<div class="mosaico spaced">'+''.join(map(record_tile,d['declaraciones']))+'</div>'
     body += '<hr class="divider">'+section(5,'seguimiento','Seguimiento — Hitos y anuncios oficiales', following)
 

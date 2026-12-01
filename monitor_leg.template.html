@@ -248,8 +248,12 @@ footer{margin-top:16px}
 /* Legibilidad semanal · 30/11/2026: aviso más grande, tarjetas sin vacío, numeración C-NN sin cortes, párrafos largos con medida cómoda */
 .cont-num{width:38px;font-size:.75rem;white-space:nowrap}
 .badge-lla,.badge-fxba,.badge-cd{font-size:.72rem}
+.mas{margin-top:6px}
+.mas>summary{cursor:pointer;color:var(--link);font-size:.8rem;font-weight:600;min-height:30px;align-content:center}
+.mas p{margin:4px 0 0}
 @media(pointer:coarse){
-.nav-interna a,.filtros button{min-height:44px}
+.nav-interna a,.filtros button,.mas>summary{min-height:44px}
+.mas>summary{font-size:.9rem}
 .panorama summary{min-height:44px;padding:11px 0}
 }
 .proyectos{grid-auto-flow:dense}
@@ -292,6 +296,14 @@ function panelDesdeEnlace(){
 }
 window.addEventListener('hashchange',panelDesdeEnlace);
 panelDesdeEnlace();
+// Posiciones por bloque va plegada; los enlaces a #posiciones la abren.
+function abrirPosiciones(){
+ const d=document.getElementById('posiciones-detalle');
+ if(d)d.open=true;
+}
+document.addEventListener('click',event=>{if(event.target.closest('a[href="#posiciones"]'))abrirPosiciones();});
+window.addEventListener('hashchange',()=>{if(location.hash==='#posiciones')abrirPosiciones();});
+if(location.hash==='#posiciones')abrirPosiciones();
 function filtrar(b,btn){
  document.querySelectorAll('.filtros button').forEach(x=>{x.classList.remove('activo');x.setAttribute('aria-pressed','false');});
  btn.classList.add('activo');btn.setAttribute('aria-pressed','true');
