@@ -3,10 +3,10 @@
   "corte": "2026-12-01",
   "revision": {
     "estado": "aprobado",
-    "fecha": "2026-11-26",
-    "responsable": "Ivanna Travaini · cotejo editorial del 26/11/2026 sobre fuentes oficiales de la Legislatura",
+    "fecha": "2026-12-01",
+    "responsable": "Ivanna Travaini, por indicación del 01/12/2026 · verificación de fuentes por Claude el 01/12/2026: fichas oficiales de los cinco expedientes y fuentes de N-04 a N-06; contradicción entre último movimiento y plazo en las fichas sin cotejar en el sistema",
     "css_sha256": "e402f8f5aea807c3728beda7fa28189269fb381f585fb6cac7a052ec3370c596",
-    "contenido_sha256": "5468ce4bc70d7a877ed082b39035db512b60e9885e5c0ef04269fdddd009ec2e"
+    "contenido_sha256": "fde87bbc976ce11d3dc08717c349e05770c268805b62cc945943bad0bc90d75b"
   },
   "fuentes": {
     "bloques": {
