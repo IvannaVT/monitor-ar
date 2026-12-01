@@ -31,6 +31,8 @@ def render_monitor(d):
 
     body = f'<header id="inicio" tabindex="-1"><div class="header-top"><div class="kicker">Presupuesto CABA 2027 · Seguimiento legislativo y de medios</div><div class="header-tools"><nav class="header-links" aria-label="Agenda y rondas ministeriales"><a href="#agenda" data-panel="agenda" aria-haspopup="dialog" aria-controls="agenda">Agenda</a><a href="#rondas" data-panel="rondas" aria-haspopup="dialog" aria-controls="rondas">Rondas ministeriales</a></nav><div class="theme-switch" role="group" aria-label="Apariencia"><button type="button" data-theme-choice="light" aria-pressed="false" onclick="setTheme(\'light\')">Claro</button><button type="button" data-theme-choice="dark" aria-pressed="true" onclick="setTheme(\'dark\')">Oscuro azul</button></div></div></div><h1>Monitor LEG | Presupuesto 2027 en medios</h1><p class="meta">Repercusión de las rondas presupuestarias de la Ciudad en medios locales y nacionales: temas destacados, controversias y planteos por bloque.</p><div class="meta">Corte de información: <span class="corte">⏱ {date} ART</span></div></header>'
     body += f'<div class="aviso-top">{e(d["panorama"][2]["texto"])} <small class="sources">{refs(d["panorama"][2])}</small></div>'
+    nav = [('conclusion','Síntesis'),('controversiales','Debates'),('posiciones','Posiciones'),('seguimiento','Seguimiento')]
+    body += '<nav class="nav-interna" aria-label="Secciones del monitor">'+''.join(f'<a href="#{anchor}">{e(label)}</a>' for anchor,label in nav)+'</nav>'
     # «Lo último»: solo registros con fecha estructurada, de más reciente a más antiguo.
     def dm(f):
         return '/'.join(reversed(f.split('-')[1:]))
@@ -38,8 +40,6 @@ def render_monitor(d):
     recientes += [(r['fecha'], tile(f'{dm(r["fecha"])} · {r["actor"]} · {r["tema"]}', e(re.split(r'(?<=[.!?])\s+', r['texto'])[0]), 'blue', r)) for r in sorted(d['preguntas_bloques'], key=lambda r: r['fecha'], reverse=True)[:2]]
     recientes.sort(key=lambda x: x[0], reverse=True)
     body += '<section id="ultimo" aria-labelledby="ultimo-titulo"><div class="section-heading"><h2 id="ultimo-titulo">Lo último</h2></div><div class="mosaico">'+''.join(h for _, h in recientes)+'</div></section>'
-    nav = [('conclusion','Síntesis'),('controversiales','Debates'),('posiciones','Posiciones'),('seguimiento','Seguimiento')]
-    body += '<nav class="nav-interna" aria-label="Secciones del monitor">'+''.join(f'<a href="#{anchor}">{e(label)}</a>' for anchor,label in nav)+'</nav>'
 
     conclusion = tile('Síntesis del debate · '+date, 'Impuestos y gasto; vivienda, educación y seguridad. Planteos atribuidos y fuentes en cada registro.', 'red', d['panorama'][0])
     actors = ''
