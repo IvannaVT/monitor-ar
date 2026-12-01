@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "corte": "2026-11-26",
+  "corte": "2026-12-01",
   "revision": {
     "estado": "aprobado",
     "fecha": "2026-11-26",
@@ -157,27 +157,27 @@
     "exp3079": {
       "etiqueta": "Expediente 3079-J-2026 · código fiscal",
       "url": "https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=142691",
-      "consultada": "2026-11-25"
+      "consultada": "2026-12-01"
     },
     "exp3080": {
       "etiqueta": "Expediente 3080-J-2026 · ley impositiva",
       "url": "https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=142692",
-      "consultada": "2026-11-25"
+      "consultada": "2026-12-01"
     },
     "exp3081": {
       "etiqueta": "Expediente 3081-J-2026 · ley arancelaria",
       "url": "https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=142693",
-      "consultada": "2026-11-25"
+      "consultada": "2026-12-01"
     },
     "exp3083": {
       "etiqueta": "Expediente 3083-J-2026 · presupuesto general",
       "url": "https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=142695",
-      "consultada": "2026-11-25"
+      "consultada": "2026-12-01"
     },
     "exp3084": {
       "etiqueta": "Expediente 3084-J-2026 · financiamiento Belgrano Sur",
       "url": "https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=142696",
-      "consultada": "2026-11-25"
+      "consultada": "2026-12-01"
     },
     "uia_gcba": {
       "etiqueta": "GCBA · Jorge Macri ante la UIA · 3/11",
@@ -200,6 +200,23 @@
       "etiqueta": "Ámbito · reclamos del peronismo · 24/11",
       "url": "https://www.ambito.com/politica/presupuesto-caba-el-peronismo-pide-cambios-mientras-el-pro-apunta-los-votos-lla-ucr-y-larreta-n6348801",
       "consultada": "2026-11-26",
+      "clase": "prensa"
+    },
+    "letrap_dictamen": {
+      "etiqueta": "Letra P · dictamen y negociación · 25/11",
+      "url": "https://www.letrap.com.ar/politica/legislatura-portena-jorge-macri-se-encamina-aprobar-el-presupuesto-2027-pese-las-fricciones-lla-n5428500",
+      "consultada": "2026-12-01",
+      "clase": "prensa"
+    },
+    "leg_ambiente": {
+      "etiqueta": "Legislatura · Ambiente y Planeamiento · 8/10",
+      "url": "https://www.legislatura.gob.ar/posts/avanza-la-agenda-legislativa-en-las-comisiones-de-ambiente-y-planeamiento-urbano.html",
+      "consultada": "2026-12-01"
+    },
+    "tiempoar_milongas": {
+      "etiqueta": "Tiempo Argentino · milongas · 30/09",
+      "url": "https://www.tiempoar.com.ar/ta_article/milongas-denuncian-macri-recortes/",
+      "consultada": "2026-12-01",
       "clase": "prensa"
     }
   },
@@ -613,7 +630,7 @@
     {
       "id": "S-05",
       "titulo": "Presupuesto general 2027 · plazo de observaciones",
-      "texto": "Dictamen de mayoría del 25/11 (despacho 926/2026) sobre el expediente 3083-J-2026, con preferencia. El plazo de observaciones vence el 30/11 a las 14:00. El texto aconsejado fija gastos por $24.094.340.599.263 —$19.768.623.479.401 corrientes y $4.325.717.119.862 de capital— y estima recursos por $24.095.657.042.129. Aprueba fuentes financieras por $918.357.557.463 y aplicaciones por $919.674.000.329, y fija gastos figurativos por $1.728.685.077.476. Las firmas registradas son siete sin disidencia, cuatro con disidencia y doce sin firmar, sobre 23 integrantes de la comisión.",
+      "texto": "Dictamen de mayoría del 25/11 (despacho 926/2026) sobre el expediente 3083-J-2026, con preferencia. Según la ficha oficial, el plazo de observaciones finalizó el 30/11 a las 14:00. El texto aconsejado fija gastos por $24.094.340.599.263 —$19.768.623.479.401 corrientes y $4.325.717.119.862 de capital— y estima recursos por $24.095.657.042.129. Aprueba fuentes financieras por $918.357.557.463 y aplicaciones por $919.674.000.329, y fija gastos figurativos por $1.728.685.077.476. Las firmas registradas son siete sin disidencia, cuatro con disidencia y doce sin firmar, sobre 23 integrantes de la comisión.",
       "fuentes": [
         "exp3083"
       ],
@@ -623,7 +640,7 @@
     {
       "id": "S-06",
       "titulo": "Ley impositiva 2027 · plazo de observaciones",
-      "texto": "Dictamen de mayoría del 25/11 (despacho 924/2026) sobre el expediente 3080-J-2026, con preferencia. El plazo de observaciones vence el 30/11 a las 14:00. El texto aconsejado actualiza un 18% los límites fijados para el incremento de alícuotas del impuesto sobre los ingresos brutos, hasta $2.542.500.000, y en el mismo porcentaje los montos fijos y los límites de exenciones. Con el objetivo declarado de asegurar la progresividad del impuesto inmobiliario y de la tasa retributiva de los servicios de alumbrado, barrido y limpieza, mantenimiento y conservación de sumideros, actualiza un 28,7% los valores de los inmuebles y los límites para las exenciones o bonificaciones en esos tributos. En el impuesto de sellos incrementa un 28,7% el límite para la exención o bonificación en la transferencia de dominio de bienes inmuebles destinados a vivienda. Fija una alícuota del 5% para los productos emergentes de tabaco o nicotina.",
+      "texto": "Dictamen de mayoría del 25/11 (despacho 924/2026) sobre el expediente 3080-J-2026, con preferencia. Según la ficha oficial, el plazo de observaciones finalizó el 30/11 a las 14:00. El texto aconsejado actualiza un 18% los límites fijados para el incremento de alícuotas del impuesto sobre los ingresos brutos, hasta $2.542.500.000, y en el mismo porcentaje los montos fijos y los límites de exenciones. Con el objetivo declarado de asegurar la progresividad del impuesto inmobiliario y de la tasa retributiva de los servicios de alumbrado, barrido y limpieza, mantenimiento y conservación de sumideros, actualiza un 28,7% los valores de los inmuebles y los límites para las exenciones o bonificaciones en esos tributos. En el impuesto de sellos incrementa un 28,7% el límite para la exención o bonificación en la transferencia de dominio de bienes inmuebles destinados a vivienda. Fija una alícuota del 5% para los productos emergentes de tabaco o nicotina.",
       "fuentes": [
         "exp3080"
       ],
@@ -633,7 +650,7 @@
     {
       "id": "S-08",
       "titulo": "Código fiscal y ley arancelaria 2027 · plazo de observaciones",
-      "texto": "Dictámenes de mayoría del 25/11 (despachos 923 y 925/2026) sobre los expedientes 3079-J y 3081-J, ambos con preferencia. El plazo de observaciones vence el 30/11 a las 14:00. El texto aconsejado para el código fiscal deja sin efecto la obligación de pago del impuesto inmobiliario y de la tasa retributiva de los servicios de alumbrado, barrido y limpieza correspondiente a las cuotas con vencimiento en los meses de enero a junio, y alcanza exclusivamente a los inmuebles habilitados para servicios de gastronomía, de alojamiento y de venta de libros. Regula la figura del responsable sustituto, desagrega los beneficios por buen cumplimiento y métodos de pago, y crea un régimen de promoción que permite computar como pago a cuenta de la tasa retributiva lo invertido en reformar locales comerciales de planta baja sobre la Avenida de Mayo. El texto aconsejado para la ley arancelaria reduce valores de trámites, distingue entre formato digital y papel y exceptúa del cargo a la solicitud digital.",
+      "texto": "Dictámenes de mayoría del 25/11 (despachos 923 y 925/2026) sobre los expedientes 3079-J y 3081-J, ambos con preferencia. Según la ficha oficial, el plazo de observaciones finalizó el 30/11 a las 14:00. El texto aconsejado para el código fiscal deja sin efecto la obligación de pago del impuesto inmobiliario y de la tasa retributiva de los servicios de alumbrado, barrido y limpieza correspondiente a las cuotas con vencimiento en los meses de enero a junio, y alcanza exclusivamente a los inmuebles habilitados para servicios de gastronomía, de alojamiento y de venta de libros. Regula la figura del responsable sustituto, desagrega los beneficios por buen cumplimiento y métodos de pago, y crea un régimen de promoción que permite computar como pago a cuenta de la tasa retributiva lo invertido en reformar locales comerciales de planta baja sobre la Avenida de Mayo. El texto aconsejado para la ley arancelaria reduce valores de trámites, distingue entre formato digital y papel y exceptúa del cargo a la solicitud digital.",
       "fuentes": [
         "exp3079",
         "exp3081"
@@ -1112,7 +1129,7 @@
     {
       "id": "PAN-03",
       "titulo": "Estado del Presupuesto 2027",
-      "texto": "La Comisión de Presupuesto emitió dictamen de mayoría el 25/11 en los cinco expedientes del Ejecutivo para 2027: código fiscal, ley impositiva, ley arancelaria, presupuesto general y financiamiento del Belgrano Sur. El plazo de observaciones vence el 30/11 a las 14:00, salvo el financiamiento, que vence el 4/12 a las 14:00. Sesión en el recinto sin fecha confirmada.",
+      "texto": "La Comisión de Presupuesto emitió dictamen de mayoría el 25/11 en los cinco expedientes del Ejecutivo para 2027: código fiscal, ley impositiva, ley arancelaria, presupuesto general y financiamiento del Belgrano Sur. Según las fichas oficiales, el plazo de observaciones finalizó el 30/11 a las 14:00, salvo el financiamiento, que vence el 4/12 a las 14:00. Sin sesión en el recinto registrada al 1/12.",
       "fuentes": [
         "exp3079",
         "exp3080",
@@ -1174,6 +1191,36 @@
       ],
       "estado": "verificado",
       "tipo": "green"
+    },
+    {
+      "id": "N-04",
+      "titulo": "Negociación entre bloques · 25/11",
+      "texto": "Letra P: el dictamen porteño tuvo respaldo de la UCR; LLA lo firmó en disidencia y espera el texto final. Sesión prevista para el 3/12, sin confirmar.",
+      "fuentes": [
+        "letrap_dictamen"
+      ],
+      "estado": "verificado",
+      "tipo": "yellow"
+    },
+    {
+      "id": "N-05",
+      "titulo": "Higiene urbana · Comisión de Ambiente",
+      "texto": "El 8/10 trató nueve expedientes, entre ellos el anteproyecto de pliegos del Servicio Público de Higiene Urbana. El comunicado no menciona el Presupuesto 2027.",
+      "fuentes": [
+        "leg_ambiente"
+      ],
+      "estado": "verificado",
+      "tipo": "blue"
+    },
+    {
+      "id": "N-06",
+      "titulo": "Cultura · reclamo de milongas",
+      "texto": "AOM y MiSeSo reclaman más financiamiento para las milongas. Atribución periodística; sin respuesta oficial en la nota.",
+      "fuentes": [
+        "tiempoar_milongas"
+      ],
+      "estado": "verificado",
+      "tipo": "blue"
     }
   ],
   "controversias": [
