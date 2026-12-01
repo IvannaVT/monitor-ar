@@ -8,6 +8,10 @@ Cambio de diseño autorizado por la usuaria: cuerpo de 16px, tarjetas de 1rem, f
 
 La página pública es un monitor legislativo. No lleva rótulos de auditoría. El registro de comprobaciones y los pendientes permanecen en GitHub, fuera del artefacto público desplegado.
 
+## Legibilidad para lectura semanal · 30/11/2026
+
+Cambio de diseño autorizado por la titular para la lectura semanal. Solo cambian la vista, la plantilla y la huella CSS; no cambian el contenido legislativo, el corte ni `contenido_sha256`. El registro del panorama que ya se muestra como aviso superior deja de repetirse como tercera tarjeta de la Síntesis; la información sigue en el aviso, con sus fuentes. La tabla de posiciones se ordena por fecha, de la más reciente a la más antigua. Las tarjetas dejan de estirarse a la altura de la vecina. Los dos proyectos sancionados se agrupan arriba y Belgrano Sur ocupa el ancho completo. La numeración C-NN no se corta en dos líneas. El aviso superior pasa a 14,4px en escritorio y los párrafos de seguimiento y agenda tienen una medida máxima de 90 caracteres. Verificado con `scripts/monitor_leg_render_check.py`. Circuito semanal en `docs/ACTUALIZACION-SEMANAL.md`.
+
 ## Fuente única y roles
 
 ### Vista compacta · 28/10/2026
