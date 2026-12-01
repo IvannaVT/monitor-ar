@@ -246,12 +246,17 @@ footer{margin-top:16px}
  tbody td:nth-child(5){border-bottom:1px solid var(--border)}
 }
 /* Legibilidad semanal · 30/11/2026: aviso más grande, tarjetas sin vacío, numeración C-NN sin cortes, párrafos largos con medida cómoda */
-.cont-num{width:34px;white-space:nowrap}
+.cont-num{width:38px;font-size:.75rem;white-space:nowrap}
+.badge-lla,.badge-fxba,.badge-cd{font-size:.72rem}
+@media(pointer:coarse){
+.nav-interna a,.filtros button{min-height:44px}
+.panorama summary{min-height:44px;padding:11px 0}
+}
 .proyectos{grid-auto-flow:dense}
 @media(min-width:681px){
 .aviso-top{font-size:.9rem;line-height:1.5;padding:10px 14px}
 .mosaico,.mosaico-3{align-items:start}
-.cont-body,.cont-meta{margin-left:42px}
+.cont-body,.cont-meta{margin-left:46px}
 .pend-body span,.ag-body span{display:block;font-size:.85rem;line-height:1.55;max-width:90ch}
 }
 </style>
