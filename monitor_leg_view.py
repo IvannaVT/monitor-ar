@@ -34,7 +34,7 @@ def render_monitor(d):
     # «Lo último»: solo registros con fecha estructurada, de más reciente a más antiguo.
     def dm(f):
         return '/'.join(reversed(f.split('-')[1:]))
-    recientes = [(r['fecha'], tile(f'{dm(r["fecha"])} · {r["titulo"]}', '', r['tipo'], r)) for r in sorted(d['agenda'], key=lambda r: r['fecha'], reverse=True)[:2]]
+    recientes = [(r['fecha'], tile(f'{dm(r["fecha"])} · {r["titulo"]}', '', r['tipo'], {'fuentes': r['fuentes'][:1]})) for r in sorted(d['agenda'], key=lambda r: r['fecha'], reverse=True)[:2]]
     recientes += [(r['fecha'], tile(f'{dm(r["fecha"])} · {r["actor"]} · {r["tema"]}', e(re.split(r'(?<=[.!?])\s+', r['texto'])[0]), 'blue', r)) for r in sorted(d['preguntas_bloques'], key=lambda r: r['fecha'], reverse=True)[:2]]
     recientes.sort(key=lambda x: x[0], reverse=True)
     body += '<section id="ultimo" aria-labelledby="ultimo-titulo"><div class="section-heading"><h2 id="ultimo-titulo">Lo último</h2></div><div class="mosaico">'+''.join(h for _, h in recientes)+'</div></section>'
