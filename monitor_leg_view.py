@@ -9,8 +9,8 @@ def render_monitor(d):
     def refs(row):
         return ' · '.join(f'<a href="{e(sources[s]["url"], quote=True)}">{e(sources[s]["etiqueta"])}</a>' for s in row['fuentes'])
 
-    def tile(title, text, color, evidence, extra=''):
-        return f'<div class="mtile mtile-{color}"><div class="tl">{e(title)}</div>{text}{extra}<small class="sources">{refs(evidence)}</small></div>'
+    def tile(title, text, color, evidence, extra='', cls=''):
+        return f'<div class="mtile mtile-{color}{cls}"><div class="tl">{e(title)}</div>{text}{extra}<small class="sources">{refs(evidence)}</small></div>'
 
     def record_tile(row):
         extra = ''
@@ -43,8 +43,9 @@ def render_monitor(d):
     coverage = '<strong>Cobertura periodística</strong><br>'+refs({'fuentes':press})+'<p class="debate"><strong>Publicaciones de actores</strong><br>'+refs({'fuentes':actor_sources})+'</p>'
     actor_evidence = list(dict.fromkeys(s for r in d['preguntas_bloques'] if r['actor'] != 'Bloque' for s in r['fuentes']))
     conclusion += '<details class="compact-details"><summary>Actores y fuentes consultadas</summary><div class="mosaico spaced">'+tile('Actores con planteos relevados', actors, 'grey', {'fuentes':actor_evidence})+tile('Medios y fuentes de seguimiento', coverage, 'grey', {'fuentes':['agenda']})+'</div></details>'
-    conclusion += '<div class="mosaico-3 spaced panorama">'
-    for row,color in zip(d['panorama'],['red','yellow','green']):
+    # El tercer registro del panorama es el aviso superior: se muestra una sola vez, arriba.
+    conclusion += '<div class="mosaico spaced panorama">'
+    for row,color in zip(d['panorama'][:2],['red','yellow']):
         conclusion += f'<details open class="mtile mtile-{color}"><summary class="tl">{e(row["titulo"])}</summary><p>{e(row["texto"])}</p><small class="sources">{refs(row)}</small></details>'
     conclusion += '</div>'
     conclusion += '<h3>Novedades y contexto</h3><div class="mosaico-3">'+''.join(map(record_tile,d['novedades']))+'</div>'
@@ -56,7 +57,7 @@ def render_monitor(d):
     for i,row in enumerate(d['controversias'],1):
         controversies += f'<article class="cont-item"><div class="cont-header"><span class="cont-num">C-{i:02}</span><h3 class="cont-titulo">{e(row["titulo"])}</h3></div><div class="cont-body">{e(row["texto"])}<small class="sources">{refs(row)}</small><a class="text-link" href="#posiciones">Ver preguntas y posiciones →</a></div></article>'
     controversies += '</div><p class="section-note">Selección documentada; no mide frecuencia ni impacto.</p>'
-    controversies += '<h3 id="proyectos">Proyectos prioritarios</h3><div class="mosaico">'+''.join(tile(r['titulo'], e(r['texto']), 'green' if r['id']!='P-02' else 'yellow', r) for r in d['preguntas'])+'</div>'
+    controversies += '<h3 id="proyectos">Proyectos prioritarios</h3><div class="mosaico proyectos">'+''.join(tile(r['titulo'], e(r['texto']), 'green' if r['id']!='P-02' else 'yellow', r, '', ' span2' if r['id']=='P-02' else '') for r in d['preguntas'])+'</div>'
     body += '<hr class="divider">'+section(3,'controversiales','Temas y controversias — Planteos relevados',controversies)
 
     span = [r['fecha'] for r in d['preguntas_bloques']]
@@ -64,12 +65,12 @@ def render_monitor(d):
     relevados = {r['filtro'] for r in d['preguntas_bloques']}
     faltantes = [b['titulo'] for b in d['bloques'] if b['filtro'] not in relevados]
     sin_relevar = (' Sin posiciones relevadas en esta tabla para ' + ', '.join(faltantes) + '.') if faltantes else ''
-    questions = f'<p class="section-note">{len(span)} planteos registrados entre el {desde} y el {hasta}. Cobertura: {", ".join(sorted(relevados))}.{sin_relevar} Los votos sobre el Presupuesto 2027 están pendientes de confirmación.</p><div class="filtros" role="group" aria-label="Filtrar posiciones por bloque">'
+    questions = f'<p class="section-note">{len(span)} planteos registrados entre el {desde} y el {hasta}. Cobertura: {", ".join(sorted(relevados))}.{sin_relevar} Los votos sobre el Presupuesto 2027 están pendientes de confirmación. Orden: más recientes primero.</p><div class="filtros" role="group" aria-label="Filtrar posiciones por bloque">'
     for key,label in [('todos','Todos'),('LLA','🔴 LLA'),('FxBA','🔵 FxBA'),('CD','🟢 CD'),('FIT','FIT/PO')]:
         active = ' class="activo" aria-pressed="true"' if key=='todos' else ' aria-pressed="false"'
         questions += f'<button type="button"{active} onclick="filtrar(\'{key}\',this)">{label}</button>'
     questions += '</div><div class="table-wrap"><table id="tabla-bloques"><thead><tr>'+''.join(f'<th scope="col">{x}</th>' for x in ['Bloque','Actor','Tema','Pregunta / reclamo','Fecha','Fuente'])+'</tr></thead><tbody>'
-    for row in d['preguntas_bloques']:
+    for row in sorted(d['preguntas_bloques'], key=lambda r: r['fecha'], reverse=True):
         label = e(row['filtro'])
         if row['filtro'] in ['LLA','FxBA','CD']: label = f'<span class="badge-{row["filtro"].lower()}">{label}</span>'
         fecha = '/'.join(reversed(row['fecha'].split('-')[1:]))
