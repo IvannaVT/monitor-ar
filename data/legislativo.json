@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "corte": "2026-12-01",
+  "corte": "2026-12-02",
   "revision": {
     "estado": "aprobado",
-    "fecha": "2026-12-01",
-    "responsable": "Ivanna Travaini, por indicación del 01/12/2026 · verificación de fuentes por Claude el 01/12/2026: fichas oficiales de los cinco expedientes y fuentes de N-04 a N-06; contradicción entre último movimiento y plazo en las fichas sin cotejar en el sistema",
+    "fecha": "2026-12-02",
+    "responsable": "Ivanna Travaini, por indicación del 02/12/2026 · verificación de fuentes por Claude el 02/12/2026: fichas oficiales de los cinco expedientes y ficha de la sesión del 3/12; sin cotejo propio de la titular; las fichas se contradicen entre el último movimiento y el plazo de observaciones",
     "css_sha256": "e402f8f5aea807c3728beda7fa28189269fb381f585fb6cac7a052ec3370c596",
-    "contenido_sha256": "fde87bbc976ce11d3dc08717c349e05770c268805b62cc945943bad0bc90d75b"
+    "contenido_sha256": "69ad752e83ffd4dced1b32fc3a2307c48f721a348fb3b33d84f34a318432d9c5"
   },
   "fuentes": {
     "bloques": {
@@ -157,27 +157,27 @@
     "exp3079": {
       "etiqueta": "Expediente 3079-J-2026 · código fiscal",
       "url": "https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=142691",
-      "consultada": "2026-12-01"
+      "consultada": "2026-12-02"
     },
     "exp3080": {
       "etiqueta": "Expediente 3080-J-2026 · ley impositiva",
       "url": "https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=142692",
-      "consultada": "2026-12-01"
+      "consultada": "2026-12-02"
     },
     "exp3081": {
       "etiqueta": "Expediente 3081-J-2026 · ley arancelaria",
       "url": "https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=142693",
-      "consultada": "2026-12-01"
+      "consultada": "2026-12-02"
     },
     "exp3083": {
       "etiqueta": "Expediente 3083-J-2026 · presupuesto general",
       "url": "https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=142695",
-      "consultada": "2026-12-01"
+      "consultada": "2026-12-02"
     },
     "exp3084": {
       "etiqueta": "Expediente 3084-J-2026 · financiamiento Belgrano Sur",
       "url": "https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=142696",
-      "consultada": "2026-12-01"
+      "consultada": "2026-12-02"
     },
     "uia_gcba": {
       "etiqueta": "GCBA · Jorge Macri ante la UIA · 3/11",
@@ -218,6 +218,11 @@
       "url": "https://www.tiempoar.com.ar/ta_article/milongas-denuncian-macri-recortes/",
       "consultada": "2026-12-01",
       "clase": "prensa"
+    },
+    "leg_sesion": {
+      "etiqueta": "Legislatura · sesión ordinaria del 3/12",
+      "url": "https://www.legislatura.gob.ar/InfoSesion/1355",
+      "consultada": "2026-12-02"
     }
   },
   "rondas": [
@@ -1129,7 +1134,7 @@
     {
       "id": "PAN-03",
       "titulo": "Estado del Presupuesto 2027",
-      "texto": "La Comisión de Presupuesto emitió dictamen de mayoría el 25/11 en los cinco expedientes del Ejecutivo para 2027: código fiscal, ley impositiva, ley arancelaria, presupuesto general y financiamiento del Belgrano Sur. Según las fichas oficiales, el plazo de observaciones finalizó el 30/11 a las 14:00, salvo el financiamiento, que vence el 4/12 a las 14:00. Sin sesión en el recinto registrada al 1/12.",
+      "texto": "La Comisión de Presupuesto emitió dictamen de mayoría el 25/11 en los cinco expedientes del Ejecutivo para 2027: código fiscal, ley impositiva, ley arancelaria, presupuesto general y financiamiento del Belgrano Sur. Según sus fichas, el plazo de observaciones finalizó el 30/11 (14:00) en los expedientes 3079, 3080, 3081 y 3083; el de financiamiento vence el 4/12 (14:00). Sesión ordinaria convocada para el 3/12, sin hora ni temario publicados.",
       "fuentes": [
         "exp3079",
         "exp3080",
@@ -1195,9 +1200,10 @@
     {
       "id": "N-04",
       "titulo": "Negociación entre bloques · 25/11",
-      "texto": "Letra P: el dictamen porteño tuvo respaldo de la UCR; LLA lo firmó en disidencia y espera el texto final. Sesión prevista para el 3/12, sin confirmar.",
+      "texto": "Letra P: el dictamen porteño tuvo respaldo de la UCR; LLA lo firmó en disidencia y espera el texto final. La Legislatura convocó sesión ordinaria para el 3/12, sin temario publicado.",
       "fuentes": [
-        "letrap_dictamen"
+        "letrap_dictamen",
+        "leg_sesion"
       ],
       "estado": "verificado",
       "tipo": "yellow"
