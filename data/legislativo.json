@@ -3,10 +3,10 @@
   "corte": "2026-12-02",
   "revision": {
     "estado": "aprobado",
-    "fecha": "2026-12-01",
-    "responsable": "Ivanna Travaini, por indicación del 01/12/2026 · verificación de fuentes por Claude el 01/12/2026: fichas oficiales de los cinco expedientes y fuentes de N-04 a N-06; contradicción entre último movimiento y plazo en las fichas sin cotejar en el sistema",
+    "fecha": "2026-12-02",
+    "responsable": "Ivanna Travaini, por indicación del 02/12/2026 · verificación de fuentes por Claude el 02/12/2026: fichas oficiales de los cinco expedientes y ficha de la sesión del 3/12; sin cotejo propio de la titular; despacho 924 del 3080-J sin respaldo en su ficha",
     "css_sha256": "e402f8f5aea807c3728beda7fa28189269fb381f585fb6cac7a052ec3370c596",
-    "contenido_sha256": "fde87bbc976ce11d3dc08717c349e05770c268805b62cc945943bad0bc90d75b"
+    "contenido_sha256": "e4057e1cbd6930b6be68a8d68e6d486bf0761c5413b140c13ab0d1bcc5c697f2"
   },
   "fuentes": {
     "bloques": {
