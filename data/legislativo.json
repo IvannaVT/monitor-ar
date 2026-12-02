@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "corte": "2026-12-01",
+  "corte": "2026-12-02",
   "revision": {
     "estado": "aprobado",
     "fecha": "2026-12-01",
@@ -157,27 +157,27 @@
     "exp3079": {
       "etiqueta": "Expediente 3079-J-2026 · código fiscal",
       "url": "https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=142691",
-      "consultada": "2026-12-01"
+      "consultada": "2026-12-02"
     },
     "exp3080": {
       "etiqueta": "Expediente 3080-J-2026 · ley impositiva",
       "url": "https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=142692",
-      "consultada": "2026-12-01"
+      "consultada": "2026-12-02"
     },
     "exp3081": {
       "etiqueta": "Expediente 3081-J-2026 · ley arancelaria",
       "url": "https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=142693",
-      "consultada": "2026-12-01"
+      "consultada": "2026-12-02"
     },
     "exp3083": {
       "etiqueta": "Expediente 3083-J-2026 · presupuesto general",
       "url": "https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=142695",
-      "consultada": "2026-12-01"
+      "consultada": "2026-12-02"
     },
     "exp3084": {
       "etiqueta": "Expediente 3084-J-2026 · financiamiento Belgrano Sur",
       "url": "https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=142696",
-      "consultada": "2026-12-01"
+      "consultada": "2026-12-02"
     },
     "uia_gcba": {
       "etiqueta": "GCBA · Jorge Macri ante la UIA · 3/11",
@@ -218,6 +218,11 @@
       "url": "https://www.tiempoar.com.ar/ta_article/milongas-denuncian-macri-recortes/",
       "consultada": "2026-12-01",
       "clase": "prensa"
+    },
+    "leg_sesion": {
+      "etiqueta": "Legislatura · sesión ordinaria del 3/12",
+      "url": "https://www.legislatura.gob.ar/InfoSesion/1355",
+      "consultada": "2026-12-02"
     }
   },
   "rondas": [
@@ -640,7 +645,7 @@
     {
       "id": "S-06",
       "titulo": "Ley impositiva 2027 · plazo de observaciones",
-      "texto": "Dictamen de mayoría del 25/11 (despacho 924/2026) sobre el expediente 3080-J-2026, con preferencia. Según la ficha oficial, el plazo de observaciones finalizó el 30/11 a las 14:00. El texto aconsejado actualiza un 18% los límites fijados para el incremento de alícuotas del impuesto sobre los ingresos brutos, hasta $2.542.500.000, y en el mismo porcentaje los montos fijos y los límites de exenciones. Con el objetivo declarado de asegurar la progresividad del impuesto inmobiliario y de la tasa retributiva de los servicios de alumbrado, barrido y limpieza, mantenimiento y conservación de sumideros, actualiza un 28,7% los valores de los inmuebles y los límites para las exenciones o bonificaciones en esos tributos. En el impuesto de sellos incrementa un 28,7% el límite para la exención o bonificación en la transferencia de dominio de bienes inmuebles destinados a vivienda. Fija una alícuota del 5% para los productos emergentes de tabaco o nicotina.",
+      "texto": "Dictamen de mayoría del 25/11 (despacho 924/2026) sobre el expediente 3080-J-2026, con preferencia. Al 2/12, la ficha oficial del expediente no registra el despacho ni el plazo de observaciones. El texto aconsejado actualiza un 18% los límites fijados para el incremento de alícuotas del impuesto sobre los ingresos brutos, hasta $2.542.500.000, y en el mismo porcentaje los montos fijos y los límites de exenciones. Con el objetivo declarado de asegurar la progresividad del impuesto inmobiliario y de la tasa retributiva de los servicios de alumbrado, barrido y limpieza, mantenimiento y conservación de sumideros, actualiza un 28,7% los valores de los inmuebles y los límites para las exenciones o bonificaciones en esos tributos. En el impuesto de sellos incrementa un 28,7% el límite para la exención o bonificación en la transferencia de dominio de bienes inmuebles destinados a vivienda. Fija una alícuota del 5% para los productos emergentes de tabaco o nicotina.",
       "fuentes": [
         "exp3080"
       ],
@@ -1129,7 +1134,7 @@
     {
       "id": "PAN-03",
       "titulo": "Estado del Presupuesto 2027",
-      "texto": "La Comisión de Presupuesto emitió dictamen de mayoría el 25/11 en los cinco expedientes del Ejecutivo para 2027: código fiscal, ley impositiva, ley arancelaria, presupuesto general y financiamiento del Belgrano Sur. Según las fichas oficiales, el plazo de observaciones finalizó el 30/11 a las 14:00, salvo el financiamiento, que vence el 4/12 a las 14:00. Sin sesión en el recinto registrada al 1/12.",
+      "texto": "La Comisión de Presupuesto emitió dictamen de mayoría el 25/11 en los cinco expedientes del Ejecutivo para 2027: código fiscal, ley impositiva, ley arancelaria, presupuesto general y financiamiento del Belgrano Sur. Según sus fichas, el plazo de observaciones finalizó el 30/11 (14:00) en los expedientes 3079, 3081 y 3083; el de financiamiento vence el 4/12 (14:00); la ficha del 3080 no registra despacho ni plazo. Sesión ordinaria convocada para el 3/12, sin hora ni temario publicados.",
       "fuentes": [
         "exp3079",
         "exp3080",
@@ -1195,9 +1200,10 @@
     {
       "id": "N-04",
       "titulo": "Negociación entre bloques · 25/11",
-      "texto": "Letra P: el dictamen porteño tuvo respaldo de la UCR; LLA lo firmó en disidencia y espera el texto final. Sesión prevista para el 3/12, sin confirmar.",
+      "texto": "Letra P: el dictamen porteño tuvo respaldo de la UCR; LLA lo firmó en disidencia y espera el texto final. La Legislatura convocó sesión ordinaria para el 3/12, sin temario publicado.",
       "fuentes": [
-        "letrap_dictamen"
+        "letrap_dictamen",
+        "leg_sesion"
       ],
       "estado": "verificado",
       "tipo": "yellow"
