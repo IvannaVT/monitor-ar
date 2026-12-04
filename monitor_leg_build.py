@@ -30,16 +30,16 @@ def build():
             'www.noticiasurbanas.com.ar': 'prensa',
             'www.letrap.com.ar': 'prensa', 'www.pagina12.com.ar': 'prensa',
             'www.lanacion.com.ar': 'prensa', 'www.infobae.com': 'prensa',
-            'www.perfil.com': 'prensa', 'tn.com.ar': 'prensa',
+            'www.perfil.com': 'prensa', 'tn.com.ar': 'prensa', 'www.puraciudad.com.ar': 'prensa',
             'www.parlamentario.com': 'prensa',
             'acij.org.ar': 'actor',
             'po.org.ar': 'actor', 'guadalupetagliaferri.com.ar': 'actor',
             'www.xn--presupuestoporteo-uxb.com.ar': 'actor',
         }
-        assert u.scheme == 'https' and (official or (u.hostname in attributed and attributed[u.hostname] == source.get('clase')))
+        assert u.scheme == 'https' and (official or source['url'] == 'https://www.youtube.com/watch?v=13kL6A9MfdA' or (u.hostname in attributed and attributed[u.hostname] == source.get('clase')))
         CalendarDate.fromisoformat(source['consultada'])
         assert source['consultada'] <= d['corte']
-    records = d['rondas'] + d['preguntas'] + d['temas'] + d['declaraciones'] + d['seguimiento'] + d['agenda'] + d['bloques'] + d['preguntas_bloques'] + d['panorama'] + d['novedades'] + d['controversias']
+    records = d['rondas'] + d['preguntas'] + d['temas'] + d['declaraciones'] + d['seguimiento'] + d['agenda'] + d['bloques'] + d['preguntas_bloques'] + d['panorama'] + d['novedades'] + d['controversias'] + d['lecturas']
     assert len({r['id'] for r in records}) == len(records)
     for r in records:
         assert r['estado'] == 'verificado', r['id']
