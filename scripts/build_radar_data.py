@@ -768,11 +768,16 @@ def construir():
                  'retirados': sum(t['estado'] == 'retirado' for t in traza), 'puntuales': 0, 'en_series_de_evolucion': sum(t['estado'] == 'serie de evolución' for t in traza),
                  'fuente_secundaria': sorted({t['secundaria'] for t in traza if t.get('secundaria')})}
     D['PARES'] = pares.bloque(pares.cargar(BASES / 'nivel2_extracto_pares.tsv'), D['MI'])
+    # Serie secundaria QMonitor incorporada al tablero en diciembre de 2026.
+    qmonitor = json.loads((BASES / 'qmonitor_economia_publicada.json').read_text(encoding='utf-8'))
+    D['ECONO_PAIS_QMON'] = qmonitor['serie']
+    D['PREGUNTAS_ESPECIFICAS'].append(qmonitor['pregunta'])
+    D['NOTA_SECUNDARIA'].extend(qmonitor['notas'])
     return D, traza
 
 
 def serializar(D, traza):
-    js = json.dumps(D, ensure_ascii=False, indent=1) + '\n'
+    js = json.dumps(D, ensure_ascii=False, indent=2) + '\n'
     out = io.StringIO()
     cols = ['modulo', 'ruta', 'mes', 'estado', 'valor', 'anterior', 'base', 'fila', 'id_informe', 'id_indicador', 'consultora', 'categoria', 'campo', 'file_id', 'nota', 'secundaria', 'clave_fuente', 'url_fuente']
     w = csv.DictWriter(out, fieldnames=cols, extrasaction='ignore', lineterminator='\n')

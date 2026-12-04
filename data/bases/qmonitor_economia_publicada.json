@@ -1,0 +1,207 @@
+{
+  "serie": {
+    "meses": [
+      "Sep-25",
+      "Oct-25",
+      "Nov-25",
+      "Dic-25",
+      "Ene-26",
+      "Feb-26",
+      "Mar-26",
+      "Abr-26",
+      "May-26",
+      "Jun-26",
+      "Jul-26",
+      "Ago-26",
+      "Sep-26",
+      "Oct-26",
+      "Nov-26"
+    ],
+    "pos": [
+      25,
+      28,
+      30,
+      42,
+      31,
+      25,
+      19,
+      19,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "neg": [
+      50,
+      47,
+      43,
+      44,
+      37,
+      36,
+      48,
+      46,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "fuente": "QMonitor (fuente secundaria · comparabilidad MEDIA)",
+    "rotulo": "Evaluación economía del país · QMonitor · sep-25 a abr-26 · fuente secundaria · comparabilidad MEDIA · N2 2319–2334"
+  },
+  "pregunta": {
+    "modulo": "Economía del país · evaluación",
+    "tab": "indicadores",
+    "titulo": "Evaluación de la economía del país · QMonitor · sep-25 a abr-26",
+    "nota": "Fuente secundaria · comparabilidad MEDIA · no comparable con otras series de economía sin verificar metodología",
+    "filas": [
+      {
+        "consultora": "QMonitor",
+        "etiqueta": "QMonitor · evaluación economía positiva",
+        "filas": [
+          2319,
+          2320,
+          2321,
+          2322,
+          2323,
+          2324,
+          2325,
+          2326
+        ]
+      },
+      {
+        "consultora": "QMonitor",
+        "etiqueta": "QMonitor · evaluación economía negativa",
+        "filas": [
+          2327,
+          2328,
+          2329,
+          2330,
+          2331,
+          2332,
+          2333,
+          2334
+        ]
+      }
+    ]
+  },
+  "notas": [
+    {
+      "indicador": "Evaluación economía del país · positiva",
+      "mes": "Sep-25",
+      "valor": 25,
+      "fila": 2319,
+      "rotulo": "FUENTE SECUNDARIA · QMonitor · ECONO_PAIS_EVAL_POSITIVA_QMONITOR_NAC · comparabilidad MEDIA · N2 fila 2319"
+    },
+    {
+      "indicador": "Evaluación economía del país · positiva",
+      "mes": "Oct-25",
+      "valor": 28,
+      "fila": 2320,
+      "rotulo": "FUENTE SECUNDARIA · QMonitor · ECONO_PAIS_EVAL_POSITIVA_QMONITOR_NAC · comparabilidad MEDIA · N2 fila 2320"
+    },
+    {
+      "indicador": "Evaluación economía del país · positiva",
+      "mes": "Nov-25",
+      "valor": 30,
+      "fila": 2321,
+      "rotulo": "FUENTE SECUNDARIA · QMonitor · ECONO_PAIS_EVAL_POSITIVA_QMONITOR_NAC · comparabilidad MEDIA · N2 fila 2321"
+    },
+    {
+      "indicador": "Evaluación economía del país · positiva",
+      "mes": "Dic-25",
+      "valor": 42,
+      "fila": 2322,
+      "rotulo": "FUENTE SECUNDARIA · QMonitor · ECONO_PAIS_EVAL_POSITIVA_QMONITOR_NAC · comparabilidad MEDIA · N2 fila 2322"
+    },
+    {
+      "indicador": "Evaluación economía del país · positiva",
+      "mes": "Ene-26",
+      "valor": 31,
+      "fila": 2323,
+      "rotulo": "FUENTE SECUNDARIA · QMonitor · ECONO_PAIS_EVAL_POSITIVA_QMONITOR_NAC · comparabilidad MEDIA · N2 fila 2323"
+    },
+    {
+      "indicador": "Evaluación economía del país · positiva",
+      "mes": "Feb-26",
+      "valor": 25,
+      "fila": 2324,
+      "rotulo": "FUENTE SECUNDARIA · QMonitor · ECONO_PAIS_EVAL_POSITIVA_QMONITOR_NAC · comparabilidad MEDIA · N2 fila 2324"
+    },
+    {
+      "indicador": "Evaluación economía del país · positiva",
+      "mes": "Mar-26",
+      "valor": 19,
+      "fila": 2325,
+      "rotulo": "FUENTE SECUNDARIA · QMonitor · ECONO_PAIS_EVAL_POSITIVA_QMONITOR_NAC · comparabilidad MEDIA · N2 fila 2325"
+    },
+    {
+      "indicador": "Evaluación economía del país · positiva",
+      "mes": "Abr-26",
+      "valor": 19,
+      "fila": 2326,
+      "rotulo": "FUENTE SECUNDARIA · QMonitor · ECONO_PAIS_EVAL_POSITIVA_QMONITOR_NAC · comparabilidad MEDIA · N2 fila 2326"
+    },
+    {
+      "indicador": "Evaluación economía del país · negativa",
+      "mes": "Sep-25",
+      "valor": 50,
+      "fila": 2327,
+      "rotulo": "FUENTE SECUNDARIA · QMonitor · ECONO_PAIS_EVAL_NEGATIVA_QMONITOR_NAC · comparabilidad MEDIA · N2 fila 2327"
+    },
+    {
+      "indicador": "Evaluación economía del país · negativa",
+      "mes": "Oct-25",
+      "valor": 47,
+      "fila": 2328,
+      "rotulo": "FUENTE SECUNDARIA · QMonitor · ECONO_PAIS_EVAL_NEGATIVA_QMONITOR_NAC · comparabilidad MEDIA · N2 fila 2328"
+    },
+    {
+      "indicador": "Evaluación economía del país · negativa",
+      "mes": "Nov-25",
+      "valor": 43,
+      "fila": 2329,
+      "rotulo": "FUENTE SECUNDARIA · QMonitor · ECONO_PAIS_EVAL_NEGATIVA_QMONITOR_NAC · comparabilidad MEDIA · N2 fila 2329"
+    },
+    {
+      "indicador": "Evaluación economía del país · negativa",
+      "mes": "Dic-25",
+      "valor": 44,
+      "fila": 2330,
+      "rotulo": "FUENTE SECUNDARIA · QMonitor · ECONO_PAIS_EVAL_NEGATIVA_QMONITOR_NAC · comparabilidad MEDIA · N2 fila 2330"
+    },
+    {
+      "indicador": "Evaluación economía del país · negativa",
+      "mes": "Ene-26",
+      "valor": 37,
+      "fila": 2331,
+      "rotulo": "FUENTE SECUNDARIA · QMonitor · ECONO_PAIS_EVAL_NEGATIVA_QMONITOR_NAC · comparabilidad MEDIA · N2 fila 2331"
+    },
+    {
+      "indicador": "Evaluación economía del país · negativa",
+      "mes": "Feb-26",
+      "valor": 36,
+      "fila": 2332,
+      "rotulo": "FUENTE SECUNDARIA · QMonitor · ECONO_PAIS_EVAL_NEGATIVA_QMONITOR_NAC · comparabilidad MEDIA · N2 fila 2332"
+    },
+    {
+      "indicador": "Evaluación economía del país · negativa",
+      "mes": "Mar-26",
+      "valor": 48,
+      "fila": 2333,
+      "rotulo": "FUENTE SECUNDARIA · QMonitor · ECONO_PAIS_EVAL_NEGATIVA_QMONITOR_NAC · comparabilidad MEDIA · N2 fila 2333"
+    },
+    {
+      "indicador": "Evaluación economía del país · negativa",
+      "mes": "Abr-26",
+      "valor": 46,
+      "fila": 2334,
+      "rotulo": "FUENTE SECUNDARIA · QMonitor · ECONO_PAIS_EVAL_NEGATIVA_QMONITOR_NAC · comparabilidad MEDIA · N2 fila 2334"
+    }
+  ]
+}
