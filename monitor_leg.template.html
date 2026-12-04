@@ -323,7 +323,7 @@ document.getElementById('copiar').onclick=async()=>{
   catch{window.prompt('Copiá el resumen',text)}
 };
 if(matchMedia('(max-width:680px)').matches){
-  for(const id of ['medios','seguimiento','archivo']){
+  for(const id of ['medios','seguimiento']){
     const sec=document.getElementById(id), heading=sec.querySelector('.section-heading');
     const details=document.createElement('details'), summary=document.createElement('summary');
     summary.append(heading.querySelector('h2'));details.append(summary);

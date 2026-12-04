@@ -69,9 +69,13 @@ def render_monitor(d):
     resumen = f'Ver los {len(span)} planteos · {desde} al {hasta}'
     body += panel('planteos','Preguntas y reclamos anteriores al 3/12',questions)
 
-    archivo = '<p><a href="#planteos" data-panel="planteos">Preguntas y reclamos por bloque</a> · <a href="#rondas" data-panel="rondas">Rondas ministeriales</a> · <a href="#agenda" data-panel="agenda">Cronología legislativa</a></p>'
+    def fila_archivo(tema, enlace):
+        return f'<tr><td data-label="Tema">{e(tema)}</td><td data-label="Fuente o consulta">{enlace}</td></tr>'
+
+    archivo = ''
+    for destino, tema, titulo in [('planteos','Bloques','Preguntas y reclamos por bloque'), ('rondas','Presupuesto','Rondas ministeriales'), ('agenda','Agenda','Cronología legislativa'), ('linea-f','Línea F','Licitación, cronograma y recorrido')]:
+        archivo += fila_archivo(tema, f'<a href="#{destino}" data-panel="{destino}">{titulo}</a>')
     linea_f = [r for r in d['declaraciones'] if r['titulo'].startswith('Línea F')]
-    archivo += '<p><a href="#linea-f" data-panel="linea-f">Línea F · licitación, cronograma y recorrido</a></p>'
     body += panel('linea-f','Línea F · antecedentes',group(linea_f))
     usados = {'lineaf'}
     for categoria in ['controversias','preguntas','temas','declaraciones','seguimiento','novedades']:
@@ -79,9 +83,9 @@ def render_monitor(d):
             for key in row['fuentes']:
                 if key not in usados:
                     fuente = sources[key]
-                    archivo += f'<p><a href="{e(fuente["url"], quote=True)}">{e(row["titulo"])} · {e(fuente["etiqueta"])}</a></p>'
+                    archivo += fila_archivo(row['titulo'], f'<a href="{e(fuente["url"], quote=True)}">{e(fuente["etiqueta"])}</a>')
                     usados.add(key)
-    body += section(4,'archivo','Antecedentes y fuentes',archivo)
+    body += '<section id="archivo" aria-labelledby="archivo-titulo"><details><summary><h2 id="archivo-titulo" style="display:inline">Antecedentes y fuentes</h2></summary><div class="table-wrap"><table aria-labelledby="archivo-titulo"><thead><tr><th scope="col">Tema</th><th scope="col">Fuente o consulta</th></tr></thead><tbody>'+archivo+'</tbody></table></div><a class="back-top" href="#inicio">↑ Volver arriba</a></details></section>'
     agenda=''
     for row in sorted(d['agenda'], key=lambda r: r['fecha'], reverse=True):
         day = '/'.join(reversed(row['fecha'].split('-')[1:]))
