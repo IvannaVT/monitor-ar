@@ -4,9 +4,9 @@
   "revision": {
     "estado": "aprobado",
     "fecha": "2026-12-04",
-    "responsable": "Claude Sonnet 4.6 · sección #medios agregada 04/12/2026",
+    "responsable": "Codex · cotejo de fuentes legislativas y prensa del 3 y 4 de diciembre de 2026",
     "css_sha256": "e402f8f5aea807c3728beda7fa28189269fb381f585fb6cac7a052ec3370c596",
-    "contenido_sha256": "e66a543842c06fd008791d3115fa9446bcaf3857154a108c54df5f1689b1922d"
+    "contenido_sha256": "7488bb9df2ebb8a250d54cbd3ca6581060e5268a3c3621ccfd125fcdc72275ce"
   },
   "fuentes": {
     "bloques": {
@@ -275,6 +275,46 @@
       "url": "https://www.legislatura.gob.ar/versiones-taquigraficas/",
       "consultada": "2026-12-04",
       "clase": "prensa"
+    },
+    "p12_dic": {
+      "etiqueta": "Página/12 · 4/12",
+      "url": "https://www.pagina12.com.ar/2026/12/03/caba-el-pro-tiene-su-presupuesto-2027-en-acuerdo-con-la-libertad-avanza/",
+      "consultada": "2026-12-04",
+      "clase": "prensa",
+      "publicada": "2026-12-04"
+    },
+    "amb_dic": {
+      "etiqueta": "Ámbito · 3/12",
+      "url": "https://www.ambito.com/economia/caba-aprueban-una-rebaja-abl-e-impuesto-inmobiliario-y-cambios-ingresos-brutos-2027-n6352369",
+      "consultada": "2026-12-04",
+      "clase": "prensa",
+      "publicada": "2026-12-03"
+    },
+    "tn_dic": {
+      "etiqueta": "TN · 3/12",
+      "url": "https://tn.com.ar/politica/2026/12/03/la-legislatura-portena-aprobo-el-presupuesto-2027-de-caba-el-pro-acepto-cambios-que-pidio-la-libertad-avanza/",
+      "consultada": "2026-12-04",
+      "clase": "prensa",
+      "publicada": "2026-12-03"
+    },
+    "mil_dic": {
+      "etiqueta": "Pura Ciudad · 3/12",
+      "url": "https://www.puraciudad.com.ar/la-legislatura-portena-aprobo-por-unanimidad-declarar-a-las-milongas-patrimonio-cultural-de-la-ciudad/",
+      "consultada": "2026-12-04",
+      "clase": "prensa",
+      "publicada": "2026-12-03"
+    },
+    "edu_dic": {
+      "etiqueta": "Pura Ciudad · 3/12",
+      "url": "https://www.puraciudad.com.ar/la-legislatura-portena-votara-el-presupuesto-2027-y-ademys-anuncio-paro-y-marcha-frente-al-palacio-legislativo/",
+      "consultada": "2026-12-04",
+      "clase": "prensa",
+      "publicada": "2026-12-03"
+    },
+    "sesion_video": {
+      "url": "https://www.youtube.com/watch?v=13kL6A9MfdA",
+      "consultada": "2026-12-04",
+      "etiqueta": "Legislatura · grabación del 3/12"
     }
   },
   "rondas": [
@@ -1217,11 +1257,11 @@
     {
       "id": "PAN-03",
       "titulo": "Estado del Presupuesto 2027",
-      "texto": "La Legislatura aprobó el Presupuesto 2027 el 3 de diciembre por 38 votos a favor y 22 en contra. Asistieron los 60 legisladores. El financiamiento del Belgrano Sur figura por separado, con dictamen de mayoría y plazo de observaciones hasta las 14 del 4/12.",
+      "texto": "El 3/12 la Legislatura porteña aprobó el Presupuesto 2027 por 38 votos a favor y 22 en contra. Asistieron los 60 legisladores. En la misma sesión se votaron por separado el Código Fiscal, la Ley Impositiva y la Ley Arancelaria.",
       "fuentes": [
         "resultado",
         "leg_sesion",
-        "exp3084"
+        "sesion_video"
       ],
       "estado": "verificado"
     }
@@ -1417,6 +1457,64 @@
   ],
   "lecturas": [
     {
+      "id": "M-DIC-0",
+      "titulo": "Vivienda y presupuesto del IVC",
+      "texto": "Página/12 centra su cobertura en las críticas opositoras al presupuesto de vivienda y en la propuesta de LLA de eliminar el IVC.",
+      "fecha": "2026-12-04",
+      "fuentes": [
+        "p12_dic"
+      ],
+      "tipo": "blue",
+      "estado": "verificado"
+    },
+    {
+      "id": "M-DIC-1",
+      "titulo": "ABL e Ingresos Brutos",
+      "texto": "Ámbito detalla las modificaciones en Ingresos Brutos y la bonificación del Inmobiliario/ABL. El descuento anual del 5,5% se aplica sobre el monto actualizado.",
+      "fecha": "2026-12-03",
+      "fuentes": [
+        "amb_dic",
+        "resultado"
+      ],
+      "tipo": "blue",
+      "estado": "verificado"
+    },
+    {
+      "id": "M-DIC-2",
+      "titulo": "El acuerdo entre el PRO y LLA",
+      "texto": "TN reconstruye la negociación previa a la votación y los cambios que el PRO aceptó a pedido de La Libertad Avanza.",
+      "fecha": "2026-12-03",
+      "fuentes": [
+        "tn_dic"
+      ],
+      "tipo": "blue",
+      "estado": "verificado"
+    },
+    {
+      "id": "M-DIC-3",
+      "titulo": "Milongas: reconocimiento patrimonial",
+      "texto": "Pura Ciudad informa que 55 legisladores votaron a favor de declarar a las milongas patrimonio cultural intangible. Fue una votación distinta de la presupuestaria.",
+      "fecha": "2026-12-03",
+      "fuentes": [
+        "mil_dic"
+      ],
+      "tipo": "blue",
+      "estado": "verificado"
+    },
+    {
+      "id": "M-DIC-4",
+      "titulo": "Educación: convocatoria de Ademys",
+      "texto": "Antes de la sesión, Pura Ciudad recogió la convocatoria del gremio a un paro y a movilizarse ante la Legislatura por el Presupuesto 2027. La nota documenta el anuncio.",
+      "fecha": "2026-12-03",
+      "fuentes": [
+        "edu_dic"
+      ],
+      "tipo": "blue",
+      "estado": "verificado"
+    }
+  ],
+  "lecturas_previas": [
+    {
       "id": "L-01",
       "titulo": "PRO–LLA: acuerdo sellado, tensión latente",
       "texto": "VxM + LLA sumaron 26 votos combinados. Macri guardó silencio; Neira denunció que \"Macri entregó la Ciudad\". Karina Milei intensificó el diálogo con el bloque macrista en la recta final.",
@@ -1459,5 +1557,50 @@
       ],
       "estado": "verificado"
     }
-  ]
+  ],
+  "seguimiento_sesion": [
+    {
+      "titulo": "Código Fiscal 2027",
+      "texto": "Expediente 3079-J-2026. Se votó el 3/12. La grabación oficial ubica el inicio de su votación en 7:10:05.",
+      "fuentes": [
+        "exp3079",
+        "sesion_video"
+      ],
+      "tipo": "green"
+    },
+    {
+      "titulo": "Ley Impositiva 2027",
+      "texto": "Expediente 3080-J-2026. Se votó el 3/12. La grabación oficial ubica el inicio de su votación en 7:11:04.",
+      "fuentes": [
+        "exp3080",
+        "sesion_video"
+      ],
+      "tipo": "green"
+    },
+    {
+      "titulo": "Ley Arancelaria 2027",
+      "texto": "Expediente 3081-J-2026. Se votó el 3/12. La grabación oficial ubica el inicio de su votación en 7:12:09.",
+      "fuentes": [
+        "exp3081",
+        "sesion_video"
+      ],
+      "tipo": "green"
+    },
+    {
+      "titulo": "Belgrano Sur · plazo de observaciones",
+      "texto": "La ficha del expediente 3084-J-2026 fijó el cierre de observaciones para el 4/12 a las 14 h. El vencimiento corresponde al despacho de comisión.",
+      "fuentes": [
+        "exp3084"
+      ],
+      "tipo": "yellow"
+    }
+  ],
+  "posiciones_sesion": {
+    "titulo": "Posiciones expresadas en el recinto",
+    "texto": "Silvia Lospennato (Vamos por Más) defendió las prioridades de gasto. Pilar Ramírez (LLA) anunció su apoyo y reclamó continuar con las bajas de impuestos y gasto. Claudia Neira (Fuerza por Buenos Aires) explicó el rechazo de su bloque.",
+    "tipo": "blue",
+    "fuentes": [
+      "resultado"
+    ]
+  }
 }
