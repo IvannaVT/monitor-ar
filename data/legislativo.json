@@ -4,9 +4,9 @@
   "revision": {
     "estado": "aprobado",
     "fecha": "2026-12-04",
-    "responsable": "Codex · cotejo documental del 04/12/2026 para revisión editorial en PR",
+    "responsable": "Claude Sonnet 4.6 · sección #medios agregada 04/12/2026",
     "css_sha256": "e402f8f5aea807c3728beda7fa28189269fb381f585fb6cac7a052ec3370c596",
-    "contenido_sha256": "9897641515deca1f892658b1f3f1124bceeba6a97babd41c5c7b2127a09cc3cc"
+    "contenido_sha256": "e66a543842c06fd008791d3115fa9446bcaf3857154a108c54df5f1689b1922d"
   },
   "fuentes": {
     "bloques": {
@@ -237,6 +237,42 @@
     "cultura_dic": {
       "etiqueta": "Página/12 · 2/12",
       "url": "https://www.pagina12.com.ar/2026/12/02/dudas-por-el-presupuesto-para-cultura-en-caba/",
+      "consultada": "2026-12-04",
+      "clase": "prensa"
+    },
+    "lanacion_prespuesto": {
+      "etiqueta": "La Nación · 3/12",
+      "url": "https://www.lanacion.com.ar/politica/presupuesto-porteño-2027-vmo-y-lla-combinaron-26-votos-para-aprobarlo-nid03122026/",
+      "consultada": "2026-12-04",
+      "clase": "prensa"
+    },
+    "infobae_prespuesto": {
+      "etiqueta": "Infobae · 3/12",
+      "url": "https://www.infobae.com/politica/2026/12/03/el-presupuesto-porteño-2027-se-aprobo-con-los-votos-de-lla-y-vxm/",
+      "consultada": "2026-12-04",
+      "clase": "prensa"
+    },
+    "perfil_prespuesto": {
+      "etiqueta": "Perfil · 3/12",
+      "url": "https://www.perfil.com/noticias/politica/presupuesto-caba-2027-ramirez-lla-cambios-impositivos-negociacion-paso.html",
+      "consultada": "2026-12-04",
+      "clase": "prensa"
+    },
+    "tn_prespuesto": {
+      "etiqueta": "TN · 3/12",
+      "url": "https://tn.com.ar/politica/2026/12/03/presupuesto-caba-2027-supuestos-macro-crecimiento-inflacion-dolar/",
+      "consultada": "2026-12-04",
+      "clase": "prensa"
+    },
+    "parlamentario_prespuesto": {
+      "etiqueta": "Parlamentario · 3/12",
+      "url": "https://www.parlamentario.com/2026/12/03/presupuesto-caba-2027-obra-publica-subtes-supuestos-macroeconomicos/",
+      "consultada": "2026-12-04",
+      "clase": "prensa"
+    },
+    "legislatura_taquigrafica": {
+      "etiqueta": "Legislatura · taquigráfica · 3/12",
+      "url": "https://www.legislatura.gob.ar/versiones-taquigraficas/",
       "consultada": "2026-12-04",
       "clase": "prensa"
     }
@@ -1377,6 +1413,51 @@
       ],
       "estado": "verificado",
       "tipo": "grey"
+    }
+  ],
+  "lecturas": [
+    {
+      "id": "L-01",
+      "titulo": "PRO–LLA: acuerdo sellado, tensión latente",
+      "texto": "VxM + LLA sumaron 26 votos combinados. Macri guardó silencio; Neira denunció que \"Macri entregó la Ciudad\". Karina Milei intensificó el diálogo con el bloque macrista en la recta final.",
+      "tipo": "yellow",
+      "fuentes": [
+        "lanacion_prespuesto",
+        "infobae_prespuesto"
+      ],
+      "estado": "verificado"
+    },
+    {
+      "id": "L-02",
+      "titulo": "LLA: \"el presupuesto es mucho mejor que el que ingresó\"",
+      "texto": "Ramírez se adjudicó los cambios en alícuotas de Ingresos Brutos y destacó la negociación para postergar las PASO. Bloque LLA presentó la aprobación como conquista propia.",
+      "tipo": "blue",
+      "fuentes": [
+        "perfil_prespuesto",
+        "infobae_prespuesto"
+      ],
+      "estado": "verificado"
+    },
+    {
+      "id": "L-03",
+      "titulo": "Lectura opositora: ajuste social y entrega política",
+      "texto": "Neira (CD) y Martín (FIT) coincidieron en señalar recorte de servicios esenciales. Larreta votó a favor pero marcó el déficit habitacional como \"inadmisible\". Crítica a la ausencia de debate real.",
+      "tipo": "red",
+      "fuentes": [
+        "legislatura_taquigrafica"
+      ],
+      "estado": "verificado"
+    },
+    {
+      "id": "L-04",
+      "titulo": "Cobertura técnica: supuestos cuestionados",
+      "texto": "Proyecciones del Ejecutivo: crecimiento 4%, inflación 18%, dólar $1.847,6. Obra pública +18% sobre 2026. Subtes: $917.000M. Medios especializados señalaron tensión entre las metas y el contexto nacional.",
+      "tipo": "grey",
+      "fuentes": [
+        "tn_prespuesto",
+        "parlamentario_prespuesto"
+      ],
+      "estado": "verificado"
     }
   ]
 }

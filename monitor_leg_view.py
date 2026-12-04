@@ -31,7 +31,7 @@ def render_monitor(d):
 
     body = f'<header id="inicio" tabindex="-1"><div class="header-top"><div class="kicker">Presupuesto CABA 2027 · Seguimiento legislativo y de medios</div><div class="header-tools"><nav class="header-links" aria-label="Agenda y rondas ministeriales"><a href="#agenda" data-panel="agenda" aria-haspopup="dialog" aria-controls="agenda">Agenda</a><a href="#rondas" data-panel="rondas" aria-haspopup="dialog" aria-controls="rondas">Rondas ministeriales</a></nav><div class="theme-switch" role="group" aria-label="Apariencia"><button type="button" data-theme-choice="light" aria-pressed="false" onclick="setTheme(\'light\')">Claro</button><button type="button" data-theme-choice="dark" aria-pressed="true" onclick="setTheme(\'dark\')">Oscuro azul</button></div></div></div><h1>Monitor Legislativo Porteño | Presupuesto 2027 + medios</h1><p class="meta">Repercusión de las rondas presupuestarias de la Ciudad en medios locales y nacionales: temas destacados, controversias y planteos por bloque.</p><div class="meta">Corte de información: <span class="corte">⏱ {date} ART</span></div></header>'
     body += f'<div class="aviso-top">{e(d["panorama"][2]["texto"])} <small class="sources">{refs(d["panorama"][2])}</small></div>'
-    nav = [('conclusion','Síntesis'),('controversiales','Debates'),('posiciones','Posiciones'),('seguimiento','Seguimiento')]
+    nav = [('conclusion','Síntesis'),('controversiales','Debates'),('posiciones','Posiciones'),('seguimiento','Seguimiento'),('medios','Medios')]
     body += '<nav class="nav-interna" aria-label="Secciones del monitor">'+''.join(f'<a href="#{anchor}">{e(label)}</a>' for anchor,label in nav)+'</nav>'
     # «Lo último»: solo registros con fecha estructurada, de más reciente a más antiguo.
     def dm(f):
@@ -108,6 +108,10 @@ def render_monitor(d):
     following = '<div class="mosaico">'+''.join(map(hito_tile,d['seguimiento']))+'</div>'
     following += '<div class="mosaico spaced">'+''.join(map(record_tile,d['declaraciones']))+'</div>'
     body += '<hr class="divider">'+section(5,'seguimiento','Seguimiento — Hitos y anuncios oficiales', following)
+
+    medios_content = '<div class="mosaico">'+''.join(map(record_tile, d['lecturas']))+'</div>'
+    medios_content += '<p class="section-note">Selección de lecturas periodísticas sobre la sanción del 3/12. No mide frecuencia ni representatividad.</p>'
+    body += '<hr class="divider">'+section(6,'medios','Presupuesto aprobado: lecturas en disputa', medios_content)
 
     agenda=''
     for row in d['agenda']:
