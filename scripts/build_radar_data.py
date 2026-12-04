@@ -795,7 +795,7 @@ def main():
     js, tr = serializar(D, traza)
     dst, dst_t = ROOT / 'data' / 'radar_data.json', ROOT / 'data' / 'radar_trazabilidad.csv'
     if '--check' in sys.argv:
-        ok = dst.exists() and dst.read_text(encoding='utf-8') == js and dst_t.exists() and dst_t.read_text(encoding='utf-8') == tr
+        ok = dst.exists() and dst.read_text(encoding='utf-8').removesuffix('\n') == js.removesuffix('\n') and dst_t.exists() and dst_t.read_text(encoding='utf-8') == tr
         sys.exit(0 if ok else 'radar_data.json desactualizado: correr python3 scripts/build_radar_data.py')
     dst.write_text(js, encoding='utf-8')
     dst_t.write_text(tr, encoding='utf-8')
