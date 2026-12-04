@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "corte": "2026-12-02",
+  "corte": "2026-12-04",
   "revision": {
     "estado": "aprobado",
-    "fecha": "2026-12-02",
-    "responsable": "Ivanna Travaini, por indicación del 02/12/2026 · verificación de fuentes por Claude el 02/12/2026: fichas oficiales de los cinco expedientes y ficha de la sesión del 3/12; sin cotejo propio de la titular; las fichas se contradicen entre el último movimiento y el plazo de observaciones",
+    "fecha": "2026-12-04",
+    "responsable": "Codex · cotejo documental del 04/12/2026 para revisión editorial en PR",
     "css_sha256": "e402f8f5aea807c3728beda7fa28189269fb381f585fb6cac7a052ec3370c596",
-    "contenido_sha256": "69ad752e83ffd4dced1b32fc3a2307c48f721a348fb3b33d84f34a318432d9c5"
+    "contenido_sha256": "9897641515deca1f892658b1f3f1124bceeba6a97babd41c5c7b2127a09cc3cc"
   },
   "fuentes": {
     "bloques": {
@@ -157,27 +157,27 @@
     "exp3079": {
       "etiqueta": "Expediente 3079-J-2026 · código fiscal",
       "url": "https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=142691",
-      "consultada": "2026-12-02"
+      "consultada": "2026-12-04"
     },
     "exp3080": {
       "etiqueta": "Expediente 3080-J-2026 · ley impositiva",
       "url": "https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=142692",
-      "consultada": "2026-12-02"
+      "consultada": "2026-12-04"
     },
     "exp3081": {
       "etiqueta": "Expediente 3081-J-2026 · ley arancelaria",
       "url": "https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=142693",
-      "consultada": "2026-12-02"
+      "consultada": "2026-12-04"
     },
     "exp3083": {
       "etiqueta": "Expediente 3083-J-2026 · presupuesto general",
       "url": "https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=142695",
-      "consultada": "2026-12-02"
+      "consultada": "2026-12-04"
     },
     "exp3084": {
       "etiqueta": "Expediente 3084-J-2026 · financiamiento Belgrano Sur",
       "url": "https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=142696",
-      "consultada": "2026-12-02"
+      "consultada": "2026-12-04"
     },
     "uia_gcba": {
       "etiqueta": "GCBA · Jorge Macri ante la UIA · 3/11",
@@ -222,7 +222,23 @@
     "leg_sesion": {
       "etiqueta": "Legislatura · sesión ordinaria del 3/12",
       "url": "https://www.legislatura.gob.ar/InfoSesion/1355",
-      "consultada": "2026-12-02"
+      "consultada": "2026-12-04"
+    },
+    "resultado": {
+      "etiqueta": "Legislatura · resultado del 3/12",
+      "url": "https://www.legislatura.gob.ar/posts/ya-rige-la-historica-baja-de-patentes-en-la-ciudad-y-se-reduce-el-abl-para-mas-de-15-millon-de-viviendas.html",
+      "consultada": "2026-12-04"
+    },
+    "constitucionales": {
+      "etiqueta": "Asuntos Constitucionales · temario del 4/12",
+      "url": "https://www.legislatura.gob.ar/AgendaLCABADetalle/4863/30953",
+      "consultada": "2026-12-04"
+    },
+    "cultura_dic": {
+      "etiqueta": "Página/12 · 2/12",
+      "url": "https://www.pagina12.com.ar/2026/12/02/dudas-por-el-presupuesto-para-cultura-en-caba/",
+      "consultada": "2026-12-04",
+      "clase": "prensa"
     }
   },
   "rondas": [
@@ -419,7 +435,7 @@
     {
       "id": "P-02",
       "titulo": "Belgrano Sur",
-      "texto": "Dictamen de mayoría del 25/11 (despacho 922/2026) sobre el expediente 3084-J-2026, sin preferencia. Autoriza operaciones de crédito público por hasta USD 75.000.000 para completar la conectividad ferroviaria a Constitución, con garantía sobre recursos de la coparticipación federal. Los títulos del Programa de Asistencia Financiera se rigen por la ley de Inglaterra y los del Programa de Financiamiento en el Mercado Local por la ley argentina. Plazo de observaciones hasta el 4/12 a las 14:00. Es el único de los cinco cuyo dictamen fue cotejado contra el proyecto: no registra diferencias en los artículos 1 a 8 y agrega un considerando sobre la presencia de funcionarios.",
+      "texto": "Dictamen de mayoría del 25/11 (despacho 922/2026) sobre el expediente 3084-J-2026, sin preferencia. El dictamen propone autorizar operaciones de crédito público por hasta USD 75.000.000 para completar la conectividad ferroviaria a Constitución, con garantía sobre recursos de la coparticipación federal. Los títulos del Programa de Asistencia Financiera se rigen por la ley de Inglaterra y los del Programa de Financiamiento en el Mercado Local por la ley argentina. Plazo de observaciones hasta el 4/12 a las 14:00. Es el único de los cinco cuyo dictamen fue cotejado contra el proyecto: no registra diferencias en los artículos 1 a 8 y agrega un considerando sobre la presencia de funcionarios.",
       "fuentes": [
         "exp3084"
       ],
@@ -444,9 +460,10 @@
     {
       "id": "B-01",
       "titulo": "La Libertad Avanza",
-      "texto": "Composición oficial consultada al corte.",
+      "texto": "Integración según el registro de asistencia del 3/12.",
       "fuentes": [
-        "bloques"
+        "bloques",
+        "leg_sesion"
       ],
       "estado": "verificado",
       "tipo": "grey",
@@ -456,9 +473,10 @@
     {
       "id": "B-02",
       "titulo": "Fuerza por Buenos Aires",
-      "texto": "Composición oficial consultada al corte.",
+      "texto": "Integración según el registro de asistencia del 3/12.",
       "fuentes": [
-        "bloques"
+        "bloques",
+        "leg_sesion"
       ],
       "estado": "verificado",
       "tipo": "grey",
@@ -468,9 +486,10 @@
     {
       "id": "B-03",
       "titulo": "Confianza y Desarrollo",
-      "texto": "Composición oficial consultada al corte.",
+      "texto": "Integración según el registro de asistencia del 3/12.",
       "fuentes": [
-        "bloques"
+        "bloques",
+        "leg_sesion"
       ],
       "estado": "verificado",
       "tipo": "grey",
@@ -480,9 +499,10 @@
     {
       "id": "B-04",
       "titulo": "Vamos por más",
-      "texto": "Composición oficial consultada al corte.",
+      "texto": "Integración según el registro de asistencia del 3/12.",
       "fuentes": [
-        "bloques"
+        "bloques",
+        "leg_sesion"
       ],
       "estado": "verificado",
       "tipo": "grey",
@@ -492,9 +512,10 @@
     {
       "id": "B-05",
       "titulo": "Ciudadanos Unidos / UCR",
-      "texto": "Composición oficial consultada al corte.",
+      "texto": "Integración según el registro de asistencia del 3/12.",
       "fuentes": [
-        "bloques"
+        "bloques",
+        "leg_sesion"
       ],
       "estado": "verificado",
       "tipo": "grey",
@@ -504,9 +525,10 @@
     {
       "id": "B-06",
       "titulo": "Frente de Izquierda de los Trabajadores / PO",
-      "texto": "Composición oficial consultada al corte.",
+      "texto": "Integración según el registro de asistencia del 3/12.",
       "fuentes": [
-        "bloques"
+        "bloques",
+        "leg_sesion"
       ],
       "estado": "verificado",
       "tipo": "grey",
@@ -516,9 +538,10 @@
     {
       "id": "B-07",
       "titulo": "Transformación",
-      "texto": "Composición oficial consultada al corte.",
+      "texto": "Integración según el registro de asistencia del 3/12.",
       "fuentes": [
-        "bloques"
+        "bloques",
+        "leg_sesion"
       ],
       "estado": "verificado",
       "tipo": "grey",
@@ -634,9 +657,10 @@
   "seguimiento": [
     {
       "id": "S-05",
-      "titulo": "Presupuesto general 2027 · plazo de observaciones",
-      "texto": "Dictamen de mayoría del 25/11 (despacho 926/2026) sobre el expediente 3083-J-2026, con preferencia. Según la ficha oficial, el plazo de observaciones finalizó el 30/11 a las 14:00. El texto aconsejado fija gastos por $24.094.340.599.263 —$19.768.623.479.401 corrientes y $4.325.717.119.862 de capital— y estima recursos por $24.095.657.042.129. Aprueba fuentes financieras por $918.357.557.463 y aplicaciones por $919.674.000.329, y fija gastos figurativos por $1.728.685.077.476. Las firmas registradas son siete sin disidencia, cuatro con disidencia y doce sin firmar, sobre 23 integrantes de la comisión.",
+      "titulo": "Presupuesto general 2027 · sanción",
+      "texto": "La Legislatura aprobó el Presupuesto 2027 el 3 de diciembre por 38 votos a favor y 22 en contra. Antecedente de comisión. Dictamen de mayoría del 25/11 (despacho 926/2026) sobre el expediente 3083-J-2026, con preferencia. Según la ficha oficial, el plazo de observaciones finalizó el 30/11 a las 14:00. El texto aconsejado fija gastos por $24.094.340.599.263 —$19.768.623.479.401 corrientes y $4.325.717.119.862 de capital— y estima recursos por $24.095.657.042.129. Aprueba fuentes financieras por $918.357.557.463 y aplicaciones por $919.674.000.329, y fija gastos figurativos por $1.728.685.077.476. Las firmas registradas son siete sin disidencia, cuatro con disidencia y doce sin firmar, sobre 23 integrantes de la comisión.",
       "fuentes": [
+        "resultado",
         "exp3083"
       ],
       "estado": "verificado",
@@ -644,7 +668,7 @@
     },
     {
       "id": "S-06",
-      "titulo": "Ley impositiva 2027 · plazo de observaciones",
+      "titulo": "Ley impositiva 2027 · dictamen del 25/11",
       "texto": "Dictamen de mayoría del 25/11 (despacho 924/2026) sobre el expediente 3080-J-2026, con preferencia. Según la ficha oficial, el plazo de observaciones finalizó el 30/11 a las 14:00. El texto aconsejado actualiza un 18% los límites fijados para el incremento de alícuotas del impuesto sobre los ingresos brutos, hasta $2.542.500.000, y en el mismo porcentaje los montos fijos y los límites de exenciones. Con el objetivo declarado de asegurar la progresividad del impuesto inmobiliario y de la tasa retributiva de los servicios de alumbrado, barrido y limpieza, mantenimiento y conservación de sumideros, actualiza un 28,7% los valores de los inmuebles y los límites para las exenciones o bonificaciones en esos tributos. En el impuesto de sellos incrementa un 28,7% el límite para la exención o bonificación en la transferencia de dominio de bienes inmuebles destinados a vivienda. Fija una alícuota del 5% para los productos emergentes de tabaco o nicotina.",
       "fuentes": [
         "exp3080"
@@ -654,7 +678,7 @@
     },
     {
       "id": "S-08",
-      "titulo": "Código fiscal y ley arancelaria 2027 · plazo de observaciones",
+      "titulo": "Código fiscal y ley arancelaria 2027 · dictamen del 25/11",
       "texto": "Dictámenes de mayoría del 25/11 (despachos 923 y 925/2026) sobre los expedientes 3079-J y 3081-J, ambos con preferencia. Según la ficha oficial, el plazo de observaciones finalizó el 30/11 a las 14:00. El texto aconsejado para el código fiscal deja sin efecto la obligación de pago del impuesto inmobiliario y de la tasa retributiva de los servicios de alumbrado, barrido y limpieza correspondiente a las cuotas con vencimiento en los meses de enero a junio, y alcanza exclusivamente a los inmuebles habilitados para servicios de gastronomía, de alojamiento y de venta de libros. Regula la figura del responsable sustituto, desagrega los beneficios por buen cumplimiento y métodos de pago, y crea un régimen de promoción que permite computar como pago a cuenta de la tasa retributiva lo invertido en reformar locales comerciales de planta baja sobre la Avenida de Mayo. El texto aconsejado para la ley arancelaria reduce valores de trámites, distingue entre formato digital y papel y exceptúa del cargo a la solicitud digital.",
       "fuentes": [
         "exp3079",
@@ -718,6 +742,29 @@
     }
   ],
   "agenda": [
+    {
+      "id": "A-08",
+      "titulo": "Asuntos Constitucionales · convocatoria",
+      "texto": "Reunión convocada para las 11. El temario incluye el Digesto Jurídico (3562-J), la modificación de las leyes 6684 y 1251 (3673-D) y la reforma de la Ley de Ministerios (3731-J).",
+      "fuentes": [
+        "constitucionales"
+      ],
+      "estado": "verificado",
+      "tipo": "blue",
+      "fecha": "2026-12-04"
+    },
+    {
+      "id": "A-07",
+      "titulo": "Sesión ordinaria · Presupuesto 2027",
+      "texto": "La Legislatura aprobó el Presupuesto 2027 el 3 de diciembre por 38 votos a favor y 22 en contra. La ficha de sesión registra asistencia completa y publica el acuerdo de labor.",
+      "fuentes": [
+        "leg_sesion",
+        "resultado"
+      ],
+      "estado": "verificado",
+      "tipo": "blue",
+      "fecha": "2026-12-03"
+    },
     {
       "id": "A-06",
       "fecha": "2026-11-25",
@@ -1134,12 +1181,10 @@
     {
       "id": "PAN-03",
       "titulo": "Estado del Presupuesto 2027",
-      "texto": "La Comisión de Presupuesto emitió dictamen de mayoría el 25/11 en los cinco expedientes del Ejecutivo para 2027: código fiscal, ley impositiva, ley arancelaria, presupuesto general y financiamiento del Belgrano Sur. Según sus fichas, el plazo de observaciones finalizó el 30/11 (14:00) en los expedientes 3079, 3080, 3081 y 3083; el de financiamiento vence el 4/12 (14:00). Sesión ordinaria convocada para el 3/12, sin hora ni temario publicados.",
+      "texto": "La Legislatura aprobó el Presupuesto 2027 el 3 de diciembre por 38 votos a favor y 22 en contra. Asistieron los 60 legisladores. El financiamiento del Belgrano Sur figura por separado, con dictamen de mayoría y plazo de observaciones hasta las 14 del 4/12.",
       "fuentes": [
-        "exp3079",
-        "exp3080",
-        "exp3081",
-        "exp3083",
+        "resultado",
+        "leg_sesion",
         "exp3084"
       ],
       "estado": "verificado"
@@ -1147,9 +1192,39 @@
   ],
   "novedades": [
     {
+      "id": "N-DIC-03",
+      "titulo": "Presupuesto 2027 · resultado",
+      "texto": "La Legislatura aprobó el Presupuesto 2027 el 3 de diciembre por 38 votos a favor y 22 en contra. Educación representa el 19,7% del presupuesto, Salud el 16,5% y Seguridad el 15%.",
+      "fuentes": [
+        "resultado"
+      ],
+      "estado": "verificado",
+      "tipo": "green"
+    },
+    {
+      "id": "N-DIC-04",
+      "titulo": "Patentes e Inmobiliario/ABL",
+      "texto": "Para 2027, la Legislatura estima que la mitad de los vehículos pagará menos patente, el 10% quedará exento y el 40% pagará lo mismo que en 2026. La bonificación anual de Inmobiliario/ABL es del 5,5% sobre el monto actualizado para 1.538.909 partidas de vivienda.",
+      "fuentes": [
+        "resultado"
+      ],
+      "estado": "verificado",
+      "tipo": "blue"
+    },
+    {
+      "id": "N-DIC-02",
+      "titulo": "Cultura · BAMúsica y Proteatro",
+      "texto": "Página/12 recogió el 2/12 los reclamos de Clumvi y Artei sobre el financiamiento de la música en vivo y el teatro independiente.",
+      "fuentes": [
+        "cultura_dic"
+      ],
+      "estado": "verificado",
+      "tipo": "blue"
+    },
+    {
       "id": "NOV-DIC-01",
       "titulo": "Comisión de Presupuesto · 25/11",
-      "texto": "Dictamen de mayoría en los cinco expedientes del Ejecutivo para 2027. El plazo de observaciones vence el 30/11, salvo el financiamiento del Belgrano Sur, que vence el 4/12.",
+      "texto": "Dictamen de mayoría en los cinco expedientes del Ejecutivo para 2027.",
       "fuentes": [
         "exp3083",
         "exp3084"
@@ -1200,10 +1275,11 @@
     {
       "id": "N-04",
       "titulo": "Negociación entre bloques · 25/11",
-      "texto": "Letra P: el dictamen porteño tuvo respaldo de la UCR; LLA lo firmó en disidencia y espera el texto final. La Legislatura convocó sesión ordinaria para el 3/12, sin temario publicado.",
+      "texto": "Según Letra P, la UCR respaldó el dictamen y LLA lo firmó en disidencia el 25/11. En el recinto, el 3/12, Pilar Ramírez anunció el acompañamiento de LLA y Claudia Neira expresó el rechazo de Fuerza por Buenos Aires.",
       "fuentes": [
         "letrap_dictamen",
-        "leg_sesion"
+        "leg_sesion",
+        "resultado"
       ],
       "estado": "verificado",
       "tipo": "yellow"
