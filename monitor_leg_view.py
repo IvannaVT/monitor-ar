@@ -7,14 +7,19 @@ def render_monitor(d):
     sources = d['fuentes']
     date = '/'.join(reversed(d['corte'].split('-')))
 
+    def origen(key):
+        return {'prensa':'Prensa','actor':'Actor'}.get(sources[key].get('clase'),'Oficial')
+
     def refs(row):
-        return ' · '.join(f'<a href="{e(sources[s]["url"], quote=True)}">{e(sources[s]["etiqueta"])}</a>' for s in row['fuentes'])
+        return ' · '.join(f'<a href="{e(sources[s]["url"], quote=True)}">{e(sources[s]["etiqueta"])}</a> ({origen(s)} · consulta {e(sources[s]["consultada"])})' for s in row['fuentes'])
 
     def tile(title, text, color, evidence, extra='', cls=''):
         return f'<div class="mtile mtile-{color}{cls}"><div class="tl">{e(title)}</div>{text}{extra}<small class="sources">{refs(evidence)}</small></div>'
 
     def record_tile(row):
         extra = ''
+        if 'etapa' in row:
+            extra = f'<p><strong>{e(row["etapa"])}</strong> · Verificado el {e(row["fecha_verificada"])}</p>'
         if 'palabras_clave' in row:
             words = ''.join(f'<span class="kw kw-yellow">{e(word)}</span>' for word in row['palabras_clave'])
             extra = f'<p class="debate"><strong>{e(row["alcance_debate"])}:</strong><br>{words}<small class="sources">{refs({"fuentes":row["fuentes_debate"]})}</small></p>'
@@ -29,12 +34,15 @@ def render_monitor(d):
     def group(rows):
         return '<div class="mosaico">'+''.join(map(record_tile, rows))+'</div>'
 
-    body = f'<header id="inicio" tabindex="-1"><div class="header-top"><div class="kicker">Presupuesto CABA 2027 · Seguimiento legislativo y de medios</div><div class="header-tools"><nav class="header-links" aria-label="Agenda y rondas ministeriales"><a href="#agenda" data-panel="agenda" aria-haspopup="dialog" aria-controls="agenda">Agenda</a><a href="#rondas" data-panel="rondas" aria-haspopup="dialog" aria-controls="rondas">Rondas ministeriales</a></nav><div class="theme-switch" role="group" aria-label="Apariencia"><button type="button" data-theme-choice="light" aria-pressed="false" onclick="setTheme(\'light\')">Claro</button><button type="button" data-theme-choice="dark" aria-pressed="true" onclick="setTheme(\'dark\')">Oscuro azul</button></div></div></div><h1>Monitor Legislativo Porteño | Presupuesto 2027 + medios</h1><p class="meta">Resultado de la sesión, cobertura en medios y seguimiento de los expedientes.</p><div class="meta">Corte de información: <span class="corte">⏱ {date} ART</span></div></header>'
-    body += f'<div class="aviso-top">{e(d["panorama"][2]["texto"])} <small class="sources">{refs(d["panorama"][2])}</small></div>'
+    body = f'<header id="inicio" tabindex="-1"><div class="header-top"><div class="kicker">Presupuesto CABA 2027 · Seguimiento legislativo y de medios</div><div class="header-tools"><nav class="header-links" aria-label="Agenda y rondas ministeriales"><a href="#agenda" data-panel="agenda" aria-haspopup="dialog" aria-controls="agenda">Agenda</a><a href="#rondas" data-panel="rondas" aria-haspopup="dialog" aria-controls="rondas">Rondas ministeriales</a></nav><div class="theme-switch" role="group" aria-label="Apariencia"><button type="button" data-theme-choice="light" aria-pressed="false" onclick="setTheme(\'light\')">Claro</button><button type="button" data-theme-choice="dark" aria-pressed="true" onclick="setTheme(\'dark\')">Oscuro azul</button></div></div></div><h1>Monitor Legislativo Porteño | Presupuesto 2027 + medios</h1><p class="meta">Resultado de la sesión, cobertura en medios y seguimiento de los expedientes.</p><div class="meta">Corte de información: <span class="corte">⏱ {date} {e(d["hora_corte"])} ART</span></div></header>'
+    lineas = ''.join(f'<li>{e(linea)}</li>' for linea in d['resumen'])
+    body += f'<section id="resumen" class="aviso-top"><h2>Resumen en 30 segundos</h2><ul>{lineas}</ul><button id="copiar" type="button">Copiar resumen</button> <small>{refs({"fuentes":["resultado","sesion_video","exp3084"]})}</small><span id="copia-estado" role="status"></span></section>'
     nav = [('medios', 'Repercusiones'), ('posiciones', 'Posiciones'), ('seguimiento', 'Seguimiento'), ('archivo', 'Antecedentes')]
     body += '<nav class="nav-interna">'+''.join(f'<a href="#{anchor}">{label}</a>' for anchor,label in nav)+'</nav>'
     body += section(1,'medios','Repercusiones en medios · 3 y 4 de diciembre',group(sorted(d['lecturas'], key=lambda r: r['fecha'], reverse=True)))
-    body += section(2,'posiciones','Posiciones en la sesión del 3/12',record_tile(d['posiciones_sesion']))
+    filas = ''.join('<tr>'+''.join(f'<td data-label="{label}">{e(value)}</td>' for label,value in zip(('Bloque','Tema','Posición expresada'),row))+'</tr>' for row in d['posturas'])
+    matriz = '<div class="table-wrap"><table><caption>Declaraciones en el recinto · 3/12</caption><thead><tr><th>Bloque</th><th>Tema</th><th>Posición expresada</th></tr></thead><tbody>'+filas+'</tbody></table></div>'
+    body += section(2,'posiciones','Posiciones en la sesión del 3/12',matriz+refs(d['posiciones_sesion']))
     body += section(3,'seguimiento','Seguimiento legislativo',group(d['seguimiento_sesion']))
     span = [r['fecha'] for r in d['preguntas_bloques']]
     desde, hasta = ('/'.join(reversed(f.split('-')[1:])) for f in (min(span), max(span)))
@@ -42,9 +50,11 @@ def render_monitor(d):
     faltantes = [b['titulo'] for b in d['bloques'] if b['filtro'] not in relevados]
     sin_relevar = (' Sin posiciones relevadas en esta tabla para ' + ', '.join(faltantes) + '.') if faltantes else ''
     questions = f'<p class="section-note">{len(span)} planteos registrados entre el {desde} y el {hasta}. Cobertura: {", ".join(sorted(relevados))}.{sin_relevar} Orden: más recientes primero.</p><div class="filtros" role="group" aria-label="Filtrar posiciones por bloque">'
-    for key,label in [('todos','Todos'),('LLA','🔴 LLA'),('FxBA','🔵 FxBA'),('CD','🟢 CD'),('FIT','FIT/PO')]:
-        active = ' class="activo" aria-pressed="true"' if key=='todos' else ' aria-pressed="false"'
-        questions += f'<button type="button"{active} onclick="filtrar(\'{key}\',this)">{label}</button>'
+    campos = [('bloque', 'Bloque', sorted(relevados)), ('tema', 'Tema', sorted({r['tema'] for r in d['preguntas_bloques']})), ('origen', 'Fuente', sorted({origen(k) for r in d['preguntas_bloques'] for k in r['fuentes']}))]
+    for key,label,values in campos:
+        opciones = ''.join(f'<option>{e(value)}</option>' for value in values)
+        questions += f'<label>{label} <select data-filtro="{key}"><option value="">Todos</option>{opciones}</select></label>'
+    questions += '<button type="button" id="limpiar">Limpiar filtros</button><span role="status" id="coincidencias"></span>'
     questions += '</div><div class="table-wrap"><table id="tabla-bloques"><thead><tr>'+''.join(f'<th scope="col">{x}</th>' for x in ['Bloque','Actor','Tema','Pregunta / reclamo','Fecha','Fuente'])+'</tr></thead><tbody>'
     for row in sorted(d['preguntas_bloques'], key=lambda r: r['fecha'], reverse=True):
         label = e(row['filtro'])
@@ -54,13 +64,16 @@ def render_monitor(d):
         if row['fuentes']==['docentes_prensa']: fecha+=' · cobertura'
         values=[label,e(row['actor']),e(row['tema']),e(row['texto']),fecha,refs(row)]
         cells=''.join(f'<td data-label="{key}"><div>{value}</div></td>' for key,value in zip(['Bloque','Actor','Tema','Planteo','Fecha','Fuente'],values))
-        questions+=f'<tr data-bloque="{e(row["filtro"])}">{cells}</tr>'
+        questions+=f'<tr data-bloque="{e(row["filtro"])}" data-tema="{e(row["tema"])}" data-origen="{e("|".join(origen(k) for k in row["fuentes"]))}">{cells}</tr>'
     questions+='</tbody></table></div>'
     resumen = f'Ver los {len(span)} planteos · {desde} al {hasta}'
     body += panel('planteos','Preguntas y reclamos anteriores al 3/12',questions)
 
     archivo = '<p><a href="#planteos" data-panel="planteos">Preguntas y reclamos por bloque</a> · <a href="#rondas" data-panel="rondas">Rondas ministeriales</a> · <a href="#agenda" data-panel="agenda">Cronología legislativa</a></p>'
-    usados = set()
+    linea_f = [r for r in d['declaraciones'] if r['titulo'].startswith('Línea F')]
+    archivo += '<p><a href="#linea-f" data-panel="linea-f">Línea F · licitación, cronograma y recorrido</a></p>'
+    body += panel('linea-f','Línea F · antecedentes',group(linea_f))
+    usados = {'lineaf'}
     for categoria in ['controversias','preguntas','temas','declaraciones','seguimiento','novedades']:
         for row in d[categoria]:
             for key in row['fuentes']:

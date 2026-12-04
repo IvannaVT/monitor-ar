@@ -4,9 +4,9 @@
   "revision": {
     "estado": "aprobado",
     "fecha": "2026-12-04",
-    "responsable": "Codex · cotejo de fuentes legislativas y prensa del 3 y 4 de diciembre de 2026",
-    "css_sha256": "e402f8f5aea807c3728beda7fa28189269fb381f585fb6cac7a052ec3370c596",
-    "contenido_sha256": "7488bb9df2ebb8a250d54cbd3ca6581060e5268a3c3621ccfd125fcdc72275ce"
+    "responsable": "Codex · edición local para revisión",
+    "css_sha256": "ce9a442ac0ff880ed3e26266c19d54cfd4f1a2003958fba5d0be83e581454c8c",
+    "contenido_sha256": "f60be47fb1c23a58d04d102326b767fd512f7d4ee45f5810a4091bd7569b620c"
   },
   "fuentes": {
     "bloques": {
@@ -1560,13 +1560,25 @@
   ],
   "seguimiento_sesion": [
     {
+      "titulo": "Belgrano Sur · plazo de observaciones",
+      "texto": "La ficha del expediente 3084-J-2026 registra el cierre del plazo de observaciones el 4/12 a las 14 h.",
+      "fuentes": [
+        "exp3084"
+      ],
+      "tipo": "yellow",
+      "etapa": "Dictamen de mayoría",
+      "fecha_verificada": "2026-12-04"
+    },
+    {
       "titulo": "Código Fiscal 2027",
       "texto": "Expediente 3079-J-2026. Se votó el 3/12. La grabación oficial ubica el inicio de su votación en 7:10:05.",
       "fuentes": [
         "exp3079",
         "sesion_video"
       ],
-      "tipo": "green"
+      "tipo": "green",
+      "etapa": "Tratado en sesión",
+      "fecha_verificada": "2026-12-04"
     },
     {
       "titulo": "Ley Impositiva 2027",
@@ -1575,7 +1587,9 @@
         "exp3080",
         "sesion_video"
       ],
-      "tipo": "green"
+      "tipo": "green",
+      "etapa": "Tratado en sesión",
+      "fecha_verificada": "2026-12-04"
     },
     {
       "titulo": "Ley Arancelaria 2027",
@@ -1584,15 +1598,9 @@
         "exp3081",
         "sesion_video"
       ],
-      "tipo": "green"
-    },
-    {
-      "titulo": "Belgrano Sur · plazo de observaciones",
-      "texto": "La ficha del expediente 3084-J-2026 fijó el cierre de observaciones para el 4/12 a las 14 h. El vencimiento corresponde al despacho de comisión.",
-      "fuentes": [
-        "exp3084"
-      ],
-      "tipo": "yellow"
+      "tipo": "green",
+      "etapa": "Tratado en sesión",
+      "fecha_verificada": "2026-12-04"
     }
   ],
   "posiciones_sesion": {
@@ -1602,5 +1610,29 @@
     "fuentes": [
       "resultado"
     ]
-  }
+  },
+  "resumen": [
+    "El 3/12 se aprobó el Presupuesto 2027 por 38 votos a favor y 22 en contra.",
+    "La sesión incluyó votaciones separadas del Código Fiscal y las leyes Impositiva y Arancelaria.",
+    "El 4/12 a las 14 h terminó el plazo de observaciones al dictamen sobre el Belgrano Sur.",
+    "La cobertura del 3 y 4/12 puso el foco en el acuerdo PRO–LLA, los impuestos y el presupuesto de vivienda."
+  ],
+  "hora_corte": "19:51",
+  "posturas": [
+    [
+      "Vamos por Más",
+      "Prioridades de gasto",
+      "Silvia Lospennato defendió las prioridades del presupuesto."
+    ],
+    [
+      "La Libertad Avanza",
+      "Impuestos y gasto",
+      "Pilar Ramírez anunció el apoyo del bloque y pidió continuar con las bajas."
+    ],
+    [
+      "Fuerza por Buenos Aires",
+      "Presupuesto general",
+      "Claudia Neira explicó el rechazo de su bloque."
+    ]
+  ]
 }
