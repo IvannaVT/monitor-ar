@@ -7,6 +7,42 @@
     "base_publicada": "b43fcb8 (index.html publicado en ivannavt.github.io/monitor-ar)"
   },
   "extender_ejes": {
+    "MINFL": {
+      "mes": "Nov-26",
+      "series": [
+        "IPC_FULL",
+        "IPCBA_FULL"
+      ]
+    },
+    "MIPC": {
+      "mes": "Nov-26",
+      "series": [
+        "IPC"
+      ]
+    },
+    "TIPCBA_MES": {
+      "mes": "Nov-26",
+      "series": [
+        "TIPCBA_IA",
+        "TIPCBA_BIENES",
+        "TIPCBA_SERV",
+        "TIPCBA_ESTAC",
+        "TIPCBA_REG",
+        "TIPCBA_VAR",
+        "TIPCBA_ACUM"
+      ]
+    },
+    "MIPCACUM": {
+      "mes": "Nov-26",
+      "series": [
+        "IPC_ACUM",
+        "IPCBA_ACUM_FULL",
+        "BRECHA_ACUM",
+        "IPC_IA_9",
+        "IPCBA_ACUM_9",
+        "IPCBA_IA_9"
+      ]
+    },
     "MESI": {
       "mes": "Nov-26",
       "series": [
@@ -2321,6 +2357,83 @@
       "eje": "MI",
       "fila": 839,
       "nota": "Ola con campo 18–25/09/2026 cargada en Nivel 2 con mes 9 y sin mapear; verificar: otras filas de la misma ola figuran con mes 10 (EQUIPOMIDE_2026_10_NAC)."
+    },
+    {
+      "modulo": "IPCBA CABA",
+      "ruta": "IPCBA_FULL",
+      "eje": "MINFL",
+      "fuente_complementaria": "IPCBA_2026_11_VAR_MENSUAL",
+      "nota": "IDECBA, IR 2077, publicado 10/12/2026; período noviembre 2026. Fuente primaria oficial: https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/12/ir_2026_2077.pdf"
+    },
+    {
+      "modulo": "IPCBA CABA",
+      "ruta": "TIPCBA_VAR",
+      "eje": "TIPCBA_MES",
+      "fuente_complementaria": "IPCBA_2026_11_VAR_MENSUAL",
+      "nota": "IDECBA, IR 2077, publicado 10/12/2026; período noviembre 2026. Fuente primaria oficial: https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/12/ir_2026_2077.pdf"
+    },
+    {
+      "modulo": "IPCBA CABA",
+      "ruta": "TIPCBA_IA",
+      "eje": "TIPCBA_MES",
+      "fuente_complementaria": "IPCBA_2026_11_INTERANUAL",
+      "nota": "IDECBA, IR 2077, publicado 10/12/2026; período noviembre 2026. Fuente primaria oficial: https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/12/ir_2026_2077.pdf"
+    },
+    {
+      "modulo": "IPCBA CABA",
+      "ruta": "IPCBA_IA_9",
+      "eje": "MIPCACUM",
+      "fuente_complementaria": "IPCBA_2026_11_INTERANUAL",
+      "nota": "IDECBA, IR 2077, publicado 10/12/2026; período noviembre 2026. Fuente primaria oficial: https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/12/ir_2026_2077.pdf"
+    },
+    {
+      "modulo": "IPCBA CABA",
+      "ruta": "TIPCBA_ACUM",
+      "eje": "TIPCBA_MES",
+      "fuente_complementaria": "IPCBA_2026_11_ACUM_ANUAL",
+      "nota": "IDECBA, IR 2077, publicado 10/12/2026; período noviembre 2026. Fuente primaria oficial: https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/12/ir_2026_2077.pdf"
+    },
+    {
+      "modulo": "IPCBA CABA",
+      "ruta": "IPCBA_ACUM_FULL",
+      "eje": "MIPCACUM",
+      "fuente_complementaria": "IPCBA_2026_11_ACUM_ANUAL",
+      "nota": "IDECBA, IR 2077, publicado 10/12/2026; período noviembre 2026. Fuente primaria oficial: https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/12/ir_2026_2077.pdf"
+    },
+    {
+      "modulo": "IPCBA CABA",
+      "ruta": "IPCBA_ACUM_9",
+      "eje": "MIPCACUM",
+      "fuente_complementaria": "IPCBA_2026_11_ACUM_ANUAL",
+      "nota": "IDECBA, IR 2077, publicado 10/12/2026; período noviembre 2026. Fuente primaria oficial: https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/12/ir_2026_2077.pdf"
+    },
+    {
+      "modulo": "IPCBA CABA",
+      "ruta": "TIPCBA_BIENES",
+      "eje": "TIPCBA_MES",
+      "fuente_complementaria": "IPCBA_2026_11_BIENES",
+      "nota": "IDECBA, IR 2077, publicado 10/12/2026; período noviembre 2026. Fuente primaria oficial: https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/12/ir_2026_2077.pdf"
+    },
+    {
+      "modulo": "IPCBA CABA",
+      "ruta": "TIPCBA_SERV",
+      "eje": "TIPCBA_MES",
+      "fuente_complementaria": "IPCBA_2026_11_SERVICIOS",
+      "nota": "IDECBA, IR 2077, publicado 10/12/2026; período noviembre 2026. Fuente primaria oficial: https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/12/ir_2026_2077.pdf"
+    },
+    {
+      "modulo": "IPCBA CABA",
+      "ruta": "TIPCBA_ESTAC",
+      "eje": "TIPCBA_MES",
+      "fuente_complementaria": "IPCBA_2026_11_ESTACIONALES",
+      "nota": "IDECBA, IR 2077, publicado 10/12/2026; período noviembre 2026. Fuente primaria oficial: https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/12/ir_2026_2077.pdf"
+    },
+    {
+      "modulo": "IPCBA CABA",
+      "ruta": "TIPCBA_REG",
+      "eje": "TIPCBA_MES",
+      "fuente_complementaria": "IPCBA_2026_11_REGULADOS",
+      "nota": "IDECBA, IR 2077, publicado 10/12/2026; período noviembre 2026. Fuente primaria oficial: https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/12/ir_2026_2077.pdf"
     }
   ],
   "retiros": [],
@@ -5298,17 +5411,6 @@
   ],
   "calendario": [
     {
-      "modulo": "IPCBA CABA",
-      "mes": "Nov-26",
-      "icono": "🏙️",
-      "nombre": "IPCBA CABA",
-      "periodo": "nov-26",
-      "fecha": "~dic",
-      "fuente": "IDECBA",
-      "metodo": "según calendario habitual de IDECBA (no figura en monitorargy)",
-      "clase": "upcoming"
-    },
-    {
       "modulo": "IPC Nación",
       "mes": "Nov-26",
       "icono": "📊",
@@ -5338,7 +5440,7 @@
       "eje": "MINFL",
       "unidad": "%",
       "fuente": "IDECBA",
-      "fecha": "6 nov",
+      "fecha": "10 dic",
       "clase_valor": "pos"
     },
     {
