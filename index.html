@@ -57,7 +57,14 @@ img{max-width:100%}
 .nav-tabs{background:var(--surface);border-bottom:1px solid var(--border);padding:0 20px}
 .nav-inner{max-width:920px;margin:0 auto;display:flex;overflow-x:auto;scrollbar-width:none}
 .nav-inner::-webkit-scrollbar{display:none}
-@media(min-width:861px){.nav-inner{flex-wrap:wrap}}
+@media(min-width:861px){.nav-inner{flex-wrap:wrap}.nav-inner .tab-btn{padding-left:9px;padding-right:9px}}
+@media(max-width:600px){
+  .nav-tabs{padding:8px 10px}
+  .nav-inner{display:grid;grid-template-columns:1fr 1fr;gap:6px;overflow:visible}
+  .nav-inner .tab-btn{white-space:normal;border:1px solid var(--border);border-radius:8px;min-height:44px;padding:6px 8px}
+  .nav-inner .tab-btn.active{border-color:var(--accent)}
+  .nav-inner .tab-btn:last-child{grid-column:1/-1}
+}
 .tab-btn{background:none;border:none;border-bottom:2px solid transparent;padding:11px 14px;font-family:'IBM Plex Sans',sans-serif;font-size:13px;font-weight:500;color:var(--fg-dim);cursor:pointer;white-space:nowrap;letter-spacing:.2px}
 .tab-btn.active{color:var(--accent);border-bottom-color:var(--accent)}
 .tab-btn:hover:not(.active){color:var(--fg)}
@@ -323,8 +330,8 @@ footer a{color:var(--accent)}
     <div class="header-tools">
       <nav class="site-nav" aria-label="Monitores del sitio">
         <a class="site-nav-link" href="#caba" id="navCaba">CABA</a>
-        <a class="site-nav-link" href="./monitor_leg.html"><span class="nl-l">Legislatura: Presupuesto 2027</span><span class="nl-s">Legislatura</span></a>
-        <a class="site-nav-link" href="./espana_29n.html"><span class="nl-l">España: elecciones 29N</span><span class="nl-s">España 29N</span></a>
+        <a class="site-nav-link" href="./monitor_leg.html"><span class="nl-l">Legislatura porteña</span><span class="nl-s">Legislatura</span></a>
+        <a class="site-nav-link" href="./espana_29n.html">29N</a>
 
       </nav>
       <button class="theme-btn" onclick="toggleTheme()">◐</button>
@@ -340,9 +347,9 @@ footer a{color:var(--accent)}
 <nav class="nav-tabs">
   <div class="nav-inner">
     <button class="tab-btn active" data-tab="indicadores">Economía y confianza</button>
-    <button class="tab-btn" data-tab="imagen">Imagen de dirigentes y aprobación del Gobierno</button>
-    <button class="tab-btn" data-tab="sl">Conversación en redes</button>
-    <button class="tab-btn" data-tab="agenda">Problemas que más preocupan</button>
+    <button class="tab-btn" data-tab="imagen">Imagen y aprobación</button>
+    <button class="tab-btn" data-tab="sl">Conversación digital</button>
+    <button class="tab-btn" data-tab="agenda">Preocupaciones</button>
     <button class="tab-btn" data-tab="semaforo">Señales clave</button>
     <button class="tab-btn" data-tab="gap">Encuestas y redes</button>
     <button class="tab-btn" data-tab="voto"><em>Intención de voto</em></button>
