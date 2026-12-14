@@ -90,7 +90,7 @@
   },
   "_nota_macri": "MACRI a secas es ambiguo: en unas filas es Mauricio y en otras Jorge. No se colapsa automáticamente; queda como excepción hasta resolverlo fila por fila contra el informe.",
   "excepciones": [
-    "IMG_MILEI_POSITIVA_LATAM_RANK",
+    "VOTO_BALOTAJE_MILEI_KICILLOF_EXPLANANS", "IMG_MILEI_POSITIVA_LATAM_RANK",
     "IMG_PRESIDENTES_LATAM_RANKING_MILEI",
     "IMG_MACRI_POSITIVA",
     "IMG_MACRI_NEGATIVA",

@@ -4090,6 +4090,60 @@
             1518
           ],
           "fuentes_complementarias": []
+        },
+        {
+          "campo": "DC Consultores (inf. nov) · Milei positiva",
+          "mes": "",
+          "composicion": "serie propia",
+          "n": 1,
+          "rango_valido": false,
+          "direccion": "serie intra-consultora",
+          "consultoras": {},
+          "min": null,
+          "max": null,
+          "titulo": "DC Consultores · informe de noviembre · imagen",
+          "evidencia": "",
+          "nota": "Campo 28/10–2/11, casi superpuesto con el informe de octubre (27/10–1/11): no se calcula variación. Muestreo no probabilístico.",
+          "filas": [
+            2421
+          ],
+          "fuentes_complementarias": []
+        },
+        {
+          "campo": "DC Consultores (inf. nov) · Milei negativa",
+          "mes": "",
+          "composicion": "serie propia",
+          "n": 1,
+          "rango_valido": false,
+          "direccion": "serie intra-consultora",
+          "consultoras": {},
+          "min": null,
+          "max": null,
+          "titulo": "DC Consultores · informe de noviembre · imagen",
+          "evidencia": "",
+          "nota": "Campo 28/10–2/11, casi superpuesto con el informe de octubre (27/10–1/11): no se calcula variación. Muestreo no probabilístico.",
+          "filas": [
+            2422
+          ],
+          "fuentes_complementarias": []
+        },
+        {
+          "campo": "DC Consultores (inf. nov) · Bullrich positiva",
+          "mes": "",
+          "composicion": "serie propia",
+          "n": 1,
+          "rango_valido": false,
+          "direccion": "serie intra-consultora",
+          "consultoras": {},
+          "min": null,
+          "max": null,
+          "titulo": "DC Consultores · informe de noviembre · imagen",
+          "evidencia": "",
+          "nota": "Campo 28/10–2/11, casi superpuesto con el informe de octubre (27/10–1/11): no se calcula variación. Muestreo no probabilístico.",
+          "filas": [
+            2427
+          ],
+          "fuentes_complementarias": []
         }
       ],
       "fuentes": [
@@ -4851,6 +4905,42 @@
             1502
           ],
           "fuentes_complementarias": []
+        },
+        {
+          "campo": "DC Consultores (inf. nov) · LLA",
+          "mes": "",
+          "composicion": "serie propia",
+          "n": 1,
+          "rango_valido": false,
+          "direccion": "serie intra-consultora",
+          "consultoras": {},
+          "min": null,
+          "max": null,
+          "titulo": "DC Consultores · informe de noviembre · voto por espacio",
+          "evidencia": "",
+          "nota": "Campo 28/10–2/11, casi superpuesto con el informe de octubre (27/10–1/11): no se calcula variación. Muestreo no probabilístico.",
+          "filas": [
+            2415
+          ],
+          "fuentes_complementarias": []
+        },
+        {
+          "campo": "DC Consultores (inf. nov) · Peronismo sin kirchnerismo",
+          "mes": "",
+          "composicion": "serie propia",
+          "n": 1,
+          "rango_valido": false,
+          "direccion": "serie intra-consultora",
+          "consultoras": {},
+          "min": null,
+          "max": null,
+          "titulo": "DC Consultores · informe de noviembre · voto por espacio",
+          "evidencia": "",
+          "nota": "Campo 28/10–2/11, casi superpuesto con el informe de octubre (27/10–1/11): no se calcula variación. Muestreo no probabilístico.",
+          "filas": [
+            2416
+          ],
+          "fuentes_complementarias": []
         }
       ],
       "fuentes": [
@@ -5380,11 +5470,66 @@
           "fuentes_complementarias": [
             "IPE_PROYECCION_SEP"
           ]
+        },
+        {
+          "campo": "Explanans · estoy peor que antes",
+          "mes": "",
+          "composicion": "serie propia",
+          "n": 1,
+          "rango_valido": false,
+          "direccion": "serie intra-consultora",
+          "consultoras": {},
+          "min": null,
+          "max": null,
+          "titulo": "Explanans · impacto de las medidas en el bolsillo",
+          "evidencia": "",
+          "nota": "Sep-26: 57,4.",
+          "filas": [
+            2388
+          ],
+          "fuentes_complementarias": []
+        },
+        {
+          "campo": "Explanans · no cambió mi situación",
+          "mes": "",
+          "composicion": "serie propia",
+          "n": 1,
+          "rango_valido": false,
+          "direccion": "serie intra-consultora",
+          "consultoras": {},
+          "min": null,
+          "max": null,
+          "titulo": "Explanans · impacto de las medidas en el bolsillo",
+          "evidencia": "",
+          "nota": "",
+          "filas": [
+            2389
+          ],
+          "fuentes_complementarias": []
+        },
+        {
+          "campo": "Explanans · estoy mejor que antes",
+          "mes": "",
+          "composicion": "serie propia",
+          "n": 1,
+          "rango_valido": false,
+          "direccion": "serie intra-consultora",
+          "consultoras": {},
+          "min": null,
+          "max": null,
+          "titulo": "Explanans · impacto de las medidas en el bolsillo",
+          "evidencia": "",
+          "nota": "",
+          "filas": [
+            2390
+          ],
+          "fuentes_complementarias": []
         }
       ],
       "fuentes": [
         "CIF/UTDT",
         "D'Alessio",
+        "Explanans",
         "Proyección",
         "Pulso Research",
         "QMonitor",
@@ -5876,11 +6021,120 @@
             1169
           ],
           "fuentes_complementarias": []
+        },
+        {
+          "campo": "Opinaia · Desempleo",
+          "mes": "",
+          "composicion": "serie propia",
+          "n": 1,
+          "rango_valido": false,
+          "direccion": "serie intra-consultora",
+          "consultoras": {},
+          "min": null,
+          "max": null,
+          "titulo": "Opinaia · principales problemas (respuesta múltiple)",
+          "evidencia": "",
+          "nota": "Campo 16–20/11 · panel online. Cifra leída en el texto del informe; pendiente de verificación visual. Respuesta múltiple: no comparar con problema único.",
+          "filas": [
+            2439
+          ],
+          "fuentes_complementarias": []
+        },
+        {
+          "campo": "Opinaia · Pobreza",
+          "mes": "",
+          "composicion": "serie propia",
+          "n": 1,
+          "rango_valido": false,
+          "direccion": "serie intra-consultora",
+          "consultoras": {},
+          "min": null,
+          "max": null,
+          "titulo": "Opinaia · principales problemas (respuesta múltiple)",
+          "evidencia": "",
+          "nota": "Campo 16–20/11 · panel online. Cifra leída en el texto del informe; pendiente de verificación visual. Respuesta múltiple: no comparar con problema único.",
+          "filas": [
+            2440
+          ],
+          "fuentes_complementarias": []
+        },
+        {
+          "campo": "Opinaia · Corrupción",
+          "mes": "",
+          "composicion": "serie propia",
+          "n": 1,
+          "rango_valido": false,
+          "direccion": "serie intra-consultora",
+          "consultoras": {},
+          "min": null,
+          "max": null,
+          "titulo": "Opinaia · principales problemas (respuesta múltiple)",
+          "evidencia": "",
+          "nota": "Campo 16–20/11 · panel online. Cifra leída en el texto del informe; pendiente de verificación visual. Respuesta múltiple: no comparar con problema único.",
+          "filas": [
+            2441
+          ],
+          "fuentes_complementarias": []
+        },
+        {
+          "campo": "Opinaia · Bajos ingresos / pérdida de poder adquisitivo",
+          "mes": "",
+          "composicion": "serie propia",
+          "n": 1,
+          "rango_valido": false,
+          "direccion": "serie intra-consultora",
+          "consultoras": {},
+          "min": null,
+          "max": null,
+          "titulo": "Opinaia · principales problemas (respuesta múltiple)",
+          "evidencia": "",
+          "nota": "Campo 16–20/11 · panel online. Cifra leída en el texto del informe; pendiente de verificación visual. Respuesta múltiple: no comparar con problema único.",
+          "filas": [
+            2442
+          ],
+          "fuentes_complementarias": []
+        },
+        {
+          "campo": "Opinaia · Inseguridad",
+          "mes": "",
+          "composicion": "serie propia",
+          "n": 1,
+          "rango_valido": false,
+          "direccion": "serie intra-consultora",
+          "consultoras": {},
+          "min": null,
+          "max": null,
+          "titulo": "Opinaia · principales problemas (respuesta múltiple)",
+          "evidencia": "",
+          "nota": "Campo 16–20/11 · panel online. Cifra leída en el texto del informe; pendiente de verificación visual. Respuesta múltiple: no comparar con problema único.",
+          "filas": [
+            2443
+          ],
+          "fuentes_complementarias": []
+        },
+        {
+          "campo": "Opinaia · Inflación",
+          "mes": "",
+          "composicion": "serie propia",
+          "n": 1,
+          "rango_valido": false,
+          "direccion": "serie intra-consultora",
+          "consultoras": {},
+          "min": null,
+          "max": null,
+          "titulo": "Opinaia · principales problemas (respuesta múltiple)",
+          "evidencia": "",
+          "nota": "Campo 16–20/11 · panel online. Cifra leída en el texto del informe; pendiente de verificación visual. Respuesta múltiple: no comparar con problema único.",
+          "filas": [
+            2444
+          ],
+          "fuentes_complementarias": []
         }
       ],
       "fuentes": [
         "CELAG",
         "D'Alessio",
+        "Opinaia",
         "Proyección"
       ]
     },
@@ -6190,9 +6444,101 @@
             1622
           ],
           "fuentes_complementarias": []
+        },
+        {
+          "campo": "Explanans · Javier Milei",
+          "mes": "",
+          "composicion": "serie propia",
+          "n": 1,
+          "rango_valido": false,
+          "direccion": "serie intra-consultora",
+          "consultoras": {},
+          "min": null,
+          "max": null,
+          "titulo": "Explanans · balotaje Milei–Kicillof",
+          "evidencia": "",
+          "nota": "Sep-26: 43,1 (misma consultora e instrumento).",
+          "filas": [
+            2409
+          ],
+          "fuentes_complementarias": []
+        },
+        {
+          "campo": "Explanans · Axel Kicillof",
+          "mes": "",
+          "composicion": "serie propia",
+          "n": 1,
+          "rango_valido": false,
+          "direccion": "serie intra-consultora",
+          "consultoras": {},
+          "min": null,
+          "max": null,
+          "titulo": "Explanans · balotaje Milei–Kicillof",
+          "evidencia": "",
+          "nota": "",
+          "filas": [
+            2410
+          ],
+          "fuentes_complementarias": []
+        },
+        {
+          "campo": "Opinaia · Javier Milei",
+          "mes": "",
+          "composicion": "serie propia",
+          "n": 1,
+          "rango_valido": false,
+          "direccion": "serie intra-consultora",
+          "consultoras": {},
+          "min": null,
+          "max": null,
+          "titulo": "Opinaia · balotaje Milei–Kicillof",
+          "evidencia": "",
+          "nota": "Campo 16–20/11 · panel online. Cifra leída en el texto del informe; pendiente de verificación visual.",
+          "filas": [
+            2450
+          ],
+          "fuentes_complementarias": []
+        },
+        {
+          "campo": "Opinaia · Axel Kicillof",
+          "mes": "",
+          "composicion": "serie propia",
+          "n": 1,
+          "rango_valido": false,
+          "direccion": "serie intra-consultora",
+          "consultoras": {},
+          "min": null,
+          "max": null,
+          "titulo": "Opinaia · balotaje Milei–Kicillof",
+          "evidencia": "",
+          "nota": "Campo 16–20/11 · panel online. Cifra leída en el texto del informe; pendiente de verificación visual.",
+          "filas": [
+            2451
+          ],
+          "fuentes_complementarias": []
+        },
+        {
+          "campo": "Opinaia · No sabe",
+          "mes": "",
+          "composicion": "serie propia",
+          "n": 1,
+          "rango_valido": false,
+          "direccion": "serie intra-consultora",
+          "consultoras": {},
+          "min": null,
+          "max": null,
+          "titulo": "Opinaia · balotaje Milei–Kicillof",
+          "evidencia": "",
+          "nota": "Campo 16–20/11 · panel online. Cifra leída en el texto del informe; pendiente de verificación visual.",
+          "filas": [
+            2452
+          ],
+          "fuentes_complementarias": []
         }
       ],
       "fuentes": [
+        "Explanans",
+        "Opinaia",
         "Proyección",
         "QMonitor"
       ]
@@ -6471,6 +6817,28 @@
           "consultora": "Reputación Digital",
           "filas": [
             1081
+          ]
+        }
+      ]
+    },
+    {
+      "modulo": "Gestión nacional",
+      "tab": "imagen",
+      "titulo": "Explanans · nota al gobierno",
+      "nota": "",
+      "filas": [
+        {
+          "etiqueta": "Explanans · nota negativa (1 a 5)",
+          "consultora": "Explanans",
+          "filas": [
+            2385
+          ]
+        },
+        {
+          "etiqueta": "Explanans · nota positiva (6 a 10)",
+          "consultora": "Explanans",
+          "filas": [
+            2386
           ]
         }
       ]
@@ -8849,6 +9217,186 @@
             "nota": "Kicillof supera a Milei desde el corte de ago-26 y abre la mayor distancia en nov-26: 45 contra 40."
           }
         ]
+      },
+      {
+        "titulo": "Explanans · balotaje Milei–Kicillof",
+        "modulo": "Intención de voto",
+        "nota": "",
+        "glosa": "",
+        "meses": [
+          "Dic-26"
+        ],
+        "filas": [
+          {
+            "etiqueta": "Explanans · Javier Milei",
+            "consultora": "Explanans",
+            "celdas": {
+              "Dic-26": {
+                "v": 43.5,
+                "fila": 2409,
+                "base": "nivel2_indicadores",
+                "file_id": "13FnQgf3ccZsNpdITP2wKpGhJ_KKuCEDq",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-12-03→2026-12-10",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": "Sep-26: 43,1 (misma consultora e instrumento)."
+          },
+          {
+            "etiqueta": "Explanans · Axel Kicillof",
+            "consultora": "Explanans",
+            "celdas": {
+              "Dic-26": {
+                "v": 44.4,
+                "fila": 2410,
+                "base": "nivel2_indicadores",
+                "file_id": "13FnQgf3ccZsNpdITP2wKpGhJ_KKuCEDq",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-12-03→2026-12-10",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          }
+        ]
+      },
+      {
+        "titulo": "Opinaia · balotaje Milei–Kicillof",
+        "modulo": "Intención de voto",
+        "nota": "",
+        "glosa": "",
+        "meses": [
+          "Nov-26"
+        ],
+        "filas": [
+          {
+            "etiqueta": "Opinaia · Javier Milei",
+            "consultora": "Opinaia",
+            "celdas": {
+              "Nov-26": {
+                "v": 44,
+                "fila": 2450,
+                "base": "nivel2_indicadores",
+                "file_id": "18D93TW4oLtXzoxPkVmMYodtP3u3Kh0C0",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-11-16→2026-11-20",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": "Campo 16–20/11 · panel online. Cifra leída en el texto del informe; pendiente de verificación visual."
+          },
+          {
+            "etiqueta": "Opinaia · Axel Kicillof",
+            "consultora": "Opinaia",
+            "celdas": {
+              "Nov-26": {
+                "v": 35,
+                "fila": 2451,
+                "base": "nivel2_indicadores",
+                "file_id": "18D93TW4oLtXzoxPkVmMYodtP3u3Kh0C0",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-11-16→2026-11-20",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": "Campo 16–20/11 · panel online. Cifra leída en el texto del informe; pendiente de verificación visual."
+          },
+          {
+            "etiqueta": "Opinaia · No sabe",
+            "consultora": "Opinaia",
+            "celdas": {
+              "Nov-26": {
+                "v": 21,
+                "fila": 2452,
+                "base": "nivel2_indicadores",
+                "file_id": "18D93TW4oLtXzoxPkVmMYodtP3u3Kh0C0",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-11-16→2026-11-20",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": "Campo 16–20/11 · panel online. Cifra leída en el texto del informe; pendiente de verificación visual."
+          }
+        ]
+      },
+      {
+        "titulo": "DC Consultores · informe de noviembre · voto por espacio",
+        "modulo": "Intención de voto",
+        "nota": "",
+        "glosa": "",
+        "meses": [
+          "Nov-26"
+        ],
+        "filas": [
+          {
+            "etiqueta": "DC Consultores (inf. nov) · LLA",
+            "consultora": "DC Consultores",
+            "celdas": {
+              "Nov-26": {
+                "v": 44.7,
+                "fila": 2415,
+                "base": "nivel2_indicadores",
+                "file_id": "1P82c-RfwFgIVq19jgjflbLuBLR9MlN3C",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-10-28→2026-11-02",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": "Campo 28/10–2/11, casi superpuesto con el informe de octubre (27/10–1/11): no se calcula variación. Muestreo no probabilístico."
+          },
+          {
+            "etiqueta": "DC Consultores (inf. nov) · Peronismo sin kirchnerismo",
+            "consultora": "DC Consultores",
+            "celdas": {
+              "Nov-26": {
+                "v": 24.3,
+                "fila": 2416,
+                "base": "nivel2_indicadores",
+                "file_id": "1P82c-RfwFgIVq19jgjflbLuBLR9MlN3C",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-10-28→2026-11-02",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": "Campo 28/10–2/11, casi superpuesto con el informe de octubre (27/10–1/11): no se calcula variación. Muestreo no probabilístico."
+          }
+        ]
       }
     ],
     "agenda": [
@@ -9358,6 +9906,143 @@
             "delta": null,
             "evidencia": "BAJA",
             "nota": "Ficha técnica no informada en el documento."
+          }
+        ]
+      },
+      {
+        "titulo": "Opinaia · principales problemas (respuesta múltiple)",
+        "modulo": "Agenda pública",
+        "nota": "",
+        "glosa": "",
+        "meses": [
+          "Nov-26"
+        ],
+        "filas": [
+          {
+            "etiqueta": "Opinaia · Desempleo",
+            "consultora": "Opinaia",
+            "celdas": {
+              "Nov-26": {
+                "v": 58,
+                "fila": 2439,
+                "base": "nivel2_indicadores",
+                "file_id": "18D93TW4oLtXzoxPkVmMYodtP3u3Kh0C0",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-11-16→2026-11-20",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": "Campo 16–20/11 · panel online. Cifra leída en el texto del informe; pendiente de verificación visual. Respuesta múltiple: no comparar con problema único."
+          },
+          {
+            "etiqueta": "Opinaia · Pobreza",
+            "consultora": "Opinaia",
+            "celdas": {
+              "Nov-26": {
+                "v": 47,
+                "fila": 2440,
+                "base": "nivel2_indicadores",
+                "file_id": "18D93TW4oLtXzoxPkVmMYodtP3u3Kh0C0",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-11-16→2026-11-20",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": "Campo 16–20/11 · panel online. Cifra leída en el texto del informe; pendiente de verificación visual. Respuesta múltiple: no comparar con problema único."
+          },
+          {
+            "etiqueta": "Opinaia · Corrupción",
+            "consultora": "Opinaia",
+            "celdas": {
+              "Nov-26": {
+                "v": 41,
+                "fila": 2441,
+                "base": "nivel2_indicadores",
+                "file_id": "18D93TW4oLtXzoxPkVmMYodtP3u3Kh0C0",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-11-16→2026-11-20",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": "Campo 16–20/11 · panel online. Cifra leída en el texto del informe; pendiente de verificación visual. Respuesta múltiple: no comparar con problema único."
+          },
+          {
+            "etiqueta": "Opinaia · Bajos ingresos / pérdida de poder adquisitivo",
+            "consultora": "Opinaia",
+            "celdas": {
+              "Nov-26": {
+                "v": 38,
+                "fila": 2442,
+                "base": "nivel2_indicadores",
+                "file_id": "18D93TW4oLtXzoxPkVmMYodtP3u3Kh0C0",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-11-16→2026-11-20",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": "Campo 16–20/11 · panel online. Cifra leída en el texto del informe; pendiente de verificación visual. Respuesta múltiple: no comparar con problema único."
+          },
+          {
+            "etiqueta": "Opinaia · Inseguridad",
+            "consultora": "Opinaia",
+            "celdas": {
+              "Nov-26": {
+                "v": 36,
+                "fila": 2443,
+                "base": "nivel2_indicadores",
+                "file_id": "18D93TW4oLtXzoxPkVmMYodtP3u3Kh0C0",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-11-16→2026-11-20",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": "Campo 16–20/11 · panel online. Cifra leída en el texto del informe; pendiente de verificación visual. Respuesta múltiple: no comparar con problema único."
+          },
+          {
+            "etiqueta": "Opinaia · Inflación",
+            "consultora": "Opinaia",
+            "celdas": {
+              "Nov-26": {
+                "v": 34,
+                "fila": 2444,
+                "base": "nivel2_indicadores",
+                "file_id": "18D93TW4oLtXzoxPkVmMYodtP3u3Kh0C0",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-11-16→2026-11-20",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": "Campo 16–20/11 · panel online. Cifra leída en el texto del informe; pendiente de verificación visual. Respuesta múltiple: no comparar con problema único."
           }
         ]
       }
@@ -10856,6 +11541,80 @@
             "nota": ""
           }
         ]
+      },
+      {
+        "titulo": "Explanans · impacto de las medidas en el bolsillo",
+        "modulo": "Economía percibida",
+        "nota": "",
+        "glosa": "",
+        "meses": [
+          "Dic-26"
+        ],
+        "filas": [
+          {
+            "etiqueta": "Explanans · estoy peor que antes",
+            "consultora": "Explanans",
+            "celdas": {
+              "Dic-26": {
+                "v": 56.2,
+                "fila": 2388,
+                "base": "nivel2_indicadores",
+                "file_id": "13FnQgf3ccZsNpdITP2wKpGhJ_KKuCEDq",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-12-03→2026-12-10",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": "Sep-26: 57,4."
+          },
+          {
+            "etiqueta": "Explanans · no cambió mi situación",
+            "consultora": "Explanans",
+            "celdas": {
+              "Dic-26": {
+                "v": 21.3,
+                "fila": 2389,
+                "base": "nivel2_indicadores",
+                "file_id": "13FnQgf3ccZsNpdITP2wKpGhJ_KKuCEDq",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-12-03→2026-12-10",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Explanans · estoy mejor que antes",
+            "consultora": "Explanans",
+            "celdas": {
+              "Dic-26": {
+                "v": 22.5,
+                "fila": 2390,
+                "base": "nivel2_indicadores",
+                "file_id": "13FnQgf3ccZsNpdITP2wKpGhJ_KKuCEDq",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-12-03→2026-12-10",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          }
+        ]
       }
     ],
     "imagen": [
@@ -11279,6 +12038,133 @@
             "delta": null,
             "evidencia": "BAJA",
             "nota": "Ficha técnica no informada en el documento."
+          }
+        ]
+      },
+      {
+        "titulo": "DC Consultores · informe de noviembre · imagen",
+        "modulo": "Imagen otros dirigentes",
+        "nota": "",
+        "glosa": "",
+        "meses": [
+          "Nov-26"
+        ],
+        "filas": [
+          {
+            "etiqueta": "DC Consultores (inf. nov) · Milei positiva",
+            "consultora": "DC Consultores",
+            "celdas": {
+              "Nov-26": {
+                "v": 45.1,
+                "fila": 2421,
+                "base": "nivel2_indicadores",
+                "file_id": "1P82c-RfwFgIVq19jgjflbLuBLR9MlN3C",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-10-28→2026-11-02",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": "Campo 28/10–2/11, casi superpuesto con el informe de octubre (27/10–1/11): no se calcula variación. Muestreo no probabilístico."
+          },
+          {
+            "etiqueta": "DC Consultores (inf. nov) · Milei negativa",
+            "consultora": "DC Consultores",
+            "celdas": {
+              "Nov-26": {
+                "v": 53.4,
+                "fila": 2422,
+                "base": "nivel2_indicadores",
+                "file_id": "1P82c-RfwFgIVq19jgjflbLuBLR9MlN3C",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-10-28→2026-11-02",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": "Campo 28/10–2/11, casi superpuesto con el informe de octubre (27/10–1/11): no se calcula variación. Muestreo no probabilístico."
+          },
+          {
+            "etiqueta": "DC Consultores (inf. nov) · Bullrich positiva",
+            "consultora": "DC Consultores",
+            "celdas": {
+              "Nov-26": {
+                "v": 47.2,
+                "fila": 2427,
+                "base": "nivel2_indicadores",
+                "file_id": "1P82c-RfwFgIVq19jgjflbLuBLR9MlN3C",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-10-28→2026-11-02",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": "Campo 28/10–2/11, casi superpuesto con el informe de octubre (27/10–1/11): no se calcula variación. Muestreo no probabilístico."
+          }
+        ]
+      },
+      {
+        "titulo": "Explanans · nota al gobierno",
+        "modulo": "Gestión nacional",
+        "nota": "",
+        "glosa": "",
+        "meses": [
+          "Dic-26"
+        ],
+        "filas": [
+          {
+            "etiqueta": "Explanans · nota negativa (1 a 5)",
+            "consultora": "Explanans",
+            "celdas": {
+              "Dic-26": {
+                "v": 57.8,
+                "fila": 2385,
+                "base": "nivel2_indicadores",
+                "file_id": "13FnQgf3ccZsNpdITP2wKpGhJ_KKuCEDq",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-12-03→2026-12-10",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": "Escala de nota: no equivale a desaprobación. Sep-26: 58,2."
+          },
+          {
+            "etiqueta": "Explanans · nota positiva (6 a 10)",
+            "consultora": "Explanans",
+            "celdas": {
+              "Dic-26": {
+                "v": 42.2,
+                "fila": 2386,
+                "base": "nivel2_indicadores",
+                "file_id": "13FnQgf3ccZsNpdITP2wKpGhJ_KKuCEDq",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-12-03→2026-12-10",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": "Escala de nota: no equivale a aprobación."
           }
         ]
       }
@@ -20208,8 +21094,9 @@
       },
       "Nov-26": {
         "estado": "con datos",
-        "n_fuentes": 3,
+        "n_fuentes": 4,
         "fuentes": [
+          "DC Consultores",
           "Proyección",
           "QMonitor",
           "Zubán Córdoba"
@@ -20228,7 +21115,10 @@
           "NI:1477",
           "NI:1478",
           "NI:1479",
-          "NI:1480"
+          "NI:1480",
+          "NI:2421",
+          "NI:2422",
+          "NI:2427"
         ],
         "pendiente": []
       },
@@ -20290,11 +21180,13 @@
       },
       "Nov-26": {
         "estado": "parcial",
-        "n_fuentes": 7,
+        "n_fuentes": 9,
         "fuentes": [
           "Analogías Investigación & Estrategia",
+          "DC Consultores",
           "ESPOP (UdeSA)",
           "Equipo Mide",
+          "Opinaia",
           "PoliTech",
           "Proyección",
           "Pulso Research",
@@ -20340,7 +21232,12 @@
           "NI:2224",
           "NI:2225",
           "NI:2226",
-          "NI:2227"
+          "NI:2227",
+          "NI:2415",
+          "NI:2416",
+          "NI:2450",
+          "NI:2451",
+          "NI:2452"
         ],
         "pendiente": [
           "QMonitor noviembre: balotaje y pisos/techos no relevados todavía. Necesita: lectura de las pp. 47–55 del PDF",
@@ -20513,8 +21410,9 @@
       },
       "Nov-26": {
         "estado": "parcial",
-        "n_fuentes": 2,
+        "n_fuentes": 3,
         "fuentes": [
+          "Opinaia",
           "Proyección",
           "Zubán Córdoba"
         ],
@@ -20529,7 +21427,13 @@
           "NI:1469",
           "NI:1470",
           "NI:1471",
-          "NI:1472"
+          "NI:1472",
+          "NI:2439",
+          "NI:2440",
+          "NI:2441",
+          "NI:2442",
+          "NI:2443",
+          "NI:2444"
         ],
         "pendiente": [
           "Sin ranking nacional con fila en nivel 2 en el Monitor. Pulso Research (pregunta abierta, 22 categorías, N2 2100–2121) quedó cargado en la base; Management & Fit solo tiene legibles desocupación 21,9 y corrupción 18,1. Necesita: relevar a mano el ranking completo de principal problema de M&F (PDF 1cmuEFkd…, pesa más de 10 MB y no se puede bajar por el conector)"
@@ -20759,12 +21663,12 @@
       "data/bases/radar_fuentes_complementarias.tsv",
       "data/radar_mapping.json"
     ],
-    "valores_trazados": 664,
+    "valores_trazados": 685,
     "nuevos": 313,
     "corregidos": 15,
     "retirados": 0,
     "puntuales": 0,
-    "en_series_de_evolucion": 290,
+    "en_series_de_evolucion": 311,
     "fuente_secundaria": [
       "FUENTE SECUNDARIA · Perfil (reproduce la nota de prensa de UTDT, publicada 19/11/2026) · https://www.utdt.edu/ver_nota_prensa.php?id_item_menu=6&id_nota_prensa=23683 · consultado 2026-11-27 · fuente original: UTDT, Índice de Confianza del Consumidor (campo 3–17/11, Poliarquía)",
       "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (ficha del 03/10/2026; hilo X: https://x.com/_EncuestAR_/status/2106382609651577156) · consultado 2026-11-27 · fuente original: DC Consultores",
