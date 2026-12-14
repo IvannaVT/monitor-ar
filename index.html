@@ -29,6 +29,14 @@
   --c6:#48CAE4;--c7:#F48FB1;--c8:#A5D6A7;--c9:#FFCC80;
   color-scheme:dark;
 }
+:root[data-theme="light"]{
+  --bg:#FFFFFF;--surface:#FFFFFF;--fg:#14253D;--fg-dim:#455D78;
+  --accent:#205DB5;--border:#D5DEEA;
+  --pos:#116838;--neg:#AD243B;--warn:#795000;--neu:#455D78;
+  --c1:#205DB5;--c2:#6C35A0;--c3:#116838;--c4:#8A5A00;--c5:#AD243B;
+  --c6:#14638D;--c7:#A8326A;--c8:#3D7A40;--c9:#A65B00;
+  color-scheme:light;
+}
 
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html{height:100%}
@@ -50,6 +58,8 @@ img{max-width:100%}
 .site-nav-link.on{color:var(--accent);border-bottom-color:var(--accent)}
 .site-nav-link:hover{color:var(--fg);border-bottom-color:var(--accent)}
 .nl-s{display:none}
+.nav-lupa{flex-shrink:0;margin-right:4px}
+@media(max-width:380px){.nav-lupa{width:11px;height:11px;margin-right:2px}}
 @media(max-width:860px){.nl-l{display:none}.nl-s{display:inline}}
 @media(max-width:420px){.site-header .site-nav-link{padding:0 3px;font-size:11px}}
 .site-nav-link:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
@@ -334,12 +344,12 @@ footer a{color:var(--accent)}
     <div class="logo">Monitor<span>AR</span><small>NOV 2026 · corte al 27/11</small></div>
     <div class="header-tools">
       <nav class="site-nav" aria-label="Monitores del sitio">
-        <a class="site-nav-link" href="#caba" id="navCaba">CABA</a>
-        <a class="site-nav-link" href="./monitor_leg.html"><span class="nl-l">Legislatura porteña</span><span class="nl-s">Legislatura</span></a>
+        <a class="site-nav-link" href="#caba" id="navCaba"><svg class="nav-lupa" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>CABA</a>
+        <a class="site-nav-link" href="./monitor_leg.html"><span class="nl-l">Legis porteña</span><span class="nl-s">Legis</span></a>
         <a class="site-nav-link" href="./espana_29n.html">29N</a>
 
       </nav>
-      <button class="theme-btn" onclick="toggleTheme()">◐</button>
+      <button class="theme-btn" onclick="toggleTheme()" aria-label="Cambiar entre modo claro y oscuro" title="Claro / oscuro">◐</button>
     </div>
   </div>
 </header>
@@ -645,7 +655,7 @@ footer a{color:var(--accent)}
   <!-- ── CRUCE IMAGEN–GESTIÓN ─────────────────── -->
   <div style="margin:24px 0 8px"><p class="sec">Imagen y aprobación, lado a lado</p></div>
   <div class="info-box" style="margin-bottom:12px">
-    <strong>Lectura corregida:</strong> Isasi-Burdman agosto: gestión de Javier Milei, <strong>42% aprueba, 48% desaprueba y 10% no sabe</strong>. Jun→Ago: aprobación <strong>−3 pp</strong> (45→42); imagen positiva <strong>−4 pp</strong> (42→38). Son preguntas distintas: no se promedian. <a href="https://drive.google.com/file/d/1Phw7mb5Dy9q7of8G-5wbfxUqy2lwxKgT/view" target="_blank" rel="noopener">Informe de agosto, p. 3</a>.
+    <strong>Lectura:</strong> Isasi-Burdman agosto: gestión de Javier Milei, <strong>42% aprueba, 48% desaprueba y 10% no sabe</strong>. Jun→Ago: aprobación <strong>−3 pp</strong> (45→42); imagen positiva <strong>−4 pp</strong> (42→38). Son preguntas distintas: no se promedian. <a href="https://drive.google.com/file/d/1Phw7mb5Dy9q7of8G-5wbfxUqy2lwxKgT/view" target="_blank" rel="noopener">Informe de agosto, p. 3</a>.
   </div>
   <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px" class="cross-grid">
     <div class="chart-wrap" style="margin-bottom:0">
@@ -1345,7 +1355,7 @@ const chartRegistry={};
 (function(){try{const t=localStorage.getItem('mar-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
 function toggleTheme(){
   const r=document.documentElement;
-  const next=r.getAttribute('data-theme')==='dark'?'light':'dark';
+  const next=r.getAttribute('data-theme')==='light'?'dark':'light'; // sin atributo se ve oscuro: el primer clic pasa a claro
   r.setAttribute('data-theme',next);
   try{localStorage.setItem('mar-theme',next);}catch(e){}
   Object.keys(chartRegistry).forEach(k=>{try{chartRegistry[k].destroy();}catch(e){} delete chartRegistry[k];});
@@ -2040,7 +2050,7 @@ function renderEspecificas(){
   const cont=document.getElementById('preguntasEspecificas');if(!cont)return;
   if(!PREGUNTAS_ESPECIFICAS.length){cont.innerHTML='';return;}
   cont.innerHTML=`<details class="det-tab" style="margin-top:14px"><summary><b>Preguntas específicas fuera de los diez ejes</b> · ${PREGUNTAS_ESPECIFICAS.reduce((a,x)=>a+x.filas.length,0)} series</summary>
-    <div class="info-box" style="margin:10px 0;font-size:11px;line-height:1.55">Preguntas propias de una consultora que no equivalen a ninguno de los ejes y que no se fuerzan dentro de ellos: se conservan con su formulación y se leen por separado.</div>
+    <div class="info-box" style="margin:10px 0;font-size:11px;line-height:1.55">Preguntas propias de una consultora que no equivalen a ninguno de los ejes y que no se fuerzan dentro de ellos: se conservan con su formulación y se leen por separado.${PREGUNTAS_ESPECIFICAS.some(x=>x.filas.some(f=>f.consultora==='C-P Consultora'))?'<br>'+esc(notaCp('% y puestos')):''}</div>
     <div class="table-wrap"><table>
     <thead><tr><th>Bloque</th><th>Serie</th><th>Consultora</th><th>Filas</th></tr></thead>
     <tbody>${PREGUNTAS_ESPECIFICAS.map(x=>x.filas.map((f,i)=>
@@ -2369,6 +2379,8 @@ function renderDirigentesMosaico(box, meses, series) {
   box.insertAdjacentHTML('beforeend', `<div class="chart-wrap evolc-full"><div class="chart-head"><div>
     <h3>Imagen de otros dirigentes · evolución</h3><p>Mediciones por mes</p></div></div>${html}</div>`);
 }
+// Nota metodológica que acompaña toda mención de C-P Consultora (texto pedido el 14/12)
+function notaCp(unidad){return `C-P Consultora es una consultora económica; informe propio sobre series oficiales de empleo e ingresos · medición única por serie (sin corte anterior comparable) · ${unidad||'%'} · no se promedian ni se comparan entre consultoras`;}
 function renderEvolCharts(tab){
   const box=document.querySelector(`[data-evolc="${tab}"]`);if(!box)return;
   const pal=['var(--c1)','var(--c2)','var(--c3)','var(--c4)','var(--c5)','var(--c6)','var(--c7)','var(--c8)','var(--c9)'];
@@ -2430,7 +2442,7 @@ function renderEvolCharts(tab){
     const tarjetas=cpResto.map(({f,c,tema})=>`<article class="dirigentes-tarjeta"><strong>${esc(f.etiqueta.split(' · ').slice(1).join(' · ')||f.etiqueta)}</strong>
       <div class="dirigentes-valor" title="${esc('N2 fila '+c.fila)}">${fmt(c.v,c.unidad)}${c.file_id?`<a class="evol-pdf" href="https://drive.google.com/file/d/${esc(c.file_id)}/view" target="_blank" rel="noopener" aria-label="Informe de C-P Consultora">↗</a>`:''}</div>
       <div class="evol-nota">${esc(tema)}${c.unidad&&c.unidad!=='%'&&!tema.includes(c.unidad)&&!f.etiqueta.includes(c.unidad)?' · '+esc(c.unidad):''}</div></article>`).join('');
-    box.insertAdjacentHTML('beforeend',`<div class="chart-wrap evolc-full"><div class="chart-head"><div><h3>C-P Consultora · otros indicadores de empleo e ingresos</h3><p>Series oficiales procesadas por la consultora, no es encuesta · <a href="https://c-pconsultora.com.ar/" target="_blank" rel="noopener">c-pconsultora.com.ar ↗</a></p></div></div><div class="dirigentes-mosaico">${tarjetas}</div></div>`);
+    box.insertAdjacentHTML('beforeend',`<div class="chart-wrap evolc-full"><div class="chart-head"><div><h3>C-P Consultora · otros indicadores de empleo e ingresos</h3><p>${esc(notaCp([...new Set(cpResto.map(x=>x.c.unidad||'%'))].join(' y ')))} · no es encuesta · <a href="https://c-pconsultora.com.ar/" target="_blank" rel="noopener">c-pconsultora.com.ar ↗</a></p></div></div><div class="dirigentes-mosaico">${tarjetas}</div></div>`);
   }
   cerrarMosaico(box);
 }
@@ -2461,7 +2473,8 @@ function renderEvol(){
           return `<td class="num" title="${esc(tip)}">${fmt(c.v)}${c.url_fuente?.startsWith('https://')?` <a class="evol-pdf" href="${esc(c.url_fuente)}" target="_blank" rel="noopener">↗</a>`:c.file_id&&!c.file_id.startsWith('No aplica')?` <a class="evol-pdf" href="https://drive.google.com/file/d/${esc(c.file_id)}/view" target="_blank" rel="noopener">↗</a>`:''}</td>`}).join('');
         const d=f.delta==null?'—':(f.delta>0?'+':'')+fmt(f.delta);
         return `<tr><td><strong>${esc(f.etiqueta)}</strong>${f.nota?`<div class="evol-nota">${esc(f.nota)}</div>`:''}</td>${tds}<td class="num">${d}</td><td><span class="evol-ev ev-${f.evidencia}">${f.evidencia}</span></td></tr>`}).join('');
-      return `<div class="evol"><p class="sec">${esc(g.titulo)}</p>${g.nota?`<p class="source">${esc(g.nota)}</p>`:''}
+      const cp=g.titulo.includes('C-P Consultora')?`<p class="source">${esc(notaCp([...new Set(g.filas.flatMap(f=>Object.values(f.celdas).map(c=>c.unidad||'%')))].join(' y ')))}</p>`:'';
+      return `<div class="evol"><p class="sec">${esc(g.titulo)}</p>${cp}${g.nota?`<p class="source">${esc(g.nota)}</p>`:''}
         <div class="table-wrap"><table><thead><tr><th>Serie</th>${head}<th class="num">Δ últ.</th><th>Evidencia</th></tr></thead><tbody>${rows}</tbody></table></div>
         <p class="source">Cada celda sale de la fila indicada de la base (pasar el mouse) · ↗ informe original · series intra-consultora: no se promedian · evidencia: ALTA ≥3 mediciones comparables, MEDIA 2, BAJA 1 o comparabilidad limitada.</p></div>`}).join('');
   });

@@ -3431,6 +3431,15 @@
           "consultora": "QMonitor",
           "celdas": [
             {
+              "fila": 2487
+            },
+            {
+              "fila": 2489
+            },
+            {
+              "fila": 2491
+            },
+            {
               "fila": 2466
             },
             {
@@ -3446,12 +3455,21 @@
               "fila": 1359
             }
           ],
-          "nota": "oct: campo 5–28/9 · nov: campo 8–26/10 (mes enunciado por QMonitor)"
+          "nota": "jun-26 sin dato: QMonitor no publica el total de campo mayo · oct: campo 5–28/9 · nov: campo 8–26/10 (mes enunciado por QMonitor)"
         },
         {
           "etiqueta": "QMonitor · economía del país: negativa",
           "consultora": "QMonitor",
           "celdas": [
+            {
+              "fila": 2488
+            },
+            {
+              "fila": 2490
+            },
+            {
+              "fila": 2492
+            },
             {
               "fila": 2467
             },
@@ -3468,7 +3486,7 @@
               "fila": 1360
             }
           ],
-          "nota": "oct: campo 5–28/9 · nov: campo 8–26/10 (mes enunciado por QMonitor)"
+          "nota": "jun-26 sin dato: QMonitor no publica el total de campo mayo · oct: campo 5–28/9 · nov: campo 8–26/10 (mes enunciado por QMonitor)"
         },
         {
           "etiqueta": "Zentrix · economía personal · Muy buena",

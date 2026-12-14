@@ -5227,8 +5227,11 @@
           "max": null,
           "titulo": "Economía percibida · series por consultora",
           "evidencia": "",
-          "nota": "oct: campo 5–28/9 · nov: campo 8–26/10 (mes enunciado por QMonitor)",
+          "nota": "jun-26 sin dato: QMonitor no publica el total de campo mayo · oct: campo 5–28/9 · nov: campo 8–26/10 (mes enunciado por QMonitor)",
           "filas": [
+            2487,
+            2489,
+            2491,
             2466,
             2468,
             2470,
@@ -5249,8 +5252,11 @@
           "max": null,
           "titulo": "Economía percibida · series por consultora",
           "evidencia": "",
-          "nota": "oct: campo 5–28/9 · nov: campo 8–26/10 (mes enunciado por QMonitor)",
+          "nota": "jun-26 sin dato: QMonitor no publica el total de campo mayo · oct: campo 5–28/9 · nov: campo 8–26/10 (mes enunciado por QMonitor)",
           "filas": [
+            2488,
+            2490,
+            2492,
             2467,
             2469,
             2471,
@@ -10913,6 +10919,7 @@
         "glosa": "",
         "meses": [
           "Oct-25",
+          "Mar-26",
           "Abr-26",
           "May-26",
           "Jun-26",
@@ -11088,6 +11095,39 @@
             "etiqueta": "QMonitor · economía del país: positiva",
             "consultora": "QMonitor",
             "celdas": {
+              "Mar-26": {
+                "v": 25,
+                "fila": 2487,
+                "base": "nivel2_indicadores",
+                "file_id": "1xlsVuNuGs6Z0VnAQKHOkyCl_M7hI2Bwt",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "",
+                "secundaria": "",
+                "unidad": "%"
+              },
+              "Abr-26": {
+                "v": 19,
+                "fila": 2489,
+                "base": "nivel2_indicadores",
+                "file_id": "1xlsVuNuGs6Z0VnAQKHOkyCl_M7hI2Bwt",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "",
+                "secundaria": "",
+                "unidad": "%"
+              },
+              "May-26": {
+                "v": 19,
+                "fila": 2491,
+                "base": "nivel2_indicadores",
+                "file_id": "1xlsVuNuGs6Z0VnAQKHOkyCl_M7hI2Bwt",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-04-06→2026-04-29",
+                "secundaria": "",
+                "unidad": "%"
+              },
               "Jul-26": {
                 "v": 13,
                 "fila": 2466,
@@ -11144,15 +11184,48 @@
                 "unidad": "%"
               }
             },
-            "n": 5,
+            "n": 8,
             "delta": 4,
             "evidencia": "ALTA",
-            "nota": "oct: campo 5–28/9 · nov: campo 8–26/10 (mes enunciado por QMonitor)"
+            "nota": "jun-26 sin dato: QMonitor no publica el total de campo mayo · oct: campo 5–28/9 · nov: campo 8–26/10 (mes enunciado por QMonitor)"
           },
           {
             "etiqueta": "QMonitor · economía del país: negativa",
             "consultora": "QMonitor",
             "celdas": {
+              "Mar-26": {
+                "v": 36,
+                "fila": 2488,
+                "base": "nivel2_indicadores",
+                "file_id": "1xlsVuNuGs6Z0VnAQKHOkyCl_M7hI2Bwt",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "",
+                "secundaria": "",
+                "unidad": "%"
+              },
+              "Abr-26": {
+                "v": 48,
+                "fila": 2490,
+                "base": "nivel2_indicadores",
+                "file_id": "1xlsVuNuGs6Z0VnAQKHOkyCl_M7hI2Bwt",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "",
+                "secundaria": "",
+                "unidad": "%"
+              },
+              "May-26": {
+                "v": 46,
+                "fila": 2492,
+                "base": "nivel2_indicadores",
+                "file_id": "1xlsVuNuGs6Z0VnAQKHOkyCl_M7hI2Bwt",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-04-06→2026-04-29",
+                "secundaria": "",
+                "unidad": "%"
+              },
               "Jul-26": {
                 "v": 45,
                 "fila": 2467,
@@ -11209,10 +11282,10 @@
                 "unidad": "%"
               }
             },
-            "n": 5,
+            "n": 8,
             "delta": 1,
             "evidencia": "ALTA",
-            "nota": "oct: campo 5–28/9 · nov: campo 8–26/10 (mes enunciado por QMonitor)"
+            "nota": "jun-26 sin dato: QMonitor no publica el total de campo mayo · oct: campo 5–28/9 · nov: campo 8–26/10 (mes enunciado por QMonitor)"
           },
           {
             "etiqueta": "Zentrix · economía personal · Muy buena",
@@ -24255,12 +24328,12 @@
       "data/bases/radar_fuentes_complementarias.tsv",
       "data/radar_mapping.json"
     ],
-    "valores_trazados": 775,
+    "valores_trazados": 781,
     "nuevos": 324,
     "corregidos": 15,
     "retirados": 0,
     "puntuales": 0,
-    "en_series_de_evolucion": 390,
+    "en_series_de_evolucion": 396,
     "fuente_secundaria": [
       "FUENTE SECUNDARIA · Perfil (reproduce la nota de prensa de UTDT, publicada 19/11/2026) · https://www.utdt.edu/ver_nota_prensa.php?id_item_menu=6&id_nota_prensa=23683 · consultado 2026-11-27 · fuente original: UTDT, Índice de Confianza del Consumidor (campo 3–17/11, Poliarquía)",
       "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (ficha del 03/10/2026; hilo X: https://x.com/_EncuestAR_/status/2106382609651577156) · consultado 2026-11-27 · fuente original: DC Consultores",
