@@ -31,10 +31,17 @@ def render_monitor(d):
     def panel(anchor, title, content):
         return f'<dialog id="{anchor}" class="utility-panel" aria-labelledby="{anchor}-titulo"><div class="panel-heading"><h2 id="{anchor}-titulo">{e(title)}</h2><button type="button" class="panel-close" onclick="cerrarPanel(\'{anchor}\')">Cerrar ×</button></div><div class="panel-content">{content}</div><a class="back-top" href="#inicio" onclick="cerrarPanel(\'{anchor}\')">↑ Volver arriba</a></dialog>'
 
-    def group(rows):
-        return '<div class="mosaico">'+''.join(map(record_tile, rows))+'</div>'
+    def fecha_orden(row):
+        # Fecha documentada del hecho o hito, no fecha de consulta. Sin fecha, al final.
+        return row.get('fecha_hito') or row.get('fecha') or ''
 
-    body = f'<header id="inicio" tabindex="-1"><div class="header-top"><div class="kicker">Presupuesto CABA 2027 · Seguimiento legislativo y de medios</div><div class="header-tools"><nav class="header-links" aria-label="Agenda y rondas ministeriales"><a href="#agenda" data-panel="agenda" aria-haspopup="dialog" aria-controls="agenda">Agenda</a><a href="#rondas" data-panel="rondas" aria-haspopup="dialog" aria-controls="rondas">Rondas ministeriales</a></nav><div class="theme-switch" role="group" aria-label="Apariencia"><button type="button" data-theme-choice="light" aria-pressed="false" onclick="setTheme(\'light\')">Claro</button><button type="button" data-theme-choice="dark" aria-pressed="true" onclick="setTheme(\'dark\')">Oscuro azul</button></div></div></div><h1>Monitor Legislativo Porteño | Presupuesto 2027 y medios</h1><p class="meta">Resultado de la sesión, cobertura en medios y seguimiento de los expedientes.</p><div class="meta">Corte de información: <span class="corte">⏱ {date} {e(d["hora_corte"])} ART</span></div></header>'
+    def cronologico(rows):
+        return sorted(rows, key=fecha_orden, reverse=True)
+
+    def group(rows):
+        return '<div class="mosaico">'+''.join(map(record_tile, cronologico(rows)))+'</div>'
+
+    body = f'<header id="inicio" tabindex="-1"><div class="header-top"><div class="kicker">Presupuesto CABA 2027 · Seguimiento legislativo y de medios</div><div class="header-tools"><nav class="header-links" aria-label="Agenda y rondas ministeriales"><a href="#agenda" data-panel="agenda" aria-haspopup="dialog" aria-controls="agenda">Agenda Legislativa</a><a href="#rondas" data-panel="rondas" aria-haspopup="dialog" aria-controls="rondas">Rondas ministeriales</a></nav><div class="theme-switch" role="group" aria-label="Apariencia"><button type="button" data-theme-choice="light" aria-pressed="false" onclick="setTheme(\'light\')">Claro</button><button type="button" data-theme-choice="dark" aria-pressed="true" onclick="setTheme(\'dark\')">Oscuro azul</button></div></div></div><h1>Monitor Legislativo Porteño | Presupuesto 2027 y medios</h1><p class="meta">Resultado de la sesión, cobertura en medios y seguimiento de los expedientes.</p><div class="meta">Corte de información: <span class="corte">⏱ {date} {e(d["hora_corte"])} ART</span></div></header>'
     lineas = ''.join(f'<li>{e(linea)}</li>' for linea in d['resumen'])
     body += f'<section id="resumen" class="aviso-top"><h2>Resumen en 30 segundos</h2><ul>{lineas}</ul><button id="copiar" type="button">Copiar resumen</button> <small>{refs({"fuentes":["resultado","leg_sesion","exp3084","sesion09dic","cierre10dic","exp2961dic","exp2783dic"]})}</small><span id="copia-estado" role="status"></span></section>'
     nav = [('medios', 'Repercusiones'), ('posiciones', 'Posiciones'), ('seguimiento', 'Seguimiento'), ('archivo', 'Antecedentes')]
@@ -73,18 +80,20 @@ def render_monitor(d):
         return f'<tr><td data-label="Tema">{e(tema)}</td><td data-label="Fuente o consulta">{enlace}</td></tr>'
 
     archivo = ''
-    for destino, tema, titulo in [('planteos','Bloques','Preguntas y reclamos por bloque'), ('rondas','Presupuesto','Rondas ministeriales'), ('agenda','Agenda','Cronología legislativa'), ('linea-f','Línea F','Licitación, cronograma y recorrido')]:
+    for destino, tema, titulo in [('planteos','Bloques','Preguntas y reclamos por bloque'), ('rondas','Presupuesto','Rondas ministeriales'), ('agenda','Agenda Legislativa','Cronología legislativa'), ('linea-f','Línea F','Licitación, cronograma y recorrido')]:
         archivo += fila_archivo(tema, f'<a href="#{destino}" data-panel="{destino}">{titulo}</a>')
     linea_f = [r for r in d['declaraciones'] if r['titulo'].startswith('Línea F')]
     body += panel('linea-f','Línea F · antecedentes',group(linea_f))
     usados = {'lineaf'}
+    entradas_archivo = []
     for categoria in ['controversias','preguntas','temas','declaraciones','seguimiento','novedades']:
         for row in d[categoria]:
             for key in row['fuentes']:
                 if key not in usados:
                     fuente = sources[key]
-                    archivo += fila_archivo(row['titulo'], f'<a href="{e(fuente["url"], quote=True)}">{e(fuente["etiqueta"])}</a>')
+                    entradas_archivo.append((fecha_orden(row), fila_archivo(row['titulo'], f'<a href="{e(fuente["url"], quote=True)}">{e(fuente["etiqueta"])}</a>')))
                     usados.add(key)
+    archivo += ''.join(fila for _, fila in sorted(entradas_archivo, key=lambda entrada: entrada[0], reverse=True))
     body += '<section id="archivo" aria-labelledby="archivo-titulo"><details><summary><h2 id="archivo-titulo" style="display:inline">Antecedentes y fuentes</h2></summary><div class="table-wrap"><table aria-labelledby="archivo-titulo"><thead><tr><th scope="col">Tema</th><th scope="col">Fuente o consulta</th></tr></thead><tbody>'+archivo+'</tbody></table></div><a class="back-top" href="#inicio">↑ Volver arriba</a></details></section>'
     agenda=''
     for row in sorted(d['agenda'], key=lambda r: r['fecha'], reverse=True):
@@ -93,6 +102,6 @@ def render_monitor(d):
     banks = ' · '.join(f'<span title="{e(block["titulo"], quote=True)}">{e(block["filtro"])} <strong>{block["bancas"]}</strong></span>' for block in d['bloques'])
     body += f'<aside id="votos" class="banks-strip" tabindex="0" aria-label="Bancas por bloque. Desplazamiento horizontal en pantallas pequeñas."><p><strong>Bancas</strong> · {banks} · <strong>Total: 60</strong> · {refs(d["bloques"][0])} · <a class="back-top" href="#inicio">↑ Volver arriba</a></p></aside>'
     body += f'<footer>Monitor Legislativo Porteño · CABA · {date} ART · Fuentes oficiales, actores y prensa identificadas en cada registro.</footer>'
-    body += panel('agenda','Cronología legislativa',agenda)
+    body += panel('agenda','Agenda Legislativa',agenda)
     body += panel('rondas','Rondas ministeriales y reuniones informativas',group(d['rondas']))
     return body

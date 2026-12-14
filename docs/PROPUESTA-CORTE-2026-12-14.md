@@ -40,3 +40,8 @@ Se leyó Estado actual y el Histórico, filas 90–105, del maestro identificado
 ## Integración autorizada — 14/12, 15:05 ART
 
 Se integraron datos y se generó HTML equivalente al renderizador (el render base anterior coincidió byte por byte). Se cambió únicamente el título temporal de Repercusiones y las referencias del resumen en la vista, sin modificar CSS, plantilla ni estructura. Se preservaron registros históricos y fuentes. La ficha de Belgrano Sur ahora registra Ley 7039, fecha de sanción 9/12 y pase a MEP 14/12; Ámbito sitúa el tratamiento el 10/12, por lo que se explicita la discrepancia. Los dos pedidos de higiene conservan exclusivamente el estado de ficha. El responsable registra autorización de integración de la titular y cotejo realizado por ChatGPT, sin afirmar revisión humana del diff. Pendientes antes de fusionar: CI, revisión humana y control visual responsive. No se modifica main.
+
+
+## Ajustes solicitados por la titular
+
+Título: «Monitor Legislativo Porteño | Presupuesto 2027 y medios». Botón y panel: «Agenda Legislativa». Orden cronológico descendente permanente en mosaicos y antecedentes, usando fecha_hito documentada o fecha estructurada, sin sustituirla por la fecha de consulta. Los registros sin fecha acreditada quedan al final y los empates mantienen el orden previo. Se conservan las referencias y sus temas originales; los accesos de navegación y las posiciones de una misma sesión no requieren orden temporal. CSS, plantilla visual y antecedentes intactos.
