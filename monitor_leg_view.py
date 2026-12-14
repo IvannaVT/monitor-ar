@@ -10,8 +10,8 @@ def render_monitor(d):
     def origen(key):
         return {'prensa':'Prensa','actor':'Actor'}.get(sources[key].get('clase'),'Oficial')
 
-    def refs(row):
-        return ' · '.join(f'<a href="{e(sources[s]["url"], quote=True)}">{e(sources[s]["etiqueta"])}</a> ({origen(s)} · consulta {e(sources[s]["consultada"])})' for s in row['fuentes'])
+    def refs(row, etiquetas=None):
+        return ' · '.join(f'<a href="{e(sources[s]["url"], quote=True)}">{e((etiquetas or {}).get(s, sources[s]["etiqueta"]))}</a> ({origen(s)} · consulta {e(sources[s]["consultada"])})' for s in row['fuentes'])
 
     def tile(title, text, color, evidence, extra='', cls=''):
         return f'<div class="mtile mtile-{color}{cls}"><div class="tl">{e(title)}</div>{text}{extra}<small class="sources">{refs(evidence)}</small></div>'
@@ -49,7 +49,9 @@ def render_monitor(d):
     body += section(1,'medios','Repercusiones en medios · diciembre',group(sorted(d['lecturas'], key=lambda r: r['fecha'], reverse=True)))
     filas = ''.join('<tr>'+''.join(f'<td data-label="{label}">{e(value)}</td>' for label,value in zip(('Bloque','Tema','Posición expresada'),row))+'</tr>' for row in d['posturas'])
     matriz = '<div class="table-wrap"><table><caption>Declaraciones en el recinto · 3/12</caption><thead><tr><th>Bloque</th><th>Tema</th><th>Posición expresada</th></tr></thead><tbody>'+filas+'</tbody></table></div>'
-    body += section(2,'posiciones','Posiciones en la sesión del 3/12',matriz+refs(d['posiciones_sesion']))
+    enlaces_posiciones = refs(d['posiciones_sesion'], {'resultado': 'Declaraciones de los bloques · Comunicado oficial del 3/12'})
+    enlaces_votacion = refs({'fuentes':['leg_sesion']}, {'leg_sesion': 'Resultado de las votaciones · Sesión del 3/12'})
+    body += section(2,'posiciones','Posiciones en la sesión del 3/12',matriz+enlaces_posiciones+' · '+enlaces_votacion)
     body += section(3,'seguimiento','Seguimiento legislativo',group(d['seguimiento_sesion']))
     span = [r['fecha'] for r in d['preguntas_bloques']]
     desde, hasta = ('/'.join(reversed(f.split('-')[1:])) for f in (min(span), max(span)))

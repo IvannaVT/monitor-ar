@@ -45,3 +45,8 @@ Se integraron datos y se generó HTML equivalente al renderizador (el render bas
 ## Ajustes solicitados por la titular
 
 Título: «Monitor Legislativo Porteño | Presupuesto 2027 y medios». Botón y panel: «Agenda Legislativa». Orden cronológico descendente permanente en mosaicos y antecedentes, usando fecha_hito documentada o fecha estructurada, sin sustituirla por la fecha de consulta. Los registros sin fecha acreditada quedan al final y los empates mantienen el orden previo. Se conservan las referencias y sus temas originales; los accesos de navegación y las posiciones de una misma sesión no requieren orden temporal. CSS, plantilla visual y antecedentes intactos.
+
+
+## Fuentes de posiciones del 3/12
+
+Por indicación de la titular se distinguen en esa sección el comunicado de prensa oficial que reproduce las tres declaraciones (Lospennato, Ramírez, Neira) y el registro parlamentario oficial de la sesión 1355, con documentación, asistencia y votaciones. Ambos destinos se reabrieron y cotejaron el 14/12. Se conserva la atribución original de las declaraciones y se añade el enlace complementario al resultado formal; no se modifica el JSON ni el CSS.
