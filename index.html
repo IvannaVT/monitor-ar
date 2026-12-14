@@ -1170,7 +1170,7 @@ footer a{color:var(--accent)}
   <p class="sec">Agenda pública · principales problemas</p>
 
   <div class="info-box" style="margin-bottom:16px;font-size:11px;line-height:1.6">
-    <strong>Hallazgo con respaldo en la base</strong>: <strong>los bajos ingresos</strong> encabezan el ranking por encima de la inflación en las dos mediciones de Proyección cargadas (oct-26 y nov-26). La referencia anterior a «6 fuentes may–sep» se retiró el 17/11: esas fuentes no tienen fila en Nivel 2. Proyección ubica <em>bajos ingresos</em> #1 (51,3 %) e inflación #3 (29,2 %); CELAG, <em>economía del día a día</em> #1 (45,4 %). Evidencia ALTA. Nov-26: Proyección vuelve a ubicar los bajos ingresos en primer lugar (51,9 %).
+    <strong>Hallazgo con respaldo en la base</strong>: <strong>los bajos ingresos</strong> encabezan el ranking por encima de la inflación en las dos mediciones de Proyección cargadas (oct-26 y nov-26). Proyección ubica <em>bajos ingresos</em> #1 (51,3 %) e inflación #3 (29,2 %); CELAG, <em>economía del día a día</em> #1 (45,4 %). No es unánime entre consultoras. Nov-26: Proyección vuelve a ubicar los bajos ingresos en primer lugar (51,9 %).
   </div>
 
   <!-- KPIs ranking actual -->
@@ -1188,12 +1188,12 @@ footer a{color:var(--accent)}
     <div class="kpi" style="border-top:3px solid var(--fg-dim)">
       <div class="kpi-label">#3 · oct-26</div>
       <div class="kpi-num" style="font-size:18px;line-height:1.3">Inflación</div>
-      <div class="kpi-meta"><span class="kpi-sub">oct-26: Proyección 29,2 % · nov-26: 28,3 % · ↓ desde #1 en may-26</span></div>
+      <div class="kpi-meta"><span class="kpi-sub">oct-26: Proyección 29,2 % · nov-26: 28,3 %</span></div>
     </div>
     <div class="kpi" style="border-top:3px solid var(--c2)">
-      <div class="kpi-label">Fuentes</div>
-      <div class="kpi-num">8</div>
-      <div class="kpi-meta"><span class="kpi-sub">6 may–sep + 2 oct · confirman la tendencia</span></div>
+      <div class="kpi-label">Fuentes oct–nov</div>
+      <div class="kpi-num">7</div>
+      <div class="kpi-meta"><span class="kpi-sub">ingresos o economía cotidiana primero en Proyección (oct, nov) y CELAG (oct) · no todas coinciden</span></div>
     </div>
   </div>
 
@@ -1222,11 +1222,10 @@ footer a{color:var(--accent)}
   <div class="hallazgo" style="border-left-color:var(--warn)">
     <div class="hallazgo-head">
       <span class="hallazgo-dir h-mix">CAMBIO DE AGENDA</span>
-      <span class="hallazgo-src">Evidencia ALTA · 8 fuentes may–oct</span>
+      <span class="hallazgo-src">Fuentes con datos en la base · oct–nov</span>
     </div>
     <div class="hallazgo-txt">
-      En mayo 2026, <strong>inflación era el problema #1</strong> en la mayoría de las mediciones. En septiembre, <strong>ingresos / empleo / salarios</strong> lidera en al menos 4 de 6 consultoras; en octubre lidera en las 2 fuentes con dato (Proyección, CELAG). El desplazamiento es consistente con el deterioro de expectativas de ingreso real documentado por D'Alessio y UDESA. En octubre, el IPC nacional subió de 1,9% a 2,2% mensual (INDEC, publicado el 12/11/2026).<br><br>
-      <em>Implicancia política</em>: el problema que el gobierno está resolviendo (inflación) dejó de ser el problema que más preocupa a la ciudadanía. La agenda de demanda social se trasladó hacia el poder adquisitivo.
+      En octubre y noviembre, Proyección ubica los <strong>bajos ingresos</strong> como primera preocupación (51,3 % y 51,9 %), por encima de la inflación (29,2 % y 28,3 %); CELAG (oct) pone primero la economía del día a día (45,4 %). <strong>No es unánime</strong>: ESPOP (oct), Opinaia y AtlasIntel (nov) ubican primero la falta de trabajo o el desempleo, y Pulso Research, la economía en general. Cada consultora usa su propia lista y no se promedian. En octubre, el IPC nacional subió de 1,9% a 2,2% mensual (INDEC, publicado el 12/11/2026).
     </div>
   </div>
   <details class="det-tab mos-full"><summary><b>Detalle por consultora · oct-26</b> · 2 fuentes · N2 1133–1137, 1145–1147</summary>
@@ -2373,6 +2372,7 @@ function renderDirigentesMosaico(box, meses, series) {
 function renderEvolCharts(tab){
   const box=document.querySelector(`[data-evolc="${tab}"]`);if(!box)return;
   const pal=['var(--c1)','var(--c2)','var(--c3)','var(--c4)','var(--c5)','var(--c6)','var(--c7)','var(--c8)','var(--c9)'];
+  const cpResto=[];
   (EVOL[tab]||[]).forEach((g,gi)=>{
     const dirigentes = g.modulo === 'Imagen otros dirigentes';
     const conDatos = f => g.meses.filter(m => f.celdas[m]?.v != null).length;
@@ -2382,9 +2382,12 @@ function renderEvolCharts(tab){
       if (!ser.length) return;
     }
     if(!ser.length){ // sin series de 2+ cortes: barras del último corte con 3+ mediciones de la misma unidad
-      const mes=[...g.meses].reverse().find(m=>g.filas.filter(f=>f.celdas[m]).length>=3);if(!mes)return;
+      const mes=[...g.meses].reverse().find(m=>g.filas.filter(f=>f.celdas[m]).length>=3);
+      const cp=g.titulo.includes(' · C-P Consultora · ');
+      const guardarCp=()=>{if(cp)g.filas.forEach(f=>{const m=[...g.meses].reverse().find(x=>f.celdas[x]);if(m)cpResto.push({f,c:f.celdas[m],tema:g.titulo.split(' · C-P Consultora · ')[1]})})};
+      if(!mes){guardarCp();return;}
       const fs0=g.filas.filter(f=>f.celdas[mes]);const cnt={};fs0.forEach(f=>{const u=f.celdas[mes].unidad||'';cnt[u]=(cnt[u]||0)+1});
-      const uni=Object.keys(cnt).sort((a,b)=>cnt[b]-cnt[a])[0];const fs=fs0.filter(f=>(f.celdas[mes].unidad||'')===uni).sort((a,b)=>(b.celdas[mes].v??-Infinity)-(a.celdas[mes].v??-Infinity));if(fs.length<3)return;
+      const uni=Object.keys(cnt).sort((a,b)=>cnt[b]-cnt[a])[0];const fs=fs0.filter(f=>(f.celdas[mes].unidad||'')===uni).sort((a,b)=>(b.celdas[mes].v??-Infinity)-(a.celdas[mes].v??-Infinity));if(fs.length<3){guardarCp();return;}
       // las etiquetas repiten fuente y variable en cada barra; eso va al subtítulo
       const parts=fs.map(f=>f.etiqueta.split(' · '));
       let pre=0,suf=0;
@@ -2423,6 +2426,12 @@ function renderEvolCharts(tab){
                 y:{ticks:{font:{size:10},color:tok('--fg-dim')},grid:{color:tok('--border')}}}}});
     buildLegend(id+'_lg',id,ser.map(f=>f.etiqueta+(f.evidencia==='BAJA'?' (línea punteada: comparabilidad baja)':'')),cols);
   });
+  if(cpResto.length){
+    const tarjetas=cpResto.map(({f,c,tema})=>`<article class="dirigentes-tarjeta"><strong>${esc(f.etiqueta.split(' · ').slice(1).join(' · ')||f.etiqueta)}</strong>
+      <div class="dirigentes-valor" title="${esc('N2 fila '+c.fila)}">${fmt(c.v,c.unidad)}${c.file_id?`<a class="evol-pdf" href="https://drive.google.com/file/d/${esc(c.file_id)}/view" target="_blank" rel="noopener" aria-label="Informe de C-P Consultora">↗</a>`:''}</div>
+      <div class="evol-nota">${esc(tema)}${c.unidad&&c.unidad!=='%'&&!tema.includes(c.unidad)&&!f.etiqueta.includes(c.unidad)?' · '+esc(c.unidad):''}</div></article>`).join('');
+    box.insertAdjacentHTML('beforeend',`<div class="chart-wrap evolc-full"><div class="chart-head"><div><h3>C-P Consultora · otros indicadores de empleo e ingresos</h3><p>Series oficiales procesadas por la consultora, no es encuesta · <a href="https://c-pconsultora.com.ar/" target="_blank" rel="noopener">c-pconsultora.com.ar ↗</a></p></div></div><div class="dirigentes-mosaico">${tarjetas}</div></div>`);
+  }
   cerrarMosaico(box);
 }
 // un gráfico que quedaría solo en su fila ocupa todo el ancho
