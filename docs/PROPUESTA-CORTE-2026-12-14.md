@@ -50,3 +50,8 @@ Título: «Monitor Legislativo Porteño | Presupuesto 2027 y medios». Botón y 
 ## Fuentes de posiciones del 3/12
 
 Por indicación de la titular se distinguen en esa sección el comunicado de prensa oficial que reproduce las tres declaraciones (Lospennato, Ramírez, Neira) y el registro parlamentario oficial de la sesión 1355, con documentación, asistencia y votaciones. Ambos destinos se reabrieron y cotejaron el 14/12. Se conserva la atribución original de las declaraciones y se añade el enlace complementario al resultado formal; no se modifica el JSON ni el CSS.
+
+
+## Criterio editorial de enlaces · 14/12/2026
+
+Cuando el título de una fuente no coincida directamente con el tema analizado, el texto visible del enlace deberá indicar qué información se utiliza y en qué tipo de documento está incluida, sin presentar una noticia institucional como si fuera un acta o un registro de votaciones. Conservar ambas fuentes cuando una documente declaraciones y la otra los resultados parlamentarios. No cambiar el destino ni eliminar referencias históricas por este ajuste de rotulación.

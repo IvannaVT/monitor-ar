@@ -49,8 +49,8 @@ def render_monitor(d):
     body += section(1,'medios','Repercusiones en medios · diciembre',group(sorted(d['lecturas'], key=lambda r: r['fecha'], reverse=True)))
     filas = ''.join('<tr>'+''.join(f'<td data-label="{label}">{e(value)}</td>' for label,value in zip(('Bloque','Tema','Posición expresada'),row))+'</tr>' for row in d['posturas'])
     matriz = '<div class="table-wrap"><table><caption>Declaraciones en el recinto · 3/12</caption><thead><tr><th>Bloque</th><th>Tema</th><th>Posición expresada</th></tr></thead><tbody>'+filas+'</tbody></table></div>'
-    enlaces_posiciones = refs(d['posiciones_sesion'], {'resultado': 'Declaraciones de los bloques · Comunicado oficial del 3/12'})
-    enlaces_votacion = refs({'fuentes':['leg_sesion']}, {'leg_sesion': 'Resultado de las votaciones · Sesión del 3/12'})
+    enlaces_posiciones = refs(d['posiciones_sesion'], {'resultado': 'Declaraciones de los bloques — incluidas en el comunicado institucional sobre Patentes y ABL'})
+    enlaces_votacion = refs({'fuentes':['leg_sesion']}, {'leg_sesion': 'Resultado de las votaciones — registro parlamentario de la sesión del 3/12'})
     body += section(2,'posiciones','Posiciones en la sesión del 3/12',matriz+enlaces_posiciones+' · '+enlaces_votacion)
     body += section(3,'seguimiento','Seguimiento legislativo',group(d['seguimiento_sesion']))
     span = [r['fecha'] for r in d['preguntas_bloques']]
