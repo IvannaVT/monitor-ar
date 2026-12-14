@@ -2393,7 +2393,7 @@ function renderEvolCharts(tab){
       const comun=parts[0].slice(0,pre).concat(parts[0].slice(parts[0].length-suf)).join(' · ');
       const etiq=parts.map(x=>x.slice(pre,x.length-suf).join(' · ').replace('Provincia de Buenos Aires','PBA').replace(' Capital)',' Cap.)'));
       const id=`evolc_${tab}_${gi}`;
-      box.insertAdjacentHTML('beforeend',`<div class="chart-wrap"><div class="chart-head"><div><h3>${esc(comun||g.titulo.split(' · ')[0])} · ${esc(mes.toLowerCase())}</h3><p>${g.glosa?esc(g.glosa)+' · ':''}medición única por serie (sin corte anterior comparable) · ${esc(uni||'valor')} · no se promedian ni se comparan entre consultoras</p></div></div>
+      box.insertAdjacentHTML('beforeend',`<div class="chart-wrap"><div class="chart-head"><div><h3>${esc(g.titulo.includes(' · C-P Consultora · ')?'C-P Consultora · '+g.titulo.split(' · C-P Consultora · ')[1]:(comun||g.titulo.split(' · ')[0])+' · '+mes.toLowerCase())}</h3><p>${g.glosa?esc(g.glosa)+' · ':''}medición única por serie (sin corte anterior comparable) · ${esc(uni||'valor')} · no se promedian ni se comparan entre consultoras</p></div></div>
         <div class="chart-box" style="height:${Math.max(180,fs.length*30+40)}px"><canvas id="${id}"></canvas></div></div>`);
       chartRegistry[id]=new Chart(document.getElementById(id),{type:'bar',
         data:{labels:etiq,datasets:[{label:mes,data:fs.map(f=>f.celdas[mes].v),backgroundColor:fs.map((_,i)=>cv(pal[i%pal.length])+'99'),borderColor:fs.map((_,i)=>cv(pal[i%pal.length])),borderWidth:1,borderRadius:3}]},
