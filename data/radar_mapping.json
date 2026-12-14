@@ -2497,6 +2497,22 @@
       "eje": "MG",
       "fila": 2478,
       "nota": "Lectura visual del informe original."
+    },
+    {
+      "modulo": "Imagen Milei",
+      "ruta": "IMG.RDT.pos",
+      "eje": "MI",
+      "fila": 2485,
+      "rotulo": "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (ficha del 04/09/2026, registro sin URL propia en el listado) · consultado 2026-12-14 · fuente original: RDT Consultores",
+      "nota": "Campo del 21 al 24 de agosto de 2026. Sin informe primario en Drive."
+    },
+    {
+      "modulo": "Imagen Milei",
+      "ruta": "IMG.RDT.neg",
+      "eje": "MI",
+      "fila": 2486,
+      "rotulo": "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (ficha del 04/09/2026, registro sin URL propia en el listado) · consultado 2026-12-14 · fuente original: RDT Consultores",
+      "nota": "Campo del 21 al 24 de agosto de 2026. Sin informe primario en Drive."
     }
   ],
   "retiros": [],

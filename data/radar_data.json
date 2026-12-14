@@ -1067,7 +1067,7 @@
         38.2,
         38,
         39.3,
-        null,
+        35.0,
         null,
         null,
         null
@@ -1076,7 +1076,7 @@
         53.7,
         52.4,
         53.1,
-        null,
+        56.4,
         null,
         null,
         null
@@ -8662,6 +8662,24 @@
       "rotulo": "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (ficha del 03/10/2026; hilo X: https://x.com/_EncuestAR_/status/2106382609651577156) · consultado 2026-11-27 · fuente original: DC Consultores",
       "modulo": "Intención de voto",
       "fuente_original": "DC Consultores"
+    },
+    {
+      "ruta": "IMG.RDT.pos",
+      "mes": "Ago-26",
+      "valor": 35.0,
+      "fila": 2485,
+      "rotulo": "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (ficha del 04/09/2026, registro sin URL propia en el listado) · consultado 2026-12-14 · fuente original: RDT Consultores",
+      "modulo": "Imagen Milei",
+      "fuente_original": "Realle Dalla Torre"
+    },
+    {
+      "ruta": "IMG.RDT.neg",
+      "mes": "Ago-26",
+      "valor": 56.4,
+      "fila": 2486,
+      "rotulo": "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (ficha del 04/09/2026, registro sin URL propia en el listado) · consultado 2026-12-14 · fuente original: RDT Consultores",
+      "modulo": "Imagen Milei",
+      "fuente_original": "Realle Dalla Torre"
     }
   ],
   "ENCABEZADO": {
@@ -17160,6 +17178,20 @@
       "rotulo": "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (ficha del 03/10/2026; hilo X: https://x.com/_EncuestAR_/status/2106382609651577156) · consultado 2026-11-27 · fuente original: DC Consultores"
     },
     {
+      "indicador": "IMG.RDT.pos",
+      "mes": "Ago-26",
+      "valor": 35.0,
+      "fila": 2485,
+      "rotulo": "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (ficha del 04/09/2026, registro sin URL propia en el listado) · consultado 2026-12-14 · fuente original: RDT Consultores"
+    },
+    {
+      "indicador": "IMG.RDT.neg",
+      "mes": "Ago-26",
+      "valor": 56.4,
+      "fila": 2486,
+      "rotulo": "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (ficha del 04/09/2026, registro sin URL propia en el listado) · consultado 2026-12-14 · fuente original: RDT Consultores"
+    },
+    {
       "indicador": "Evaluación economía del país · positiva",
       "mes": "Sep-25",
       "valor": 25,
@@ -21132,6 +21164,40 @@
         },
         {
           "tipo": "serie",
+          "modulo": "Imagen Milei",
+          "etiqueta": "IMG · RDT · pos",
+          "valor": 35.0,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "Realle Dalla Torre",
+          "fila": 2485,
+          "base": "nivel2_indicadores",
+          "file_id": "No aplica (fuente secundaria)",
+          "campo": "2026-08-21→2026-08-24",
+          "unidad": "%",
+          "nota": "Campo del 21 al 24 de agosto de 2026. Sin informe primario en Drive.",
+          "secundaria": "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (ficha del 04/09/2026, registro sin URL propia en el listado) · consultado 2026-12-14 · fuente original: RDT Consultores",
+          "categoria": "Positiva"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "Imagen Milei",
+          "etiqueta": "IMG · RDT · neg",
+          "valor": 56.4,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "Realle Dalla Torre",
+          "fila": 2486,
+          "base": "nivel2_indicadores",
+          "file_id": "No aplica (fuente secundaria)",
+          "campo": "2026-08-21→2026-08-24",
+          "unidad": "%",
+          "nota": "Campo del 21 al 24 de agosto de 2026. Sin informe primario en Drive.",
+          "secundaria": "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (ficha del 04/09/2026, registro sin URL propia en el listado) · consultado 2026-12-14 · fuente original: RDT Consultores",
+          "categoria": "Negativa"
+        },
+        {
+          "tipo": "serie",
           "modulo": "Gestión nacional",
           "etiqueta": "GESTION · Isasi · aprob",
           "valor": 42,
@@ -24189,8 +24255,8 @@
       "data/bases/radar_fuentes_complementarias.tsv",
       "data/radar_mapping.json"
     ],
-    "valores_trazados": 773,
-    "nuevos": 322,
+    "valores_trazados": 775,
+    "nuevos": 324,
     "corregidos": 15,
     "retirados": 0,
     "puntuales": 0,
@@ -24200,6 +24266,7 @@
       "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (ficha del 03/10/2026; hilo X: https://x.com/_EncuestAR_/status/2106382609651577156) · consultado 2026-11-27 · fuente original: DC Consultores",
       "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (ficha del 04/08/2026, registro sin URL propia en el listado) · consultado 2026-11-18 · fuente original: Zuban Córdoba",
       "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (ficha del 04/08/2026, registro sin URL propia; hilo X: https://x.com/_EncuestAR_/status/2084520359408148892) · consultado 2026-11-18 · fuente original: Zuban Córdoba",
+      "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (ficha del 04/09/2026, registro sin URL propia en el listado) · consultado 2026-12-14 · fuente original: RDT Consultores",
       "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (ficha del 10/06/2026; hilo X: https://x.com/_EncuestAR_/status/2064778547890143481) · consultado 2026-11-27 · fuente original: ESPOP (UdeSA)",
       "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (ficha del 10/09/2026; hilo X: https://x.com/_EncuestAR_/status/2098085048687996999) · consultado 2026-11-27 · fuente original: DC Consultores",
       "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (ficha del 12/11/2026; hilo X: https://x.com/_EncuestAR_/status/2120881979881079077) · consultado 2026-11-27 · fuente original: Equipo Mide",

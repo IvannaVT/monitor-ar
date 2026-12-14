@@ -727,3 +727,5 @@ fila	id_informe	mes	fecha_campo_inicio	fecha_campo_fin	consultora	id_indicador	c
 2433	DCCONSULTORES_2026_11_NAC	11	2026-10-28	2026-11-02	DC Consultores	IMG_VILLARRUEL_POSITIVA_DC	Positiva	41.9	%		ok
 2435	DCCONSULTORES_2026_11_NAC	11	2026-10-28	2026-11-02	DC Consultores	IMG_CFK_POSITIVA_DC	Positiva	26.4	%		ok
 2437	DCCONSULTORES_2026_11_NAC	11	2026-10-28	2026-11-02	DC Consultores	IMG_SANTILLI_POSITIVA_DC	Positiva	40.8	%		ok
+2485	REALLEDALLATORRE_2026_08_NAC	8	2026-08-21	2026-08-24	Realle Dalla Torre	IMG_MILEI_POSITIVA	Positiva	35.0	%	No aplica (fuente secundaria)	ok
+2486	REALLEDALLATORRE_2026_08_NAC	8	2026-08-21	2026-08-24	Realle Dalla Torre	IMG_MILEI_NEGATIVA	Negativa	56.4	%	No aplica (fuente secundaria)	ok
