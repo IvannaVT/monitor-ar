@@ -49,11 +49,15 @@ img{max-width:100%}
 .site-nav-link{display:inline-flex;align-items:center;min-height:44px;border-bottom:2px solid transparent;padding:0 14px;font-family:'IBM Plex Sans',sans-serif;font-size:13px;font-weight:500;color:var(--fg-dim);text-decoration:none;white-space:nowrap;letter-spacing:.2px}
 .site-nav-link.on{color:var(--accent);border-bottom-color:var(--accent)}
 .site-nav-link:hover{color:var(--fg);border-bottom-color:var(--accent)}
+.nl-s{display:none}
+@media(max-width:860px){.nl-l{display:none}.nl-s{display:inline}}
+@media(max-width:420px){.site-header .site-nav-link{padding:0 3px;font-size:11px}}
 .site-nav-link:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
 
 .nav-tabs{background:var(--surface);border-bottom:1px solid var(--border);padding:0 20px}
 .nav-inner{max-width:920px;margin:0 auto;display:flex;overflow-x:auto;scrollbar-width:none}
 .nav-inner::-webkit-scrollbar{display:none}
+@media(min-width:861px){.nav-inner{flex-wrap:wrap}}
 .tab-btn{background:none;border:none;border-bottom:2px solid transparent;padding:11px 14px;font-family:'IBM Plex Sans',sans-serif;font-size:13px;font-weight:500;color:var(--fg-dim);cursor:pointer;white-space:nowrap;letter-spacing:.2px}
 .tab-btn.active{color:var(--accent);border-bottom-color:var(--accent)}
 .tab-btn:hover:not(.active){color:var(--fg)}
@@ -319,11 +323,10 @@ footer a{color:var(--accent)}
     <div class="header-tools">
       <nav class="site-nav" aria-label="Monitores del sitio">
         <a class="site-nav-link" href="#caba" id="navCaba">CABA</a>
-        <a class="site-nav-link" href="./monitor_leg.html">Monitor LEG</a>
-        <a class="site-nav-link" href="./espana_29n.html">🗳 29N</a>
+        <a class="site-nav-link" href="./monitor_leg.html"><span class="nl-l">Legislatura: Presupuesto 2027</span><span class="nl-s">Legislatura</span></a>
+        <a class="site-nav-link" href="./espana_29n.html"><span class="nl-l">España: elecciones 29N</span><span class="nl-s">España 29N</span></a>
 
       </nav>
-      <a class="esp-btn" href="./espana_29n.html">🗳 España 29N</a>
       <button class="theme-btn" onclick="toggleTheme()">◐</button>
     </div>
   </div>
@@ -336,13 +339,13 @@ footer a{color:var(--accent)}
 
 <nav class="nav-tabs">
   <div class="nav-inner">
-    <button class="tab-btn active" data-tab="indicadores">Indicadores</button>
-    <button class="tab-btn" data-tab="imagen">Imagen · Gestión</button>
-    <button class="tab-btn" data-tab="sl">Conv. Digital</button>
-    <button class="tab-btn" data-tab="agenda">Agenda pública</button>
-    <button class="tab-btn" data-tab="semaforo">Semáforo</button>
-    <button class="tab-btn" data-tab="gap">GAP CONV–SL</button>
-    <button class="tab-btn" data-tab="voto"><em>Int. de voto</em></button>
+    <button class="tab-btn active" data-tab="indicadores">Economía y confianza</button>
+    <button class="tab-btn" data-tab="imagen">Imagen de dirigentes y aprobación del Gobierno</button>
+    <button class="tab-btn" data-tab="sl">Conversación en redes</button>
+    <button class="tab-btn" data-tab="agenda">Problemas que más preocupan</button>
+    <button class="tab-btn" data-tab="semaforo">Señales clave</button>
+    <button class="tab-btn" data-tab="gap">Encuestas y redes</button>
+    <button class="tab-btn" data-tab="voto"><em>Intención de voto</em></button>
   </div>
 </nav>
 
@@ -351,7 +354,7 @@ footer a{color:var(--accent)}
 
 <!-- ── TAB 1: INDICADORES ───────────────────── -->
 <section class="panel active" id="tab-indicadores">
-  <p class="sec">Clima macroeconómico · Argentina</p>
+  <p class="sec">Panorama económico · Argentina</p>
   <div class="kpi-grid" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr))">
     <!-- IPC Nacional -->
     <div class="kpi highlight">
@@ -383,7 +386,7 @@ footer a{color:var(--accent)}
   </div>
   <div class="chart-wrap">
     <div class="chart-head">
-      <div><h3>Inflación mensual · IPC Nacional vs IPCBA CABA</h3><p>Sep-25 → Nov-26 · líneas mensuales + media móvil 3 meses (punteada) · clic en leyenda para filtrar</p></div>
+      <div><h3>Inflación mensual: país y Ciudad de Buenos Aires</h3><p>INDEC e IDECBA · Sep-25 → Nov-26 · líneas mensuales + media móvil 3 meses (punteada) · clic en leyenda para filtrar</p></div>
     </div>
     <div class="chart-box med"><canvas id="chartInflComp"></canvas></div>
     <div class="legend" id="legendInflComp"></div>
@@ -391,32 +394,32 @@ footer a{color:var(--accent)}
   </div>
   <div class="cross-grid" style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
     <div class="chart-wrap" style="margin:0">
-      <div class="chart-head"><div><h3>IPC Nacional · acum. e interanual</h3><p>Ene-26 → Oct-26 · acum. línea continua (eje izq.) · i.a. línea punteada (eje der.)</p></div></div>
+      <div class="chart-head"><div><h3>Inflación país: en el año y en 12 meses</h3><p>INDEC · Ene-26 → Oct-26 · acum. línea continua (eje izq.) · i.a. línea punteada (eje der.)</p></div></div>
       <div class="chart-box"><canvas id="chartInflNacAcumIA"></canvas></div>
       <div class="legend" id="legendInflNacAcumIA"></div>
       <p class="source">Acum. ene-oct 2026: 26,3% · Interanual oct-26: 33,1% · INDEC</p>
     </div>
     <div class="chart-wrap" style="margin:0">
-      <div class="chart-head"><div><h3>IPCBA CABA · acum. e interanual</h3><p>Ene-26 → Nov-26 · acum. línea continua (eje izq.) · i.a. línea punteada (eje der.)</p></div></div>
+      <div class="chart-head"><div><h3>Inflación en la Ciudad: en el año y en 12 meses</h3><p>IDECBA · Ene-26 → Nov-26 · acum. línea continua (eje izq.) · i.a. línea punteada (eje der.)</p></div></div>
       <div class="chart-box"><canvas id="chartInflCabaAcumIA"></canvas></div>
       <div class="legend" id="legendInflCabaAcumIA"></div>
       <p class="source">Acum. ene-nov 2026: 28,1% · Interanual nov-26: 31,5% · IDECBA · Interanual disponible desde may-26</p>
     </div>
   </div>
   <div class="chart-wrap">
-    <div class="chart-head"><div><h3>ICC + ICG · UTDT</h3><p>Sep-25 → Nov-26 · ICC nacional y regional hasta noviembre · ICG nacional hasta noviembre (eje der.)</p></div></div>
+    <div class="chart-head"><div><h3>Confianza del consumidor y en el Gobierno · Univ. Di Tella</h3><p>Sep-25 → Nov-26 · ICC nacional y regional hasta noviembre · ICG nacional hasta noviembre (eje der.)</p></div></div>
     <div class="chart-box med"><canvas id="chartICCICG"></canvas></div>
     <div class="legend" id="legendICCICG"></div>
     <p class="source" id="srcICCICG"></p>
   </div>
   <div class="chart-wrap">
-    <div class="chart-head"><div><h3>Evaluación economía del país · QMonitor</h3><p>Sep-25 → Abr-26 · Positiva y negativa · <strong>Fuente secundaria · comparabilidad MEDIA</strong></p></div></div>
+    <div class="chart-head"><div><h3>Cómo se evalúa la economía del país · QMonitor</h3><p>Sep-25 → Abr-26 · Positiva y negativa · <strong>Fuente secundaria · comparabilidad MEDIA</strong></p></div></div>
     <div class="chart-box med"><canvas id="chartEconoPaisQmon"></canvas></div>
     <div class="legend" id="legendEconoPaisQmon"></div>
     <p class="source" id="srcEconoPaisQmon"></p>
   </div>
   <div class="evolc-box" data-evolc="indicadores"></div>
-  <details class="det-fin" data-fin="indicadores"><summary>Detalle por fuente y trazabilidad · <span class="det-fin-n" data-finn="indicadores"></span></summary>
+  <details class="det-fin" data-fin="indicadores"><summary>Fuentes y origen de los datos · <span class="det-fin-n" data-finn="indicadores"></span></summary>
     <div class="upd-box" data-upd="indicadores"></div>
     <div class="evol-box" data-evol="indicadores"></div>
   </details>
@@ -424,7 +427,7 @@ footer a{color:var(--accent)}
 
 <!-- ── TAB 2: VOTO ──────────────────────────── -->
 <section class="panel" id="tab-voto">
-  <p class="sec">Intención de voto presidencial · serie intra-consultora</p>
+  <p class="sec">Intención de voto presidencial, por consultora</p>
 
   <!-- KPIs con Δ numérico -->
   <div class="kpi-grid" style="grid-template-columns:repeat(auto-fit,minmax(160px,1fr))">
@@ -538,7 +541,7 @@ footer a{color:var(--accent)}
   <!-- PROXY SL -->
   <div style="margin-top:28px">
     <div style="display:flex;align-items:baseline;gap:10px;margin-bottom:10px">
-      <p class="sec" style="margin:0">Proxy SL · indicadores complementarios</p>
+      <p class="sec" style="margin:0">Señales de redes (no miden voto)</p>
       <span style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.4px;padding:2px 8px;border-radius:10px;background:color-mix(in srgb,var(--fg-dim) 12%,transparent);color:var(--fg-dim);font-weight:600">SL NO MIDE VOTO DIRECTO</span>
     </div>
     <div class="notice" style="margin-bottom:14px">La capa SL no releva intención de voto explícita. Los indicadores de sentimiento y menciones sobre LLA y Milei actúan como <strong>señales complementarias</strong> — no sustituyen la encuesta CONV. Divergencias CONV–SL se registran en la pestaña <a href="#gap" onclick="try{history.replaceState(null,'','#gap');}catch(e){}" style="color:var(--accent)">GAP ↗</a>.</div>
@@ -565,17 +568,17 @@ footer a{color:var(--accent)}
       </div>
 
       <div class="chart-wrap" style="margin-bottom:0;padding:14px 16px">
-        <div style="font-size:11px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:var(--fg-dim);margin-bottom:6px">GAP CONV–SL · voto LLA</div>
+        <div style="font-size:11px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:var(--fg-dim);margin-bottom:6px">Encuestas y redes · voto LLA</div>
         <div style="font-size:26px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1">—<span style="font-size:14px;font-weight:400"> s/d</span></div>
         <div style="font-size:11px;color:var(--fg-dim);margin-top:4px">SL no tiene par directo · brecha no calculable</div>
         <div style="margin-top:8px"><span class="gap-delta-badge dn" style="font-size:10px">sin dato SL</span></div>
       </div>
 
     </div>
-    <p class="source" style="margin-top:10px">SL = Social Listening · ISN = Índice de Sentimiento Neto · Proxy: señal complementaria, no equivalente a CONV · Ver metodología completa en pestaña GAP</p>
+    <p class="source" style="margin-top:10px">SL = Social Listening · ISN = Índice de Sentimiento Neto · Proxy: señal complementaria, no equivalente a CONV · Ver metodología completa en la pestaña «Encuestas y redes»</p>
   </div>
   <div class="evolc-box" data-evolc="voto"></div>
-  <details class="det-fin" data-fin="voto"><summary>Detalle por fuente y trazabilidad · <span class="det-fin-n" data-finn="voto"></span></summary>
+  <details class="det-fin" data-fin="voto"><summary>Fuentes y origen de los datos · <span class="det-fin-n" data-finn="voto"></span></summary>
     <div class="upd-box" data-upd="voto"></div>
     <div class="evol-box" data-evol="voto"></div>
   </details>
@@ -583,7 +586,7 @@ footer a{color:var(--accent)}
 
 <!-- ── TAB 3: IMAGEN + GESTIÓN ──────────────── -->
 <section class="panel" id="tab-imagen">
-  <p class="sec">Imagen presidencial · Gestión nacional · Milei</p>
+  <p class="sec">Imagen de Milei y evaluación de su Gobierno</p>
   <div class="mosaic">
     <div class="chart-wrap">
       <div class="chart-head">
@@ -625,7 +628,7 @@ footer a{color:var(--accent)}
   </div>
   <p class="source" style="margin:-6px 0 16px">Dos lecturas de la misma variable, al mismo nivel: a la izquierda el corte por consultora, a la derecha la evolución de las series con más de un registro. Gestión ≠ imagen personal · preguntas distintas · no comparar niveles entre consultoras.</p>
   <!-- ── CRUCE IMAGEN–GESTIÓN ─────────────────── -->
-  <div style="margin:24px 0 8px"><p class="sec">Cruce imagen · gestión · divergencia</p></div>
+  <div style="margin:24px 0 8px"><p class="sec">Imagen y aprobación, lado a lado</p></div>
   <div class="info-box" style="margin-bottom:12px">
     <strong>Lectura corregida:</strong> Isasi-Burdman agosto: gestión de Javier Milei, <strong>42% aprueba, 48% desaprueba y 10% no sabe</strong>. Jun→Ago: aprobación <strong>−3 pp</strong> (45→42); imagen positiva <strong>−4 pp</strong> (42→38). Son preguntas distintas: no se promedian. <a href="https://drive.google.com/file/d/1Phw7mb5Dy9q7of8G-5wbfxUqy2lwxKgT/view" target="_blank" rel="noopener">Informe de agosto, p. 3</a>.
   </div>
@@ -651,7 +654,7 @@ footer a{color:var(--accent)}
   <p class="source" style="margin-top:-8px;margin-bottom:16px">Tabla por variable desplegable · filas = consultoras · Δ = última medición vs. la anterior de la misma consultora · gestión ≠ imagen personal · preguntas distintas: no comparar niveles entre consultoras · * valor del Radar publicado sin fila en la base (pendiente de cargar)</p>
 
   <!-- ── CO-MOVIMIENTO IMAGEN–GESTIÓN (pares comparables, generado desde PARES) ── -->
-  <div id="parModulo" style="margin:28px 0 8px"><p class="sec">Imagen de Milei y valoración de la gestión nacional · pares comparables</p></div>
+  <div id="parModulo" style="margin:28px 0 8px"><p class="sec">Imagen y evaluación: ¿se mueven igual?</p></div>
   <div class="info-box" style="margin-bottom:12px">
     <strong>Qué responde:</strong> cuando cambia la imagen de Milei, ¿se mueve en el mismo sentido, en el opuesto o de forma mixta la valoración de la gestión nacional? Solo se emparejan mediciones de <strong>la misma consultora, misma ola</strong> (mismo mes enunciado y mismas fechas de campo) y mismo universo. Dos comparaciones independientes: imagen positiva ↔ aprobación, imagen negativa ↔ desaprobación publicada. <strong>Brecha = gestión − imagen</strong> (p.p.). Sin promedios entre consultoras; la lectura es sobre porcentajes agregados por encuesta.
   </div>
@@ -706,7 +709,7 @@ footer a{color:var(--accent)}
   </div>
   <p class="source" id="parPie" style="margin:-6px 0 12px"></p>
   <div id="parCobDes" class="info-box" style="margin-bottom:12px"></div>
-  <details class="det-fin" id="parAuditoria"><summary>Auditoría de pares incluidos y excluidos · <span id="parAudN"></span></summary>
+  <details class="det-fin" id="parAuditoria"><summary>Qué mediciones se comparan y cuáles no · <span id="parAudN"></span></summary>
     <div style="display:flex;gap:10px;flex-wrap:wrap;margin:8px 0;font-size:12px;color:var(--fg-dim)">
       <label>Comparación <select id="parAudPan" style="background:transparent;color:var(--fg);border:1px solid var(--border);border-radius:6px;padding:3px 6px"><option value="">Ambas</option><option value="fav">Favorable</option><option value="des">Desfavorable</option></select></label>
       <label>Estado <select id="parAudEst" style="background:transparent;color:var(--fg);border:1px solid var(--border);border-radius:6px;padding:3px 6px"><option value="">Todos</option><option value="incluido">Incluido</option><option value="incompleto">Incompleto</option><option value="excluido">Excluido</option></select></label>
@@ -750,7 +753,7 @@ footer a{color:var(--accent)}
     <p class="source">n=2055 · campo 12–21/08/2026 · LLA no publicado desagregado</p>
   </div>
   <div class="evolc-box" data-evolc="imagen"></div>
-  <details class="det-fin" data-fin="imagen"><summary>Detalle por fuente y trazabilidad · <span class="det-fin-n" data-finn="imagen"></span></summary>
+  <details class="det-fin" data-fin="imagen"><summary>Fuentes y origen de los datos · <span class="det-fin-n" data-finn="imagen"></span></summary>
     <div class="upd-box" data-upd="imagen"></div>
     <div class="evol-box" data-evol="imagen"></div>
   </details>
@@ -759,7 +762,7 @@ footer a{color:var(--accent)}
 
 <!-- ── TAB 5: CONV. DIGITAL ──────────────────── -->
 <section class="panel" id="tab-sl">
-  <p class="sec">Conversación digital · Social Listening</p>
+  <p class="sec">Conversación en redes (social listening)</p>
 
   <!-- ISN Scaloneta + Llaryora + Bullrich-Lali -->
   <p class="sec" style="margin-bottom:12px">Estudios puntuales · conversación digital · jul–nov 2026 <span style="font-weight:400;text-transform:none;letter-spacing:0">· lo más reciente del período: visita de León XIV (Sustantiva, Radar Público, nov-26)</span></p>
@@ -899,7 +902,7 @@ footer a{color:var(--accent)}
   <div class="mosaic">
 <div class="chart-wrap">
     <div class="chart-head">
-      <div><h3>ITS · Índice de Tolerancia Social · Mayo 2026 · Reputación Digital</h3><p>Índice compuesto de seis componentes · febrero–mayo de 2026</p></div>
+      <div><h3>Tolerancia social en redes (índice ITS) · Mayo 2026 · Reputación Digital</h3><p>Índice compuesto de seis componentes · febrero–mayo de 2026</p></div>
       <span class="signal div">↓ negativo</span>
     </div>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;padding:4px 0 10px">
@@ -972,7 +975,7 @@ footer a{color:var(--accent)}
   </div>
 <div class="chart-wrap" style="margin-bottom:0">
       <div class="chart-head">
-        <div><h3>IDN · Índice de Disonancia Narrativa · Q2 2026</h3><p>Abr–Jun 2026 · Reputación Digital · Nacional</p></div>
+        <div><h3>Discurso oficial y redes: índice de disonancia (IDN) · Q2 2026</h3><p>Abr–Jun 2026 · Reputación Digital · Nacional</p></div>
       </div>
       <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;padding:12px 0 8px">
         <div style="font-family:'IBM Plex Mono',monospace;font-size:60px;font-weight:500;color:var(--warn);line-height:1">61</div>
@@ -993,7 +996,7 @@ footer a{color:var(--accent)}
     </div>
 <div class="chart-wrap" style="margin-bottom:0">
       <div class="chart-head">
-        <div><h3>ISN por eje del relato · Q2 2026</h3><p>Sentimiento neto por narrativa oficial · RD · Nacional · escala −100 a 0</p></div>
+        <div><h3>Sentimiento en redes por tema del discurso oficial (ISN) · Q2 2026</h3><p>Sentimiento neto por narrativa oficial · RD · Nacional · escala −100 a 0</p></div>
       </div>
       <div class="chart-box" style="height:220px"><canvas id="chartISNEje"></canvas></div>
       <p class="source">Todos los ejes con sentimiento neto negativo · Q2 2026 · Reputación Digital</p>
@@ -1018,7 +1021,7 @@ footer a{color:var(--accent)}
 
 
   <div class="evolc-box" data-evolc="sl"></div>
-  <details class="det-fin" data-fin="sl"><summary>Detalle por fuente y trazabilidad · <span class="det-fin-n" data-finn="sl"></span></summary>
+  <details class="det-fin" data-fin="sl"><summary>Fuentes y origen de los datos · <span class="det-fin-n" data-finn="sl"></span></summary>
     <div class="upd-box" data-upd="sl"></div>
     <div class="evol-box" data-evol="sl"></div>
   </details>
@@ -1026,7 +1029,7 @@ footer a{color:var(--accent)}
 
 <!-- ── TAB 6: GAP CONV–SL ────────────────────── -->
 <section class="panel" id="tab-gap">
-  <p class="sec">GAP CONV–SL · cruce encuestas × conversación digital</p>
+  <p class="sec">Encuestas y redes, por separado</p>
   <div class="notice">Las lecturas CONV y SL se muestran por separado. La capa SL no es comparable ni promediable con una encuesta (Parte XIII): en este tablero no se calcula ninguna brecha numérica entre capas ni se promedian ambas lecturas.</div>
 
   <div style="display:grid;grid-template-columns:1fr minmax(0,190px);gap:14px;margin-bottom:20px;align-items:start" class="gap-legend-grid">
@@ -1045,7 +1048,7 @@ footer a{color:var(--accent)}
 
   <p class="source" style="margin-top:12px">Cada lectura remite a su fila de Nivel 2 y a su informe de origen. CONV y SL no se promedian ni se restan entre sí. Las clasificaciones de convergencia y divergencia se retiraron: exigen acreditar comparabilidad entre capas, que en ningún indicador del corte está acreditada.</p>
   <div class="evolc-box" data-evolc="gap"></div>
-  <details class="det-fin" data-fin="gap"><summary>Detalle por fuente y trazabilidad · <span class="det-fin-n" data-finn="gap"></span></summary>
+  <details class="det-fin" data-fin="gap"><summary>Fuentes y origen de los datos · <span class="det-fin-n" data-finn="gap"></span></summary>
     <div class="upd-box" data-upd="gap"></div>
     <div class="evol-box" data-evol="gap"></div>
   </details>
@@ -1077,7 +1080,7 @@ footer a{color:var(--accent)}
 
   <div id="semaforoTablas"></div>
 
-  <p class="sec" style="margin-top:22px">Ejes comparables · dispersión entre consultoras</p>
+  <p class="sec" style="margin-top:22px">Diferencias entre consultoras, tema por tema</p>
   <div class="info-box" style="margin-bottom:14px;font-size:11px;line-height:1.6">
     Cada eje agrupa preguntas que miden lo mismo. Compartir tema no alcanza: antes de comparar se verifican formulación, categorías, universo, territorio y período, y eso se declara en cada eje. Las consultoras se muestran por separado; los rangos solo se arman dentro de un mismo eje y una misma composición de la pregunta, identificando qué fuentes incluyen. Donde la dispersión persiste, se informa: no se convierte en estabilidad ni se resuelve promediando.
   </div>
@@ -1135,13 +1138,13 @@ footer a{color:var(--accent)}
     <div class="hallazgo-head">
       <span class="hallazgo-src">Agenda desempleo</span>
     </div>
-    <div class="hallazgo-txt">El desempleo como problema principal lo mide Proyección: <strong>23,5% en oct-26</strong> y <strong>28,8% en nov-26</strong>. No hay indicador SL de agenda en la base, de modo que no corresponde calcular ninguna brecha CONV–SL.</div>
+    <div class="hallazgo-txt">El desempleo entre las principales preocupaciones lo mide Proyección: <strong>23,5% en oct-26</strong> y <strong>28,8% en nov-26</strong>. No hay indicador SL de agenda en la base, de modo que no corresponde calcular ninguna brecha CONV–SL.</div>
     <div class="hallazgo-traza">↳ Retirado el 17/11: la brecha de 11 p.p. comparaba un 29% CONV y un 18% SL que no tienen fila en ninguna base. N2 1137 y 1472.</div>
   </div>
 
   <p class="source" style="margin-top:16px">Semáforo generado desde data/radar_data.json: cada fila toma su última medición de la base y declara aparte el período de la tendencia. Reemplaza la versión anterior, cuyo texto era estático y databa de may–oct. Las filas de Kicillof en PBA, Milei en Córdoba y retención del voto 2023 (PRAXIS) se retiraron el 17/11 por falta de fila en Nivel 1 y Nivel 2; quedan listadas como pendientes en el detalle de trazabilidad.</p>
   <div class="evolc-box" data-evolc="semaforo"></div>
-  <details class="det-fin" data-fin="semaforo"><summary>Detalle por fuente y trazabilidad · <span class="det-fin-n" data-finn="semaforo"></span></summary>
+  <details class="det-fin" data-fin="semaforo"><summary>Fuentes y origen de los datos · <span class="det-fin-n" data-finn="semaforo"></span></summary>
     <div class="upd-box" data-upd="semaforo"></div>
     <div class="evol-box" data-evol="semaforo"></div>
   </details>
@@ -1195,7 +1198,7 @@ footer a{color:var(--accent)}
   <div class="mosaic">
   <div class="chart-wrap">
     <div class="chart-head">
-      <div><h3>Agenda pública · ranking de problemas</h3><p>% que lo menciona como problema principal · una sola consultora: no se promedian fuentes</p></div>
+      <div><h3>Qué problemas preocupan más</h3><p>% que lo menciona entre sus principales preocupaciones · no se promedian fuentes</p></div>
     </div>
     <div class="chart-box" style="height:260px"><canvas id="chartAgenda"></canvas></div>
     <p class="source" id="agendaRankTit"></p>
@@ -1266,7 +1269,7 @@ footer a{color:var(--accent)}
   <div class="evolc-box" data-evolc="agenda"></div>
 
   <p class="source" style="margin-top:16px">Fuentes: Realle Dalla Torre, M&amp;F, Isasi-Burdman, UDESA, Explanans, OPSA · may–sep 2026 · Proyección, CELAG · oct-26 · respuesta espontánea y guiada: no comparar porcentajes como equivalentes</p>
-  <details class="det-fin" data-fin="agenda"><summary>Detalle por fuente y trazabilidad · <span class="det-fin-n" data-finn="agenda"></span></summary>
+  <details class="det-fin" data-fin="agenda"><summary>Fuentes y origen de los datos · <span class="det-fin-n" data-finn="agenda"></span></summary>
     <div class="upd-box" data-upd="agenda"></div>
     <div class="evol-box" data-evol="agenda"></div>
   </details>
