@@ -414,9 +414,12 @@ footer a{color:var(--accent)}
     </div>
   </div>
   <div class="chart-wrap">
-    <div class="chart-head"><div><h3>Confianza del consumidor y en el Gobierno · Univ. Di Tella</h3><p>Sep-25 → Nov-26 · ICC nacional y regional hasta noviembre · ICG nacional hasta noviembre (eje der.)</p></div></div>
+    <div class="chart-head"><div><h3>Confianza del consumidor y en el Gobierno · Univ. Di Tella</h3><p>Sep-25 → Nov-26 · ICC nacional y regional hasta noviembre · ICG nacional hasta noviembre</p></div></div>
+    <p class="source" style="margin:8px 0 4px">Confianza del consumidor (ICC) · escala 0–100</p>
     <div class="chart-box med"><canvas id="chartICCICG"></canvas></div>
     <div class="legend" id="legendICCICG"></div>
+    <p class="source" style="margin:16px 0 4px">Confianza en el Gobierno (ICG) · escala 0–5</p>
+    <div class="chart-box"><canvas id="chartICG"></canvas></div>
     <p class="source" id="srcICCICG"></p>
   </div>
   <div class="chart-wrap">
@@ -1684,7 +1687,7 @@ function initTab(tab){
         'Acumulado en el año (línea continua)','En 12 meses (línea punteada)',
         'var(--c4)','var(--c4)');
     })();
-    // ── ICC + ICG combinados (dual-axis) + apertura regional ─
+    // ── ICC (nacional y regiones) e ICG, en paneles separados ─
     (function(){
       const ctx=document.getElementById('chartICCICG');if(!ctx)return;
       if(chartRegistry['chartICCICG'])try{chartRegistry['chartICCICG'].destroy();}catch(e){}
@@ -1692,45 +1695,56 @@ function initTab(tab){
         type:'line',plugins:[endLabelPlugin],
         data:{labels:MESI,datasets:[
           {label:'ICC Nacional',data:ICC,borderColor:cv('var(--c2)'),backgroundColor:cv('var(--c2)'),
-           borderWidth:2.5,pointRadius:lastPts(ICC,6,3),pointHoverRadius:7,tension:0.3,yAxisID:'yICC',order:1,endLabel:true,endDec:1},
+           borderWidth:2.5,pointRadius:lastPts(ICC,6,3),pointHoverRadius:7,tension:0.3,yAxisID:'yICC',order:1,endLabel:true,endDec:1,endComa:true},
           {label:'ICC CABA',data:ICC_CABA_13,borderColor:cv('var(--c5)'),
-           backgroundColor:cv('var(--c5)')+'88',
-           borderWidth:0,pointRadius:8,pointHoverRadius:10,pointStyle:'rectRot',
+           backgroundColor:cv('var(--c5)'),
+           borderWidth:2,pointRadius:6,pointHoverRadius:9,pointStyle:'rectRot',showLine:false,
            spanGaps:false,yAxisID:'yICC',order:0},
           {label:'ICC Interior',data:ICC_INT_13,borderColor:cv('var(--c4)'),
-           backgroundColor:cv('var(--c4)')+'88',
-           borderWidth:0,pointRadius:8,pointHoverRadius:10,pointStyle:'triangle',
+           backgroundColor:cv('var(--c4)'),
+           borderWidth:2,pointRadius:6,pointHoverRadius:9,pointStyle:'triangle',showLine:false,
            spanGaps:false,yAxisID:'yICC',order:0},
           {label:'ICC GBA',data:ICC_GBA_14,borderColor:cv('var(--c1)'),
-           backgroundColor:cv('var(--c1)')+'88',
-           borderWidth:0,pointRadius:8,pointHoverRadius:10,pointStyle:'star',
-           spanGaps:false,yAxisID:'yICC',order:0},
-          {label:'ICG Nacional',data:ICG,borderColor:cv('var(--c3)'),backgroundColor:cv('var(--c3)'),
-           borderWidth:2.5,pointRadius:lastPts(ICG,6,3),pointHoverRadius:7,tension:0.3,yAxisID:'yICG',borderDash:[7,4],order:2,endLabel:true,endDec:2}
+           backgroundColor:cv('var(--c1)'),
+           borderWidth:2,pointRadius:7,pointHoverRadius:9,pointStyle:'star',showLine:false,
+           spanGaps:false,yAxisID:'yICC',order:0}
         ]},
         options:{
-          responsive:true,maintainAspectRatio:false,layout:{padding:{right:40,top:8}},
+          responsive:true,maintainAspectRatio:false,layout:{padding:{right:52,top:8}},
           interaction:{mode:'index',intersect:false},
           plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>{
             const v=c.parsed.y;
             if(v===null)return null;
-            const suf=c.dataset.yAxisID==='yICG'?' (esc.0-5)':'';
-            return c.dataset.label+': '+v.toFixed(2)+suf;
+            return c.dataset.label+': '+v.toFixed(2).replace('.',',');
           }}}},
           scales:{
             x:{ticks:{font:{family:"'IBM Plex Mono',monospace",size:10},color:tok('--fg-dim')},grid:{color:tok('--border')}},
-            yICC:{position:'left',min:25,max:55,
-                  title:{display:true,text:'ICC (0–100)',color:tok('--c2'),font:{size:10}},
-                  ticks:{font:{size:10},color:tok('--c2')},grid:{color:tok('--border')}},
-            yICG:{position:'right',min:1,max:3,
-                  title:{display:true,text:'ICG (0–5)',color:tok('--c3'),font:{size:10}},
-                  ticks:{font:{size:10},color:tok('--c3')},grid:{drawOnChartArea:false}}
+            yICC:{position:'left',suggestedMin:35,suggestedMax:50,
+                  ticks:{font:{size:10},color:tok('--c2')},grid:{color:tok('--border')}}
           }
         }
       });
       buildLegend('legendICCICG','chartICCICG',
-        ['ICC Nacional','ICC CABA','ICC Interior','ICC GBA','ICG Nacional'],
-        ['var(--c2)','var(--c5)','var(--c4)','var(--c1)','var(--c3)']);
+        ['ICC Nacional (línea)','ICC CABA ◆','ICC Interior ▲','ICC GBA ✱'],
+        ['var(--c2)','var(--c5)','var(--c4)','var(--c1)']);
+      const c2=document.getElementById('chartICG');if(!c2)return;
+      if(chartRegistry['chartICG'])try{chartRegistry['chartICG'].destroy();}catch(e){}
+      chartRegistry['chartICG']=new Chart(c2,{
+        type:'line',plugins:[endLabelPlugin],
+        data:{labels:MESI,datasets:[
+          {label:'ICG Nacional',data:ICG,borderColor:cv('var(--c3)'),backgroundColor:cv('var(--c3)'),
+           borderWidth:2.5,pointRadius:lastPts(ICG,6,3),pointHoverRadius:7,tension:0.3,endLabel:true,endDec:2,endComa:true}
+        ]},
+        options:{
+          responsive:true,maintainAspectRatio:false,layout:{padding:{right:52,top:8}},
+          interaction:{mode:'index',intersect:false},
+          plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>c.parsed.y===null?null:c.dataset.label+': '+c.parsed.y.toFixed(2).replace('.',',')}}},
+          scales:{
+            x:{ticks:{font:{family:"'IBM Plex Mono',monospace",size:10},color:tok('--fg-dim')},grid:{color:tok('--border')}},
+            y:{min:1,max:3,ticks:{stepSize:0.5,font:{size:10},color:tok('--fg-dim'),callback:v=>v.toFixed(1).replace('.',',')},grid:{color:tok('--border')}}
+          }
+        }
+      });
     })();
     // ── Evaluación economía del país · QMonitor (fuente secundaria) ─
     (function(){
