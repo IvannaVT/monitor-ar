@@ -4287,8 +4287,8 @@
     {
       "tab": "indicadores",
       "modulo": "Economía percibida",
-      "titulo": "IPE de Proyección · puntos (1–5)",
-      "nota": "IPE = Índice de Percepción Económica · elaborado por Proyección · escala 1–5",
+      "titulo": "Índice de Perspectiva Económica (IPE) · Proyección · puntos (1–5)",
+      "nota": "IPE = Índice de Perspectiva Económica, de Proyección Consultores: combina la situación económica pasada y futura · escala 1–5",
       "filas": [
         {
           "etiqueta": "Proyección · IPE · índice total",
@@ -5312,7 +5312,7 @@
     {
       "tab": "indicadores",
       "modulo": "Anexo TEM · empleo e ingresos",
-      "titulo": "Anexo TEM · empleo e ingresos · C-P · Empleo registrado · variación mensual ago-26 (miles de puestos)",
+      "titulo": "Anexo TEM · empleo e ingresos · C-P Consultora · Empleo registrado · variación mensual ago-26 (miles de puestos)",
       "nota": "C-P Consultora, informe de noviembre sobre series oficiales (Secretaría de Trabajo, INDEC, ANSES, EIL, Ministerio de Economía). Capa TEM: condición, no percepción; no comparable con encuestas ni con conversación digital. El período de referencia de cada dato está en su etiqueta. Una medición por serie.",
       "filas": [
         {
@@ -5356,12 +5356,12 @@
           "nota": ""
         }
       ],
-      "glosa": "C-P = C-P Consultora, consultora económica; informe propio sobre series oficiales de empleo e ingresos"
+      "glosa": "C-P Consultora es una consultora económica; informe propio sobre series oficiales de empleo e ingresos"
     },
     {
       "tab": "indicadores",
       "modulo": "Anexo TEM · empleo e ingresos",
-      "titulo": "Anexo TEM · empleo e ingresos · C-P · Empleo privado registrado · variación acumulada a ago-26 (miles de puestos)",
+      "titulo": "Anexo TEM · empleo e ingresos · C-P Consultora · Empleo privado registrado · variación acumulada a ago-26 (miles de puestos)",
       "nota": "C-P Consultora, informe de noviembre sobre series oficiales (Secretaría de Trabajo, INDEC, ANSES, EIL, Ministerio de Economía). Capa TEM: condición, no percepción; no comparable con encuestas ni con conversación digital. El período de referencia de cada dato está en su etiqueta. Una medición por serie.",
       "filas": [
         {
@@ -5385,12 +5385,12 @@
           "nota": ""
         }
       ],
-      "glosa": "C-P = C-P Consultora, consultora económica; informe propio sobre series oficiales de empleo e ingresos"
+      "glosa": "C-P Consultora es una consultora económica; informe propio sobre series oficiales de empleo e ingresos"
     },
     {
       "tab": "indicadores",
       "modulo": "Anexo TEM · empleo e ingresos",
-      "titulo": "Anexo TEM · empleo e ingresos · C-P · Ingresos reales · variación mensual oct-26 (%)",
+      "titulo": "Anexo TEM · empleo e ingresos · C-P Consultora · Ingresos reales · variación mensual oct-26 (%)",
       "nota": "C-P Consultora, informe de noviembre sobre series oficiales (Secretaría de Trabajo, INDEC, ANSES, EIL, Ministerio de Economía). Capa TEM: condición, no percepción; no comparable con encuestas ni con conversación digital. El período de referencia de cada dato está en su etiqueta. Una medición por serie.",
       "filas": [
         {
@@ -5434,12 +5434,12 @@
           "nota": ""
         }
       ],
-      "glosa": "C-P = C-P Consultora, consultora económica; informe propio sobre series oficiales de empleo e ingresos"
+      "glosa": "C-P Consultora es una consultora económica; informe propio sobre series oficiales de empleo e ingresos"
     },
     {
       "tab": "indicadores",
       "modulo": "Anexo TEM · empleo e ingresos",
-      "titulo": "Anexo TEM · empleo e ingresos · C-P · Pobreza y reforma laboral",
+      "titulo": "Anexo TEM · empleo e ingresos · C-P Consultora · Pobreza y reforma laboral",
       "nota": "C-P Consultora, informe de noviembre sobre series oficiales (Secretaría de Trabajo, INDEC, ANSES, EIL, Ministerio de Economía). Capa TEM: condición, no percepción; no comparable con encuestas ni con conversación digital. El período de referencia de cada dato está en su etiqueta. Una medición por serie.",
       "filas": [
         {
@@ -5463,12 +5463,12 @@
           "nota": ""
         }
       ],
-      "glosa": "C-P = C-P Consultora, consultora económica; informe propio sobre series oficiales de empleo e ingresos"
+      "glosa": "C-P Consultora es una consultora económica; informe propio sobre series oficiales de empleo e ingresos"
     },
     {
       "tab": "indicadores",
       "modulo": "Anexo TEM · empleo e ingresos",
-      "titulo": "Anexo TEM · empleo e ingresos · C-P · Salarios y mercado de trabajo · sep-26",
+      "titulo": "Anexo TEM · empleo e ingresos · C-P Consultora · Salarios y mercado de trabajo · sep-26",
       "nota": "C-P Consultora, informe de noviembre sobre series oficiales (Secretaría de Trabajo, INDEC, ANSES, EIL, Ministerio de Economía). Capa TEM: condición, no percepción; no comparable con encuestas ni con conversación digital. El período de referencia de cada dato está en su etiqueta. Una medición por serie.",
       "filas": [
         {
@@ -5492,12 +5492,12 @@
           "nota": ""
         }
       ],
-      "glosa": "C-P = C-P Consultora, consultora económica; informe propio sobre series oficiales de empleo e ingresos"
+      "glosa": "C-P Consultora es una consultora económica; informe propio sobre series oficiales de empleo e ingresos"
     },
     {
       "tab": "indicadores",
       "modulo": "Anexo TEM · empleo e ingresos",
-      "titulo": "Anexo TEM · empleo e ingresos · C-P · Gasto en previsión social · oct-26",
+      "titulo": "Anexo TEM · empleo e ingresos · C-P Consultora · Gasto en previsión social · oct-26",
       "nota": "C-P Consultora, informe de noviembre sobre series oficiales (Secretaría de Trabajo, INDEC, ANSES, EIL, Ministerio de Economía). Capa TEM: condición, no percepción; no comparable con encuestas ni con conversación digital. El período de referencia de cada dato está en su etiqueta. Una medición por serie.",
       "filas": [
         {
@@ -5511,7 +5511,7 @@
           "nota": ""
         }
       ],
-      "glosa": "C-P = C-P Consultora, consultora económica; informe propio sobre series oficiales de empleo e ingresos"
+      "glosa": "C-P Consultora es una consultora económica; informe propio sobre series oficiales de empleo e ingresos"
     },
     {
       "tab": "voto",
