@@ -2434,6 +2434,69 @@
       "eje": "TIPCBA_MES",
       "fuente_complementaria": "IPCBA_2026_11_REGULADOS",
       "nota": "IDECBA, IR 2077, publicado 10/12/2026; período noviembre 2026. Fuente primaria oficial: https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/12/ir_2026_2077.pdf"
+    },
+    {
+      "modulo": "Gestión nacional",
+      "ruta": "GESTION.AtlasIntel.aprob",
+      "eje": "MG",
+      "fila": 2453,
+      "nota": "Lectura visual del informe original."
+    },
+    {
+      "modulo": "Gestión nacional",
+      "ruta": "GESTION.AtlasIntel.desaprob",
+      "eje": "MG",
+      "fila": 2454,
+      "nota": "Lectura visual del informe original."
+    },
+    {
+      "modulo": "Imagen Milei",
+      "ruta": "IMG.AtlasIntel.pos",
+      "eje": "MI",
+      "fila": 2455,
+      "nota": "Lectura visual del informe original."
+    },
+    {
+      "modulo": "Imagen Milei",
+      "ruta": "IMG.AtlasIntel.neg",
+      "eje": "MI",
+      "fila": 2456,
+      "nota": "Lectura visual del informe original."
+    },
+    {
+      "modulo": "Imagen Milei",
+      "ruta": "IMG.AtlasIntel.pos",
+      "eje": "MI",
+      "fila": 2457,
+      "nota": "Lectura visual del informe original."
+    },
+    {
+      "modulo": "Imagen Milei",
+      "ruta": "IMG.AtlasIntel.neg",
+      "eje": "MI",
+      "fila": 2458,
+      "nota": "Lectura visual del informe original."
+    },
+    {
+      "modulo": "Imagen Milei",
+      "ruta": "IMG.AtlasIntel.pos",
+      "eje": "MI",
+      "fila": 2459,
+      "nota": "Lectura visual del informe original."
+    },
+    {
+      "modulo": "Imagen Milei",
+      "ruta": "IMG.AtlasIntel.neg",
+      "eje": "MI",
+      "fila": 2460,
+      "nota": "Lectura visual del informe original."
+    },
+    {
+      "modulo": "Gestión nacional",
+      "ruta": "GESTION.Proyección.aprob",
+      "eje": "MG",
+      "fila": 2478,
+      "nota": "Lectura visual del informe original."
     }
   ],
   "retiros": [],
@@ -3320,6 +3383,15 @@
           "consultora": "CIF/UTDT",
           "celdas": [
             {
+              "fila": 2472
+            },
+            {
+              "fila": 2474
+            },
+            {
+              "fila": 2476
+            },
+            {
               "fila": 1375,
               "mes_etiqueta": "Oct-25"
             },
@@ -3343,6 +3415,15 @@
           "consultora": "QMonitor",
           "celdas": [
             {
+              "fila": 2466
+            },
+            {
+              "fila": 2468
+            },
+            {
+              "fila": 2470
+            },
+            {
               "fila": 1189
             },
             {
@@ -3355,6 +3436,15 @@
           "etiqueta": "QMonitor · economía del país: negativa",
           "consultora": "QMonitor",
           "celdas": [
+            {
+              "fila": 2467
+            },
+            {
+              "fila": 2469
+            },
+            {
+              "fila": 2471
+            },
             {
               "fila": 1190
             },
@@ -3605,6 +3695,15 @@
           "etiqueta": "CIF/UTDT · ICC subíndice Expectativas futuras",
           "consultora": "CIF/UTDT",
           "celdas": [
+            {
+              "fila": 2473
+            },
+            {
+              "fila": 2475
+            },
+            {
+              "fila": 2477
+            },
             {
               "fila": 1374,
               "mes_etiqueta": "Oct-25"
@@ -5256,7 +5355,8 @@
           ],
           "nota": ""
         }
-      ]
+      ],
+      "glosa": "C-P = C-P Consultora, consultora económica; informe propio sobre series oficiales de empleo e ingresos"
     },
     {
       "tab": "indicadores",
@@ -5284,7 +5384,8 @@
           ],
           "nota": ""
         }
-      ]
+      ],
+      "glosa": "C-P = C-P Consultora, consultora económica; informe propio sobre series oficiales de empleo e ingresos"
     },
     {
       "tab": "indicadores",
@@ -5332,7 +5433,8 @@
           ],
           "nota": ""
         }
-      ]
+      ],
+      "glosa": "C-P = C-P Consultora, consultora económica; informe propio sobre series oficiales de empleo e ingresos"
     },
     {
       "tab": "indicadores",
@@ -5360,7 +5462,8 @@
           ],
           "nota": ""
         }
-      ]
+      ],
+      "glosa": "C-P = C-P Consultora, consultora económica; informe propio sobre series oficiales de empleo e ingresos"
     },
     {
       "tab": "indicadores",
@@ -5388,7 +5491,8 @@
           ],
           "nota": ""
         }
-      ]
+      ],
+      "glosa": "C-P = C-P Consultora, consultora económica; informe propio sobre series oficiales de empleo e ingresos"
     },
     {
       "tab": "indicadores",
@@ -5406,15 +5510,1009 @@
           ],
           "nota": ""
         }
+      ],
+      "glosa": "C-P = C-P Consultora, consultora económica; informe propio sobre series oficiales de empleo e ingresos"
+    },
+    {
+      "tab": "voto",
+      "modulo": "Intención de voto",
+      "titulo": "Explanans · balotaje Milei–Kicillof",
+      "filas": [
+        {
+          "etiqueta": "Explanans · Javier Milei",
+          "consultora": "Explanans",
+          "celdas": [
+            {
+              "fila": 2409
+            }
+          ],
+          "nota": "Sep-26: 43,1 (misma consultora e instrumento)."
+        },
+        {
+          "etiqueta": "Explanans · Axel Kicillof",
+          "consultora": "Explanans",
+          "celdas": [
+            {
+              "fila": 2410
+            }
+          ],
+          "nota": ""
+        }
+      ],
+      "nota": ""
+    },
+    {
+      "tab": "voto",
+      "modulo": "Intención de voto",
+      "titulo": "Opinaia · balotaje Milei–Kicillof",
+      "filas": [
+        {
+          "etiqueta": "Opinaia · Javier Milei",
+          "consultora": "Opinaia",
+          "celdas": [
+            {
+              "fila": 2450
+            }
+          ],
+          "nota": "Campo 16–20/11 · panel online. Cifra leída en el texto del informe; pendiente de verificación visual."
+        },
+        {
+          "etiqueta": "Opinaia · Axel Kicillof",
+          "consultora": "Opinaia",
+          "celdas": [
+            {
+              "fila": 2451
+            }
+          ],
+          "nota": "Campo 16–20/11 · panel online. Cifra leída en el texto del informe; pendiente de verificación visual."
+        },
+        {
+          "etiqueta": "Opinaia · No sabe",
+          "consultora": "Opinaia",
+          "celdas": [
+            {
+              "fila": 2452
+            }
+          ],
+          "nota": "Campo 16–20/11 · panel online. Cifra leída en el texto del informe; pendiente de verificación visual."
+        }
+      ],
+      "nota": ""
+    },
+    {
+      "tab": "voto",
+      "modulo": "Intención de voto",
+      "titulo": "DC Consultores · informe de noviembre · voto por espacio",
+      "filas": [
+        {
+          "etiqueta": "DC Consultores (inf. nov) · LLA",
+          "consultora": "DC Consultores",
+          "celdas": [
+            {
+              "fila": 2415
+            }
+          ],
+          "nota": "Campo 28/10–2/11, casi superpuesto con el informe de octubre (27/10–1/11): no se calcula variación. Muestreo no probabilístico."
+        },
+        {
+          "etiqueta": "DC Consultores (inf. nov) · Peronismo sin kirchnerismo",
+          "consultora": "DC Consultores",
+          "celdas": [
+            {
+              "fila": 2416
+            }
+          ],
+          "nota": "Campo 28/10–2/11, casi superpuesto con el informe de octubre (27/10–1/11): no se calcula variación. Muestreo no probabilístico."
+        }
+      ],
+      "nota": ""
+    },
+    {
+      "tab": "imagen",
+      "modulo": "Imagen otros dirigentes",
+      "titulo": "DC Consultores · informe de noviembre · imagen",
+      "filas": [
+        {
+          "etiqueta": "DC Consultores (inf. nov) · Milei positiva",
+          "consultora": "DC Consultores",
+          "celdas": [
+            {
+              "fila": 2421
+            }
+          ],
+          "nota": "Campo 28/10–2/11, casi superpuesto con el informe de octubre (27/10–1/11): no se calcula variación. Muestreo no probabilístico."
+        },
+        {
+          "etiqueta": "DC Consultores (inf. nov) · Milei negativa",
+          "consultora": "DC Consultores",
+          "celdas": [
+            {
+              "fila": 2422
+            }
+          ],
+          "nota": "Campo 28/10–2/11, casi superpuesto con el informe de octubre (27/10–1/11): no se calcula variación. Muestreo no probabilístico."
+        },
+        {
+          "etiqueta": "DC Consultores (inf. nov) · Bullrich positiva",
+          "consultora": "DC Consultores",
+          "celdas": [
+            {
+              "fila": 2427
+            }
+          ],
+          "nota": "Campo 28/10–2/11, casi superpuesto con el informe de octubre (27/10–1/11): no se calcula variación. Muestreo no probabilístico."
+        }
+      ],
+      "nota": ""
+    },
+    {
+      "tab": "imagen",
+      "modulo": "Gestión nacional",
+      "titulo": "Explanans · nota al gobierno",
+      "filas": [
+        {
+          "etiqueta": "Explanans · nota negativa (1 a 5)",
+          "consultora": "Explanans",
+          "celdas": [
+            {
+              "fila": 2385
+            }
+          ],
+          "nota": "Escala de nota: no equivale a desaprobación. Sep-26: 58,2."
+        },
+        {
+          "etiqueta": "Explanans · nota positiva (6 a 10)",
+          "consultora": "Explanans",
+          "celdas": [
+            {
+              "fila": 2386
+            }
+          ],
+          "nota": "Escala de nota: no equivale a aprobación."
+        }
+      ],
+      "nota": ""
+    },
+    {
+      "tab": "indicadores",
+      "modulo": "Economía percibida",
+      "titulo": "Explanans · impacto de las medidas en el bolsillo",
+      "filas": [
+        {
+          "etiqueta": "Explanans · estoy peor que antes",
+          "consultora": "Explanans",
+          "celdas": [
+            {
+              "fila": 2388
+            }
+          ],
+          "nota": "Sep-26: 57,4."
+        },
+        {
+          "etiqueta": "Explanans · no cambió mi situación",
+          "consultora": "Explanans",
+          "celdas": [
+            {
+              "fila": 2389
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Explanans · estoy mejor que antes",
+          "consultora": "Explanans",
+          "celdas": [
+            {
+              "fila": 2390
+            }
+          ],
+          "nota": ""
+        }
+      ],
+      "nota": ""
+    },
+    {
+      "tab": "agenda",
+      "modulo": "Agenda pública",
+      "titulo": "Opinaia · principales problemas (respuesta múltiple)",
+      "filas": [
+        {
+          "etiqueta": "Opinaia · Desempleo",
+          "consultora": "Opinaia",
+          "celdas": [
+            {
+              "fila": 2439
+            }
+          ],
+          "nota": "Campo 16–20/11 · panel online. Cifra leída en el texto del informe; pendiente de verificación visual. Respuesta múltiple: no comparar con problema único."
+        },
+        {
+          "etiqueta": "Opinaia · Pobreza",
+          "consultora": "Opinaia",
+          "celdas": [
+            {
+              "fila": 2440
+            }
+          ],
+          "nota": "Campo 16–20/11 · panel online. Cifra leída en el texto del informe; pendiente de verificación visual. Respuesta múltiple: no comparar con problema único."
+        },
+        {
+          "etiqueta": "Opinaia · Corrupción",
+          "consultora": "Opinaia",
+          "celdas": [
+            {
+              "fila": 2441
+            }
+          ],
+          "nota": "Campo 16–20/11 · panel online. Cifra leída en el texto del informe; pendiente de verificación visual. Respuesta múltiple: no comparar con problema único."
+        },
+        {
+          "etiqueta": "Opinaia · Bajos ingresos / pérdida de poder adquisitivo",
+          "consultora": "Opinaia",
+          "celdas": [
+            {
+              "fila": 2442
+            }
+          ],
+          "nota": "Campo 16–20/11 · panel online. Cifra leída en el texto del informe; pendiente de verificación visual. Respuesta múltiple: no comparar con problema único."
+        },
+        {
+          "etiqueta": "Opinaia · Inseguridad",
+          "consultora": "Opinaia",
+          "celdas": [
+            {
+              "fila": 2443
+            }
+          ],
+          "nota": "Campo 16–20/11 · panel online. Cifra leída en el texto del informe; pendiente de verificación visual. Respuesta múltiple: no comparar con problema único."
+        },
+        {
+          "etiqueta": "Opinaia · Inflación",
+          "consultora": "Opinaia",
+          "celdas": [
+            {
+              "fila": 2444
+            }
+          ],
+          "nota": "Campo 16–20/11 · panel online. Cifra leída en el texto del informe; pendiente de verificación visual. Respuesta múltiple: no comparar con problema único."
+        }
+      ],
+      "nota": ""
+    },
+    {
+      "tab": "agenda",
+      "modulo": "Agenda pública",
+      "titulo": "AtlasIntel · principales problemas (hasta 3 respuestas)",
+      "glosa": "% que menciona cada problema (hasta 3 respuestas)",
+      "filas": [
+        {
+          "etiqueta": "AtlasIntel · Desempleo",
+          "consultora": "AtlasIntel",
+          "celdas": [
+            {
+              "fila": 2461
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "AtlasIntel · Corrupción",
+          "consultora": "AtlasIntel",
+          "celdas": [
+            {
+              "fila": 2462
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "AtlasIntel · Altos precios e inflación",
+          "consultora": "AtlasIntel",
+          "celdas": [
+            {
+              "fila": 2463
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "AtlasIntel · Situación económica",
+          "consultora": "AtlasIntel",
+          "celdas": [
+            {
+              "fila": 2464
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "AtlasIntel · Impunidad y sistema judicial",
+          "consultora": "AtlasIntel",
+          "celdas": [
+            {
+              "fila": 2465
+            }
+          ],
+          "nota": ""
+        }
       ]
     },
-    {"tab": "voto", "modulo": "Intención de voto", "titulo": "Explanans · balotaje Milei–Kicillof", "filas": [{"etiqueta": "Explanans · Javier Milei", "consultora": "Explanans", "celdas": [{"fila": 2409}], "nota": "Sep-26: 43,1 (misma consultora e instrumento)."}, {"etiqueta": "Explanans · Axel Kicillof", "consultora": "Explanans", "celdas": [{"fila": 2410}], "nota": ""}], "nota": ""},
-    {"tab": "voto", "modulo": "Intención de voto", "titulo": "Opinaia · balotaje Milei–Kicillof", "filas": [{"etiqueta": "Opinaia · Javier Milei", "consultora": "Opinaia", "celdas": [{"fila": 2450}], "nota": "Campo 16–20/11 · panel online. Cifra leída en el texto del informe; pendiente de verificación visual."}, {"etiqueta": "Opinaia · Axel Kicillof", "consultora": "Opinaia", "celdas": [{"fila": 2451}], "nota": "Campo 16–20/11 · panel online. Cifra leída en el texto del informe; pendiente de verificación visual."}, {"etiqueta": "Opinaia · No sabe", "consultora": "Opinaia", "celdas": [{"fila": 2452}], "nota": "Campo 16–20/11 · panel online. Cifra leída en el texto del informe; pendiente de verificación visual."}], "nota": ""},
-    {"tab": "voto", "modulo": "Intención de voto", "titulo": "DC Consultores · informe de noviembre · voto por espacio", "filas": [{"etiqueta": "DC Consultores (inf. nov) · LLA", "consultora": "DC Consultores", "celdas": [{"fila": 2415}], "nota": "Campo 28/10–2/11, casi superpuesto con el informe de octubre (27/10–1/11): no se calcula variación. Muestreo no probabilístico."}, {"etiqueta": "DC Consultores (inf. nov) · Peronismo sin kirchnerismo", "consultora": "DC Consultores", "celdas": [{"fila": 2416}], "nota": "Campo 28/10–2/11, casi superpuesto con el informe de octubre (27/10–1/11): no se calcula variación. Muestreo no probabilístico."}], "nota": ""},
-    {"tab": "imagen", "modulo": "Imagen otros dirigentes", "titulo": "DC Consultores · informe de noviembre · imagen", "filas": [{"etiqueta": "DC Consultores (inf. nov) · Milei positiva", "consultora": "DC Consultores", "celdas": [{"fila": 2421}], "nota": "Campo 28/10–2/11, casi superpuesto con el informe de octubre (27/10–1/11): no se calcula variación. Muestreo no probabilístico."}, {"etiqueta": "DC Consultores (inf. nov) · Milei negativa", "consultora": "DC Consultores", "celdas": [{"fila": 2422}], "nota": "Campo 28/10–2/11, casi superpuesto con el informe de octubre (27/10–1/11): no se calcula variación. Muestreo no probabilístico."}, {"etiqueta": "DC Consultores (inf. nov) · Bullrich positiva", "consultora": "DC Consultores", "celdas": [{"fila": 2427}], "nota": "Campo 28/10–2/11, casi superpuesto con el informe de octubre (27/10–1/11): no se calcula variación. Muestreo no probabilístico."}], "nota": ""},
-    {"tab": "imagen", "modulo": "Gestión nacional", "titulo": "Explanans · nota al gobierno", "filas": [{"etiqueta": "Explanans · nota negativa (1 a 5)", "consultora": "Explanans", "celdas": [{"fila": 2385}], "nota": "Escala de nota: no equivale a desaprobación. Sep-26: 58,2."}, {"etiqueta": "Explanans · nota positiva (6 a 10)", "consultora": "Explanans", "celdas": [{"fila": 2386}], "nota": "Escala de nota: no equivale a aprobación."}], "nota": ""},
-    {"tab": "indicadores", "modulo": "Economía percibida", "titulo": "Explanans · impacto de las medidas en el bolsillo", "filas": [{"etiqueta": "Explanans · estoy peor que antes", "consultora": "Explanans", "celdas": [{"fila": 2388}], "nota": "Sep-26: 57,4."}, {"etiqueta": "Explanans · no cambió mi situación", "consultora": "Explanans", "celdas": [{"fila": 2389}], "nota": ""}, {"etiqueta": "Explanans · estoy mejor que antes", "consultora": "Explanans", "celdas": [{"fila": 2390}], "nota": ""}], "nota": ""},
-    {"tab": "agenda", "modulo": "Agenda pública", "titulo": "Opinaia · principales problemas (respuesta múltiple)", "filas": [{"etiqueta": "Opinaia · Desempleo", "consultora": "Opinaia", "celdas": [{"fila": 2439}], "nota": "Campo 16–20/11 · panel online. Cifra leída en el texto del informe; pendiente de verificación visual. Respuesta múltiple: no comparar con problema único."}, {"etiqueta": "Opinaia · Pobreza", "consultora": "Opinaia", "celdas": [{"fila": 2440}], "nota": "Campo 16–20/11 · panel online. Cifra leída en el texto del informe; pendiente de verificación visual. Respuesta múltiple: no comparar con problema único."}, {"etiqueta": "Opinaia · Corrupción", "consultora": "Opinaia", "celdas": [{"fila": 2441}], "nota": "Campo 16–20/11 · panel online. Cifra leída en el texto del informe; pendiente de verificación visual. Respuesta múltiple: no comparar con problema único."}, {"etiqueta": "Opinaia · Bajos ingresos / pérdida de poder adquisitivo", "consultora": "Opinaia", "celdas": [{"fila": 2442}], "nota": "Campo 16–20/11 · panel online. Cifra leída en el texto del informe; pendiente de verificación visual. Respuesta múltiple: no comparar con problema único."}, {"etiqueta": "Opinaia · Inseguridad", "consultora": "Opinaia", "celdas": [{"fila": 2443}], "nota": "Campo 16–20/11 · panel online. Cifra leída en el texto del informe; pendiente de verificación visual. Respuesta múltiple: no comparar con problema único."}, {"etiqueta": "Opinaia · Inflación", "consultora": "Opinaia", "celdas": [{"fila": 2444}], "nota": "Campo 16–20/11 · panel online. Cifra leída en el texto del informe; pendiente de verificación visual. Respuesta múltiple: no comparar con problema único."}], "nota": ""}
+    {
+      "tab": "imagen",
+      "modulo": "Ranking de imagen",
+      "titulo": "Imagen positiva · ESPOP",
+      "glosa": "imagen positiva de cada dirigente (%), no es aprobación de gestión",
+      "filas": [
+        {
+          "etiqueta": "Imagen positiva · ESPOP · Patricia Bullrich",
+          "consultora": "ESPOP",
+          "celdas": [
+            {
+              "fila": 1726
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · ESPOP · Myriam Bregman",
+          "consultora": "ESPOP",
+          "celdas": [
+            {
+              "fila": 1730
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · ESPOP · Axel Kicillof",
+          "consultora": "ESPOP",
+          "celdas": [
+            {
+              "fila": 1732
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · ESPOP · Cristina Fernández",
+          "consultora": "ESPOP",
+          "celdas": [
+            {
+              "fila": 1734
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · ESPOP · Jorge Macri",
+          "consultora": "ESPOP",
+          "celdas": [
+            {
+              "fila": 1736
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · ESPOP · Victoria Villarruel",
+          "consultora": "ESPOP",
+          "celdas": [
+            {
+              "fila": 1738
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · ESPOP · Mauricio Macri",
+          "consultora": "ESPOP",
+          "celdas": [
+            {
+              "fila": 1740
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · ESPOP · Juan Grabois",
+          "consultora": "ESPOP",
+          "celdas": [
+            {
+              "fila": 1744
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · ESPOP · Sergio Massa",
+          "consultora": "ESPOP",
+          "celdas": [
+            {
+              "fila": 1746
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "tab": "imagen",
+      "modulo": "Ranking de imagen",
+      "titulo": "Imagen positiva · Management & Fit",
+      "glosa": "imagen positiva de cada dirigente (%), no es aprobación de gestión",
+      "filas": [
+        {
+          "etiqueta": "Imagen positiva · Management & Fit · Patricia Bullrich",
+          "consultora": "Management & Fit",
+          "celdas": [
+            {
+              "fila": 1837
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · Management & Fit · Axel Kicillof",
+          "consultora": "Management & Fit",
+          "celdas": [
+            {
+              "fila": 1839
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · Management & Fit · Cristina Fernández",
+          "consultora": "Management & Fit",
+          "celdas": [
+            {
+              "fila": 1841
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · Management & Fit · Victoria Villarruel",
+          "consultora": "Management & Fit",
+          "celdas": [
+            {
+              "fila": 1843
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · Management & Fit · Mauricio Macri",
+          "consultora": "Management & Fit",
+          "celdas": [
+            {
+              "fila": 1845
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · Management & Fit · Sergio Massa",
+          "consultora": "Management & Fit",
+          "celdas": [
+            {
+              "fila": 1847
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · Management & Fit · Myriam Bregman",
+          "consultora": "Management & Fit",
+          "celdas": [
+            {
+              "fila": 1849
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · Management & Fit · Karina Milei",
+          "consultora": "Management & Fit",
+          "celdas": [
+            {
+              "fila": 1851
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · Management & Fit · Diego Santilli",
+          "consultora": "Management & Fit",
+          "celdas": [
+            {
+              "fila": 1853
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "tab": "imagen",
+      "modulo": "Ranking de imagen",
+      "titulo": "Imagen positiva · Pulso Research",
+      "glosa": "imagen positiva de cada dirigente (%), no es aprobación de gestión",
+      "filas": [
+        {
+          "etiqueta": "Imagen positiva · Pulso Research · Javier Milei",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2377
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · Pulso Research · Cristina Fernández",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 1952
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · Pulso Research · Victoria Villarruel",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 1960
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · Pulso Research · Axel Kicillof",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 1954
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · Pulso Research · Patricia Bullrich",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 1956
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · Pulso Research · Sergio Massa",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 1978
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · Pulso Research · Myriam Bregman",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 1980
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · Pulso Research · Mauricio Macri",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 1958
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · Pulso Research · Martín Llaryora",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 1982
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "tab": "imagen",
+      "modulo": "Ranking de imagen",
+      "titulo": "Imagen positiva · D'Alessio",
+      "glosa": "imagen positiva de cada dirigente (%), no es aprobación de gestión",
+      "filas": [
+        {
+          "etiqueta": "Imagen positiva · D'Alessio · Patricia Bullrich",
+          "consultora": "D'Alessio",
+          "celdas": [
+            {
+              "fila": 1171
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · D'Alessio · Myriam Bregman",
+          "consultora": "D'Alessio",
+          "celdas": [
+            {
+              "fila": 1173
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · D'Alessio · Axel Kicillof",
+          "consultora": "D'Alessio",
+          "celdas": [
+            {
+              "fila": 1172
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · D'Alessio · Jorge Macri",
+          "consultora": "D'Alessio",
+          "celdas": [
+            {
+              "fila": 2342
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · D'Alessio · Diego Santilli",
+          "consultora": "D'Alessio",
+          "celdas": [
+            {
+              "fila": 2343
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · D'Alessio · Mauricio Macri",
+          "consultora": "D'Alessio",
+          "celdas": [
+            {
+              "fila": 2344
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · D'Alessio · Federico Sturzenegger",
+          "consultora": "D'Alessio",
+          "celdas": [
+            {
+              "fila": 2345
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · D'Alessio · Luis Caputo",
+          "consultora": "D'Alessio",
+          "celdas": [
+            {
+              "fila": 2346
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · D'Alessio · Juan Grabois",
+          "consultora": "D'Alessio",
+          "celdas": [
+            {
+              "fila": 2347
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · D'Alessio · Cristina Fernández",
+          "consultora": "D'Alessio",
+          "celdas": [
+            {
+              "fila": 1174
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · D'Alessio · Victoria Villarruel",
+          "consultora": "D'Alessio",
+          "celdas": [
+            {
+              "fila": 1175
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "tab": "imagen",
+      "modulo": "Ranking de imagen",
+      "titulo": "Imagen positiva · Zuban Córdoba",
+      "glosa": "imagen positiva de cada dirigente (%), no es aprobación de gestión",
+      "filas": [
+        {
+          "etiqueta": "Imagen positiva · Zuban Córdoba · Javier Milei",
+          "consultora": "Zuban Córdoba",
+          "celdas": [
+            {
+              "fila": 1114
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · Zuban Córdoba · Axel Kicillof",
+          "consultora": "Zuban Córdoba",
+          "celdas": [
+            {
+              "fila": 1116
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · Zuban Córdoba · Myriam Bregman",
+          "consultora": "Zuban Córdoba",
+          "celdas": [
+            {
+              "fila": 1118
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · Zuban Córdoba · Patricia Bullrich",
+          "consultora": "Zuban Córdoba",
+          "celdas": [
+            {
+              "fila": 1119
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · Zuban Córdoba · Cristina Fernández",
+          "consultora": "Zuban Córdoba",
+          "celdas": [
+            {
+              "fila": 1121
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · Zuban Córdoba · Mauricio Macri",
+          "consultora": "Zuban Córdoba",
+          "celdas": [
+            {
+              "fila": 1122
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · Zuban Córdoba · Victoria Villarruel",
+          "consultora": "Zuban Córdoba",
+          "celdas": [
+            {
+              "fila": 1123
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "tab": "imagen",
+      "modulo": "Ranking de imagen",
+      "titulo": "Imagen positiva · Proyección",
+      "glosa": "imagen positiva de cada dirigente (%), no es aprobación de gestión",
+      "filas": [
+        {
+          "etiqueta": "Imagen positiva · Proyección · Patricia Bullrich",
+          "consultora": "Proyección",
+          "celdas": [
+            {
+              "fila": 1475
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · Proyección · Javier Milei",
+          "consultora": "Proyección",
+          "celdas": [
+            {
+              "fila": 1473
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · Proyección · Axel Kicillof",
+          "consultora": "Proyección",
+          "celdas": [
+            {
+              "fila": 1477
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · Proyección · Myriam Bregman",
+          "consultora": "Proyección",
+          "celdas": [
+            {
+              "fila": 1479
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · Proyección · Sergio Massa",
+          "consultora": "Proyección",
+          "celdas": [
+            {
+              "fila": 2479
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · Proyección · Jorge Macri",
+          "consultora": "Proyección",
+          "celdas": [
+            {
+              "fila": 2480
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · Proyección · Juan Grabois",
+          "consultora": "Proyección",
+          "celdas": [
+            {
+              "fila": 2481
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · Proyección · Máximo Kirchner",
+          "consultora": "Proyección",
+          "celdas": [
+            {
+              "fila": 2482
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · Proyección · Maximiliano Pullaro",
+          "consultora": "Proyección",
+          "celdas": [
+            {
+              "fila": 2483
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · Proyección · Martín Llaryora",
+          "consultora": "Proyección",
+          "celdas": [
+            {
+              "fila": 2484
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "tab": "imagen",
+      "modulo": "Ranking de imagen",
+      "titulo": "Imagen positiva · DC Consultores",
+      "glosa": "imagen positiva de cada dirigente (%), no es aprobación de gestión · muestreo no probabilístico",
+      "filas": [
+        {
+          "etiqueta": "Imagen positiva · DC Consultores · Victoria Villarruel",
+          "consultora": "DC Consultores",
+          "celdas": [
+            {
+              "fila": 2433
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · DC Consultores · Diego Santilli",
+          "consultora": "DC Consultores",
+          "celdas": [
+            {
+              "fila": 2437
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · DC Consultores · Mauricio Macri",
+          "consultora": "DC Consultores",
+          "celdas": [
+            {
+              "fila": 2429
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · DC Consultores · Axel Kicillof",
+          "consultora": "DC Consultores",
+          "celdas": [
+            {
+              "fila": 2423
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · DC Consultores · Cristina Fernández",
+          "consultora": "DC Consultores",
+          "celdas": [
+            {
+              "fila": 2435
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · DC Consultores · Myriam Bregman",
+          "consultora": "DC Consultores",
+          "celdas": [
+            {
+              "fila": 2431
+            }
+          ],
+          "nota": ""
+        },
+        {
+          "etiqueta": "Imagen positiva · DC Consultores · Sergio Massa",
+          "consultora": "DC Consultores",
+          "celdas": [
+            {
+              "fila": 2425
+            }
+          ],
+          "nota": ""
+        }
+      ]
+    }
   ],
   "calendario": [
     {
@@ -6177,4 +7275,4 @@
       }
     ]
   }
-}
+}

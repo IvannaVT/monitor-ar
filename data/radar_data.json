@@ -1110,18 +1110,18 @@
         40,
         39,
         35,
-        null,
-        null,
-        null
+        38,
+        36,
+        37
       ],
       "neg": [
         61,
         57,
         59,
         62,
-        null,
-        null,
-        null
+        59,
+        62,
+        61
       ]
     },
     "Equipo Mide": {
@@ -1164,7 +1164,7 @@
         39.4,
         39.7,
         42,
-        null,
+        42.0,
         35.6
       ],
       "desaprob": [
@@ -1333,7 +1333,7 @@
         38.1,
         38.5,
         36.2,
-        null
+        40.4
       ],
       "desaprob": [
         58.3,
@@ -1342,7 +1342,7 @@
         58,
         57.2,
         60.6,
-        null
+        57.2
       ]
     },
     "M&F": {
@@ -2020,13 +2020,13 @@
         "tipo": "rango",
         "mes": "Nov-26",
         "unidad": "%",
-        "n": 5,
+        "n": 6,
         "grupos": [
           {
             "composicion": "estandar",
-            "n": 5,
+            "n": 6,
             "min": 54.1,
-            "max": 58.7,
+            "max": 61,
             "rango_valido": true,
             "direccion": "sin dirección común entre consultoras",
             "direcciones": {
@@ -2053,9 +2053,26 @@
               "Management & Fit": {
                 "estado": "sin medición anterior",
                 "detalle": "serie de un solo punto"
+              },
+              "AtlasIntel": {
+                "estado": "baja",
+                "detalle": "Oct-26 → Nov-26",
+                "delta": -1
               }
             },
             "consultoras": {
+              "AtlasIntel": {
+                "valor": 61,
+                "ref": {
+                  "fila": 2460,
+                  "base": "nivel2_indicadores",
+                  "file_id": "1bR1Gu0l-K_7BpLO6AperiImVlVjCo6xR",
+                  "campo": "",
+                  "categoria": "Negativa",
+                  "composicion": "estandar",
+                  "secundaria": ""
+                }
+              },
               "Pulso Research": {
                 "valor": 58.7,
                 "ref": {
@@ -2124,7 +2141,8 @@
           "Proyección": 56.1,
           "QMonitor": 57,
           "Pulso Research": 58.7,
-          "Management & Fit": 54.1
+          "Management & Fit": 54.1,
+          "AtlasIntel": 61
         },
         "una_composicion": true
       },
@@ -2151,11 +2169,11 @@
         "tipo": "rango",
         "mes": "Nov-26",
         "unidad": "%",
-        "n": 5,
+        "n": 6,
         "grupos": [
           {
             "composicion": "estandar",
-            "n": 5,
+            "n": 6,
             "min": 32,
             "max": 39.2,
             "rango_valido": true,
@@ -2184,6 +2202,11 @@
               "Management & Fit": {
                 "estado": "sin medición anterior",
                 "detalle": "serie de un solo punto"
+              },
+              "AtlasIntel": {
+                "estado": "sube",
+                "detalle": "Oct-26 → Nov-26",
+                "delta": 1
               }
             },
             "consultoras": {
@@ -2223,6 +2246,18 @@
                   "secundaria": ""
                 }
               },
+              "AtlasIntel": {
+                "valor": 37,
+                "ref": {
+                  "fila": 2459,
+                  "base": "nivel2_indicadores",
+                  "file_id": "1bR1Gu0l-K_7BpLO6AperiImVlVjCo6xR",
+                  "campo": "",
+                  "categoria": "Positiva",
+                  "composicion": "estandar",
+                  "secundaria": ""
+                }
+              },
               "Management & Fit": {
                 "valor": 34,
                 "ref": {
@@ -2255,7 +2290,8 @@
           "Proyección": 38.9,
           "QMonitor": 32,
           "Pulso Research": 38.6,
-          "Management & Fit": 34
+          "Management & Fit": 34,
+          "AtlasIntel": 37
         },
         "una_composicion": true
       },
@@ -2282,19 +2318,19 @@
         "tipo": "rango",
         "mes": "Nov-26",
         "unidad": "%",
-        "n": 5,
+        "n": 6,
         "grupos": [
           {
             "composicion": "estandar",
-            "n": 5,
+            "n": 6,
             "min": 30.3,
-            "max": 37.6,
+            "max": 40.4,
             "rango_valido": true,
             "direccion": "sin dirección común entre consultoras",
             "direcciones": {
               "Proyección": {
                 "estado": "baja",
-                "detalle": "Sep-26 → Nov-26",
+                "detalle": "Oct-26 → Nov-26",
                 "delta": -6.4
               },
               "Analogías": {
@@ -2306,6 +2342,11 @@
                 "estado": "sube",
                 "detalle": "Oct-26 → Nov-26",
                 "delta": 1
+              },
+              "AtlasIntel": {
+                "estado": "sube",
+                "detalle": "Oct-26 → Nov-26",
+                "delta": 4.2
               },
               "M&F": {
                 "estado": "sube",
@@ -2319,6 +2360,18 @@
               }
             },
             "consultoras": {
+              "AtlasIntel": {
+                "valor": 40.4,
+                "ref": {
+                  "fila": 2453,
+                  "base": "nivel2_indicadores",
+                  "file_id": "1bR1Gu0l-K_7BpLO6AperiImVlVjCo6xR",
+                  "campo": "",
+                  "categoria": "Apruebo",
+                  "composicion": "estandar",
+                  "secundaria": ""
+                }
+              },
               "M&F": {
                 "valor": 37.6,
                 "ref": {
@@ -2386,6 +2439,7 @@
           "Proyección": 35.6,
           "Analogías": 30.3,
           "QMonitor": 36,
+          "AtlasIntel": 40.4,
           "M&F": 37.6,
           "Pulso Research": 34
         },
@@ -2504,19 +2558,19 @@
         "tipo": "rango",
         "mes": "Nov-26",
         "unidad": "%",
-        "n": 5,
+        "n": 6,
         "grupos": [
           {
             "composicion": "estandar",
-            "n": 5,
+            "n": 6,
             "min": 30.3,
-            "max": 37.6,
+            "max": 40.4,
             "rango_valido": true,
             "direccion": "sin dirección común entre consultoras",
             "direcciones": {
               "Proyección": {
                 "estado": "baja",
-                "detalle": "Sep-26 → Nov-26",
+                "detalle": "Oct-26 → Nov-26",
                 "delta": -6.4
               },
               "Analogías": {
@@ -2528,6 +2582,11 @@
                 "estado": "sube",
                 "detalle": "Oct-26 → Nov-26",
                 "delta": 1
+              },
+              "AtlasIntel": {
+                "estado": "sube",
+                "detalle": "Oct-26 → Nov-26",
+                "delta": 4.2
               },
               "M&F": {
                 "estado": "sube",
@@ -2541,6 +2600,18 @@
               }
             },
             "consultoras": {
+              "AtlasIntel": {
+                "valor": 40.4,
+                "ref": {
+                  "fila": 2453,
+                  "base": "nivel2_indicadores",
+                  "file_id": "1bR1Gu0l-K_7BpLO6AperiImVlVjCo6xR",
+                  "campo": "",
+                  "categoria": "Apruebo",
+                  "composicion": "estandar",
+                  "secundaria": ""
+                }
+              },
               "M&F": {
                 "valor": 37.6,
                 "ref": {
@@ -2608,16 +2679,17 @@
           "Proyección": 35.6,
           "Analogías": 30.3,
           "QMonitor": 36,
+          "AtlasIntel": 40.4,
           "M&F": 37.6,
           "Pulso Research": 34
         },
         "una_composicion": true
       },
       "tendencia": "may–nov 2026",
-      "cobertura": "10 consultoras en oct-26 (mes completo) · 5 en nov-26 (corte al 27/11)",
+      "cobertura": "11 consultoras en oct-26 (mes completo) · 6 en nov-26 (corte al 27/11)",
       "comparabilidad": "MEDIA — misma pregunta de aprobación, pero universo, técnica y escala difieren entre consultoras",
-      "direccion": "sin dirección común entre consultoras: Proyección baja (Sep-26 → Nov-26) · Analogías baja (Oct-26 → Nov-26) · QMonitor sube (Oct-26 → Nov-26) · M&F sube (Oct-26 → Nov-26) · Pulso Research sube (Oct-26 → Nov-26)",
-      "nota": "Rango de oct-26: 28,9–38,7%; no se promedian. Intra-consultora: Proyección 42% en sep → 35,6% en nov; QMonitor 35% → 36%. La cantidad de consultoras acredita cobertura, no dirección."
+      "direccion": "sin dirección común entre consultoras: Proyección baja (Oct-26 → Nov-26) · Analogías baja (Oct-26 → Nov-26) · QMonitor sube (Oct-26 → Nov-26) · AtlasIntel sube (Oct-26 → Nov-26) · M&F sube (Oct-26 → Nov-26) · Pulso Research sube (Oct-26 → Nov-26)",
+      "nota": "Rango de oct-26: 28,9–42%; no se promedian. Intra-consultora: Proyección 42% en sep → 35,6% en nov; QMonitor 35% → 36%. La cantidad de consultoras acredita cobertura, no dirección."
     },
     {
       "bloque": "Nacional",
@@ -2627,11 +2699,11 @@
         "tipo": "rango",
         "mes": "Nov-26",
         "unidad": "%",
-        "n": 5,
+        "n": 6,
         "grupos": [
           {
             "composicion": "estandar",
-            "n": 5,
+            "n": 6,
             "min": 32,
             "max": 39.2,
             "rango_valido": true,
@@ -2660,6 +2732,11 @@
               "Management & Fit": {
                 "estado": "sin medición anterior",
                 "detalle": "serie de un solo punto"
+              },
+              "AtlasIntel": {
+                "estado": "sube",
+                "detalle": "Oct-26 → Nov-26",
+                "delta": 1
               }
             },
             "consultoras": {
@@ -2699,6 +2776,18 @@
                   "secundaria": ""
                 }
               },
+              "AtlasIntel": {
+                "valor": 37,
+                "ref": {
+                  "fila": 2459,
+                  "base": "nivel2_indicadores",
+                  "file_id": "1bR1Gu0l-K_7BpLO6AperiImVlVjCo6xR",
+                  "campo": "",
+                  "categoria": "Positiva",
+                  "composicion": "estandar",
+                  "secundaria": ""
+                }
+              },
               "Management & Fit": {
                 "valor": 34,
                 "ref": {
@@ -2731,14 +2820,15 @@
           "Proyección": 38.9,
           "QMonitor": 32,
           "Pulso Research": 38.6,
-          "Management & Fit": 34
+          "Management & Fit": 34,
+          "AtlasIntel": 37
         },
         "una_composicion": true
       },
       "tendencia": "may–nov 2026",
-      "cobertura": "10 consultoras en oct-26 · 5 en nov-26 (corte al 27/11)",
+      "cobertura": "11 consultoras en oct-26 · 6 en nov-26 (corte al 27/11)",
       "comparabilidad": "MEDIA — misma pregunta de imagen personal; las escalas difieren (algunas consultoras suman buena + muy buena)",
-      "direccion": "sin dirección común entre consultoras: Analogías estable (Oct-26 → Nov-26) · Proyección baja (Oct-26 → Nov-26) · QMonitor sube (Oct-26 → Nov-26) · Pulso Research sube (Oct-26 → Nov-26) · sin par comparable: Management & Fit",
+      "direccion": "sin dirección común entre consultoras: Analogías estable (Oct-26 → Nov-26) · Proyección baja (Oct-26 → Nov-26) · QMonitor sube (Oct-26 → Nov-26) · Pulso Research sube (Oct-26 → Nov-26) · AtlasIntel sube (Oct-26 → Nov-26) · sin par comparable: Management & Fit",
       "nota": "Rango de oct-26: 31–43,8%. La dispersión entre consultoras supera la variación mensual de cada serie. Imagen personal ≠ aprobación de gestión."
     },
     {
@@ -2749,13 +2839,13 @@
         "tipo": "rango",
         "mes": "Nov-26",
         "unidad": "%",
-        "n": 5,
+        "n": 6,
         "grupos": [
           {
             "composicion": "estandar",
-            "n": 5,
+            "n": 6,
             "min": 54.1,
-            "max": 58.7,
+            "max": 61,
             "rango_valido": true,
             "direccion": "sin dirección común entre consultoras",
             "direcciones": {
@@ -2782,9 +2872,26 @@
               "Management & Fit": {
                 "estado": "sin medición anterior",
                 "detalle": "serie de un solo punto"
+              },
+              "AtlasIntel": {
+                "estado": "baja",
+                "detalle": "Oct-26 → Nov-26",
+                "delta": -1
               }
             },
             "consultoras": {
+              "AtlasIntel": {
+                "valor": 61,
+                "ref": {
+                  "fila": 2460,
+                  "base": "nivel2_indicadores",
+                  "file_id": "1bR1Gu0l-K_7BpLO6AperiImVlVjCo6xR",
+                  "campo": "",
+                  "categoria": "Negativa",
+                  "composicion": "estandar",
+                  "secundaria": ""
+                }
+              },
               "Pulso Research": {
                 "valor": 58.7,
                 "ref": {
@@ -2853,14 +2960,15 @@
           "Proyección": 56.1,
           "QMonitor": 57,
           "Pulso Research": 58.7,
-          "Management & Fit": 54.1
+          "Management & Fit": 54.1,
+          "AtlasIntel": 61
         },
         "una_composicion": true
       },
       "tendencia": "may–nov 2026",
-      "cobertura": "10 consultoras en oct-26 · 5 en nov-26 (corte al 27/11)",
+      "cobertura": "11 consultoras en oct-26 · 6 en nov-26 (corte al 27/11)",
       "comparabilidad": "MEDIA — misma pregunta; Zentrix agrega mala + muy mala y Giacobbe separa «regular» y «no lo conozco»",
-      "direccion": "sin dirección común entre consultoras: Analogías estable (Oct-26 → Nov-26) · Proyección estable (Oct-26 → Nov-26) · QMonitor sube (Oct-26 → Nov-26) · Pulso Research baja (Oct-26 → Nov-26) · sin par comparable: Management & Fit",
+      "direccion": "sin dirección común entre consultoras: Analogías estable (Oct-26 → Nov-26) · Proyección estable (Oct-26 → Nov-26) · QMonitor sube (Oct-26 → Nov-26) · Pulso Research baja (Oct-26 → Nov-26) · AtlasIntel baja (Oct-26 → Nov-26) · sin par comparable: Management & Fit",
       "nota": "Rango de oct-26: 53–64,6%. Giacobbe oct-26 corregida a 56,8% con el PDF primario (campo 28/10–2/11)."
     },
     {
@@ -3572,7 +3680,7 @@
           "campo": "pos",
           "mes": "Nov-26",
           "composicion": "estandar",
-          "n": 5,
+          "n": 6,
           "min": 32,
           "max": 39.2,
           "rango_valido": true,
@@ -3601,6 +3709,11 @@
             "Management & Fit": {
               "estado": "sin medición anterior",
               "detalle": "serie de un solo punto"
+            },
+            "AtlasIntel": {
+              "estado": "sube",
+              "detalle": "Oct-26 → Nov-26",
+              "delta": 1
             }
           },
           "consultoras": {
@@ -3640,6 +3753,18 @@
                 "secundaria": ""
               }
             },
+            "AtlasIntel": {
+              "valor": 37,
+              "ref": {
+                "fila": 2459,
+                "base": "nivel2_indicadores",
+                "file_id": "1bR1Gu0l-K_7BpLO6AperiImVlVjCo6xR",
+                "campo": "",
+                "categoria": "Positiva",
+                "composicion": "estandar",
+                "secundaria": ""
+              }
+            },
             "Management & Fit": {
               "valor": 34,
               "ref": {
@@ -3670,9 +3795,9 @@
           "campo": "neg",
           "mes": "Nov-26",
           "composicion": "estandar",
-          "n": 5,
+          "n": 6,
           "min": 54.1,
-          "max": 58.7,
+          "max": 61,
           "rango_valido": true,
           "direccion": "sin dirección común entre consultoras",
           "direcciones": {
@@ -3699,9 +3824,26 @@
             "Management & Fit": {
               "estado": "sin medición anterior",
               "detalle": "serie de un solo punto"
+            },
+            "AtlasIntel": {
+              "estado": "baja",
+              "detalle": "Oct-26 → Nov-26",
+              "delta": -1
             }
           },
           "consultoras": {
+            "AtlasIntel": {
+              "valor": 61,
+              "ref": {
+                "fila": 2460,
+                "base": "nivel2_indicadores",
+                "file_id": "1bR1Gu0l-K_7BpLO6AperiImVlVjCo6xR",
+                "campo": "",
+                "categoria": "Negativa",
+                "composicion": "estandar",
+                "secundaria": ""
+              }
+            },
             "Pulso Research": {
               "valor": 58.7,
               "ref": {
@@ -4148,6 +4290,7 @@
       ],
       "fuentes": [
         "Analogías",
+        "AtlasIntel",
         "DC Consultores",
         "Management & Fit",
         "Proyección",
@@ -4165,15 +4308,15 @@
           "campo": "aprob",
           "mes": "Nov-26",
           "composicion": "estandar",
-          "n": 5,
+          "n": 6,
           "min": 30.3,
-          "max": 37.6,
+          "max": 40.4,
           "rango_valido": true,
           "direccion": "sin dirección común entre consultoras",
           "direcciones": {
             "Proyección": {
               "estado": "baja",
-              "detalle": "Sep-26 → Nov-26",
+              "detalle": "Oct-26 → Nov-26",
               "delta": -6.4
             },
             "Analogías": {
@@ -4185,6 +4328,11 @@
               "estado": "sube",
               "detalle": "Oct-26 → Nov-26",
               "delta": 1
+            },
+            "AtlasIntel": {
+              "estado": "sube",
+              "detalle": "Oct-26 → Nov-26",
+              "delta": 4.2
             },
             "M&F": {
               "estado": "sube",
@@ -4198,6 +4346,18 @@
             }
           },
           "consultoras": {
+            "AtlasIntel": {
+              "valor": 40.4,
+              "ref": {
+                "fila": 2453,
+                "base": "nivel2_indicadores",
+                "file_id": "1bR1Gu0l-K_7BpLO6AperiImVlVjCo6xR",
+                "campo": "",
+                "categoria": "Apruebo",
+                "composicion": "estandar",
+                "secundaria": ""
+              }
+            },
             "M&F": {
               "valor": 37.6,
               "ref": {
@@ -4264,7 +4424,7 @@
           "campo": "desaprob",
           "mes": "Nov-26",
           "composicion": "estandar",
-          "n": 5,
+          "n": 6,
           "min": 55.9,
           "max": 62,
           "rango_valido": true,
@@ -4284,6 +4444,11 @@
               "estado": "sube",
               "detalle": "Oct-26 → Nov-26",
               "delta": 1
+            },
+            "AtlasIntel": {
+              "estado": "baja",
+              "detalle": "Oct-26 → Nov-26",
+              "delta": -3.4
             },
             "M&F": {
               "estado": "estable",
@@ -4344,6 +4509,18 @@
                 "secundaria": ""
               }
             },
+            "AtlasIntel": {
+              "valor": 57.2,
+              "ref": {
+                "fila": 2454,
+                "base": "nivel2_indicadores",
+                "file_id": "1bR1Gu0l-K_7BpLO6AperiImVlVjCo6xR",
+                "campo": "",
+                "categoria": "Desapruebo",
+                "composicion": "estandar",
+                "secundaria": ""
+              }
+            },
             "Proyección": {
               "valor": 55.9,
               "ref": {
@@ -4379,6 +4556,7 @@
       ],
       "fuentes": [
         "Analogías",
+        "AtlasIntel",
         "M&F",
         "Proyección",
         "Pulso Research",
@@ -5026,6 +5204,9 @@
           "evidencia": "",
           "nota": "",
           "filas": [
+            2472,
+            2474,
+            2476,
             1375,
             1370,
             835,
@@ -5048,6 +5229,9 @@
           "evidencia": "",
           "nota": "oct: campo 5–28/9 · nov: campo 8–26/10 (mes enunciado por QMonitor)",
           "filas": [
+            2466,
+            2468,
+            2470,
             1189,
             1359
           ],
@@ -5067,6 +5251,9 @@
           "evidencia": "",
           "nota": "oct: campo 5–28/9 · nov: campo 8–26/10 (mes enunciado por QMonitor)",
           "filas": [
+            2467,
+            2469,
+            2471,
             1190,
             1360
           ],
@@ -5591,6 +5778,9 @@
           "evidencia": "",
           "nota": "",
           "filas": [
+            2473,
+            2475,
+            2477,
             1374,
             1369,
             834,
@@ -6129,9 +6319,100 @@
             2444
           ],
           "fuentes_complementarias": []
+        },
+        {
+          "campo": "AtlasIntel · Desempleo",
+          "mes": "",
+          "composicion": "serie propia",
+          "n": 1,
+          "rango_valido": false,
+          "direccion": "serie intra-consultora",
+          "consultoras": {},
+          "min": null,
+          "max": null,
+          "titulo": "AtlasIntel · principales problemas (hasta 3 respuestas)",
+          "evidencia": "",
+          "nota": "",
+          "filas": [
+            2461
+          ],
+          "fuentes_complementarias": []
+        },
+        {
+          "campo": "AtlasIntel · Corrupción",
+          "mes": "",
+          "composicion": "serie propia",
+          "n": 1,
+          "rango_valido": false,
+          "direccion": "serie intra-consultora",
+          "consultoras": {},
+          "min": null,
+          "max": null,
+          "titulo": "AtlasIntel · principales problemas (hasta 3 respuestas)",
+          "evidencia": "",
+          "nota": "",
+          "filas": [
+            2462
+          ],
+          "fuentes_complementarias": []
+        },
+        {
+          "campo": "AtlasIntel · Altos precios e inflación",
+          "mes": "",
+          "composicion": "serie propia",
+          "n": 1,
+          "rango_valido": false,
+          "direccion": "serie intra-consultora",
+          "consultoras": {},
+          "min": null,
+          "max": null,
+          "titulo": "AtlasIntel · principales problemas (hasta 3 respuestas)",
+          "evidencia": "",
+          "nota": "",
+          "filas": [
+            2463
+          ],
+          "fuentes_complementarias": []
+        },
+        {
+          "campo": "AtlasIntel · Situación económica",
+          "mes": "",
+          "composicion": "serie propia",
+          "n": 1,
+          "rango_valido": false,
+          "direccion": "serie intra-consultora",
+          "consultoras": {},
+          "min": null,
+          "max": null,
+          "titulo": "AtlasIntel · principales problemas (hasta 3 respuestas)",
+          "evidencia": "",
+          "nota": "",
+          "filas": [
+            2464
+          ],
+          "fuentes_complementarias": []
+        },
+        {
+          "campo": "AtlasIntel · Impunidad y sistema judicial",
+          "mes": "",
+          "composicion": "serie propia",
+          "n": 1,
+          "rango_valido": false,
+          "direccion": "serie intra-consultora",
+          "consultoras": {},
+          "min": null,
+          "max": null,
+          "titulo": "AtlasIntel · principales problemas (hasta 3 respuestas)",
+          "evidencia": "",
+          "nota": "",
+          "filas": [
+            2465
+          ],
+          "fuentes_complementarias": []
         }
       ],
       "fuentes": [
+        "AtlasIntel",
         "CELAG",
         "D'Alessio",
         "Opinaia",
@@ -6945,6 +7226,448 @@
       ]
     },
     {
+      "modulo": "Ranking de imagen",
+      "tab": "imagen",
+      "titulo": "Imagen positiva · ESPOP",
+      "nota": "",
+      "filas": [
+        {
+          "etiqueta": "Imagen positiva · ESPOP · Patricia Bullrich",
+          "consultora": "ESPOP",
+          "filas": [
+            1726
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · ESPOP · Myriam Bregman",
+          "consultora": "ESPOP",
+          "filas": [
+            1730
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · ESPOP · Axel Kicillof",
+          "consultora": "ESPOP",
+          "filas": [
+            1732
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · ESPOP · Cristina Fernández",
+          "consultora": "ESPOP",
+          "filas": [
+            1734
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · ESPOP · Jorge Macri",
+          "consultora": "ESPOP",
+          "filas": [
+            1736
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · ESPOP · Victoria Villarruel",
+          "consultora": "ESPOP",
+          "filas": [
+            1738
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · ESPOP · Mauricio Macri",
+          "consultora": "ESPOP",
+          "filas": [
+            1740
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · ESPOP · Juan Grabois",
+          "consultora": "ESPOP",
+          "filas": [
+            1744
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · ESPOP · Sergio Massa",
+          "consultora": "ESPOP",
+          "filas": [
+            1746
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · Management & Fit · Patricia Bullrich",
+          "consultora": "Management & Fit",
+          "filas": [
+            1837
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · Management & Fit · Axel Kicillof",
+          "consultora": "Management & Fit",
+          "filas": [
+            1839
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · Management & Fit · Cristina Fernández",
+          "consultora": "Management & Fit",
+          "filas": [
+            1841
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · Management & Fit · Victoria Villarruel",
+          "consultora": "Management & Fit",
+          "filas": [
+            1843
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · Management & Fit · Mauricio Macri",
+          "consultora": "Management & Fit",
+          "filas": [
+            1845
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · Management & Fit · Sergio Massa",
+          "consultora": "Management & Fit",
+          "filas": [
+            1847
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · Management & Fit · Myriam Bregman",
+          "consultora": "Management & Fit",
+          "filas": [
+            1849
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · Management & Fit · Karina Milei",
+          "consultora": "Management & Fit",
+          "filas": [
+            1851
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · Management & Fit · Diego Santilli",
+          "consultora": "Management & Fit",
+          "filas": [
+            1853
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · Pulso Research · Javier Milei",
+          "consultora": "Pulso Research",
+          "filas": [
+            2377
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · Pulso Research · Cristina Fernández",
+          "consultora": "Pulso Research",
+          "filas": [
+            1952
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · Pulso Research · Victoria Villarruel",
+          "consultora": "Pulso Research",
+          "filas": [
+            1960
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · Pulso Research · Axel Kicillof",
+          "consultora": "Pulso Research",
+          "filas": [
+            1954
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · Pulso Research · Patricia Bullrich",
+          "consultora": "Pulso Research",
+          "filas": [
+            1956
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · Pulso Research · Sergio Massa",
+          "consultora": "Pulso Research",
+          "filas": [
+            1978
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · Pulso Research · Myriam Bregman",
+          "consultora": "Pulso Research",
+          "filas": [
+            1980
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · Pulso Research · Mauricio Macri",
+          "consultora": "Pulso Research",
+          "filas": [
+            1958
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · Pulso Research · Martín Llaryora",
+          "consultora": "Pulso Research",
+          "filas": [
+            1982
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · D'Alessio · Patricia Bullrich",
+          "consultora": "D'Alessio",
+          "filas": [
+            1171
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · D'Alessio · Myriam Bregman",
+          "consultora": "D'Alessio",
+          "filas": [
+            1173
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · D'Alessio · Axel Kicillof",
+          "consultora": "D'Alessio",
+          "filas": [
+            1172
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · D'Alessio · Jorge Macri",
+          "consultora": "D'Alessio",
+          "filas": [
+            2342
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · D'Alessio · Diego Santilli",
+          "consultora": "D'Alessio",
+          "filas": [
+            2343
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · D'Alessio · Mauricio Macri",
+          "consultora": "D'Alessio",
+          "filas": [
+            2344
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · D'Alessio · Federico Sturzenegger",
+          "consultora": "D'Alessio",
+          "filas": [
+            2345
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · D'Alessio · Luis Caputo",
+          "consultora": "D'Alessio",
+          "filas": [
+            2346
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · D'Alessio · Juan Grabois",
+          "consultora": "D'Alessio",
+          "filas": [
+            2347
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · D'Alessio · Cristina Fernández",
+          "consultora": "D'Alessio",
+          "filas": [
+            1174
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · D'Alessio · Victoria Villarruel",
+          "consultora": "D'Alessio",
+          "filas": [
+            1175
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · Zuban Córdoba · Javier Milei",
+          "consultora": "Zuban Córdoba",
+          "filas": [
+            1114
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · Zuban Córdoba · Axel Kicillof",
+          "consultora": "Zuban Córdoba",
+          "filas": [
+            1116
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · Zuban Córdoba · Myriam Bregman",
+          "consultora": "Zuban Córdoba",
+          "filas": [
+            1118
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · Zuban Córdoba · Patricia Bullrich",
+          "consultora": "Zuban Córdoba",
+          "filas": [
+            1119
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · Zuban Córdoba · Cristina Fernández",
+          "consultora": "Zuban Córdoba",
+          "filas": [
+            1121
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · Zuban Córdoba · Mauricio Macri",
+          "consultora": "Zuban Córdoba",
+          "filas": [
+            1122
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · Zuban Córdoba · Victoria Villarruel",
+          "consultora": "Zuban Córdoba",
+          "filas": [
+            1123
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · Proyección · Patricia Bullrich",
+          "consultora": "Proyección",
+          "filas": [
+            1475
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · Proyección · Javier Milei",
+          "consultora": "Proyección",
+          "filas": [
+            1473
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · Proyección · Axel Kicillof",
+          "consultora": "Proyección",
+          "filas": [
+            1477
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · Proyección · Myriam Bregman",
+          "consultora": "Proyección",
+          "filas": [
+            1479
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · Proyección · Sergio Massa",
+          "consultora": "Proyección",
+          "filas": [
+            2479
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · Proyección · Jorge Macri",
+          "consultora": "Proyección",
+          "filas": [
+            2480
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · Proyección · Juan Grabois",
+          "consultora": "Proyección",
+          "filas": [
+            2481
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · Proyección · Máximo Kirchner",
+          "consultora": "Proyección",
+          "filas": [
+            2482
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · Proyección · Maximiliano Pullaro",
+          "consultora": "Proyección",
+          "filas": [
+            2483
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · Proyección · Martín Llaryora",
+          "consultora": "Proyección",
+          "filas": [
+            2484
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · DC Consultores · Victoria Villarruel",
+          "consultora": "DC Consultores",
+          "filas": [
+            2433
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · DC Consultores · Diego Santilli",
+          "consultora": "DC Consultores",
+          "filas": [
+            2437
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · DC Consultores · Mauricio Macri",
+          "consultora": "DC Consultores",
+          "filas": [
+            2429
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · DC Consultores · Axel Kicillof",
+          "consultora": "DC Consultores",
+          "filas": [
+            2423
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · DC Consultores · Cristina Fernández",
+          "consultora": "DC Consultores",
+          "filas": [
+            2435
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · DC Consultores · Myriam Bregman",
+          "consultora": "DC Consultores",
+          "filas": [
+            2431
+          ]
+        },
+        {
+          "etiqueta": "Imagen positiva · DC Consultores · Sergio Massa",
+          "consultora": "DC Consultores",
+          "filas": [
+            2425
+          ]
+        }
+      ]
+    },
+    {
       "modulo": "Territorio",
       "tab": "semaforo",
       "titulo": "Territorio · mediciones subnacionales",
@@ -7694,12 +8417,13 @@
       "min12": 1.94
     },
     "GESTION_OCT": {
-      "n": 10,
+      "n": 11,
       "min": 28.9,
-      "max": 38.7,
-      "rango": 9.8,
-      "semaforo": "🟢",
+      "max": 42.0,
+      "rango": 13.1,
+      "semaforo": "🟡",
       "por_consultora": {
+        "Proyección": 42.0,
         "Zuban": 34.1,
         "Analogías": 31.5,
         "CELAG": 38.7,
@@ -10045,6 +10769,122 @@
             "nota": "Campo 16–20/11 · panel online. Cifra leída en el texto del informe; pendiente de verificación visual. Respuesta múltiple: no comparar con problema único."
           }
         ]
+      },
+      {
+        "titulo": "AtlasIntel · principales problemas (hasta 3 respuestas)",
+        "modulo": "Agenda pública",
+        "nota": "",
+        "glosa": "% que menciona cada problema (hasta 3 respuestas)",
+        "meses": [
+          "Nov-26"
+        ],
+        "filas": [
+          {
+            "etiqueta": "AtlasIntel · Desempleo",
+            "consultora": "AtlasIntel",
+            "celdas": {
+              "Nov-26": {
+                "v": 47.3,
+                "fila": 2461,
+                "base": "nivel2_indicadores",
+                "file_id": "1bR1Gu0l-K_7BpLO6AperiImVlVjCo6xR",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "AtlasIntel · Corrupción",
+            "consultora": "AtlasIntel",
+            "celdas": {
+              "Nov-26": {
+                "v": 40.5,
+                "fila": 2462,
+                "base": "nivel2_indicadores",
+                "file_id": "1bR1Gu0l-K_7BpLO6AperiImVlVjCo6xR",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "AtlasIntel · Altos precios e inflación",
+            "consultora": "AtlasIntel",
+            "celdas": {
+              "Nov-26": {
+                "v": 31.8,
+                "fila": 2463,
+                "base": "nivel2_indicadores",
+                "file_id": "1bR1Gu0l-K_7BpLO6AperiImVlVjCo6xR",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "AtlasIntel · Situación económica",
+            "consultora": "AtlasIntel",
+            "celdas": {
+              "Nov-26": {
+                "v": 30.7,
+                "fila": 2464,
+                "base": "nivel2_indicadores",
+                "file_id": "1bR1Gu0l-K_7BpLO6AperiImVlVjCo6xR",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "AtlasIntel · Impunidad y sistema judicial",
+            "consultora": "AtlasIntel",
+            "celdas": {
+              "Nov-26": {
+                "v": 30.1,
+                "fila": 2465,
+                "base": "nivel2_indicadores",
+                "file_id": "1bR1Gu0l-K_7BpLO6AperiImVlVjCo6xR",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          }
+        ]
       }
     ],
     "indicadores": [
@@ -10055,6 +10895,9 @@
         "glosa": "",
         "meses": [
           "Oct-25",
+          "Abr-26",
+          "May-26",
+          "Jun-26",
           "Jul-26",
           "Ago-26",
           "Sep-26",
@@ -10129,6 +10972,39 @@
             "etiqueta": "CIF/UTDT · ICC subíndice Condiciones presentes",
             "consultora": "CIF/UTDT",
             "celdas": {
+              "Abr-26": {
+                "v": 31.76,
+                "fila": 2472,
+                "base": "nivel2_indicadores",
+                "file_id": "1wwmhcomrJWwpRn_33j_TVEL6UEQ-GhxC",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "",
+                "secundaria": "",
+                "unidad": "puntos (indice 0-100)"
+              },
+              "May-26": {
+                "v": 31.83,
+                "fila": 2474,
+                "base": "nivel2_indicadores",
+                "file_id": "1wwmhcomrJWwpRn_33j_TVEL6UEQ-GhxC",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "",
+                "secundaria": "",
+                "unidad": "puntos (indice 0-100)"
+              },
+              "Jun-26": {
+                "v": 34.63,
+                "fila": 2476,
+                "base": "nivel2_indicadores",
+                "file_id": "16kZvKZZye-pAV-1bfWGvpm9bFEo04o0P",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "",
+                "secundaria": "",
+                "unidad": "puntos (indice 0-100)"
+              },
               "Oct-25": {
                 "v": 33.62,
                 "fila": 1375,
@@ -10185,7 +11061,7 @@
                 "unidad": "puntos (escala 0-100)"
               }
             },
-            "n": 5,
+            "n": 8,
             "delta": 1.95,
             "evidencia": "ALTA",
             "nota": ""
@@ -10194,6 +11070,39 @@
             "etiqueta": "QMonitor · economía del país: positiva",
             "consultora": "QMonitor",
             "celdas": {
+              "Jul-26": {
+                "v": 13,
+                "fila": 2466,
+                "base": "nivel2_indicadores",
+                "file_id": "14qubRD-EVU29Zwf39pPsjUu14w5AvE_V",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-06-01",
+                "secundaria": "",
+                "unidad": "%"
+              },
+              "Ago-26": {
+                "v": 11,
+                "fila": 2468,
+                "base": "nivel2_indicadores",
+                "file_id": "14qubRD-EVU29Zwf39pPsjUu14w5AvE_V",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-07-01",
+                "secundaria": "",
+                "unidad": "%"
+              },
+              "Sep-26": {
+                "v": 9,
+                "fila": 2470,
+                "base": "nivel2_indicadores",
+                "file_id": "14qubRD-EVU29Zwf39pPsjUu14w5AvE_V",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-08-01",
+                "secundaria": "",
+                "unidad": "%"
+              },
               "Oct-26": {
                 "v": 13,
                 "fila": 1189,
@@ -10217,15 +11126,48 @@
                 "unidad": "%"
               }
             },
-            "n": 2,
+            "n": 5,
             "delta": 4,
-            "evidencia": "MEDIA",
+            "evidencia": "ALTA",
             "nota": "oct: campo 5–28/9 · nov: campo 8–26/10 (mes enunciado por QMonitor)"
           },
           {
             "etiqueta": "QMonitor · economía del país: negativa",
             "consultora": "QMonitor",
             "celdas": {
+              "Jul-26": {
+                "v": 45,
+                "fila": 2467,
+                "base": "nivel2_indicadores",
+                "file_id": "14qubRD-EVU29Zwf39pPsjUu14w5AvE_V",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-06-01",
+                "secundaria": "",
+                "unidad": "%"
+              },
+              "Ago-26": {
+                "v": 45,
+                "fila": 2469,
+                "base": "nivel2_indicadores",
+                "file_id": "14qubRD-EVU29Zwf39pPsjUu14w5AvE_V",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-07-01",
+                "secundaria": "",
+                "unidad": "%"
+              },
+              "Sep-26": {
+                "v": 48,
+                "fila": 2471,
+                "base": "nivel2_indicadores",
+                "file_id": "14qubRD-EVU29Zwf39pPsjUu14w5AvE_V",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-08-01",
+                "secundaria": "",
+                "unidad": "%"
+              },
               "Oct-26": {
                 "v": 50,
                 "fila": 1190,
@@ -10249,9 +11191,9 @@
                 "unidad": "%"
               }
             },
-            "n": 2,
+            "n": 5,
             "delta": 1,
-            "evidencia": "MEDIA",
+            "evidencia": "ALTA",
             "nota": "oct: campo 5–28/9 · nov: campo 8–26/10 (mes enunciado por QMonitor)"
           },
           {
@@ -10704,6 +11646,9 @@
         "glosa": "",
         "meses": [
           "Oct-25",
+          "Abr-26",
+          "May-26",
+          "Jun-26",
           "Jul-26",
           "Ago-26",
           "Sep-26",
@@ -10757,6 +11702,39 @@
             "etiqueta": "CIF/UTDT · ICC subíndice Expectativas futuras",
             "consultora": "CIF/UTDT",
             "celdas": {
+              "Abr-26": {
+                "v": 47.52,
+                "fila": 2473,
+                "base": "nivel2_indicadores",
+                "file_id": "1wwmhcomrJWwpRn_33j_TVEL6UEQ-GhxC",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "",
+                "secundaria": "",
+                "unidad": "puntos (indice 0-100)"
+              },
+              "May-26": {
+                "v": 48.44,
+                "fila": 2475,
+                "base": "nivel2_indicadores",
+                "file_id": "1wwmhcomrJWwpRn_33j_TVEL6UEQ-GhxC",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "",
+                "secundaria": "",
+                "unidad": "puntos (indice 0-100)"
+              },
+              "Jun-26": {
+                "v": 50.79,
+                "fila": 2477,
+                "base": "nivel2_indicadores",
+                "file_id": "16kZvKZZye-pAV-1bfWGvpm9bFEo04o0P",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "",
+                "secundaria": "",
+                "unidad": "puntos (indice 0-100)"
+              },
               "Oct-25": {
                 "v": 51.03,
                 "fila": 1374,
@@ -10813,7 +11791,7 @@
                 "unidad": "puntos (escala 0-100)"
               }
             },
-            "n": 5,
+            "n": 8,
             "delta": -1.28,
             "evidencia": "ALTA",
             "nota": ""
@@ -11165,7 +12143,7 @@
         "titulo": "Anexo TEM · empleo e ingresos · C-P · Empleo registrado · variación mensual ago-26 (miles de puestos)",
         "modulo": "Anexo TEM · empleo e ingresos",
         "nota": "C-P Consultora, informe de noviembre sobre series oficiales (Secretaría de Trabajo, INDEC, ANSES, EIL, Ministerio de Economía). Capa TEM: condición, no percepción; no comparable con encuestas ni con conversación digital. El período de referencia de cada dato está en su etiqueta. Una medición por serie.",
-        "glosa": "",
+        "glosa": "C-P = C-P Consultora, consultora económica; informe propio sobre series oficiales de empleo e ingresos",
         "meses": [
           "Nov-26"
         ],
@@ -11260,7 +12238,7 @@
         "titulo": "Anexo TEM · empleo e ingresos · C-P · Empleo privado registrado · variación acumulada a ago-26 (miles de puestos)",
         "modulo": "Anexo TEM · empleo e ingresos",
         "nota": "C-P Consultora, informe de noviembre sobre series oficiales (Secretaría de Trabajo, INDEC, ANSES, EIL, Ministerio de Economía). Capa TEM: condición, no percepción; no comparable con encuestas ni con conversación digital. El período de referencia de cada dato está en su etiqueta. Una medición por serie.",
-        "glosa": "",
+        "glosa": "C-P = C-P Consultora, consultora económica; informe propio sobre series oficiales de empleo e ingresos",
         "meses": [
           "Nov-26"
         ],
@@ -11313,7 +12291,7 @@
         "titulo": "Anexo TEM · empleo e ingresos · C-P · Ingresos reales · variación mensual oct-26 (%)",
         "modulo": "Anexo TEM · empleo e ingresos",
         "nota": "C-P Consultora, informe de noviembre sobre series oficiales (Secretaría de Trabajo, INDEC, ANSES, EIL, Ministerio de Economía). Capa TEM: condición, no percepción; no comparable con encuestas ni con conversación digital. El período de referencia de cada dato está en su etiqueta. Una medición por serie.",
-        "glosa": "",
+        "glosa": "C-P = C-P Consultora, consultora económica; informe propio sobre series oficiales de empleo e ingresos",
         "meses": [
           "Nov-26"
         ],
@@ -11408,7 +12386,7 @@
         "titulo": "Anexo TEM · empleo e ingresos · C-P · Pobreza y reforma laboral",
         "modulo": "Anexo TEM · empleo e ingresos",
         "nota": "C-P Consultora, informe de noviembre sobre series oficiales (Secretaría de Trabajo, INDEC, ANSES, EIL, Ministerio de Economía). Capa TEM: condición, no percepción; no comparable con encuestas ni con conversación digital. El período de referencia de cada dato está en su etiqueta. Una medición por serie.",
-        "glosa": "",
+        "glosa": "C-P = C-P Consultora, consultora económica; informe propio sobre series oficiales de empleo e ingresos",
         "meses": [
           "Nov-26"
         ],
@@ -11461,7 +12439,7 @@
         "titulo": "Anexo TEM · empleo e ingresos · C-P · Salarios y mercado de trabajo · sep-26",
         "modulo": "Anexo TEM · empleo e ingresos",
         "nota": "C-P Consultora, informe de noviembre sobre series oficiales (Secretaría de Trabajo, INDEC, ANSES, EIL, Ministerio de Economía). Capa TEM: condición, no percepción; no comparable con encuestas ni con conversación digital. El período de referencia de cada dato está en su etiqueta. Una medición por serie.",
-        "glosa": "",
+        "glosa": "C-P = C-P Consultora, consultora económica; informe propio sobre series oficiales de empleo e ingresos",
         "meses": [
           "Nov-26"
         ],
@@ -11514,7 +12492,7 @@
         "titulo": "Anexo TEM · empleo e ingresos · C-P · Gasto en previsión social · oct-26",
         "modulo": "Anexo TEM · empleo e ingresos",
         "nota": "C-P Consultora, informe de noviembre sobre series oficiales (Secretaría de Trabajo, INDEC, ANSES, EIL, Ministerio de Economía). Capa TEM: condición, no percepción; no comparable con encuestas ni con conversación digital. El período de referencia de cada dato está en su etiqueta. Una medición por serie.",
-        "glosa": "",
+        "glosa": "C-P = C-P Consultora, consultora económica; informe propio sobre series oficiales de empleo e ingresos",
         "meses": [
           "Nov-26"
         ],
@@ -12165,6 +13143,1385 @@
             "delta": null,
             "evidencia": "BAJA",
             "nota": "Escala de nota: no equivale a aprobación."
+          }
+        ]
+      },
+      {
+        "titulo": "Imagen positiva · ESPOP",
+        "modulo": "Ranking de imagen",
+        "nota": "",
+        "glosa": "imagen positiva de cada dirigente (%), no es aprobación de gestión",
+        "meses": [
+          "Oct-26"
+        ],
+        "filas": [
+          {
+            "etiqueta": "Imagen positiva · ESPOP · Patricia Bullrich",
+            "consultora": "ESPOP",
+            "celdas": {
+              "Oct-26": {
+                "v": 36,
+                "fila": 1726,
+                "base": "nivel2_indicadores",
+                "file_id": "1sqyEKazoQMuF5nDAeIDl1Crp0dO43qbY",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-10-05→2026-10-13",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · ESPOP · Myriam Bregman",
+            "consultora": "ESPOP",
+            "celdas": {
+              "Oct-26": {
+                "v": 32,
+                "fila": 1730,
+                "base": "nivel2_indicadores",
+                "file_id": "1sqyEKazoQMuF5nDAeIDl1Crp0dO43qbY",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-10-05→2026-10-13",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · ESPOP · Axel Kicillof",
+            "consultora": "ESPOP",
+            "celdas": {
+              "Oct-26": {
+                "v": 31,
+                "fila": 1732,
+                "base": "nivel2_indicadores",
+                "file_id": "1sqyEKazoQMuF5nDAeIDl1Crp0dO43qbY",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-10-05→2026-10-13",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · ESPOP · Cristina Fernández",
+            "consultora": "ESPOP",
+            "celdas": {
+              "Oct-26": {
+                "v": 30,
+                "fila": 1734,
+                "base": "nivel2_indicadores",
+                "file_id": "1sqyEKazoQMuF5nDAeIDl1Crp0dO43qbY",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-10-05→2026-10-13",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · ESPOP · Jorge Macri",
+            "consultora": "ESPOP",
+            "celdas": {
+              "Oct-26": {
+                "v": 29,
+                "fila": 1736,
+                "base": "nivel2_indicadores",
+                "file_id": "1sqyEKazoQMuF5nDAeIDl1Crp0dO43qbY",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-10-05→2026-10-13",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · ESPOP · Victoria Villarruel",
+            "consultora": "ESPOP",
+            "celdas": {
+              "Oct-26": {
+                "v": 28,
+                "fila": 1738,
+                "base": "nivel2_indicadores",
+                "file_id": "1sqyEKazoQMuF5nDAeIDl1Crp0dO43qbY",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-10-05→2026-10-13",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · ESPOP · Mauricio Macri",
+            "consultora": "ESPOP",
+            "celdas": {
+              "Oct-26": {
+                "v": 26,
+                "fila": 1740,
+                "base": "nivel2_indicadores",
+                "file_id": "1sqyEKazoQMuF5nDAeIDl1Crp0dO43qbY",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-10-05→2026-10-13",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · ESPOP · Juan Grabois",
+            "consultora": "ESPOP",
+            "celdas": {
+              "Oct-26": {
+                "v": 25,
+                "fila": 1744,
+                "base": "nivel2_indicadores",
+                "file_id": "1sqyEKazoQMuF5nDAeIDl1Crp0dO43qbY",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-10-05→2026-10-13",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · ESPOP · Sergio Massa",
+            "consultora": "ESPOP",
+            "celdas": {
+              "Oct-26": {
+                "v": 23,
+                "fila": 1746,
+                "base": "nivel2_indicadores",
+                "file_id": "1sqyEKazoQMuF5nDAeIDl1Crp0dO43qbY",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-10-05→2026-10-13",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          }
+        ]
+      },
+      {
+        "titulo": "Imagen positiva · Management & Fit",
+        "modulo": "Ranking de imagen",
+        "nota": "",
+        "glosa": "imagen positiva de cada dirigente (%), no es aprobación de gestión",
+        "meses": [
+          "Nov-26"
+        ],
+        "filas": [
+          {
+            "etiqueta": "Imagen positiva · Management & Fit · Patricia Bullrich",
+            "consultora": "Management & Fit",
+            "celdas": {
+              "Nov-26": {
+                "v": 34.3,
+                "fila": 1837,
+                "base": "nivel2_indicadores",
+                "file_id": "1cmuEFkdV5dtihVQCBX4eO6Gof-jLEnLp",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-11-12→2026-11-17",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · Management & Fit · Axel Kicillof",
+            "consultora": "Management & Fit",
+            "celdas": {
+              "Nov-26": {
+                "v": 31.5,
+                "fila": 1839,
+                "base": "nivel2_indicadores",
+                "file_id": "1cmuEFkdV5dtihVQCBX4eO6Gof-jLEnLp",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-11-12→2026-11-17",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · Management & Fit · Cristina Fernández",
+            "consultora": "Management & Fit",
+            "celdas": {
+              "Nov-26": {
+                "v": 35.2,
+                "fila": 1841,
+                "base": "nivel2_indicadores",
+                "file_id": "1cmuEFkdV5dtihVQCBX4eO6Gof-jLEnLp",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-11-12→2026-11-17",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · Management & Fit · Victoria Villarruel",
+            "consultora": "Management & Fit",
+            "celdas": {
+              "Nov-26": {
+                "v": 21.3,
+                "fila": 1843,
+                "base": "nivel2_indicadores",
+                "file_id": "1cmuEFkdV5dtihVQCBX4eO6Gof-jLEnLp",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-11-12→2026-11-17",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · Management & Fit · Mauricio Macri",
+            "consultora": "Management & Fit",
+            "celdas": {
+              "Nov-26": {
+                "v": 19.2,
+                "fila": 1845,
+                "base": "nivel2_indicadores",
+                "file_id": "1cmuEFkdV5dtihVQCBX4eO6Gof-jLEnLp",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-11-12→2026-11-17",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · Management & Fit · Sergio Massa",
+            "consultora": "Management & Fit",
+            "celdas": {
+              "Nov-26": {
+                "v": 19.5,
+                "fila": 1847,
+                "base": "nivel2_indicadores",
+                "file_id": "1cmuEFkdV5dtihVQCBX4eO6Gof-jLEnLp",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-11-12→2026-11-17",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · Management & Fit · Myriam Bregman",
+            "consultora": "Management & Fit",
+            "celdas": {
+              "Nov-26": {
+                "v": 29.4,
+                "fila": 1849,
+                "base": "nivel2_indicadores",
+                "file_id": "1cmuEFkdV5dtihVQCBX4eO6Gof-jLEnLp",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-11-12→2026-11-17",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · Management & Fit · Karina Milei",
+            "consultora": "Management & Fit",
+            "celdas": {
+              "Nov-26": {
+                "v": 15.9,
+                "fila": 1851,
+                "base": "nivel2_indicadores",
+                "file_id": "1cmuEFkdV5dtihVQCBX4eO6Gof-jLEnLp",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-11-12→2026-11-17",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · Management & Fit · Diego Santilli",
+            "consultora": "Management & Fit",
+            "celdas": {
+              "Nov-26": {
+                "v": 28,
+                "fila": 1853,
+                "base": "nivel2_indicadores",
+                "file_id": "1cmuEFkdV5dtihVQCBX4eO6Gof-jLEnLp",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-11-12→2026-11-17",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          }
+        ]
+      },
+      {
+        "titulo": "Imagen positiva · Pulso Research",
+        "modulo": "Ranking de imagen",
+        "nota": "",
+        "glosa": "imagen positiva de cada dirigente (%), no es aprobación de gestión",
+        "meses": [
+          "Nov-26"
+        ],
+        "filas": [
+          {
+            "etiqueta": "Imagen positiva · Pulso Research · Javier Milei",
+            "consultora": "Pulso Research",
+            "celdas": {
+              "Nov-26": {
+                "v": 38.6,
+                "fila": 2377,
+                "base": "nivel2_indicadores",
+                "file_id": "",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-11-07→2026-11-16",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · Pulso Research · Cristina Fernández",
+            "consultora": "Pulso Research",
+            "celdas": {
+              "Nov-26": {
+                "v": 44.3,
+                "fila": 1952,
+                "base": "nivel2_indicadores",
+                "file_id": "1eoMG0IJq0ArLCUXPemLwyvuS1EDbP-C5",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-11-07→2026-11-16",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · Pulso Research · Victoria Villarruel",
+            "consultora": "Pulso Research",
+            "celdas": {
+              "Nov-26": {
+                "v": 41,
+                "fila": 1960,
+                "base": "nivel2_indicadores",
+                "file_id": "1eoMG0IJq0ArLCUXPemLwyvuS1EDbP-C5",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-11-07→2026-11-16",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · Pulso Research · Axel Kicillof",
+            "consultora": "Pulso Research",
+            "celdas": {
+              "Nov-26": {
+                "v": 39.1,
+                "fila": 1954,
+                "base": "nivel2_indicadores",
+                "file_id": "1eoMG0IJq0ArLCUXPemLwyvuS1EDbP-C5",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-11-07→2026-11-16",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · Pulso Research · Patricia Bullrich",
+            "consultora": "Pulso Research",
+            "celdas": {
+              "Nov-26": {
+                "v": 39,
+                "fila": 1956,
+                "base": "nivel2_indicadores",
+                "file_id": "1eoMG0IJq0ArLCUXPemLwyvuS1EDbP-C5",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-11-07→2026-11-16",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · Pulso Research · Sergio Massa",
+            "consultora": "Pulso Research",
+            "celdas": {
+              "Nov-26": {
+                "v": 36.3,
+                "fila": 1978,
+                "base": "nivel2_indicadores",
+                "file_id": "1eoMG0IJq0ArLCUXPemLwyvuS1EDbP-C5",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-11-07→2026-11-16",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · Pulso Research · Myriam Bregman",
+            "consultora": "Pulso Research",
+            "celdas": {
+              "Nov-26": {
+                "v": 35.1,
+                "fila": 1980,
+                "base": "nivel2_indicadores",
+                "file_id": "1eoMG0IJq0ArLCUXPemLwyvuS1EDbP-C5",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-11-07→2026-11-16",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · Pulso Research · Mauricio Macri",
+            "consultora": "Pulso Research",
+            "celdas": {
+              "Nov-26": {
+                "v": 29.8,
+                "fila": 1958,
+                "base": "nivel2_indicadores",
+                "file_id": "1eoMG0IJq0ArLCUXPemLwyvuS1EDbP-C5",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-11-07→2026-11-16",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · Pulso Research · Martín Llaryora",
+            "consultora": "Pulso Research",
+            "celdas": {
+              "Nov-26": {
+                "v": 20.1,
+                "fila": 1982,
+                "base": "nivel2_indicadores",
+                "file_id": "1eoMG0IJq0ArLCUXPemLwyvuS1EDbP-C5",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-11-07→2026-11-16",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          }
+        ]
+      },
+      {
+        "titulo": "Imagen positiva · D'Alessio",
+        "modulo": "Ranking de imagen",
+        "nota": "",
+        "glosa": "imagen positiva de cada dirigente (%), no es aprobación de gestión",
+        "meses": [
+          "Sep-26"
+        ],
+        "filas": [
+          {
+            "etiqueta": "Imagen positiva · D'Alessio · Patricia Bullrich",
+            "consultora": "D'Alessio",
+            "celdas": {
+              "Sep-26": {
+                "v": 45,
+                "fila": 1171,
+                "base": "nivel2_indicadores",
+                "file_id": "15xCCxnLfLvu_VZihlCtlLG8Izil_23de",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-10-06→2026-10-07",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · D'Alessio · Myriam Bregman",
+            "consultora": "D'Alessio",
+            "celdas": {
+              "Sep-26": {
+                "v": 39,
+                "fila": 1173,
+                "base": "nivel2_indicadores",
+                "file_id": "15xCCxnLfLvu_VZihlCtlLG8Izil_23de",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-10-06→2026-10-07",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · D'Alessio · Axel Kicillof",
+            "consultora": "D'Alessio",
+            "celdas": {
+              "Sep-26": {
+                "v": 37,
+                "fila": 1172,
+                "base": "nivel2_indicadores",
+                "file_id": "15xCCxnLfLvu_VZihlCtlLG8Izil_23de",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-10-06→2026-10-07",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · D'Alessio · Jorge Macri",
+            "consultora": "D'Alessio",
+            "celdas": {
+              "Sep-26": {
+                "v": 38,
+                "fila": 2342,
+                "base": "nivel2_indicadores",
+                "file_id": "15xCCxnLfLvu_VZihlCtlLG8Izil_23de",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-10-06→2026-10-07",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · D'Alessio · Diego Santilli",
+            "consultora": "D'Alessio",
+            "celdas": {
+              "Sep-26": {
+                "v": 37,
+                "fila": 2343,
+                "base": "nivel2_indicadores",
+                "file_id": "15xCCxnLfLvu_VZihlCtlLG8Izil_23de",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-10-06→2026-10-07",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · D'Alessio · Mauricio Macri",
+            "consultora": "D'Alessio",
+            "celdas": {
+              "Sep-26": {
+                "v": 37,
+                "fila": 2344,
+                "base": "nivel2_indicadores",
+                "file_id": "15xCCxnLfLvu_VZihlCtlLG8Izil_23de",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-10-06→2026-10-07",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · D'Alessio · Federico Sturzenegger",
+            "consultora": "D'Alessio",
+            "celdas": {
+              "Sep-26": {
+                "v": 33,
+                "fila": 2345,
+                "base": "nivel2_indicadores",
+                "file_id": "15xCCxnLfLvu_VZihlCtlLG8Izil_23de",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-10-06→2026-10-07",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · D'Alessio · Luis Caputo",
+            "consultora": "D'Alessio",
+            "celdas": {
+              "Sep-26": {
+                "v": 33,
+                "fila": 2346,
+                "base": "nivel2_indicadores",
+                "file_id": "15xCCxnLfLvu_VZihlCtlLG8Izil_23de",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-10-06→2026-10-07",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · D'Alessio · Juan Grabois",
+            "consultora": "D'Alessio",
+            "celdas": {
+              "Sep-26": {
+                "v": 32,
+                "fila": 2347,
+                "base": "nivel2_indicadores",
+                "file_id": "15xCCxnLfLvu_VZihlCtlLG8Izil_23de",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-10-06→2026-10-07",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · D'Alessio · Cristina Fernández",
+            "consultora": "D'Alessio",
+            "celdas": {
+              "Sep-26": {
+                "v": 30,
+                "fila": 1174,
+                "base": "nivel2_indicadores",
+                "file_id": "15xCCxnLfLvu_VZihlCtlLG8Izil_23de",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-10-06→2026-10-07",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · D'Alessio · Victoria Villarruel",
+            "consultora": "D'Alessio",
+            "celdas": {
+              "Sep-26": {
+                "v": 30,
+                "fila": 1175,
+                "base": "nivel2_indicadores",
+                "file_id": "15xCCxnLfLvu_VZihlCtlLG8Izil_23de",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-10-06→2026-10-07",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          }
+        ]
+      },
+      {
+        "titulo": "Imagen positiva · Zuban Córdoba",
+        "modulo": "Ranking de imagen",
+        "nota": "",
+        "glosa": "imagen positiva de cada dirigente (%), no es aprobación de gestión",
+        "meses": [
+          "Oct-26"
+        ],
+        "filas": [
+          {
+            "etiqueta": "Imagen positiva · Zuban Córdoba · Javier Milei",
+            "consultora": "Zuban Córdoba",
+            "celdas": {
+              "Oct-26": {
+                "v": 34.9,
+                "fila": 1114,
+                "base": "nivel2_indicadores",
+                "file_id": "1pKNoWnAz0S1BsTZqZnbKKJGwshJLQzpQ",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-10-16→2026-10-19",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · Zuban Córdoba · Axel Kicillof",
+            "consultora": "Zuban Córdoba",
+            "celdas": {
+              "Oct-26": {
+                "v": 46,
+                "fila": 1116,
+                "base": "nivel2_indicadores",
+                "file_id": "1pKNoWnAz0S1BsTZqZnbKKJGwshJLQzpQ",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-10-16→2026-10-19",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · Zuban Córdoba · Myriam Bregman",
+            "consultora": "Zuban Córdoba",
+            "celdas": {
+              "Oct-26": {
+                "v": 45.3,
+                "fila": 1118,
+                "base": "nivel2_indicadores",
+                "file_id": "1pKNoWnAz0S1BsTZqZnbKKJGwshJLQzpQ",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-10-16→2026-10-19",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · Zuban Córdoba · Patricia Bullrich",
+            "consultora": "Zuban Córdoba",
+            "celdas": {
+              "Oct-26": {
+                "v": 43,
+                "fila": 1119,
+                "base": "nivel2_indicadores",
+                "file_id": "1pKNoWnAz0S1BsTZqZnbKKJGwshJLQzpQ",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-10-16→2026-10-19",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · Zuban Córdoba · Cristina Fernández",
+            "consultora": "Zuban Córdoba",
+            "celdas": {
+              "Oct-26": {
+                "v": 42.5,
+                "fila": 1121,
+                "base": "nivel2_indicadores",
+                "file_id": "1pKNoWnAz0S1BsTZqZnbKKJGwshJLQzpQ",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-10-16→2026-10-19",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · Zuban Córdoba · Mauricio Macri",
+            "consultora": "Zuban Córdoba",
+            "celdas": {
+              "Oct-26": {
+                "v": 31.8,
+                "fila": 1122,
+                "base": "nivel2_indicadores",
+                "file_id": "1pKNoWnAz0S1BsTZqZnbKKJGwshJLQzpQ",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-10-16→2026-10-19",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · Zuban Córdoba · Victoria Villarruel",
+            "consultora": "Zuban Córdoba",
+            "celdas": {
+              "Oct-26": {
+                "v": 28.6,
+                "fila": 1123,
+                "base": "nivel2_indicadores",
+                "file_id": "1pKNoWnAz0S1BsTZqZnbKKJGwshJLQzpQ",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-10-16→2026-10-19",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          }
+        ]
+      },
+      {
+        "titulo": "Imagen positiva · Proyección",
+        "modulo": "Ranking de imagen",
+        "nota": "",
+        "glosa": "imagen positiva de cada dirigente (%), no es aprobación de gestión",
+        "meses": [
+          "Nov-26"
+        ],
+        "filas": [
+          {
+            "etiqueta": "Imagen positiva · Proyección · Patricia Bullrich",
+            "consultora": "Proyección",
+            "celdas": {
+              "Nov-26": {
+                "v": 40.1,
+                "fila": 1475,
+                "base": "nivel2_indicadores",
+                "file_id": "1P_43U922vyw_gFYdje1io2SPO-AH_JT1",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-11-01→2026-11-09",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · Proyección · Javier Milei",
+            "consultora": "Proyección",
+            "celdas": {
+              "Nov-26": {
+                "v": 38.9,
+                "fila": 1473,
+                "base": "nivel2_indicadores",
+                "file_id": "1P_43U922vyw_gFYdje1io2SPO-AH_JT1",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-11-01→2026-11-09",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · Proyección · Axel Kicillof",
+            "consultora": "Proyección",
+            "celdas": {
+              "Nov-26": {
+                "v": 34.4,
+                "fila": 1477,
+                "base": "nivel2_indicadores",
+                "file_id": "1P_43U922vyw_gFYdje1io2SPO-AH_JT1",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-11-01→2026-11-09",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · Proyección · Myriam Bregman",
+            "consultora": "Proyección",
+            "celdas": {
+              "Nov-26": {
+                "v": 31.7,
+                "fila": 1479,
+                "base": "nivel2_indicadores",
+                "file_id": "1P_43U922vyw_gFYdje1io2SPO-AH_JT1",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-11-01→2026-11-09",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · Proyección · Sergio Massa",
+            "consultora": "Proyección",
+            "celdas": {
+              "Nov-26": {
+                "v": 31.2,
+                "fila": 2479,
+                "base": "nivel2_indicadores",
+                "file_id": "1P_43U922vyw_gFYdje1io2SPO-AH_JT1",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-11-01→2026-11-09",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · Proyección · Jorge Macri",
+            "consultora": "Proyección",
+            "celdas": {
+              "Nov-26": {
+                "v": 27.9,
+                "fila": 2480,
+                "base": "nivel2_indicadores",
+                "file_id": "1P_43U922vyw_gFYdje1io2SPO-AH_JT1",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-11-01→2026-11-09",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · Proyección · Juan Grabois",
+            "consultora": "Proyección",
+            "celdas": {
+              "Nov-26": {
+                "v": 24.3,
+                "fila": 2481,
+                "base": "nivel2_indicadores",
+                "file_id": "1P_43U922vyw_gFYdje1io2SPO-AH_JT1",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-11-01→2026-11-09",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · Proyección · Máximo Kirchner",
+            "consultora": "Proyección",
+            "celdas": {
+              "Nov-26": {
+                "v": 22.1,
+                "fila": 2482,
+                "base": "nivel2_indicadores",
+                "file_id": "1P_43U922vyw_gFYdje1io2SPO-AH_JT1",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-11-01→2026-11-09",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · Proyección · Maximiliano Pullaro",
+            "consultora": "Proyección",
+            "celdas": {
+              "Nov-26": {
+                "v": 17.5,
+                "fila": 2483,
+                "base": "nivel2_indicadores",
+                "file_id": "1P_43U922vyw_gFYdje1io2SPO-AH_JT1",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-11-01→2026-11-09",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · Proyección · Martín Llaryora",
+            "consultora": "Proyección",
+            "celdas": {
+              "Nov-26": {
+                "v": 15.5,
+                "fila": 2484,
+                "base": "nivel2_indicadores",
+                "file_id": "1P_43U922vyw_gFYdje1io2SPO-AH_JT1",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-11-01→2026-11-09",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          }
+        ]
+      },
+      {
+        "titulo": "Imagen positiva · DC Consultores",
+        "modulo": "Ranking de imagen",
+        "nota": "",
+        "glosa": "imagen positiva de cada dirigente (%), no es aprobación de gestión · muestreo no probabilístico",
+        "meses": [
+          "Nov-26"
+        ],
+        "filas": [
+          {
+            "etiqueta": "Imagen positiva · DC Consultores · Victoria Villarruel",
+            "consultora": "DC Consultores",
+            "celdas": {
+              "Nov-26": {
+                "v": 41.9,
+                "fila": 2433,
+                "base": "nivel2_indicadores",
+                "file_id": "",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-10-28→2026-11-02",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · DC Consultores · Diego Santilli",
+            "consultora": "DC Consultores",
+            "celdas": {
+              "Nov-26": {
+                "v": 40.8,
+                "fila": 2437,
+                "base": "nivel2_indicadores",
+                "file_id": "",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-10-28→2026-11-02",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · DC Consultores · Mauricio Macri",
+            "consultora": "DC Consultores",
+            "celdas": {
+              "Nov-26": {
+                "v": 36.5,
+                "fila": 2429,
+                "base": "nivel2_indicadores",
+                "file_id": "",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-10-28→2026-11-02",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · DC Consultores · Axel Kicillof",
+            "consultora": "DC Consultores",
+            "celdas": {
+              "Nov-26": {
+                "v": 33.6,
+                "fila": 2423,
+                "base": "nivel2_indicadores",
+                "file_id": "",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-10-28→2026-11-02",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · DC Consultores · Cristina Fernández",
+            "consultora": "DC Consultores",
+            "celdas": {
+              "Nov-26": {
+                "v": 26.4,
+                "fila": 2435,
+                "base": "nivel2_indicadores",
+                "file_id": "",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-10-28→2026-11-02",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · DC Consultores · Myriam Bregman",
+            "consultora": "DC Consultores",
+            "celdas": {
+              "Nov-26": {
+                "v": 23.7,
+                "fila": 2431,
+                "base": "nivel2_indicadores",
+                "file_id": "",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-10-28→2026-11-02",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
+          },
+          {
+            "etiqueta": "Imagen positiva · DC Consultores · Sergio Massa",
+            "consultora": "DC Consultores",
+            "celdas": {
+              "Nov-26": {
+                "v": 21.3,
+                "fila": 2425,
+                "base": "nivel2_indicadores",
+                "file_id": "",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-10-28→2026-11-02",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "BAJA",
+            "nota": ""
           }
         ]
       }
@@ -16765,6 +19122,57 @@
           "categoria": "Desapruebo"
         },
         {
+          "tipo": "serie",
+          "modulo": "Imagen Milei",
+          "etiqueta": "IMG · AtlasIntel · pos",
+          "valor": 36,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "AtlasIntel",
+          "fila": 2457,
+          "base": "nivel2_indicadores",
+          "file_id": "1bR1Gu0l-K_7BpLO6AperiImVlVjCo6xR",
+          "campo": "",
+          "unidad": "%",
+          "nota": "Lectura visual del informe original.",
+          "secundaria": "",
+          "categoria": "Positiva"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "Imagen Milei",
+          "etiqueta": "IMG · AtlasIntel · neg",
+          "valor": 62,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "AtlasIntel",
+          "fila": 2458,
+          "base": "nivel2_indicadores",
+          "file_id": "1bR1Gu0l-K_7BpLO6AperiImVlVjCo6xR",
+          "campo": "",
+          "unidad": "%",
+          "nota": "Lectura visual del informe original.",
+          "secundaria": "",
+          "categoria": "Negativa"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "Gestión nacional",
+          "etiqueta": "GESTION · Proyección · aprob",
+          "valor": 42.0,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "Proyección",
+          "fila": 2478,
+          "base": "nivel2_indicadores",
+          "file_id": "1P_43U922vyw_gFYdje1io2SPO-AH_JT1",
+          "campo": "",
+          "unidad": "%",
+          "nota": "Lectura visual del informe original.",
+          "secundaria": "",
+          "categoria": "Muy bueno + Bueno"
+        },
+        {
           "tipo": "pendiente",
           "modulo": "Gestión nacional",
           "etiqueta": "Proyección octubre: solo la valoración negativa (52,4%) está en N2.",
@@ -17712,6 +20120,40 @@
           "campo": "2026-09-18→2026-09-25",
           "unidad": "%",
           "nota": "Ola con campo 18–25/09/2026 cargada en Nivel 2 con mes 9 y sin mapear; verificar: otras filas de la misma ola figuran con mes 10 (EQUIPOMIDE_2026_10_NAC).",
+          "secundaria": "",
+          "categoria": "Negativa"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "Imagen Milei",
+          "etiqueta": "IMG · AtlasIntel · pos",
+          "valor": 38,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "AtlasIntel",
+          "fila": 2455,
+          "base": "nivel2_indicadores",
+          "file_id": "1bR1Gu0l-K_7BpLO6AperiImVlVjCo6xR",
+          "campo": "",
+          "unidad": "%",
+          "nota": "Lectura visual del informe original.",
+          "secundaria": "",
+          "categoria": "Positiva"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "Imagen Milei",
+          "etiqueta": "IMG · AtlasIntel · neg",
+          "valor": 59,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "AtlasIntel",
+          "fila": 2456,
+          "base": "nivel2_indicadores",
+          "file_id": "1bR1Gu0l-K_7BpLO6AperiImVlVjCo6xR",
+          "campo": "",
+          "unidad": "%",
+          "nota": "Lectura visual del informe original.",
           "secundaria": "",
           "categoria": "Negativa"
         }
@@ -19097,6 +21539,74 @@
           "nota": "Management & Fit nov-26 (mala + muy mala); serie propia de un solo corte.",
           "secundaria": "",
           "categoria": "Negativa (mala + muy mala)"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "Gestión nacional",
+          "etiqueta": "GESTION · AtlasIntel · aprob",
+          "valor": 40.4,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "AtlasIntel",
+          "fila": 2453,
+          "base": "nivel2_indicadores",
+          "file_id": "1bR1Gu0l-K_7BpLO6AperiImVlVjCo6xR",
+          "campo": "",
+          "unidad": "%",
+          "nota": "Lectura visual del informe original.",
+          "secundaria": "",
+          "categoria": "Apruebo"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "Gestión nacional",
+          "etiqueta": "GESTION · AtlasIntel · desaprob",
+          "valor": 57.2,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "AtlasIntel",
+          "fila": 2454,
+          "base": "nivel2_indicadores",
+          "file_id": "1bR1Gu0l-K_7BpLO6AperiImVlVjCo6xR",
+          "campo": "",
+          "unidad": "%",
+          "nota": "Lectura visual del informe original.",
+          "secundaria": "",
+          "categoria": "Desapruebo"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "Imagen Milei",
+          "etiqueta": "IMG · AtlasIntel · pos",
+          "valor": 37,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "AtlasIntel",
+          "fila": 2459,
+          "base": "nivel2_indicadores",
+          "file_id": "1bR1Gu0l-K_7BpLO6AperiImVlVjCo6xR",
+          "campo": "",
+          "unidad": "%",
+          "nota": "Lectura visual del informe original.",
+          "secundaria": "",
+          "categoria": "Positiva"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "Imagen Milei",
+          "etiqueta": "IMG · AtlasIntel · neg",
+          "valor": 61,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "AtlasIntel",
+          "fila": 2460,
+          "base": "nivel2_indicadores",
+          "file_id": "1bR1Gu0l-K_7BpLO6AperiImVlVjCo6xR",
+          "campo": "",
+          "unidad": "%",
+          "nota": "Lectura visual del informe original.",
+          "secundaria": "",
+          "categoria": "Negativa"
         },
         {
           "tipo": "pendiente",
@@ -20959,7 +23469,8 @@
           "NI:1576",
           "NI:1722",
           "NI:1723",
-          "NI:2303"
+          "NI:2303",
+          "NI:2478"
         ],
         "pendiente": [
           "Proyección octubre: solo la valoración negativa (52,4%) está en N2. Necesita: cargar la positiva del ICP de octubre"
@@ -20967,9 +23478,10 @@
       },
       "Nov-26": {
         "estado": "parcial",
-        "n_fuentes": 5,
+        "n_fuentes": 6,
         "fuentes": [
           "Analogías Investigación & Estrategia",
+          "AtlasIntel",
           "Management & Fit",
           "Proyección",
           "Pulso Research",
@@ -20985,7 +23497,9 @@
           "NI:1803",
           "NI:1804",
           "NI:1948",
-          "NI:1949"
+          "NI:1949",
+          "NI:2453",
+          "NI:2454"
         ],
         "pendiente": [
           "Management & Fit sep-26: el registro de encuestar no informa el universo. La pregunta textual y la técnica quedaron acreditadas el 17/11 («Más allá de tu voto a presidente, ¿aprobás o desaprobás la gestión de Javier Milei en el gobierno nacional?»; presencial + online + CATI). Necesita: informe original de Management & Fit con el universo",
@@ -21000,9 +23514,10 @@
       "seccion": "Imagen Milei",
       "Oct-26": {
         "estado": "parcial",
-        "n_fuentes": 10,
+        "n_fuentes": 11,
         "fuentes": [
           "Analogías",
+          "AtlasIntel",
           "CELAG",
           "DC Consultores",
           "ESPOP (UdeSA)",
@@ -21033,7 +23548,9 @@
           "NI:1557",
           "NI:1573",
           "NI:1728",
-          "NI:1729"
+          "NI:1729",
+          "NI:2457",
+          "NI:2458"
         ],
         "pendiente": [
           "CB Global Data octubre (ranking LATAM): valor en gráfico, no extraíble. Necesita: relevar a mano (N2 fila 1177)"
@@ -21041,9 +23558,10 @@
       },
       "Nov-26": {
         "estado": "parcial",
-        "n_fuentes": 5,
+        "n_fuentes": 6,
         "fuentes": [
           "Analogías Investigación & Estrategia",
+          "AtlasIntel",
           "Management & Fit",
           "Proyección",
           "Pulso Research",
@@ -21059,7 +23577,9 @@
           "NI:1835",
           "NI:1836",
           "NI:1950",
-          "NI:1951"
+          "NI:1951",
+          "NI:2459",
+          "NI:2460"
         ],
         "pendiente": [
           "Vozna: imagen positiva (may 36,3 · jul 32,1 · sep 31,3), negativa (sep 63,5) y aprobación (jul 36,3 · sep 32,6) seguían escritas dentro del código de index.html, fuera de las bases. Retiradas de los gráficos. Necesita: informes de Vozna de mayo, julio y septiembre de 2026 para cargarlos en Nivel 1 y Nivel 2",
@@ -21410,8 +23930,9 @@
       },
       "Nov-26": {
         "estado": "parcial",
-        "n_fuentes": 3,
+        "n_fuentes": 4,
         "fuentes": [
+          "AtlasIntel",
           "Opinaia",
           "Proyección",
           "Zubán Córdoba"
@@ -21433,7 +23954,12 @@
           "NI:2441",
           "NI:2442",
           "NI:2443",
-          "NI:2444"
+          "NI:2444",
+          "NI:2461",
+          "NI:2462",
+          "NI:2463",
+          "NI:2464",
+          "NI:2465"
         ],
         "pendiente": [
           "Sin ranking nacional con fila en nivel 2 en el Monitor. Pulso Research (pregunta abierta, 22 categorías, N2 2100–2121) quedó cargado en la base; Management & Fit solo tiene legibles desocupación 21,9 y corrupción 18,1. Necesita: relevar a mano el ranking completo de principal problema de M&F (PDF 1cmuEFkd…, pesa más de 10 MB y no se puede bajar por el conector)"
@@ -21663,12 +24189,12 @@
       "data/bases/radar_fuentes_complementarias.tsv",
       "data/radar_mapping.json"
     ],
-    "valores_trazados": 685,
-    "nuevos": 313,
+    "valores_trazados": 773,
+    "nuevos": 322,
     "corregidos": 15,
     "retirados": 0,
     "puntuales": 0,
-    "en_series_de_evolucion": 311,
+    "en_series_de_evolucion": 390,
     "fuente_secundaria": [
       "FUENTE SECUNDARIA · Perfil (reproduce la nota de prensa de UTDT, publicada 19/11/2026) · https://www.utdt.edu/ver_nota_prensa.php?id_item_menu=6&id_nota_prensa=23683 · consultado 2026-11-27 · fuente original: UTDT, Índice de Confianza del Consumidor (campo 3–17/11, Poliarquía)",
       "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (ficha del 03/10/2026; hilo X: https://x.com/_EncuestAR_/status/2106382609651577156) · consultado 2026-11-27 · fuente original: DC Consultores",
@@ -27563,8 +30089,7 @@
       "Jul-26",
       "Ago-26",
       "Sep-26",
-      "Oct-26",
-      "Nov-26"
+      "Oct-26"
     ],
     "pos": [
       25,
@@ -27576,12 +30101,11 @@
       19,
       19,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null
+      13,
+      11,
+      9,
+      13,
+      17
     ],
     "neg": [
       50,
@@ -27593,14 +30117,13 @@
       48,
       46,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null
+      45,
+      45,
+      48,
+      50,
+      51
     ],
     "fuente": "QMonitor (fuente secundaria · comparabilidad MEDIA)",
-    "rotulo": "Evaluación economía del país · QMonitor · sep-25 a abr-26 · fuente secundaria · comparabilidad MEDIA · N2 2319–2334"
+    "rotulo": "Meses de CAMPO. sep-25 a abr-26: fuente secundaria (N2 2319–2334). jun a oct-26: informe de noviembre de QMonitor, p. 59 (fuente primaria); la lámina no incluye mayo. En las series por consultora del Monitor, QMonitor figura con el mes del informe (campo + 1)."
   }
 }

@@ -276,6 +276,11 @@ footer a{color:var(--accent)}
 .mosaic>*{min-width:0;margin-top:0!important;margin-bottom:0!important}
 .mosaic>.mos-full,.mosaic>details[open],.mosaic>.chart-wrap:has(details[open]){grid-column:1/-1}
 .mosaic>.hallazgo{height:100%}
+.mosaic.mos-par{align-items:stretch}
+[data-evolc="imagen"],[data-evolc="semaforo"],[data-evolc="agenda"]{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:12px;margin-bottom:16px;align-items:stretch}
+[data-evolc]>.chart-wrap{min-width:0;margin:0}
+@media(min-width:900px){[data-evolc].tres{grid-template-columns:repeat(3,minmax(0,1fr))}[data-evolc].tres>.chart-wrap{padding:12px}}
+[data-evolc]>.evolc-full{grid-column:1/-1}
 .mosaic.mos-sm{grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
 /* ── MOBILE ─────────────────────────────────── */
 @media(max-width:640px){
@@ -423,7 +428,7 @@ footer a{color:var(--accent)}
     <p class="source" id="srcICCICG"></p>
   </div>
   <div class="chart-wrap">
-    <div class="chart-head"><div><h3>Cómo se evalúa la economía del país · QMonitor</h3><p>Sep-25 → Abr-26 · Positiva y negativa · <strong>Fuente secundaria · comparabilidad MEDIA</strong></p></div></div>
+    <div class="chart-head"><div><h3>Cómo se evalúa la economía del país · QMonitor</h3><p>Sep-25 → Oct-26 por mes de campo · positiva y negativa · <strong>hasta abr-26 fuente secundaria · comparabilidad MEDIA</strong></p></div></div>
     <div class="chart-box med"><canvas id="chartEconoPaisQmon"></canvas></div>
     <div class="legend" id="legendEconoPaisQmon"></div>
     <p class="source" id="srcEconoPaisQmon"></p>
@@ -1205,7 +1210,7 @@ footer a{color:var(--accent)}
 
   
 
-  <div class="mosaic">
+  <div class="mosaic mos-par">
   <div class="chart-wrap">
     <div class="chart-head">
       <div><h3>Qué problemas preocupan más</h3><p>% que lo menciona entre sus principales preocupaciones · no se promedian fuentes</p></div>
@@ -1214,7 +1219,17 @@ footer a{color:var(--accent)}
     <p class="source" id="agendaRankTit"></p>
     <p class="source">Reemplaza el ranking anterior, que promediaba varias consultoras de sep-26 (52 / 44 / 38 / 24 / 19 / 16) sin fila en ninguna base. Promediar consultoras no está permitido y esos valores se retiraron el 17/11.</p>
   </div>
-  <details class="det-tab"><summary><b>Detalle por consultora · oct-26</b> · 2 fuentes · N2 1133–1137, 1145–1147</summary>
+  <div class="hallazgo" style="border-left-color:var(--warn)">
+    <div class="hallazgo-head">
+      <span class="hallazgo-dir h-mix">CAMBIO DE AGENDA</span>
+      <span class="hallazgo-src">Evidencia ALTA · 8 fuentes may–oct</span>
+    </div>
+    <div class="hallazgo-txt">
+      En mayo 2026, <strong>inflación era el problema #1</strong> en la mayoría de las mediciones. En septiembre, <strong>ingresos / empleo / salarios</strong> lidera en al menos 4 de 6 consultoras; en octubre lidera en las 2 fuentes con dato (Proyección, CELAG). El desplazamiento es consistente con el deterioro de expectativas de ingreso real documentado por D'Alessio y UDESA. En octubre, el IPC nacional subió de 1,9% a 2,2% mensual (INDEC, publicado el 12/11/2026).<br><br>
+      <em>Implicancia política</em>: el problema que el gobierno está resolviendo (inflación) dejó de ser el problema que más preocupa a la ciudadanía. La agenda de demanda social se trasladó hacia el poder adquisitivo.
+    </div>
+  </div>
+  <details class="det-tab mos-full"><summary><b>Detalle por consultora · oct-26</b> · 2 fuentes · N2 1133–1137, 1145–1147</summary>
   <div class="table-wrap">
   <table>
     <thead><tr><th>Consultora</th><th>Campo</th><th>#1</th><th>#2</th><th>#3</th><th>Tipo pregunta</th><th>Comparabilidad</th></tr></thead>
@@ -1226,7 +1241,7 @@ footer a{color:var(--accent)}
   </table>
   </div>
   </details>
-  <details class="det-tab"><summary><b>Detalle por consultora · sep-26</b> · 6 fuentes</summary>
+  <details class="det-tab mos-full"><summary><b>Detalle por consultora · sep-26</b> · 6 fuentes</summary>
   <div class="table-wrap">
   <table>
     <thead><tr><th>Consultora</th><th>Campo</th><th>#1</th><th>#2</th><th>#3</th><th>Tipo pregunta</th><th>Comparabilidad</th></tr></thead>
@@ -1265,16 +1280,6 @@ footer a{color:var(--accent)}
   </table>
   </div>
   </details>
-  <div class="hallazgo" style="border-left-color:var(--warn)">
-    <div class="hallazgo-head">
-      <span class="hallazgo-dir h-mix">CAMBIO DE AGENDA</span>
-      <span class="hallazgo-src">Evidencia ALTA · 8 fuentes may–oct</span>
-    </div>
-    <div class="hallazgo-txt">
-      En mayo 2026, <strong>inflación era el problema #1</strong> en la mayoría de las mediciones. En septiembre, <strong>ingresos / empleo / salarios</strong> lidera en al menos 4 de 6 consultoras; en octubre lidera en las 2 fuentes con dato (Proyección, CELAG). El desplazamiento es consistente con el deterioro de expectativas de ingreso real documentado por D'Alessio y UDESA. En octubre, el IPC nacional subió de 1,9% a 2,2% mensual (INDEC, publicado el 12/11/2026).<br><br>
-      <em>Implicancia política</em>: el problema que el gobierno está resolviendo (inflación) dejó de ser el problema que más preocupa a la ciudadanía. La agenda de demanda social se trasladó hacia el poder adquisitivo.
-    </div>
-  </div>
   </div>
   <div class="evolc-box" data-evolc="agenda"></div>
 
@@ -2362,7 +2367,7 @@ function renderDirigentesMosaico(box, meses, series) {
     return `<details class="det-tab dirigentes-mes"${i === 0 ? ' open' : ''}><summary><b>${esc(etiqueta)}</b></summary>
       <div class="dirigentes-mosaico">${tarjetas}</div></details>`;
   }).join('');
-  box.insertAdjacentHTML('beforeend', `<div class="chart-wrap"><div class="chart-head"><div>
+  box.insertAdjacentHTML('beforeend', `<div class="chart-wrap evolc-full"><div class="chart-head"><div>
     <h3>Imagen de otros dirigentes · evolución</h3><p>Mediciones por mes</p></div></div>${html}</div>`);
 }
 function renderEvolCharts(tab){
@@ -2386,7 +2391,7 @@ function renderEvolCharts(tab){
       while(parts.every(x=>x[pre]===parts[0][pre])&&pre<parts[0].length-1)pre++;
       while(parts.every(x=>x[x.length-1-suf]===parts[0][parts[0].length-1-suf])&&pre+suf<parts[0].length-1)suf++;
       const comun=parts[0].slice(0,pre).concat(parts[0].slice(parts[0].length-suf)).join(' · ');
-      const etiq=parts.map(x=>x.slice(pre,x.length-suf).join(' · '));
+      const etiq=parts.map(x=>x.slice(pre,x.length-suf).join(' · ').replace('Provincia de Buenos Aires','PBA').replace(' Capital)',' Cap.)'));
       const id=`evolc_${tab}_${gi}`;
       box.insertAdjacentHTML('beforeend',`<div class="chart-wrap"><div class="chart-head"><div><h3>${esc(comun||g.titulo.split(' · ')[0])} · ${esc(mes.toLowerCase())}</h3><p>${g.glosa?esc(g.glosa)+' · ':''}medición única por serie (sin corte anterior comparable) · ${esc(uni||'valor')} · no se promedian ni se comparan entre consultoras</p></div></div>
         <div class="chart-box" style="height:${Math.max(180,fs.length*30+40)}px"><canvas id="${id}"></canvas></div></div>`);
@@ -2404,7 +2409,7 @@ function renderEvolCharts(tab){
     const meses=g.meses.slice(i0,i1+1);
     const sueltas=g.filas.filter(f=>f.n===1&&g.meses.some(m=>f.celdas[m]));
     const id=`evolc_${tab}_${gi}`;
-    box.insertAdjacentHTML('beforeend',`<div class="chart-wrap"><div class="chart-head"><div><h3>${esc(g.titulo.split(' · ')[0])} · evolución</h3><p>${esc(meses[0])} → ${esc(meses[meses.length-1])} · una línea por consultora e indicador · no se promedian · clic en leyenda para filtrar${g.nota?" · "+esc(g.nota):""}</p></div></div>
+    box.insertAdjacentHTML('beforeend',`<div class="chart-wrap evolc-full"><div class="chart-head"><div><h3>${esc(g.titulo.split(' · ')[0])} · evolución</h3><p>${esc(meses[0])} → ${esc(meses[meses.length-1])} · una línea por consultora e indicador · no se promedian · clic en leyenda para filtrar${g.nota?" · "+esc(g.nota):""}</p></div></div>
       <div class="chart-box"><canvas id="${id}"></canvas></div><div class="legend" id="${id}_lg"></div>
       <p class="source">${esc(ser.map(f=>f.etiqueta+(f.nota?' ('+f.nota+')':'')).join(' · '))}${sueltas.length?' — con una sola medición, fuera del gráfico: '+esc(sueltas.slice(0,4).map(f=>f.etiqueta+' ('+Object.keys(f.celdas).join(', ').toLowerCase()+')').join(' · '))+(sueltas.length>4?' y '+(sueltas.length-4)+' más':''):''}</p></div>`);
     const cols=ser.map((_,i)=>pal[i%pal.length]);
@@ -2418,6 +2423,18 @@ function renderEvolCharts(tab){
                 y:{ticks:{font:{size:10},color:tok('--fg-dim')},grid:{color:tok('--border')}}}}});
     buildLegend(id+'_lg',id,ser.map(f=>f.etiqueta+(f.evidencia==='BAJA'?' (línea punteada: comparabilidad baja)':'')),cols);
   });
+  cerrarMosaico(box);
+}
+// un gráfico que quedaría solo en su fila ocupa todo el ancho
+function cerrarMosaico(box){
+  // gráficos de tamaño parecido quedan juntos en la misma fila
+  const alto=el=>el.classList.contains('evolc-full')?0:parseInt(el.querySelector('.chart-box')?.style.height)||300;
+  if(box.dataset.evolc==='semaforo')[...box.children].sort((x,y)=>alto(x)-alto(y)).forEach(el=>box.appendChild(el));
+  if(box.dataset.evolc==='semaforo'&&box.children.length%3===0){box.classList.add('tres');return;}
+  let abiertos=[];
+  const cerrar=()=>{if(abiertos.length%2)abiertos[abiertos.length-1].classList.add('evolc-full');abiertos=[];};
+  [...box.children].forEach(el=>el.classList.contains('evolc-full')?cerrar():abiertos.push(el));
+  cerrar();
 }
 function renderEvol(){
   document.querySelectorAll('.evol-box').forEach(box=>{

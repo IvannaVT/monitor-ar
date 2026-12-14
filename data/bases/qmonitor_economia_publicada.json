@@ -14,8 +14,7 @@
       "Jul-26",
       "Ago-26",
       "Sep-26",
-      "Oct-26",
-      "Nov-26"
+      "Oct-26"
     ],
     "pos": [
       25,
@@ -27,12 +26,11 @@
       19,
       19,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null
+      13,
+      11,
+      9,
+      13,
+      17
     ],
     "neg": [
       50,
@@ -44,15 +42,14 @@
       48,
       46,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null
+      45,
+      45,
+      48,
+      50,
+      51
     ],
     "fuente": "QMonitor (fuente secundaria · comparabilidad MEDIA)",
-    "rotulo": "Evaluación economía del país · QMonitor · sep-25 a abr-26 · fuente secundaria · comparabilidad MEDIA · N2 2319–2334"
+    "rotulo": "Meses de CAMPO. sep-25 a abr-26: fuente secundaria (N2 2319–2334). jun a oct-26: informe de noviembre de QMonitor, p. 59 (fuente primaria); la lámina no incluye mayo. En las series por consultora del Monitor, QMonitor figura con el mes del informe (campo + 1)."
   },
   "pregunta": {
     "modulo": "Economía del país · evaluación",
