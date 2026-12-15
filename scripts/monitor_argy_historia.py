@@ -39,11 +39,14 @@ def parse_history(raw, row):
     sid=row["id"]
     for field,expected in {
         "id":sid,"unidad":row["unidad"],"frecuencia":row["frecuencia"],
-        "descripcion":row["descripcion_original"],"fuente":row["fuente_original_declarada"],
+        "descripcion":row["descripcion_original"],
         "desestacionalizacion":row["desestacionalizacion"],
         "ultimaFecha":row["periodo_inicio_o_fecha"],"ultimoValor":row["valor"]
     }.items():
         require(d.get(field)==expected,sid+": catálogo/detalle discrepan: "+field)
+    # El detalle añade archivos de origen al objeto fuente; exigir coincidencia de los campos del catálogo y preservar detalle original por huella.
+    source=d.get("fuente",{})
+    require(all(source.get(k)==v for k,v in row["fuente_original_declarada"].items()),sid+": fuente declarada discrepante")
     require(d.get("frescura")=="vigente",sid+": detalle no vigente")
     points=[]
     for p in d["puntos"]:
