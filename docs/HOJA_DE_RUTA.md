@@ -34,3 +34,7 @@ La futura implementación deberá impedir imputaciones sin fecha acreditada, emp
 ## Reanudación y mantenimiento
 
 Retomar desde el primer paso pendiente, consultando la versión vigente y las reglas. No iniciar otra auditoría general. Registrar al cierre fecha, alcance, commit/PR, pruebas, decisiones y pendientes. No publicar sin autorización. Los detalles de acceso a fuentes internas permanecen en el entorno de trabajo autorizado.
+
+## Actualización de estado — 15/12/2026
+
+P1 cerrada (PR #108). P2.1 diseño y contrato documentados; P2.2 captura de N1/N2 y precontrol de duplicados completados para este alcance; P2.3 motor P2 estricto implementado como candidato aislado, pruebas exitosas. P2.4 pendiente: revisión de las 226 diferencias de representación histórica, resolución de reservas e identidades pendientes mediante evidencia ya disponible, mapping y adaptación de las dependencias de IMG/GESTION/PARES. No sustituir las series del sitio por el candidato estricto todavía. P3 y P4 siguen pendientes. Ver [candidato P2](P2_CANDIDATO_20261215.md) y bitácora; no confundir el artefacto candidato con publicación ni iniciar nuevos despliegues.
