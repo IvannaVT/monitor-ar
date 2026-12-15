@@ -49,3 +49,7 @@ Alcance autorizado: crear rama `docs/monitor-ar-gobernanza`, centralizar reglas,
 ### Resultado del precontrol
 
 Commit técnico 6095a80f3233b311901e84e15f1d82bb3d275188; [ejecución 49642022486](https://github.com/IvannaVT/monitor-ar/actions/runs/49642022486) completada con éxito: tres pruebas específicas y nueve pruebas del build vigente. La regeneración acotada modifica EVOL, PARES y PREGUNTAS_ESPECIFICAS; conserva IMG, GESTION, CONS, ICC, ICG, IPC, IPC_FULL, IPCBA_FULL y los ejes comprobados. Ningún duplicado confirmado aparece en trazabilidad N2. Artefacto temporal opinion-precontrol-no-publicable (ID 16925699595, vence 2027-01-14T20:39:28Z). Las altas del nuevo lote no se integraron; se mantiene el bloqueo de conciliación N1. Sin PR ni publicación.
+
+### Aclaración posterior de la titular — 15/12/2026
+
+Ivanna informó que retiró el informe ICC de la ubicación incorrecta. Esto explica la ausencia de la ficha observada; se cancela la solicitud de búsqueda adicional a Claude por ese motivo. No se interpreta la retirada como invalidación de las cifras. El ICC ya publicado se conserva sin cambios; las seis observaciones N2 del lote permanecen en reserva para sustituir su trazabilidad hasta acreditar la ubicación y vinculación documental correctas. No recrear la ficha ni modificar N1/N2 sin autorización. La incidencia ICC no bloquea la implementación técnica P2 ni el tratamiento de los demás estudios conforme a sus reservas. No constituye cierre de conciliación documental del ICC ni autorización de publicación.
