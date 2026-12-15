@@ -1,0 +1,36 @@
+# Monitor AR — hoja de ruta de imagen y gestión
+
+**Corte:** 14/12/2026. **Estado:** auditoría documental y control de escritura cerrados según los informes de Claude; diagnóstico técnico de solo lectura realizado por ChatGPT. Consolidación documental propuesta en rama independiente; pendiente revisión y fusión autorizada. No se ha implementado la corrección del generador.
+
+Consultar [reglas metodológicas](REGLAS_METODOLOGICAS.md), [circuito de datos](MONITOR_AR_DATOS.md) y [bitácora](BITACORA_MONITOR_AR.md). No repetir la auditoría documental general.
+
+## Punto de partida
+
+- N1 y N2 actualizados y controlados según el informe de cierre de Claude; 19 pares favorables y 17 desfavorables recuperados, no equivalentes a pares publicables. No se reclasificaron todos individualmente.
+- Diagnóstico del código y auditoría documental del repositorio: commit de referencia `ca3016481131b6e2d5daecd0e0aab6dcdbdf7125`, verificado como main en P0. Confirmar nuevamente antes de intervenir.
+- Las reglas nuevas no están aún implementadas en el generador. Los pendientes documentales se preservan sin bloquear el diseño técnico.
+
+## Secuencia de trabajo
+
+| Etapa | Acción | Estado al corte |
+| --- | --- | --- |
+| P0 | Inventario documental y lectura del código vigente | Cerrada |
+| P1 | Consolidar reglas, hoja de ruta y bitácora; actualizar README y procedimiento | Rama documental, revisión pendiente |
+| P2.1 | Confirmar versión vigente y diseñar esquema de metadatos y validaciones | Pendiente |
+| P2.2 | Abrir rama de implementación autorizada; preparar extractos N1/N2 con publicación, identidad de ola, universo, evidencia, duplicados y estado de validación; preservar maestros | Pendiente |
+| P2.3 | Corregir `scripts/pares_imagen_gestion.py` y `scripts/build_radar_data.py` | Pendiente |
+| P2.4 | Revisar `data/radar_mapping.json` (212 asignaciones IMG/GESTION al commit de referencia); adaptar ejes a diciembre de 2026 y revisar dependencias | Pendiente |
+| P3.1 | Pruebas de fecha, olas, universos, duplicados, reservas, colisiones mensuales y consistencia transversal; comparar cobertura y documentar retiros | Pendiente |
+| P3.2 | Regenerar una vez el JSON candidato tras controles; comprobar reproducibilidad y ausencia de cambios ajenos | Pendiente |
+| P3.3 | Deploy Preview, revisión visual y funcional en escritorio/móvil, revisión humana | Pendiente |
+| P4 | Publicar solo con autorización explícita, verificar despliegue y registrar resultado | Pendiente |
+
+## Alcance y criterios de aceptación
+
+Solo imagen presidencial, gestión y pares. No modificar bases maestras, diseño visual, economía, intención de voto, escucha social, inflación, Monitor LEG ni otros módulos; si una dependencia compartida requiere cambio fuera del alcance, elevarlo antes. Verificar que los paneles y tablas afectados se refieran a las mismas olas y fechas, y que los no afectados conserven sus datos.
+
+La futura implementación deberá impedir imputaciones sin fecha acreditada, emparejamientos sin universo o identidad suficiente y duplicados confirmados; conservar datos excluidos en auditoría. No resolver colisiones ni reservas por selección arbitraria. Comparar cobertura anterior y candidata y elevar las decisiones de publicación con reserva. Mantener los controles existentes, adaptando los que presuponen ejes hasta noviembre exclusivamente en el ámbito autorizado.
+
+## Reanudación y mantenimiento
+
+Retomar desde el primer paso pendiente, consultando la versión vigente y las reglas. No iniciar otra auditoría general. Registrar al cierre fecha, alcance, commit/PR, pruebas, decisiones y pendientes. No publicar sin autorización. Los detalles de acceso a fuentes internas permanecen en el entorno de trabajo autorizado.
