@@ -16,3 +16,10 @@ Alcance: aprobado por la titular tras I2/L1; Data CP y Legiscaba diferidos. Netl
 - GitHub Actions: https://github.com/IvannaVT/monitor-ar/actions/runs/49602447098, job 152749169358, éxito. Doce pruebas unitarias aprobadas; extracción real: 13 altas iniciales; repetición del mismo catálogo: 0 eventos y estado idéntico byte a byte. Revisiones y períodos nuevos fueron probados con fixtures sintéticos, no con revisiones reales todavía.
 - Artefacto monitor-argy-candidato ID 16908799968, vence 14/01/2027 17:27:05 UTC. Incluye estado y original por huella.
 - Main comprobado sin cambios: b08787925db473973ce58d771b281eba04699281. No se habilitó cron ni escritura de GitHub Actions. No se alteró interfaz pública ni se abrió PR.
+
+## E4 — Tendencias y presentación (15/12/2026)
+
+- Aprobado: flechas de variación respecto de período anterior comparable, magnitud en p.p., color según dirección económica y neutralidad para crédito y tasa. Huecos sin interpolación. Minigráficos de observaciones reales.
+- Primera ejecución E4 detectó diferencias en el objeto fuente del catálogo y detalle; se corrigió el control para exigir coincidencia de campos comunes, admitiendo metadata adicional del detalle, con originales por SHA-256. Se recuperaron 11 de 11 series visibles; diez pruebas unitarias aprobadas. IPC de control excluido de las tarjetas.
+- Decisión UX explícita de la titular: no mencionar Monitor Argy en pantalla principal; fuente y metodología detrás de enlaces desplegables, preservando atribución. Subtítulo autorizado: «BCRA · variaciones reales calculadas». No afirmar que el intermediario es fuente propia de Monitor AR. Identificación de estimación y unidad visible cuando corresponda.
+- Candidato con cambios UX: commit be900165cd1f401e4da26742c2a0899127fc3aa7, ejecución https://github.com/IvannaVT/monitor-ar/actions/runs/49605511095 completada con éxito. Vista independiente, no integrada en index.html. Main sin cambios (b08787925db473973ce58d771b281eba04699281); sin cron ni producción. Cotejo primario, licencia y almacenamiento permanente siguen pendientes.
