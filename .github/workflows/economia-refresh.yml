@@ -1,9 +1,12 @@
-# E6: restauración y prueba incremental de una ejecución anterior, sin cron.
-name: E6 - Restaurar y actualizar candidato económico
+# E7: recuperar el último lote válido, sin cron ni publicación.
+name: E7 - Actualización económica incremental
 on:
   push:
     branches: ['feat/economia-monitor-argy']
     paths: ['scripts/actualizar_economia_candidata.py','.github/workflows/economia-refresh.yml']
+concurrency:
+  group: economia-candidata-${{ github.ref }}
+  cancel-in-progress: false
 permissions:
   contents: read
   actions: read
@@ -16,14 +19,51 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Seleccionar último artefacto exitoso no vencido
+        id: anterior
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import datetime as dt, json, os
+          from urllib.request import Request,urlopen
+          base=os.environ["GITHUB_API_URL"]+"/repos/"+os.environ["GITHUB_REPOSITORY"]
+          def api(path):
+              with urlopen(Request(base+path,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json","User-Agent":"MonitorAR-CI"}),timeout=30) as r:
+                  return json.load(r)
+          # Nunca seleccionar fallos, otra rama, ni una ejecución que aún está escribiendo.
+          runs=api("/actions/workflows/economia-refresh.yml/runs?branch=feat%2Feconomia-monitor-argy&status=success&per_page=50")["workflow_runs"]
+          found=None
+          for run in sorted(runs,key=lambda r:r["created_at"],reverse=True):
+              if run["id"]==int(os.environ["GITHUB_RUN_ID"]):
+                  continue
+              a=api("/actions/runs/"+str(run["id"])+"/artifacts")["artifacts"]
+              available=[x for x in a if x["name"] in ("economia-candidata-e7","economia-candidata-e6") and not x["expired"]]
+              if len(available)==1:
+                  found=(run["id"],available[0]["name"])
+                  break
+          if not found:
+              raise SystemExit("Sin lote previo válido: restaurar respaldo privado antes de continuar")
+          with open(os.environ["GITHUB_OUTPUT"],"a") as out:
+              print("run_id="+str(found[0]),file=out)
+              print("nombre="+found[1],file=out)
+          print("Lote previo:",found)
+          PY
       - uses: actions/download-artifact@v4
         with:
-          name: economia-candidata-e4
-          run-id: 49605511095
+          name: ${{ steps.anterior.outputs.nombre }}
+          run-id: ${{ steps.anterior.outputs.run_id }}
           github-token: ${{ github.token }}
           path: artifacts/previo/
-      - name: Restaurar, verificar huellas y refrescar catálogo
-        run: python scripts/actualizar_economia_candidata.py --previo artifacts/previo --salida artifacts/actualizado
+      - name: Restaurar, verificar y actualizar
+        shell: bash
+        run: |
+          # Revisión amplia semanal; las demás consultas solo descargan detalles ante cambios.
+          args=()
+          if [ "$(TZ=America/Argentina/Buenos_Aires date +%u)" = "5" ]; then
+            args+=(--historia-completa)
+          fi
+          python scripts/actualizar_economia_candidata.py --previo artifacts/previo --salida artifacts/actualizado "${args[@]}"
       - name: Comprobar rechazo de archivo dañado y ausencia de salida inválida
         run: |
           PYTHONPATH=scripts python - <<'PY'
@@ -49,7 +89,7 @@ jobs:
           PY
       - uses: actions/upload-artifact@v4
         with:
-          name: economia-candidata-e6
+          name: economia-candidata-e7
           path: artifacts/actualizado/
-          retention-days: 30
+          retention-days: 90
           if-no-files-found: error
