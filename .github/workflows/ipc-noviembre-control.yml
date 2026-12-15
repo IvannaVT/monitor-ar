@@ -1,0 +1,48 @@
+# Control puntual de noviembre de 2026; no publicación.
+name: IPC noviembre - contraste oficial
+on:
+  push:
+    branches: ['feat/ipc-noviembre-2026']
+    paths: ['.github/workflows/ipc-noviembre-control.yml']
+permissions:
+  contents: read
+jobs:
+  verificar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install openpyxl==3.1.5
+      - name: Verificar dato comunicado contra serie nacional oficial
+        run: |
+          PYTHONPATH=scripts python - <<'PY'
+          from extract_inflacion import INDEC, download, parse_indec
+          import datetime as dt, hashlib, json
+          from pathlib import Path
+          from decimal import Decimal, ROUND_HALF_UP
+          raw,_=download(INDEC)
+          rows=parse_indec(raw)
+          last=max(rows,key=lambda r:r["periodo_referencia"])
+          result={"consulta_utc":dt.datetime.now(dt.timezone.utc).isoformat(),"fuente":INDEC,"sha256":hashlib.sha256(raw).hexdigest(),"periodo_solicitado":"2026-11","valor_comunicado_titular":1.5,"ultimo_periodo_disponible":last["periodo_referencia"],"estado":"pendiente","publicable":False}
+          nov=[r for r in rows if r["periodo_referencia"]=="2026-11"]
+          if nov:
+              result["observacion_oficial"]=nov[0]
+              value=nov[0]["variacion_mensual"]
+              if value is not None and Decimal(str(value)).quantize(Decimal(".1"),rounding=ROUND_HALF_UP)==Decimal("1.5"):
+                  result["estado"]="coincide_serie_oficial"
+              else:
+                  result["estado"]="discrepancia"
+          out=Path("artifacts/ipc")
+          out.mkdir(parents=True,exist_ok=True)
+          (out/"original.csv").write_bytes(raw)
+          (out/"control.json").write_text(json.dumps(result,ensure_ascii=False,indent=2))
+          print(json.dumps(result,ensure_ascii=False))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ipc-noviembre-control
+          path: artifacts/ipc/
+          retention-days: 30
