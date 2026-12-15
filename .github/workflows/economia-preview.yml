@@ -1,0 +1,37 @@
+# E5: integración exclusivamente en copia local del sitio, sin despliegue.
+name: E5 - Vista integrada de economía
+on:
+  push:
+    branches: ['feat/economia-monitor-argy']
+    paths: ['scripts/integrar_economia_candidata.py','.github/workflows/economia-preview.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  preview:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validar sitio vigente sin cambios
+        run: bash scripts/build_site.sh
+      - uses: actions/download-artifact@v4
+        with:
+          name: economia-candidata-e4
+          run-id: 49605511095
+          github-token: ${{ github.token }}
+          path: artifacts/monitor-argy/
+      - name: Preparar copia candidata y verificar límites
+        shell: bash
+        run: |
+          python scripts/integrar_economia_candidata.py --site _site --report artifacts/monitor-argy/tendencias.json
+          git diff --exit-code
+      - uses: actions/upload-artifact@v4
+        with:
+          name: monitor-ar-preview-e5
+          path: _site/
+          retention-days: 14
+          if-no-files-found: error
