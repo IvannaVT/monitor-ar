@@ -1,0 +1,99 @@
+# I1: prueba puntual, no publicación ni programación recurrente.
+# Alcance autorizado el 15/12/2026; Netlify detenido según captura de titular.
+# Fuentes: Data CP, Cámara de Diputados y Senado (CC BY 4.0).
+name: I1 - Prueba Data CP
+on:
+  push:
+    branches: ['test/datacp-i1']
+    paths: ['.github/workflows/prueba-datacp.yml']
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Comprobar exportaciones públicas de Data CP
+        run: |
+          python - <<'PY'
+          import csv
+          import datetime as dt
+          import hashlib
+          import io
+          import json
+          from pathlib import Path
+          from urllib.request import Request, urlopen
+
+          base = "https://www.datacp.ar/api/congreso/export/"
+          paths = {
+              "leyes_clave_resultados": "leyes-clave/resultados",
+              "proyectos_serie": "proyectos/serie",
+          }
+          out = Path("artifacts/datacp")
+          out.mkdir(parents=True, exist_ok=True)
+          results = []
+          for name, route in paths.items():
+              result = {"dataset": name, "estado": "no_verificado", "intentos": []}
+              for fmt in ("json", "csv"):
+                  url = base + route + "?format=" + fmt
+                  attempt = {"url": url, "formato": fmt, "consulta_utc": dt.datetime.now(dt.timezone.utc).isoformat()}
+                  result["intentos"].append(attempt)
+                  try:
+                      with urlopen(Request(url, headers={"Accept": "application/json" if fmt == "json" else "text/csv", "User-Agent":"MonitorAR-data-test/0.1"}), timeout=35) as response:
+                          attempt["http"] = response.status
+                          attempt["content_type"] = response.headers.get("Content-Type", "")
+                          raw = response.read(10_000_001)
+                      if len(raw) > 10_000_000:
+                          raise ValueError("Respuesta supera límite de prueba")
+                      if fmt == "json":
+                          doc = json.loads(raw)
+                          if isinstance(doc, list):
+                              rows = doc
+                              attempt["estructura"] = "lista"
+                          elif isinstance(doc, dict):
+                              attempt["claves_raiz"] = sorted(doc)
+                              candidates = [(k,v) for k,v in doc.items() if isinstance(v,list) and v and isinstance(v[0],dict)]
+                              if len(candidates) != 1:
+                                  raise ValueError("Estructura de filas no identificada sin ambigüedad")
+                              key, rows = candidates[0]
+                              attempt["estructura"] = key
+                          else:
+                              raise ValueError("JSON no tabular")
+                          if not rows or not all(isinstance(r,dict) and r for r in rows):
+                              raise ValueError("Sin registros tabulares")
+                          columns = sorted(set().union(*(r.keys() for r in rows)))
+                      else:
+                          decoded = raw.decode("utf-8-sig")
+                          dialect = csv.Sniffer().sniff(decoded[:8192], delimiters=",;\t")
+                          reader = csv.DictReader(io.StringIO(decoded), dialect=dialect)
+                          columns = reader.fieldnames
+                          rows = list(reader)
+                          if not columns or len(columns) < 2 or len(set(columns)) != len(columns) or not rows or any(None in r or any(v is None for v in r.values()) for r in rows):
+                              raise ValueError("CSV vacío o irregular")
+                      if len(columns) < 2:
+                          raise ValueError("Respuesta no tabular")
+                      attempt.update({"estado": "estructura_recuperada", "filas":len(rows), "campos":columns, "sha256":hashlib.sha256(raw).hexdigest()})
+                      (out / (name + "." + fmt)).write_bytes(raw)
+                      # No inferir que un dataset agregado contiene votos individuales o expedientes.
+                      result["estado"] = "estructura_recuperada_no_publicable"
+                  except Exception as exc:
+                      attempt.update({"estado":"fallo", "error":str(exc)[:500]})
+                  print(json.dumps({"dataset":name, **attempt}, ensure_ascii=False), flush=True)
+                  if attempt["estado"] == "estructura_recuperada":
+                      break
+              results.append(result)
+          report = {"estado":"prueba_no_publicable", "proveedor":"Data CP", "fuentes_primarias":"HCDN / HCS", "resultados":results}
+          (out/"informe.json").write_text(json.dumps(report, ensure_ascii=False, indent=2),encoding="utf-8")
+          if any(r["estado"] == "no_verificado" for r in results):
+              raise SystemExit("Una o más exportaciones no recuperadas")
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: prueba-datacp
+          path: artifacts/datacp/
+          retention-days: 7
+          if-no-files-found: error
