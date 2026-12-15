@@ -70,6 +70,15 @@
       "grupos": [
         "CONS"
       ]
+    },
+    "MIIA": {
+      "mes": "Nov-26",
+      "series": [
+        "IPC_IA"
+      ]
+    },
+    "MBRECHA": {
+      "mes": "Nov-26"
     }
   },
   "nuevas_series": {
@@ -2513,6 +2522,41 @@
       "fila": 2486,
       "rotulo": "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (ficha del 04/09/2026, registro sin URL propia en el listado) · consultado 2026-12-14 · fuente original: RDT Consultores",
       "nota": "Campo del 21 al 24 de agosto de 2026. Sin informe primario en Drive."
+    },
+    {
+      "modulo": "IPC Nación",
+      "ruta": "IPC",
+      "eje": "MIPC",
+      "fuente_complementaria": "IPC_INDEC_NOV26_MENSUAL",
+      "nota": "INDEC, informe técnico publicado 15/12/2026, p. 3; lectura visual directa del PDF oficial. Período noviembre 2026."
+    },
+    {
+      "modulo": "IPC Nación",
+      "ruta": "IPC_FULL",
+      "eje": "MINFL",
+      "fuente_complementaria": "IPC_INDEC_NOV26_MENSUAL",
+      "nota": "INDEC, informe técnico publicado 15/12/2026, p. 3; lectura visual directa del PDF oficial. Período noviembre 2026."
+    },
+    {
+      "modulo": "IPC Nación",
+      "ruta": "IPC_ACUM",
+      "eje": "MIPCACUM",
+      "fuente_complementaria": "IPC_INDEC_NOV26_ACUMULADA",
+      "nota": "INDEC, informe técnico publicado 15/12/2026, p. 3; lectura visual directa del PDF oficial. Período noviembre 2026."
+    },
+    {
+      "modulo": "IPC Nación",
+      "ruta": "IPC_IA",
+      "eje": "MIIA",
+      "fuente_complementaria": "IPC_INDEC_NOV26_INTERANUAL",
+      "nota": "INDEC, informe técnico publicado 15/12/2026, p. 3; lectura visual directa del PDF oficial. Período noviembre 2026."
+    },
+    {
+      "modulo": "IPC Nación",
+      "ruta": "IPC_IA_9",
+      "eje": "MIPCACUM",
+      "fuente_complementaria": "IPC_INDEC_NOV26_INTERANUAL",
+      "nota": "INDEC, informe técnico publicado 15/12/2026, p. 3; lectura visual directa del PDF oficial. Período noviembre 2026."
     }
   ],
   "retiros": [],
@@ -6548,19 +6592,7 @@
       ]
     }
   ],
-  "calendario": [
-    {
-      "modulo": "IPC Nación",
-      "mes": "Nov-26",
-      "icono": "📊",
-      "nombre": "IPC Nacional",
-      "periodo": "nov-26",
-      "fecha": "15 dic · 16:00",
-      "fuente": "INDEC",
-      "metodo": "calendario oficial INDEC, vía monitorargy.com (MCP, herramienta calendario, consultado 2026-11-11)",
-      "clase": "upcoming"
-    }
-  ],
+  "calendario": [],
   "encabezado_publicados": [
     {
       "icono": "📊",
@@ -6569,7 +6601,7 @@
       "eje": "MIPC",
       "unidad": "%",
       "fuente": "INDEC",
-      "fecha": "12 nov",
+      "fecha": "15 dic",
       "clase_valor": "pos"
     },
     {

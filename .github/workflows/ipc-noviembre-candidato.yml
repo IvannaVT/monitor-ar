@@ -1,0 +1,34 @@
+name: IPC noviembre - candidato verificado
+on:
+  push:
+    branches: ['feat/ipc-noviembre-2026']
+    paths: ['data/radar_mapping.json','data/bases/radar_fuentes_complementarias.tsv','index.html','tests/test_ipc_noviembre_candidato.py','.github/workflows/ipc-noviembre-candidato.yml']
+permissions:
+  contents: read
+jobs:
+  validar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generar y validar candidato aislado
+        run: |
+          cp data/radar_data.json /tmp/antes.json
+          python3 scripts/build_radar_data.py
+          python3 -m unittest discover -s tests -p test_ipc_noviembre_candidato.py
+          bash scripts/build_site.sh
+          python3 - <<'PY'
+          import json
+          a=json.load(open('/tmp/antes.json')); b=json.load(open('data/radar_data.json'))
+          for k in ['IMG','GESTION','PARES','CONS','ICC','ICG','IPCBA_FULL','IPCBA_ACUM_FULL','IPCBA_IA_9']:
+              assert a[k]==b[k],f'Cambio ajeno: {k}'
+          print('Series de opinión, confianza y CABA preservadas')
+          print('Claves modificadas:',[k for k in b if a.get(k)!=b[k]])
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ipc-noviembre-candidato-no-publicable
+          path: |
+            _site/
+            data/radar_trazabilidad.csv
+          retention-days: 30

@@ -23,3 +23,6 @@ IPCBA_2026_11_BIENES	IDECBA_IPCBA_2026_11_CABA	Nov-26	2026-11-01→2026-11-30	ID
 IPCBA_2026_11_SERVICIOS	IDECBA_IPCBA_2026_11_CABA	Nov-26	2026-11-01→2026-11-30	IDECBA	ECONO_IPCBA_SERVICIOS_CABA	Servicios	2.3	%	https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/12/ir_2026_2077.pdf	
 IPCBA_2026_11_ESTACIONALES	IDECBA_IPCBA_2026_11_CABA	Nov-26	2026-11-01→2026-11-30	IDECBA	ECONO_IPCBA_ESTACIONALES_CABA	Estacionales	-4.4	%	https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/12/ir_2026_2077.pdf	
 IPCBA_2026_11_REGULADOS	IDECBA_IPCBA_2026_11_CABA	Nov-26	2026-11-01→2026-11-30	IDECBA	ECONO_IPCBA_REGULADOS_CABA	Regulados	2.9	%	https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/12/ir_2026_2077.pdf	
+IPC_INDEC_NOV26_MENSUAL	INDEC_IPC_2026_11	Nov-26		INDEC	IPC_INDEC_VAR_MENSUAL	Nivel general	1.5	%	https://www.indec.gob.ar/uploads/informesdeprensa/ipc_12_26B18011914A.pdf	
+IPC_INDEC_NOV26_ACUMULADA	INDEC_IPC_2026_11	Nov-26		INDEC	IPC_INDEC_VAR_ACUMULADA	Nivel general	28.3	%	https://www.indec.gob.ar/uploads/informesdeprensa/ipc_12_26B18011914A.pdf	
+IPC_INDEC_NOV26_INTERANUAL	INDEC_IPC_2026_11	Nov-26		INDEC	IPC_INDEC_VAR_INTERANUAL	Nivel general	31.9	%	https://www.indec.gob.ar/uploads/informesdeprensa/ipc_12_26B18011914A.pdf	
