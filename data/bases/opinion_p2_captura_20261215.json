@@ -95,7 +95,7 @@
       "evidencia_publicacion": null,
       "fila_n1": 149,
       "id_ola": null,
-      "medida": "aprobacion_gestion",
+      "medida": "valoracion_gestion",
       "duplicado_de": null,
       "estado_origen": "recuperado",
       "fuente": "informe",
@@ -127,7 +127,7 @@
       "evidencia_publicacion": null,
       "fila_n1": 149,
       "id_ola": null,
-      "medida": "aprobacion_gestion",
+      "medida": "valoracion_gestion",
       "duplicado_de": null,
       "estado_origen": "recuperado",
       "fuente": "informe",
@@ -353,20 +353,21 @@
       "universo_acreditado": true,
       "campo_inicio": "2026-05-29",
       "campo_fin": "2026-05-30",
-      "publicacion_original": null,
-      "evidencia_publicacion": null,
+      "publicacion_original": "2026-06-09",
+      "evidencia_publicacion": "N1 22, publicación verificada en cierre documental 14/12; informe original de mayo identificado, filas N2 del mismo documento y campo.",
       "fila_n1": 22,
-      "id_ola": null,
+      "id_ola": "DAlessio|2026-05|N1:22",
       "medida": "valoracion_gestion",
       "duplicado_de": null,
       "estado_origen": "recuperado",
       "fuente": "informe",
       "comparabilidad_original": "ALTA -- serie propia mensual de la consultora",
       "reserva": [],
-      "motivos": [
-        "Identidad de ola no acreditada por coincidencia de campo; no trasladar fecha de una serie retrospectiva"
-      ],
-      "retrospectiva": null
+      "motivos": [],
+      "retrospectiva": null,
+      "fila_n1_fuente": 22,
+      "equivalencia_par_acreditada": "DAlessio_mayo_fav",
+      "evidencia_equivalencia_par": "Informe de cierre documental 14/12: par específico comparable sin reserva. No equipara valoración con aprobación en otras series."
     },
     {
       "fila": 161,
@@ -385,20 +386,19 @@
       "universo_acreditado": true,
       "campo_inicio": "2026-05-29",
       "campo_fin": "2026-05-30",
-      "publicacion_original": null,
-      "evidencia_publicacion": null,
+      "publicacion_original": "2026-06-09",
+      "evidencia_publicacion": "N1 22, publicación verificada en cierre documental 14/12; informe original de mayo identificado, filas N2 del mismo documento y campo.",
       "fila_n1": 22,
-      "id_ola": null,
+      "id_ola": "DAlessio|2026-05|N1:22",
       "medida": "valoracion_gestion",
       "duplicado_de": null,
       "estado_origen": "recuperado",
       "fuente": "informe",
       "comparabilidad_original": "ALTA -- serie propia mensual de la consultora",
       "reserva": [],
-      "motivos": [
-        "Identidad de ola no acreditada por coincidencia de campo; no trasladar fecha de una serie retrospectiva"
-      ],
-      "retrospectiva": null
+      "motivos": [],
+      "retrospectiva": null,
+      "fila_n1_fuente": 22
     },
     {
       "fila": 172,
@@ -417,20 +417,21 @@
       "universo_acreditado": true,
       "campo_inicio": "2026-05-29",
       "campo_fin": "2026-05-30",
-      "publicacion_original": null,
-      "evidencia_publicacion": null,
+      "publicacion_original": "2026-06-09",
+      "evidencia_publicacion": "N1 22, publicación verificada en cierre documental 14/12; informe original de mayo identificado, filas N2 del mismo documento y campo.",
       "fila_n1": 22,
-      "id_ola": null,
+      "id_ola": "DAlessio|2026-05|N1:22",
       "medida": "imagen_personal",
       "duplicado_de": null,
       "estado_origen": "recuperado",
       "fuente": "informe",
       "comparabilidad_original": "MEDIA -- sin serie previa embebida en este documento (sí existe evolutivo jun-2024 en adelante mencionado en el informe",
       "reserva": [],
-      "motivos": [
-        "Identidad de ola no acreditada por coincidencia de campo; no trasladar fecha de una serie retrospectiva"
-      ],
-      "retrospectiva": null
+      "motivos": [],
+      "retrospectiva": null,
+      "fila_n1_fuente": 22,
+      "equivalencia_par_acreditada": "DAlessio_mayo_fav",
+      "evidencia_equivalencia_par": "Informe de cierre documental 14/12: par específico comparable sin reserva. No equipara valoración con aprobación en otras series."
     },
     {
       "fila": 180,
@@ -1254,20 +1255,19 @@
       "universo_acreditado": true,
       "campo_inicio": "2026-08-28",
       "campo_fin": "2026-08-30",
-      "publicacion_original": null,
-      "evidencia_publicacion": null,
+      "publicacion_original": "2026-09-08",
+      "evidencia_publicacion": "N1 175, publicación verificada 14/12; informe propio de agosto y mismas fechas de campo en N2. No trasladar esta fecha a otros meses de la lámina histórica.",
       "fila_n1": 175,
-      "id_ola": null,
+      "id_ola": "DAlessio|2026-08|N1:175",
       "medida": "valoracion_gestion",
       "duplicado_de": null,
       "estado_origen": "recuperado",
       "fuente": "informe",
       "comparabilidad_original": "ALTA -- serie propia mensual de la consultora",
       "reserva": [],
-      "motivos": [
-        "Identidad de ola no acreditada por coincidencia de campo; no trasladar fecha de una serie retrospectiva"
-      ],
-      "retrospectiva": null
+      "motivos": [],
+      "retrospectiva": null,
+      "fila_n1_fuente": 175
     },
     {
       "fila": 413,
@@ -1286,20 +1286,19 @@
       "universo_acreditado": true,
       "campo_inicio": "2026-08-28",
       "campo_fin": "2026-08-30",
-      "publicacion_original": null,
-      "evidencia_publicacion": null,
+      "publicacion_original": "2026-09-08",
+      "evidencia_publicacion": "N1 175, publicación verificada 14/12; informe propio de agosto y mismas fechas de campo en N2. No trasladar esta fecha a otros meses de la lámina histórica.",
       "fila_n1": 175,
-      "id_ola": null,
+      "id_ola": "DAlessio|2026-08|N1:175",
       "medida": "valoracion_gestion",
       "duplicado_de": null,
       "estado_origen": "recuperado",
       "fuente": "informe",
       "comparabilidad_original": "ALTA -- serie propia mensual de la consultora",
       "reserva": [],
-      "motivos": [
-        "Identidad de ola no acreditada por coincidencia de campo; no trasladar fecha de una serie retrospectiva"
-      ],
-      "retrospectiva": null
+      "motivos": [],
+      "retrospectiva": null,
+      "fila_n1_fuente": 175
     },
     {
       "fila": 417,
@@ -1318,20 +1317,19 @@
       "universo_acreditado": true,
       "campo_inicio": "2026-08-28",
       "campo_fin": "2026-08-30",
-      "publicacion_original": null,
-      "evidencia_publicacion": null,
+      "publicacion_original": "2026-09-08",
+      "evidencia_publicacion": "N1 175, publicación verificada 14/12; informe propio de agosto y mismas fechas de campo en N2. No trasladar esta fecha a otros meses de la lámina histórica.",
       "fila_n1": 175,
-      "id_ola": null,
+      "id_ola": "DAlessio|2026-08|N1:175",
       "medida": "imagen_personal",
       "duplicado_de": null,
       "estado_origen": "recuperado",
       "fuente": "informe",
       "comparabilidad_original": "MEDIA -- serie propia pero con salto de mes (mayo a agosto)",
       "reserva": [],
-      "motivos": [
-        "Identidad de ola no acreditada por coincidencia de campo; no trasladar fecha de una serie retrospectiva"
-      ],
-      "retrospectiva": null
+      "motivos": [],
+      "retrospectiva": null,
+      "fila_n1_fuente": 175
     },
     {
       "fila": 418,
@@ -1350,20 +1348,19 @@
       "universo_acreditado": true,
       "campo_inicio": "2026-08-28",
       "campo_fin": "2026-08-30",
-      "publicacion_original": null,
-      "evidencia_publicacion": null,
+      "publicacion_original": "2026-09-08",
+      "evidencia_publicacion": "N1 175, publicación verificada 14/12; informe propio de agosto y mismas fechas de campo en N2. No trasladar esta fecha a otros meses de la lámina histórica.",
       "fila_n1": 175,
-      "id_ola": null,
+      "id_ola": "DAlessio|2026-08|N1:175",
       "medida": "imagen_personal",
       "duplicado_de": null,
       "estado_origen": "recuperado",
       "fuente": "informe",
       "comparabilidad_original": "MEDIA -- serie propia pero con salto de mes",
       "reserva": [],
-      "motivos": [
-        "Identidad de ola no acreditada por coincidencia de campo; no trasladar fecha de una serie retrospectiva"
-      ],
-      "retrospectiva": null
+      "motivos": [],
+      "retrospectiva": null,
+      "fila_n1_fuente": 175
     },
     {
       "fila": 454,
@@ -2473,7 +2470,7 @@
       "evidencia_publicacion": null,
       "fila_n1": 44,
       "id_ola": null,
-      "medida": "aprobacion_gestion",
+      "medida": "valoracion_gestion",
       "duplicado_de": null,
       "estado_origen": "recuperado",
       "fuente": "informe",
@@ -2505,7 +2502,7 @@
       "evidencia_publicacion": null,
       "fila_n1": 44,
       "id_ola": null,
-      "medida": "aprobacion_gestion",
+      "medida": "valoracion_gestion",
       "duplicado_de": null,
       "estado_origen": "recuperado",
       "fuente": "informe",
@@ -2601,7 +2598,7 @@
       "evidencia_publicacion": null,
       "fila_n1": 102,
       "id_ola": null,
-      "medida": "aprobacion_gestion",
+      "medida": "valoracion_gestion",
       "duplicado_de": null,
       "estado_origen": "recuperado",
       "fuente": "informe",
@@ -2633,7 +2630,7 @@
       "evidencia_publicacion": null,
       "fila_n1": 102,
       "id_ola": null,
-      "medida": "aprobacion_gestion",
+      "medida": "valoracion_gestion",
       "duplicado_de": null,
       "estado_origen": "recuperado",
       "fuente": "informe",
@@ -3132,7 +3129,9 @@
       "comparabilidad_original": "ALTA",
       "reserva": [],
       "motivos": [],
-      "retrospectiva": null
+      "retrospectiva": null,
+      "equivalencia_par_acreditada": "DAlessio_sept_fav",
+      "evidencia_equivalencia_par": "Informe de cierre documental 14/12: par específico comparable sin reserva. No equipara valoración con aprobación en otras series."
     },
     {
       "fila": 1165,
@@ -3162,7 +3161,9 @@
       "comparabilidad_original": "ALTA",
       "reserva": [],
       "motivos": [],
-      "retrospectiva": null
+      "retrospectiva": null,
+      "equivalencia_par_acreditada": "DAlessio_sept_des",
+      "evidencia_equivalencia_par": "Informe de cierre documental 14/12: par específico comparable sin reserva. No equipara valoración con aprobación en otras series."
     },
     {
       "fila": 1170,
@@ -3192,7 +3193,9 @@
       "comparabilidad_original": "ALTA",
       "reserva": [],
       "motivos": [],
-      "retrospectiva": null
+      "retrospectiva": null,
+      "equivalencia_par_acreditada": "DAlessio_sept_fav",
+      "evidencia_equivalencia_par": "Informe de cierre documental 14/12: par específico comparable sin reserva. No equipara valoración con aprobación en otras series."
     },
     {
       "fila": 1182,
@@ -3279,7 +3282,7 @@
       "evidencia_publicacion": null,
       "fila_n1": null,
       "id_ola": null,
-      "medida": "valoracion_gestion",
+      "medida": "aprobacion_gestion",
       "duplicado_de": null,
       "estado_origen": "recuperado",
       "fuente": "informe",
@@ -3313,7 +3316,7 @@
       "evidencia_publicacion": null,
       "fila_n1": null,
       "id_ola": null,
-      "medida": "valoracion_gestion",
+      "medida": "aprobacion_gestion",
       "duplicado_de": null,
       "estado_origen": "recuperado",
       "fuente": "informe",
@@ -3347,7 +3350,7 @@
       "evidencia_publicacion": null,
       "fila_n1": null,
       "id_ola": null,
-      "medida": "valoracion_gestion",
+      "medida": "aprobacion_gestion",
       "duplicado_de": null,
       "estado_origen": "recuperado",
       "fuente": "secundaria",
@@ -4006,20 +4009,19 @@
       "universo_acreditado": true,
       "campo_inicio": "2026-11-05",
       "campo_fin": "2026-11-09",
-      "publicacion_original": null,
-      "evidencia_publicacion": null,
+      "publicacion_original": "2026-11-13",
+      "evidencia_publicacion": "Cierre documental 14/12: identidad de ola nominal octubre acreditada, campo 5–9/11, aprobación 36,2 y desaprobación 60,6; imagen recuperada de la serie del informe posterior. N1 319 acredita publicación 13/11. Conservar N1 fuente 392 para imagen.",
       "fila_n1": 319,
-      "id_ola": null,
-      "medida": "valoracion_gestion",
+      "id_ola": "AtlasIntel|2026-10|N1:319",
+      "medida": "aprobacion_gestion",
       "duplicado_de": null,
       "estado_origen": "recuperado",
       "fuente": "informe",
       "comparabilidad_original": "ALTA — misma consultora, pregunta y método (Atlas RDR); la ola previa se conoce solo por EncuestAR (hilo X)",
       "reserva": [],
-      "motivos": [
-        "Identidad de ola no acreditada por coincidencia de campo; no trasladar fecha de una serie retrospectiva"
-      ],
-      "retrospectiva": null
+      "motivos": [],
+      "retrospectiva": null,
+      "fila_n1_fuente": 319
     },
     {
       "fila": 1433,
@@ -4038,20 +4040,19 @@
       "universo_acreditado": true,
       "campo_inicio": "2026-11-05",
       "campo_fin": "2026-11-09",
-      "publicacion_original": null,
-      "evidencia_publicacion": null,
+      "publicacion_original": "2026-11-13",
+      "evidencia_publicacion": "Cierre documental 14/12: identidad de ola nominal octubre acreditada, campo 5–9/11, aprobación 36,2 y desaprobación 60,6; imagen recuperada de la serie del informe posterior. N1 319 acredita publicación 13/11. Conservar N1 fuente 392 para imagen.",
       "fila_n1": 319,
-      "id_ola": null,
-      "medida": "valoracion_gestion",
+      "id_ola": "AtlasIntel|2026-10|N1:319",
+      "medida": "aprobacion_gestion",
       "duplicado_de": null,
       "estado_origen": "recuperado",
       "fuente": "informe",
       "comparabilidad_original": "ALTA — misma consultora, pregunta y método (Atlas RDR); la ola previa se conoce solo por EncuestAR (hilo X)",
       "reserva": [],
-      "motivos": [
-        "Identidad de ola no acreditada por coincidencia de campo; no trasladar fecha de una serie retrospectiva"
-      ],
-      "retrospectiva": null
+      "motivos": [],
+      "retrospectiva": null,
+      "fila_n1_fuente": 319
     },
     {
       "fila": 1460,
@@ -4500,7 +4501,9 @@
       "comparabilidad_original": "Serie propia de la consultora",
       "reserva": [],
       "motivos": [],
-      "retrospectiva": null
+      "retrospectiva": null,
+      "equivalencia_par_acreditada": "DAlessio_sept_des",
+      "evidencia_equivalencia_par": "Informe de cierre documental 14/12: par específico comparable sin reserva. No equipara valoración con aprobación en otras series."
     },
     {
       "fila": 1555,
@@ -5049,7 +5052,7 @@
       "evidencia_publicacion": null,
       "fila_n1": null,
       "id_ola": null,
-      "medida": "valoracion_gestion",
+      "medida": "aprobacion_gestion",
       "duplicado_de": null,
       "estado_origen": "recuperado",
       "fuente": "secundaria",
@@ -6309,7 +6312,7 @@
       "evidencia_publicacion": null,
       "fila_n1": null,
       "id_ola": null,
-      "medida": "valoracion_gestion",
+      "medida": "aprobacion_gestion",
       "duplicado_de": null,
       "estado_origen": "recuperado",
       "fuente": "informe",
@@ -6341,7 +6344,7 @@
       "evidencia_publicacion": null,
       "fila_n1": null,
       "id_ola": null,
-      "medida": "valoracion_gestion",
+      "medida": "aprobacion_gestion",
       "duplicado_de": null,
       "estado_origen": "recuperado",
       "fuente": "informe",
@@ -6441,7 +6444,7 @@
       "evidencia_publicacion": null,
       "fila_n1": 475,
       "id_ola": "VOZNA_2026_11_NAC|N1:475|2026-11-05|2026-11-11",
-      "medida": "aprobacion_gestion",
+      "medida": "valoracion_gestion",
       "duplicado_de": null,
       "estado_origen": "recuperado",
       "fuente": "informe",
@@ -8661,22 +8664,24 @@
       "universo_acreditado": true,
       "campo_inicio": null,
       "campo_fin": null,
-      "publicacion_original": null,
-      "evidencia_publicacion": null,
+      "publicacion_original": "2026-12-02",
+      "evidencia_publicacion": "Cierre documental 14/12: publicación 2/12 acreditada, campo en disputa; candidato solo con reserva. No completar fechas de campo.",
       "fila_n1": 392,
-      "id_ola": null,
+      "id_ola": "AtlasIntel|2026-11|N1:392",
       "medida": "aprobacion_gestion",
       "duplicado_de": null,
       "estado_origen": "recuperado",
       "fuente": "informe",
       "comparabilidad_original": "ALTA",
       "reserva": [
-        "Campo no acreditado"
+        "Campo no acreditado",
+        "Campo discrepante PDF/web oficial; sin confirmación de publicación con reserva",
+        "Pregunta literal no informada"
       ],
-      "motivos": [
-        "Identidad de ola no acreditada por coincidencia de campo; no trasladar fecha de una serie retrospectiva"
-      ],
-      "retrospectiva": null
+      "motivos": [],
+      "retrospectiva": null,
+      "fila_n1_fuente": 392,
+      "etiqueta_medida_acreditada": "Aprobación/desaprobación, lámina p.8, informe de noviembre; redacción literal no informada"
     },
     {
       "fila": 2454,
@@ -8695,22 +8700,24 @@
       "universo_acreditado": true,
       "campo_inicio": null,
       "campo_fin": null,
-      "publicacion_original": null,
-      "evidencia_publicacion": null,
+      "publicacion_original": "2026-12-02",
+      "evidencia_publicacion": "Cierre documental 14/12: publicación 2/12 acreditada, campo en disputa; candidato solo con reserva. No completar fechas de campo.",
       "fila_n1": 392,
-      "id_ola": null,
+      "id_ola": "AtlasIntel|2026-11|N1:392",
       "medida": "aprobacion_gestion",
       "duplicado_de": null,
       "estado_origen": "recuperado",
       "fuente": "informe",
       "comparabilidad_original": "ALTA",
       "reserva": [
-        "Campo no acreditado"
+        "Campo no acreditado",
+        "Campo discrepante PDF/web oficial; sin confirmación de publicación con reserva",
+        "Pregunta literal no informada"
       ],
-      "motivos": [
-        "Identidad de ola no acreditada por coincidencia de campo; no trasladar fecha de una serie retrospectiva"
-      ],
-      "retrospectiva": null
+      "motivos": [],
+      "retrospectiva": null,
+      "fila_n1_fuente": 392,
+      "etiqueta_medida_acreditada": "Aprobación/desaprobación, lámina p.8, informe de noviembre; redacción literal no informada"
     },
     {
       "fila": 2455,
@@ -8799,20 +8806,19 @@
       "universo_acreditado": true,
       "campo_inicio": "2026-11-05",
       "campo_fin": "2026-11-09",
-      "publicacion_original": null,
-      "evidencia_publicacion": null,
-      "fila_n1": 392,
-      "id_ola": null,
+      "publicacion_original": "2026-11-13",
+      "evidencia_publicacion": "Cierre documental 14/12: identidad de ola nominal octubre acreditada, campo 5–9/11, aprobación 36,2 y desaprobación 60,6; imagen recuperada de la serie del informe posterior. N1 319 acredita publicación 13/11. Conservar N1 fuente 392 para imagen.",
+      "fila_n1": 319,
+      "id_ola": "AtlasIntel|2026-10|N1:319",
       "medida": "imagen_personal",
       "duplicado_de": null,
       "estado_origen": "recuperado",
       "fuente": "informe",
       "comparabilidad_original": "ALTA",
       "reserva": [],
-      "motivos": [
-        "Identidad de ola no acreditada por coincidencia de campo; no trasladar fecha de una serie retrospectiva"
-      ],
-      "retrospectiva": null
+      "motivos": [],
+      "retrospectiva": null,
+      "fila_n1_fuente": 392
     },
     {
       "fila": 2458,
@@ -8831,20 +8837,19 @@
       "universo_acreditado": true,
       "campo_inicio": "2026-11-05",
       "campo_fin": "2026-11-09",
-      "publicacion_original": null,
-      "evidencia_publicacion": null,
-      "fila_n1": 392,
-      "id_ola": null,
+      "publicacion_original": "2026-11-13",
+      "evidencia_publicacion": "Cierre documental 14/12: identidad de ola nominal octubre acreditada, campo 5–9/11, aprobación 36,2 y desaprobación 60,6; imagen recuperada de la serie del informe posterior. N1 319 acredita publicación 13/11. Conservar N1 fuente 392 para imagen.",
+      "fila_n1": 319,
+      "id_ola": "AtlasIntel|2026-10|N1:319",
       "medida": "imagen_personal",
       "duplicado_de": null,
       "estado_origen": "recuperado",
       "fuente": "informe",
       "comparabilidad_original": "ALTA",
       "reserva": [],
-      "motivos": [
-        "Identidad de ola no acreditada por coincidencia de campo; no trasladar fecha de una serie retrospectiva"
-      ],
-      "retrospectiva": null
+      "motivos": [],
+      "retrospectiva": null,
+      "fila_n1_fuente": 392
     },
     {
       "fila": 2459,
@@ -8863,22 +8868,22 @@
       "universo_acreditado": true,
       "campo_inicio": null,
       "campo_fin": null,
-      "publicacion_original": null,
-      "evidencia_publicacion": null,
+      "publicacion_original": "2026-12-02",
+      "evidencia_publicacion": "Cierre documental 14/12: publicación 2/12 acreditada, campo en disputa; candidato solo con reserva. No completar fechas de campo.",
       "fila_n1": 392,
-      "id_ola": null,
+      "id_ola": "AtlasIntel|2026-11|N1:392",
       "medida": "imagen_personal",
       "duplicado_de": null,
       "estado_origen": "recuperado",
       "fuente": "informe",
       "comparabilidad_original": "ALTA",
       "reserva": [
-        "Campo no acreditado"
+        "Campo no acreditado",
+        "Campo discrepante PDF/web oficial; sin confirmación de publicación con reserva"
       ],
-      "motivos": [
-        "Identidad de ola no acreditada por coincidencia de campo; no trasladar fecha de una serie retrospectiva"
-      ],
-      "retrospectiva": null
+      "motivos": [],
+      "retrospectiva": null,
+      "fila_n1_fuente": 392
     },
     {
       "fila": 2460,
@@ -8897,22 +8902,22 @@
       "universo_acreditado": true,
       "campo_inicio": null,
       "campo_fin": null,
-      "publicacion_original": null,
-      "evidencia_publicacion": null,
+      "publicacion_original": "2026-12-02",
+      "evidencia_publicacion": "Cierre documental 14/12: publicación 2/12 acreditada, campo en disputa; candidato solo con reserva. No completar fechas de campo.",
       "fila_n1": 392,
-      "id_ola": null,
+      "id_ola": "AtlasIntel|2026-11|N1:392",
       "medida": "imagen_personal",
       "duplicado_de": null,
       "estado_origen": "recuperado",
       "fuente": "informe",
       "comparabilidad_original": "ALTA",
       "reserva": [
-        "Campo no acreditado"
+        "Campo no acreditado",
+        "Campo discrepante PDF/web oficial; sin confirmación de publicación con reserva"
       ],
-      "motivos": [
-        "Identidad de ola no acreditada por coincidencia de campo; no trasladar fecha de una serie retrospectiva"
-      ],
-      "retrospectiva": null
+      "motivos": [],
+      "retrospectiva": null,
+      "fila_n1_fuente": 392
     },
     {
       "fila": 2478,
@@ -9994,7 +9999,9 @@
       "comparabilidad_original": "ALTA — misma consultora y serie",
       "reserva": [],
       "motivos": [],
-      "retrospectiva": null
+      "retrospectiva": null,
+      "equivalencia_par_acreditada": "DAlessio_oct_fav",
+      "evidencia_equivalencia_par": "Informe de cierre documental 14/12: par específico comparable sin reserva. No equipara valoración con aprobación en otras series."
     },
     {
       "fila": 2531,
@@ -10024,7 +10031,9 @@
       "comparabilidad_original": "ALTA — misma consultora y serie",
       "reserva": [],
       "motivos": [],
-      "retrospectiva": null
+      "retrospectiva": null,
+      "equivalencia_par_acreditada": "DAlessio_oct_des",
+      "evidencia_equivalencia_par": "Informe de cierre documental 14/12: par específico comparable sin reserva. No equipara valoración con aprobación en otras series."
     },
     {
       "fila": 2532,
@@ -10054,7 +10063,9 @@
       "comparabilidad_original": "ALTA — misma consultora y serie",
       "reserva": [],
       "motivos": [],
-      "retrospectiva": null
+      "retrospectiva": null,
+      "equivalencia_par_acreditada": "DAlessio_oct_fav",
+      "evidencia_equivalencia_par": "Informe de cierre documental 14/12: par específico comparable sin reserva. No equipara valoración con aprobación en otras series."
     },
     {
       "fila": 2533,
@@ -10084,7 +10095,9 @@
       "comparabilidad_original": "ALTA — misma consultora y serie",
       "reserva": [],
       "motivos": [],
-      "retrospectiva": null
+      "retrospectiva": null,
+      "equivalencia_par_acreditada": "DAlessio_oct_des",
+      "evidencia_equivalencia_par": "Informe de cierre documental 14/12: par específico comparable sin reserva. No equipara valoración con aprobación en otras series."
     },
     {
       "fila": 2534,

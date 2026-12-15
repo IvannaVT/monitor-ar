@@ -2,7 +2,7 @@ name: P2 - Precontrol de transferencia de opinión
 on:
   push:
     branches: ['feat/opinion-diciembre-p2']
-    paths: ['scripts/**','data/bases/**','data/radar_mapping.json','tests/test_opinion_precontrol.py','.github/workflows/opinion-precontrol.yml']
+    paths: ['scripts/normalizar_indicador.py','scripts/pares_imagen_gestion.py','data/bases/nivel2_extracto_radar.tsv','data/bases/nivel2_extracto_pares.tsv','data/radar_mapping.json','tests/test_opinion_precontrol.py','.github/workflows/opinion-precontrol.yml']
 permissions:
   contents: read
 jobs:

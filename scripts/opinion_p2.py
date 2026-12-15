@@ -41,14 +41,14 @@ def categoria_valida(o):
     # valoración y aprobación como composiciones separadas.
     if o.get("rol") not in ROLES: return False
     p=norm(o.get("pregunta")); c=norm(o.get("categoria"))
-    return bool(p and c and not re.search(r"no informado|sin dato|pendiente",p))
+    return bool(c and ((p and not re.search(r"no informado|sin dato|pendiente",p)) or o.get("etiqueta_medida_acreditada")))
 
 def estado(o):
     if o.get("duplicado_de") or o.get("estado_origen")=="duplicado_confirmado":
         return "excluido_duplicado","Duplicado confirmado; conservar en auditoría"
     if o.get("estado_origen")=="posible_duplicado":
         return "pendiente_identidad","Posible duplicado; no elegir por fila o valor"
-    if numeric(o.get("resultado")) is None or norm(o.get("unidad")) not in ("","porcentaje","porcentual","puntos porcentuales") and o.get("unidad")!="%":
+    if numeric(o.get("resultado")) is None or norm(o.get("unidad")) not in ("porcentaje","porcentual") and o.get("unidad")!="%":
         return "pendiente_valor","Valor o unidad no validable"
     if not mes_publicacion(o.get("publicacion_original")) or not o.get("evidencia_publicacion"):
         return "pendiente_publicacion","Publicación original no acreditada"
@@ -58,7 +58,7 @@ def estado(o):
         return "pendiente_identidad","Identidad documental/ola no acreditada"
     if not categoria_valida(o):
         return "pendiente_pregunta","Pregunta/categoría no acreditada"
-    if o.get("reserva") or not universo_valido(o):
+    if o.get("reserva") or not universo_valido(o) or o.get("medida")=="gestion_no_clasificada":
         return "candidato_con_reserva","Revisión humana de reservas; no publicación automática"
     return "candidato_sin_reserva","Admisión técnica, no autorización de publicación"
 
@@ -96,7 +96,7 @@ def generar(captura, anterior):
     for c in celdas:
         if c["estado"]!="candidato_sin_reserva": continue
         group,field=ROLES[c["rol"]]
-        name=c["serie"]
+        name=c["serie"] if group=="IMG" or c["medida"]=="aprobacion_gestion" else c["serie"]+" · valoración"
         if name not in out[group]:
             fields=("pos","neg") if group=="IMG" else ("aprob","desaprob")
             out[group][name]={f:[None]*len(eje) for f in fields}
@@ -126,12 +126,13 @@ def generar(captura, anterior):
                     rec["motivo"]="Universo no acreditado o distinto"
                 elif i["publicacion_original"]!=g["publicacion_original"]:
                     rec["motivo"]="Publicación incompatible"
-                elif g["medida"]!="aprobacion_gestion":
+                elif g["medida"]!="aprobacion_gestion" and not (i.get("equivalencia_par_acreditada") and i.get("equivalencia_par_acreditada")==g.get("equivalencia_par_acreditada") and i.get("evidencia_equivalencia_par") and g.get("evidencia_equivalencia_par")):
                     rec["motivo"]="Valoración de gestión no equiparada automáticamente con aprobación"
                 else:
                     rec.update(estado="candidato_sin_reserva",motivo="Coincidencia documental, temporal y de universo",
                         mes=i["mes_publicacion"],imagen=value(numeric(i["resultado"])),gestion=value(numeric(g["resultado"])),
-                        gap=value(numeric(g["resultado"])-numeric(i["resultado"])),fila_img=i["fila"],fila_ges=g["fila"])
+                        gap=value(numeric(g["resultado"])-numeric(i["resultado"])),fila_img=i["fila"],fila_ges=g["fila"],
+                        medida_gestion=g["medida"],equivalencia=g.get("evidencia_equivalencia_par"))
                     pares.append(rec.copy())
             audit_pares.append(rec)
     # No estimar cambios entre olas sin acreditación explícita de continuidad

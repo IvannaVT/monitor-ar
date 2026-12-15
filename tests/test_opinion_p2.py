@@ -7,11 +7,11 @@ BASE={"MI":["Nov-26"],"MG":["Nov-26"],"IMG":{},"GESTION":{}}
 
 def obs(f,rol="img_pos",**kw):
     x={"fila":f,"serie":"Serie A","rol":rol,"resultado":"40.4","unidad":"%",
-        "categoria":"Positiva" if rol.startswith("img") else "Aprueba",
-        "pregunta":"Imagen de Milei" if rol.startswith("img") else "Aprueba la gestión nacional",
+        "categoria":"Positiva" if (rol or "").startswith("img") else "Aprueba",
+        "pregunta":"Imagen de Milei" if (rol or "").startswith("img") else "Aprueba la gestión nacional",
         "universo":"Mayores de 18 años en Argentina","universo_acreditado":True,
         "publicacion_original":"2026-12","evidencia_publicacion":"Fuente acreditada",
-        "fila_n1":10,"id_ola":"ola A","medida":"imagen_personal" if rol.startswith("img") else "aprobacion_gestion",
+        "fila_n1":10,"id_ola":"ola A","medida":"imagen_personal" if (rol or "").startswith("img") else "aprobacion_gestion",
         "estado_origen":"recuperado","duplicado_de":None,"reserva":[]}
     x.update(kw);return x
 def run(*xs):
@@ -56,6 +56,14 @@ class P2(unittest.TestCase):
         d=run(obs(1,serie="QSocial",rol=None,retrospectiva={"periodo_actual":"2026-11","periodo_anterior":"2026-01","valor_anterior":"45"}),obs(2,serie="QMonitor"))
         self.assertEqual(len(d["retrospectivas_QSocial"]),1)
         self.assertEqual(list(d["IMG"]),["QMonitor"])
+    def test_valoraciones_en_series_separadas(self):
+        d=run(obs(1,"gest_aprob"),obs(2,"gest_aprob",medida="valoracion_gestion",publicacion_original="2026-11",id_ola="previa"))
+        self.assertEqual(set(d["GESTION"]),{"Serie A","Serie A · valoración"})
+    def test_equivalencia_especifica(self):
+        a=obs(1,equivalencia_par_acreditada="confirmada",evidencia_equivalencia_par="reporte")
+        b=obs(2,"gest_aprob",medida="valoracion_gestion",equivalencia_par_acreditada="confirmada",evidencia_equivalencia_par="reporte")
+        self.assertEqual(len(run(a,b)["PARES"]["pares"]),1)
+        self.assertFalse(run(a,dict(b,equivalencia_par_acreditada="otra"))["PARES"]["pares"])
     def test_captura_real(self):
         s=json.loads(p.SOURCE.read_text());a=json.loads((ROOT/"data/radar_data.json").read_text());d=p.generar(s,a)
         self.assertEqual(sorted(s["lote"].values()),[3,6,10,62])
@@ -66,5 +74,9 @@ class P2(unittest.TestCase):
         for f in [1230,1234,2377]: self.assertEqual(rows[f]["estado_p2"],"excluido_duplicado")
         for f in [2612,2613,2614]: self.assertEqual(rows[f]["estado_p2"],"retrospectiva_con_reserva")
         self.assertFalse(any(x["serie"]=="Equipo Mide" and x["mes"]=="Dic-26" for x in d["PARES"]["pares"]))
+        self.assertEqual(rows[2457]["publicacion_original"],"2026-11-13")
+        self.assertEqual(rows[2457]["fila_n1_fuente"],392)
+        self.assertEqual(rows[2453]["publicacion_original"],"2026-12-02")
+        self.assertTrue(all(rows[f]["estado_p2"]=="candidato_con_reserva" for f in (2453,2454,2459,2460)))
         self.assertEqual(d,p.generar(s,a))
 if __name__=="__main__":unittest.main()
