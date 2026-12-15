@@ -61,6 +61,10 @@ def canonico(ident, dicc, consultoras_fila=None):
     if ident in set(dicc['excepciones']):
         return ident, [], None
 
+    # Regla 15/12/2026: solo imagen presidencial nacional, no variantes territoriales.
+    if ident in ('IMG_MILEI_POSITIVA_NAC', 'IMG_MILEI_NEGATIVA_NAC'):
+        return ident[:-4], ['NAC'], None
+
     out = ident
     for viejo in sorted(dicc['sinonimos'], key=len, reverse=True):
         nuevo = dicc['sinonimos'][viejo]

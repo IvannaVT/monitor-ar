@@ -1,0 +1,25 @@
+{
+  "corte": "2026-12-15",
+  "estado": "confirmados_en_N2",
+  "nota": "Localizadores de la corrida; revalidar identidad al volver a extraer. No eliminar originales.",
+  "duplicados": [
+    {
+      "fila": 1230,
+      "id_informe": "CELAG_2026_10_NAC",
+      "indicador": "IMG_MILEI_POSITIVA",
+      "conservar_fila": 1152
+    },
+    {
+      "fila": 1234,
+      "id_informe": "ZUBANCORDOBA_2026_10_NAC",
+      "indicador": "IMG_MILEI_POSITIVA",
+      "conservar_fila": 1114
+    },
+    {
+      "fila": 2377,
+      "id_informe": "PULSO_2026_11_NAC",
+      "indicador": "IMG_MILEI_POSITIVA",
+      "conservar_fila": 1950
+    }
+  ]
+}

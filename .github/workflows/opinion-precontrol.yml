@@ -1,0 +1,44 @@
+name: P2 - Precontrol de transferencia de opinión
+on:
+  push:
+    branches: ['feat/opinion-diciembre-p2']
+    paths: ['scripts/**','data/bases/**','data/radar_mapping.json','tests/test_opinion_precontrol.py','.github/workflows/opinion-precontrol.yml']
+permissions:
+  contents: read
+jobs:
+  precontrol:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -p test_opinion_precontrol.py
+      - name: Regenerar solo candidato acotado y verificar que no cambien series individuales
+        run: |
+          cp data/radar_data.json /tmp/radar-anterior.json
+          python scripts/build_radar_data.py
+          python - <<'PY'
+          import json,csv
+          from pathlib import Path
+          old=json.loads(Path('/tmp/radar-anterior.json').read_text())
+          new=json.loads(Path('data/radar_data.json').read_text())
+          changed=[k for k in sorted(old.keys()|new.keys()) if old.get(k)!=new.get(k)]
+          for k in ('IMG','GESTION','CONS','ICC','ICG','IPC','IPC_FULL','IPCBA_FULL','MI','MG','MV','MESI'):
+              assert old[k]==new[k],f'Serie ajena modificada: {k}'
+          with open('data/radar_trazabilidad.csv',encoding='utf-8') as f:
+              assert all(r['fila'] not in ('1230','1234','2377') or r['base']!='nivel2_indicadores' for r in csv.DictReader(f))
+          print('Cambios de claves:',changed)
+          print('Series individuales, ejes y cifras de inflación preservados. No se incorporaron altas de diciembre.')
+          Path('precontrol.json').write_text(json.dumps({'estado':'candidato_acotado_no_publicable','claves_modificadas':changed,'altas_diciembre_integradas':False},ensure_ascii=False,indent=2))
+          PY
+      - run: bash scripts/build_site.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: opinion-precontrol-no-publicable
+          path: |
+            data/radar_data.json
+            data/radar_trazabilidad.csv
+            precontrol.json
+          retention-days: 30

@@ -27,7 +27,7 @@
 
 ## 4. Identidades, duplicados y estados
 
-- Normalizar variantes acreditadas de una misma consultora/serie (p. ej. QSocial/QMonitor cuando se acredite que es la misma serie), no fusionar series o preguntas distintas.
+- Normalizar variantes acreditadas de una misma consultora/serie; no fusionar series o preguntas distintas. QSocial y QMonitor son productos distintos, con series independientes (decisión de la titular, 15/12/2026). Los IDs de imagen nacional de Javier Milei se canonizan sin `_NAC`; se conservan los territoriales. La regla general de IDs nacionales se aplicará al resto solo con revisión de equivalencias y autorización de cada lote.
 - Excluir duplicados confirmados de la representación pública sin borrar registros. Identificar posibles duplicados sin resolución automática. No seleccionar por menor número de fila ni por mera coincidencia numérica.
 - Distinguir **recuperado** (hay evidencia del valor), **comparable** (identidad, pregunta y universo acreditados) y **publicable** (además, cumple los requisitos del producto, temporalidad y revisión correspondiente). Conservar reservas explícitas; no declarar comparable sin reserva un dato con discrepancias pendientes.
 - Una eventual publicación con reserva requiere justificación específica y revisión de la titular. No convertir las reservas en permisos automáticos. Una reserva que impide acreditar publicación original o identidad de ola no se resuelve con una nota.
