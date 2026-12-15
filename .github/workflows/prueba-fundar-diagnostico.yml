@@ -1,0 +1,100 @@
+# E2: diagnosticar la descarga pública de Fundar, sin repetir Monitor Argy.
+name: E2 - Diagnóstico de descarga Fundar
+on:
+  push:
+    branches: ['test/extraccion-fuentes']
+    paths: ['.github/workflows/prueba-fundar-diagnostico.yml']
+permissions:
+  contents: read
+jobs:
+  fundar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Instalar navegador
+        run: |
+          python -m pip install playwright==1.56.0
+          python -m playwright install --with-deps chromium
+      - name: Comprobar preparación de página y descarga pública
+        run: |
+          python - <<'PY'
+          import csv, datetime as dt, hashlib, io, json
+          from decimal import Decimal
+          from pathlib import Path
+          from urllib.parse import urlsplit
+          from playwright.sync_api import sync_playwright, TimeoutError
+          out=Path("artifacts/fundar")
+          out.mkdir(parents=True,exist_ok=True)
+          fields=["Termómetro cambiario (0 a 100)","Subíndice Presión cambiaria (0 a 100)","Subíndice Dolarización de portafolios (0 a 100)","Subíndice Extranjerización de portafolios (0 a 100)"]
+          report={"estado":"pendiente","recursos":[],"errores":[],"url":"https://dolar.fund.ar/"}
+          def safe_url(url):
+              p=urlsplit(url)
+              return p.scheme+"://"+p.netloc+p.path
+          def record_response(r):
+              if r.request.resource_type in ("document","fetch","xhr","script") or "csv" in r.headers.get("content-type","").lower():
+                  if len(report["recursos"])<100:
+                      report["recursos"].append({"url":safe_url(r.url),"status":r.status,"tipo":r.request.resource_type,"mime":r.headers.get("content-type","")})
+          try:
+              with sync_playwright() as pw:
+                  browser=pw.chromium.launch(headless=True)
+                  page=browser.new_page(accept_downloads=True)
+                  page.on("response",record_response)
+                  page.on("pageerror",lambda e:report["errores"].append(str(e)[:300]))
+                  page.on("requestfailed",lambda r:report["errores"].append("requestfailed "+safe_url(r.url)+": "+str(r.failure)[:180]))
+                  response=page.goto(report["url"],wait_until="domcontentloaded",timeout=45000)
+                  report["http"]=response.status
+                  try:
+                      page.wait_for_load_state("networkidle",timeout=20000)
+                      report["networkidle"]=True
+                  except TimeoutError:
+                      report["networkidle"]=False
+                  button=page.get_by_role("button",name="Descargar todos los datos (CSV)",exact=True)
+                  button.wait_for(state="visible",timeout=20000)
+                  report["boton"]={"enabled":button.is_enabled(),"texto":button.inner_text(),"html":button.evaluate("(el)=>({tag:el.tagName,disabled:el.disabled,ariaDisabled:el.getAttribute('aria-disabled')})")}
+                  report["texto_portada"]=page.locator("body").inner_text()[:4500]
+                  try:
+                      with page.expect_download(timeout=25000) as event:
+                          button.click(timeout=15000)
+                      dl=event.value
+                      path=out/"original.csv"
+                      dl.save_as(path)
+                      report["archivo"]=dl.suggested_filename
+                  finally:
+                      browser.close()
+              raw=path.read_bytes()
+              assert len(raw)<=20_000_000,"CSV excede límite"
+              reader=csv.DictReader(io.StringIO(raw.decode("utf-8-sig")))
+              assert reader.fieldnames and {"fecha",*fields}.issubset(reader.fieldnames),"Esquema no reconocido"
+              assert len(set(reader.fieldnames))==len(reader.fieldnames),"Encabezados duplicados"
+              data={}
+              for row in reader:
+                  assert None not in row and all(v is not None for v in row.values()),"Fila irregular"
+                  date=dt.date.fromisoformat(row["fecha"])
+                  assert date not in data,"Fecha duplicada"
+                  values={k:Decimal(row[k]) if row[k].strip() else None for k in fields}
+                  assert all(v is None or (v.is_finite() and 0<=v<=100) for v in values.values()),"Valor fuera de rango"
+                  data[date]=values
+              complete={d:v for d,v in data.items() if all(x is not None for x in v.values())}
+              assert complete,"Sin datos completos"
+              latest=max(complete)
+              assert latest<=dt.datetime.now(dt.timezone.utc).date(),"Fecha futura"
+              assert not any(d>latest and any(v is not None for v in row.values()) for d,row in data.items()),"Fecha posterior parcial"
+              report.update(estado="recuperado_no_publicable",fecha=str(latest),sha256=hashlib.sha256(raw).hexdigest(),filas=len(data),completas=len(complete),valores={k:str(v) for k,v in complete[latest].items()})
+          except Exception as e:
+              report["error"]=str(e)[:1000]
+          finally:
+              (out/"diagnostico.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
+              print(json.dumps(report,ensure_ascii=False),flush=True)
+          if report["estado"]!="recuperado_no_publicable":
+              raise SystemExit("Descarga no validada; diagnóstico conservado")
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fundar-diagnostico-e2
+          path: artifacts/fundar/
+          retention-days: 14
+          if-no-files-found: error
