@@ -56,26 +56,27 @@ El proceso completo, con los siete pasos obligatorios, está en **`PUBLICACION.m
 
 La huella SHA-256 detecta cambios posteriores a la revisión; no certifica veracidad. El control automatizado no reemplaza el cotejo editorial humano.
 
-## Deploy — dos rutas, una sin chequeo
+## Deploy — dos rutas con el mismo chequeo previo
 
-El repositorio publica por dos caminos simultáneos, con garantías distintas:
+| Ruta | Mecanismo |
+| --- | --- |
+| GitHub Pages | `.github/workflows/pages.yml` ejecuta `scripts/build_site.sh`; publica desde main solo si pasa el chequeo. Las PR ejecutan el chequeo sin publicar Pages. |
+| Netlify | `netlify.toml` define el mismo comando de build y el directorio `_site/` como salida. |
 
-| Ruta | Mecanismo | Chequeo previo |
-| --- | --- | --- |
-| GitHub Pages | push a `main` → `.github/workflows/pages.yml` → `monitor_leg_build.py --check` y scripts de validación → despliega **solo si pasa** | Sí |
-| Netlify | push a `main` → despliegue de los archivos estáticos del repo | **No** |
+El script ejecuta los chequeos de Monitor LEG, Radar y CABA, controles de cifras, indicadores y sintaxis, y las pruebas de Radar. Construye `_site/` mediante una lista explícita de archivos públicos. La documentación y los extractos de trabajo no forman parte de esa salida. Estas afirmaciones describen la configuración versionada; no certifican la configuración efectiva ni el estado de un deploy en Netlify. No fusionar ni desplegar a producción sin autorización explícita.
 
-Las PR no despliegan por ninguna de las dos rutas.
+## Monitor AR — datos y gobernanza
 
-**Implicancia:** un HTML desactualizado o una edición de contenido sin nueva revisión **bloquean la publicación en GitHub Pages, pero no en Netlify**. `PUBLICACION.md` establece no usar rutas de publicación que omitan el chequeo; mientras Netlify siga conectado a `main`, esa condición no se cumple por configuración y depende de que cada cambio entre por el procedimiento.
+`index.html` consume `data/radar_data.json`, generado por `scripts/build_radar_data.py` desde extractos, antecedentes y mapping. No editar manualmente los valores del HTML o del JSON generado. Los controles actuales comprueban reproducibilidad y parte de la integridad, no sustituyen la validación documental de cada indicador.
 
-Para cerrar la brecha, las opciones son restringir Netlify a desplegar el artefacto ya chequeado, o dejar una sola ruta activa. Pendiente de definición.
+Consultar antes de intervenir:
 
-Pendiente de verificar: el sitio figuraba antes en `https://ivannatravaini.netlify.app/`; confirmar cuál de los dominios Netlify está activo y si ambos apuntan a este repositorio.
+- [Reglas metodológicas](docs/REGLAS_METODOLOGICAS.md): criterio vigente y requisitos de publicación.
+- [Circuito de datos](docs/MONITOR_AR_DATOS.md): procedimientos y fuentes de los datos.
+- [Hoja de ruta](docs/HOJA_DE_RUTA.md): estado y alcance de la implementación.
+- [Bitácora](docs/BITACORA_MONITOR_AR.md): decisiones, resultados y reservas.
 
-## Alcance de la validación
-
-Los scripts de chequeo cubren Monitor LEG. No certifican los indicadores de Monitor AR, que se mantienen por edición directa y con su propia documentación en `docs/MONITOR_AR_DATOS.md`.
+Monitor AR y Monitor LEG conservan circuitos y alcances separados. Las bases maestras y documentación original se consultan en su ubicación autorizada; no se crean copias maestras alternativas en el repositorio.
 
 ## Documentación
 
@@ -84,4 +85,4 @@ Los scripts de chequeo cubren Monitor LEG. No certifican los indicadores de Moni
 | `PUBLICACION.md` | Proceso obligatorio previo a cada publicación |
 | `DISENO_CLAUDE.md` | Alcance de la adaptación visual y corrección del mapa de bancas |
 | `REVISION_PREGUNTAS.md` | Criterios editoriales para preguntas y controversias |
-| `docs/` | Registro histórico de auditorías y actualizaciones |
+| `docs/` | Reglas, plan, bitácora y antecedentes históricos de auditorías y actualizaciones |

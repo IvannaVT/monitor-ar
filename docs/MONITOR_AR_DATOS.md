@@ -34,3 +34,26 @@ Informes originales → lote provisional porID/versión → dataset trazable →
 
 Procesar solo archivos nuevos/modificados.Reutilizar extracciones.No enviar bases completas aClaude.No cambiar valores manualmente envarias vistas.El monitor debeconsumir únicamente cifras habilitadas,con filtros adicionales decomparabilidad para series.Los archivos históricos no se suman al maestro sinconciliación.
 
+## Gobernanza y publicación de imagen–gestión · 14/12/2026
+
+Las [reglas metodológicas](REGLAS_METODOLOGICAS.md) consolidan el criterio posterior de la titular: para el producto público se utiliza la publicación original acreditada, no el mes nominal ni el campo. Esta decisión precisa los antecedentes del 11/11/2026. Su implementación en IMG, GESTION y PARES todavía está pendiente; no se debe interpretar la documentación como evidencia de que el código actual ya la aplica.
+
+Circuito vigente a nivel técnico (ver también [actualización del 11/11](ACTUALIZACION-2026-11-11.md)):
+
+```
+Bases maestras y originales → extractos trazables → mapping y generador → JSON y trazabilidad → build validado → revisión → publicación autorizada
+```
+
+`scripts/build_radar_data.py` genera `data/radar_data.json` y `data/radar_trazabilidad.csv` desde los extractos de `data/bases/`, el histórico y `data/radar_mapping.json`. `scripts/pares_imagen_gestion.py` construye PARES desde `data/bases/nivel2_extracto_pares.tsv`. No editar el JSON a mano ni tratar los extractos como bases maestras. No duplicar registros para resolver un cambio de fecha.
+
+Antes de una actualización, consultar la [hoja de ruta](HOJA_DE_RUTA.md) y la [bitácora](BITACORA_MONITOR_AR.md), identificar el lote y las autorizaciones, preservar originales y reservas. La implementación pendiente deberá compartir metadatos de publicación e identidad de ola entre las series, aplicar controles de universo y duplicados y documentar los cambios de cobertura. No trasladar estos cambios a otros módulos sin autorización.
+
+Para una revisión técnica autorizada, trabajar en rama independiente y utilizar los controles existentes:
+
+```bash
+python3 scripts/build_radar_data.py --check
+python3 -m unittest discover -s tests -p 'test_radar_data.py'
+bash scripts/build_site.sh
+```
+
+Estos comandos son los controles versionados de referencia, no una constancia de ejecución en P1. La regeneración se realizará solo sobre el candidato tras corregir y validar la implementación. Las dos rutas de publicación versionadas (Pages y Netlify) utilizan el build común; verificar el resultado de CI y el Deploy Preview antes de una eventual fusión autorizada. No publicar en producción por el mero hecho de pasar los chequeos.
