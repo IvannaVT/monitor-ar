@@ -1,0 +1,178 @@
+# E1 — prueba puntual de conectividad y esquema. NO fusionar ni publicar.
+# 15/12/2026: titular autorizó avanzar; Netlify Build status Stopped verificado.
+# No reemplaza los extractores locales ni acredita publicación de las fuentes.
+name: E1 - Prueba de fuentes económicas
+on:
+  push:
+    branches: ['test/extraccion-fuentes']
+    paths: ['.github/workflows/prueba-extraccion-fuentes.yml']
+permissions:
+  contents: read
+concurrency:
+  group: e1-prueba-fuentes
+  cancel-in-progress: false
+jobs:
+  monitor-argy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Consultar catálogo y validar las 13 series acordadas
+        run: |
+          python - <<'PY'
+          import datetime as dt
+          import hashlib
+          import json
+          import math
+          from pathlib import Path
+          from urllib.request import Request, urlopen
+          url = "https://monitorargy.com/api/v1/series"
+          selection = {
+              "emae_interanual": ("pct", "M"),
+              "emae_desest_mensual": ("pct", "M"),
+              "pbi_interanual": ("pct", "Q"),
+              "pbi_desest_trimestral": ("pct", "Q"),
+              "pobreza_personas": ("tasa", "S"),
+              "indigencia_personas": ("tasa", "S"),
+              "pobreza_nowcast": ("tasa", "S"),
+              "credito_familias_real_interanual": ("pct", "M"),
+              "credito_empresas_real_interanual": ("pct", "M"),
+              "mora_familias": ("tasa", "M"),
+              "tasa_personales": ("tasa", "D"),
+              "ipc_mensual": ("pct", "M"),
+              "ipc_interanual": ("pct", "M"),
+          }
+          with urlopen(Request(url, headers={"Accept":"application/json", "User-Agent":"MonitorAR-data-test/0.1"}), timeout=45) as response:
+              raw = response.read(15_000_001)
+          if len(raw) > 15_000_000:
+              raise ValueError("Catálogo demasiado grande")
+          data = json.loads(raw)
+          generated = dt.datetime.fromisoformat(data["generado"])
+          assert generated.tzinfo is not None, "Fecha sin zona"
+          entries = data["series"]
+          by_id = {x["id"]: x for x in entries}
+          assert len(by_id) == len(entries), "IDs duplicados"
+          result = []
+          for sid, (unit, frequency) in selection.items():
+              x = by_id[sid]
+              assert (x["unidad"], x["frecuencia"]) == (unit, frequency), sid
+              assert x["frescura"] == "vigente", sid
+              v = x["ultimoValor"]
+              assert type(v) in (int, float) and math.isfinite(v), sid
+              day = dt.date.fromisoformat(x["ultimaFecha"])
+              assert day <= generated.date(), sid
+              assert x["fuente"]["nombre"] and x["fuente"]["web"].startswith("https://"), sid
+              if sid in ("pobreza_personas", "indigencia_personas", "pobreza_nowcast", "mora_familias"):
+                  assert 0 <= v <= 100, sid
+              if frequency == "Q":
+                  assert day.day == 1 and day.month in (1,4,7,10), sid
+              if frequency in ("M","S"):
+                  assert day.day == 1, sid
+              if sid in ("pobreza_personas","indigencia_personas"):
+                  assert day.month in (1,7), sid
+              result.append(x)
+              print(sid, x["ultimaFecha"], v)
+          out = Path("artifacts/monitor-argy")
+          out.mkdir(parents=True, exist_ok=True)
+          (out/"catalogo-original.json").write_bytes(raw)
+          (out/"resultado.json").write_text(json.dumps({
+              "estado":"prueba_no_publicable", "origen":url,
+              "consulta_utc":dt.datetime.now(dt.timezone.utc).isoformat(),
+              "generado_por_proveedor":data["generado"],
+              "sha256":hashlib.sha256(raw).hexdigest(),
+              "total_catalogo":len(entries), "indicadores":result,
+              "fecha_publicacion_original":None,
+              "verificacion_fuente_primaria":"pendiente"
+          }, ensure_ascii=False, indent=2, allow_nan=False), encoding="utf-8")
+          print("Series validadas:", len(result))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: prueba-monitor-argy
+          path: artifacts/monitor-argy/
+          retention-days: 7
+          if-no-files-found: error
+  fundar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Instalar navegador de prueba
+        run: |
+          python -m pip install playwright==1.56.0
+          python -m playwright install --with-deps chromium
+      - name: Descargar CSV público y verificar cuatro índices
+        run: |
+          python - <<'PY'
+          import csv, datetime as dt, hashlib, io, json, tempfile
+          from decimal import Decimal
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+          url = "https://dolar.fund.ar/"
+          cols = [
+              "Termómetro cambiario (0 a 100)",
+              "Subíndice Presión cambiaria (0 a 100)",
+              "Subíndice Dolarización de portafolios (0 a 100)",
+              "Subíndice Extranjerización de portafolios (0 a 100)",
+          ]
+          with tempfile.TemporaryDirectory() as tmp, sync_playwright() as pw:
+              browser = pw.chromium.launch(headless=True)
+              try:
+                  page = browser.new_page(accept_downloads=True)
+                  page.goto(url, wait_until="domcontentloaded", timeout=60000)
+                  button = page.get_by_role("button", name="Descargar todos los datos (CSV)", exact=True)
+                  button.wait_for(state="visible", timeout=60000)
+                  with page.expect_download(timeout=60000) as event:
+                      button.click(timeout=60000)
+                  download = event.value
+                  filename = download.suggested_filename
+                  path = Path(tmp)/"fundar.csv"
+                  download.save_as(path)
+                  raw = path.read_bytes()
+              finally:
+                  browser.close()
+          assert len(raw) <= 20_000_000, "CSV demasiado grande"
+          reader = csv.DictReader(io.StringIO(raw.decode("utf-8-sig"), newline=""))
+          assert reader.fieldnames and {"fecha", *cols}.issubset(reader.fieldnames), "Encabezados distintos"
+          assert len(set(reader.fieldnames)) == len(reader.fieldnames), "Encabezados duplicados"
+          data = {}
+          for row in reader:
+              assert None not in row and all(v is not None for v in row.values()), "Fila irregular"
+              day = dt.date.fromisoformat(row["fecha"])
+              assert day not in data, "Fecha duplicada"
+              values = {}
+              for col in cols:
+                  rawvalue = row[col].strip()
+                  v = Decimal(rawvalue) if rawvalue else None
+                  assert v is None or (v.is_finite() and 0 <= v <= 100), col
+                  values[col] = v
+              data[day] = values
+          complete = {d:r for d,r in data.items() if all(v is not None for v in r.values())}
+          assert complete, "Sin fechas completas"
+          latest = max(complete)
+          assert latest <= dt.datetime.now(dt.timezone.utc).date(), "Fecha futura"
+          assert not any(d > latest and any(v is not None for v in r.values()) for d,r in data.items()), "Fecha posterior con datos parciales"
+          out = Path("artifacts/fundar")
+          out.mkdir(parents=True, exist_ok=True)
+          (out/"fundar-original.csv").write_bytes(raw)
+          (out/"resultado.json").write_text(json.dumps({
+              "estado":"prueba_no_publicable", "origen":url,
+              "consulta_utc":dt.datetime.now(dt.timezone.utc).isoformat(),
+              "archivo_original":filename, "sha256":hashlib.sha256(raw).hexdigest(),
+              "fecha_dato":str(latest), "fecha_publicacion_original":None,
+              "filas_csv":len(data), "columnas_csv":len(reader.fieldnames),
+              "filas_completas":len(complete),
+              "indicadores":{k:str(v) for k,v in complete[latest].items()}
+          }, ensure_ascii=False, indent=2), encoding="utf-8")
+          print("Última fecha completa:", latest, "filas completas:",len(complete))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: prueba-fundar
+          path: artifacts/fundar/
+          retention-days: 7
+          if-no-files-found: error
