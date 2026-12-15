@@ -1,0 +1,176 @@
+# I2 + L1 — lote experimental, aprobado 15/12/2026.
+# Netlify detenido según última captura. No PR, cron, merge ni publicación.
+name: I2 L1 - Fuentes parlamentarias
+on:
+  push:
+    branches: ['test/i2-l1-parlamentario']
+    paths: ['.github/workflows/prueba-parlamentaria.yml']
+permissions:
+  contents: read
+jobs:
+  datacp:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Probar exportaciones detalladas de Data CP
+        run: |
+          python - <<'PY'
+          import csv, datetime as dt, hashlib, io, json, time
+          from pathlib import Path
+          from urllib.request import Request, urlopen
+          out = Path("artifacts/datacp")
+          out.mkdir(parents=True, exist_ok=True)
+          base = "https://www.datacp.ar/api/congreso/export/"
+          # Rutas candidatas: la existencia del dataset está documentada,
+          # pero la ruta exacta y los parámetros deben acreditarse.
+          probes = {
+              "padron": ["legisladores/padron", "padron", "legisladores"],
+              "votos_leyes_clave": ["leyes-clave/legisladores", "leyes-clave/por-legislador"],
+              "proyectos_detalle": ["proyectos/listado", "proyectos/detalle"],
+          }
+          report = []
+          for name, routes in probes.items():
+              success = False
+              for route in routes:
+                  url = base + route + "?format=csv"
+                  item = {"dataset":name,"ruta_candidata":route,"url":url,"consulta_utc":dt.datetime.now(dt.timezone.utc).isoformat(),"estado":"no_verificado"}
+                  try:
+                      with urlopen(Request(url, headers={"Accept":"text/csv","User-Agent":"MonitorAR-data-test/0.2"}),timeout=20) as response:
+                          item["http"] = response.status
+                          item["content_type"] = response.headers.get("Content-Type","")
+                          raw = response.read(8_000_001)
+                      if len(raw) > 8_000_000:
+                          raise ValueError("Supera límite de prueba; requiere filtro documentado")
+                      if "csv" not in item["content_type"].lower():
+                          raise ValueError("Respuesta no CSV")
+                      reader = csv.DictReader(io.StringIO(raw.decode("utf-8-sig")))
+                      fields = reader.fieldnames
+                      rows = list(reader)
+                      if not fields or len(fields)<2 or len(set(fields))!=len(fields) or not rows or any(None in row or None in row.values() for row in rows):
+                          raise ValueError("Tabla vacía o irregular")
+                      f = [x.lower() for x in fields]
+                      has = lambda *terms: any(t in x for t in terms for x in f)
+                      if name == "padron":
+                          valid = has("legislador","nombre","apellido") and has("provincia","distrito")
+                      elif name == "votos_leyes_clave":
+                          valid = has("legislador","nombre","apellido") and has("voto") and has("acta")
+                      else:
+                          valid = has("expediente") and has("fecha") and has("titulo","sumario","descripcion")
+                      if not valid:
+                          raise ValueError("Campos no acreditan el dataset solicitado: "+str(fields))
+                      (out/(name+".csv")).write_bytes(raw)
+                      item.update({"estado":"estructura_recuperada_no_publicable","filas":len(rows),"campos":fields,"sha256":hashlib.sha256(raw).hexdigest()})
+                      # Perfil de cobertura preliminar, no clasificación de votos.
+                      for field in fields:
+                          if any(t in field.lower() for t in ("provincia","distrito","camara","cámara","anio","año")):
+                              values = sorted({r[field] for r in rows})
+                              item.setdefault("categorias",{})[field] = values[:80]
+                      success = True
+                  except Exception as exc:
+                      item["error"] = str(exc)[:500]
+                  report.append(item)
+                  print(json.dumps(item,ensure_ascii=False),flush=True)
+                  if success:
+                      break
+                  time.sleep(0.5)
+          (out/"informe.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
+          if any(not any(x["dataset"]==name and x["estado"]=="estructura_recuperada_no_publicable" for x in report) for name in probes):
+              raise SystemExit("Hay datasets detallados pendientes")
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: prueba-datacp-i2
+          path: artifacts/datacp/
+          retention-days: 7
+          if-no-files-found: error
+  legislatura:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install beautifulsoup4==4.13.4
+      - name: Extraer sesión y expediente oficial de prueba
+        run: |
+          python - <<'PY'
+          import datetime as dt, hashlib, json, re
+          from pathlib import Path
+          from collections import Counter
+          from urllib.request import Request, urlopen
+          from urllib.parse import urljoin, urlparse
+          from bs4 import BeautifulSoup
+          out = Path("artifacts/legislatura")
+          out.mkdir(parents=True, exist_ok=True)
+          report = {}
+          def fetch(url, filename):
+              with urlopen(Request(url, headers={"User-Agent":"MonitorAR-data-test/0.2","Accept":"text/html"}), timeout=30) as r:
+                  raw = r.read(5_000_001)
+                  if len(raw)>5_000_000:
+                      raise ValueError("HTML demasiado grande")
+                  if r.status!=200:
+                      raise ValueError("HTTP inesperado")
+              (out/filename).write_bytes(raw)
+              return BeautifulSoup(raw,"html.parser"), hashlib.sha256(raw).hexdigest()
+          def tables(soup):
+              for t in soup.find_all("table"):
+                  matrix = [[c.get_text(" ",strip=True) for c in tr.find_all(["th","td"],recursive=False)] for tr in t.find_all("tr")]
+                  matrix = [r for r in matrix if r]
+                  if matrix:
+                      yield matrix,t
+          url = "https://www.legislatura.gob.ar/InfoSesion/"
+          try:
+              soup, sha = fetch(url,"sesion.html")
+              text = soup.get_text(" ",strip=True)
+              date = re.search(r"\b(\d{1,2} de [a-záéíóú]+ de \d{4})\b",text,re.I)
+              order = re.search(r"Orden\s+(\d+-\d{4})",text,re.I)
+              if not date or not order:
+                  raise ValueError("Identidad de sesión no acreditada")
+              a = next((m for m,t in tables(soup) if any("legislador" in c.lower() for c in m[0]) and any("bloque" in c.lower() for c in m[0]) and any("estado" in c.lower() for c in m[0])),None)
+              b = next(((m,t) for m,t in tables(soup) if any("expediente" in c.lower() for c in m[0]) and any("descripci" in c.lower() for c in m[0]) and any("tipo" in c.lower() for c in m[0])),None)
+              if not a or not b:
+                  raise ValueError("No se identificaron tablas de asistencia/sanciones")
+              m,t = b
+              attendance = [r for r in a[1:] if len(r)==len(a[0])]
+              sanctions = [r for r in m[1:] if len(r)==len(m[0])]
+              assert attendance and sanctions, "Tablas vacías"
+              idx = next(i for i,c in enumerate(a[0]) if "estado" in c.lower())
+              bidx = next(i for i,c in enumerate(a[0]) if "bloque" in c.lower())
+              states = Counter(r[idx] for r in attendance)
+              blocks = Counter(r[bidx] for r in attendance)
+              published_present = re.search(r"(\d+)\s+Presentes de\s+(\d+)",text,re.I)
+              if not published_present or len(attendance)!=int(published_present[2]) or states.get("Presente",0)!=int(published_present[1]):
+                  raise ValueError("Asistencia no concilia con total publicado")
+              nominal_absent = "no se registraron votaciones nominales" in text.lower()
+              report["sesion"] = {"estado":"estructura_recuperada_no_publicable","url":url,"sha256":sha,"fecha_textual":date[1],"orden":order[1],"asistencia_filas":len(attendance),"estados":dict(states),"bloques":dict(blocks),"sanciones_registros":len(sanctions),"sin_nominales_segun_pagina":nominal_absent,"consulta_utc":dt.datetime.now(dt.timezone.utc).isoformat()}
+              (out/"sesion_tablas.json").write_text(json.dumps({"asistencia":{"campos":a[0],"filas":attendance},"sanciones":{"campos":m[0],"filas":sanctions}},ensure_ascii=False,indent=2),encoding="utf-8")
+          except Exception as exc:
+              report["sesion"]={"estado":"fallo","error":str(exc)[:500]}
+          # Expediente específico vinculado al financiamiento Belgrano Sur;
+          # URL acreditada desde el listado de sanciones de la sesión 85.
+          exp = "https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=142696"
+          try:
+              soup,sha = fetch(exp,"expediente.html")
+              text = soup.get_text(" ",strip=True)
+              if not re.search(r"Expediente\s+3084-J-2026",text,re.I) or "FINANCIAMIENTO BELGRANO SUR" not in text.upper():
+                  raise ValueError("Identidad de expediente no acreditada")
+              movement = re.search(r"Último Movimiento\s+(\d{1,2}/\d{1,2}/\d{4})\s+(.*?)\s+Sumario:",text,re.I)
+              report["expediente"] = {"estado":"estructura_recuperada_no_publicable","url":exp,"sha256":sha,"expediente":"3084-J-2026","sumario":"FINANCIAMIENTO BELGRANO SUR","ultimo_movimiento_fecha":movement[1] if movement else None,"ultimo_movimiento_texto":movement[2] if movement else None,"tablas":len(list(tables(soup))),"consulta_utc":dt.datetime.now(dt.timezone.utc).isoformat()}
+          except Exception as exc:
+              report["expediente"]={"estado":"fallo","error":str(exc)[:500]}
+          print(json.dumps(report,ensure_ascii=False),flush=True)
+          (out/"informe.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
+          if any(v["estado"]=="fallo" for v in report.values()):
+              raise SystemExit("Una o más pruebas pendientes")
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: prueba-legislatura-l1
+          path: artifacts/legislatura/
+          retention-days: 7
+          if-no-files-found: error
