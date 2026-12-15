@@ -9,3 +9,10 @@ Alcance: aprobado por la titular tras I2/L1; Data CP y Legiscaba diferidos. Netl
 - Pruebas con fixtures sintéticos y extracción real. Artefacto temporal de 30 días; no existe aún un histórico permanente en GitHub. Antes de activar cron, definir rama exclusiva de datos con permisos de escritura limitados, política de retención de originales y promoción autorizada. Verificar licencia y evidencia primaria; no hacer públicos los candidatos.
 - Frecuencia objetivo días hábiles 18 h Argentina, aún no activa. GitHub Actions read-only en rama de implementación, sin efectos sobre producción. No usar Netlify hasta validación final. Mantener IPC oficial y UTDT vigentes.
 - Próxima etapa: preview de Economía y confianza, controles primarios y mecanismo de persistencia/publicación separado del build; luego Monitor LEG. No fusionar antes de pruebas y autorización.
+
+## Resultado verificado
+
+- Commit de implementación: b044912a76f5e24f433442be2e11375446df00d2.
+- GitHub Actions: https://github.com/IvannaVT/monitor-ar/actions/runs/49602447098, job 152749169358, éxito. Doce pruebas unitarias aprobadas; extracción real: 13 altas iniciales; repetición del mismo catálogo: 0 eventos y estado idéntico byte a byte. Revisiones y períodos nuevos fueron probados con fixtures sintéticos, no con revisiones reales todavía.
+- Artefacto monitor-argy-candidato ID 16908799968, vence 14/01/2027 17:27:05 UTC. Incluye estado y original por huella.
+- Main comprobado sin cambios: b08787925db473973ce58d771b281eba04699281. No se habilitó cron ni escritura de GitHub Actions. No se alteró interfaz pública ni se abrió PR.
