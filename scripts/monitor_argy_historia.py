@@ -106,7 +106,19 @@ def render(report):
             delta_text=("+" if d>0 else "−")+"<0,1" if d and abs(d)<Decimal("0.05") else rounded
             comparison=f'{delta_text} p.p. frente a {period_label(sid,t["comparacion"])}'
         src=row["fuente_original_declarada"]
-        label=row["nombre"] + (" · TNA" if sid=="tasa_personales" else " · estimación" if sid=="pobreza_nowcast" else "")
+        label={
+            "emae_interanual":"EMAE · variación interanual",
+            "emae_desest_mensual":"EMAE · variación mensual desest.",
+            "pbi_interanual":"PBI · variación interanual",
+            "pbi_desest_trimestral":"PBI · variación trimestral desest.",
+            "pobreza_personas":"Pobreza (personas)",
+            "indigencia_personas":"Indigencia (personas)",
+            "pobreza_nowcast":"Pobreza estimada · semestre móvil",
+            "credito_familias_real_interanual":"Crédito real a familias · i.a.",
+            "credito_empresas_real_interanual":"Crédito real a empresas · i.a.",
+            "mora_familias":"Morosidad de familias",
+            "tasa_personales":"Préstamos personales · TNA",
+        }[sid]
         cards[sid]=f'<article class="card"><h3>{esc(label)}</h3><div class="value">{esc(value)}%</div><p class="{t["color"]} trend">{t["flecha"]} {esc(comparison)}</p><p class="period">{esc(period_label(sid,row["periodo_inicio_o_fecha"]))}</p>{spark(sid,points)}<details><summary>Fuente y metodología</summary><p>{esc(row["descripcion_original"])}</p><p>Fuente declarada: <a href="{esc(src["web"])}" target="_blank" rel="noopener">{esc(src["nombre"])}</a> · vía <a href="{esc(row["endpoint_detalle"])}" target="_blank" rel="noopener">Monitor Argy</a>.</p><p>Publicación original: pendiente de cotejo. Datos candidatos.</p><p>Historia recuperada: {len(points)} observaciones. La flecha compara la variación o tasa con su período anterior, en p.p.; no el nivel de la variable. Sin completar faltantes.</p></details></article>'
     groups=[("Actividad económica","actividad"),("Condiciones de vida","condiciones_de_vida"),("Crédito y endeudamiento","credito")]
     body="".join('<section><h2>'+title+'</h2><div class="grid">'+"".join(cards[s] for s in VISIBLE if SERIES[s][2]==group)+'</div></section>' for title,group in groups)
