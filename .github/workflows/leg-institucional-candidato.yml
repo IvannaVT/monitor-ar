@@ -1,0 +1,65 @@
+# L2 — reutilizar L1, probar sesión previa, construir candidato. No deploy.
+name: L2 - Monitor LEG institucional
+on:
+  push:
+    branches: ['feat/monitor-leg-institucional']
+    paths: ['scripts/extract_leg_institucional.py','.github/workflows/leg-institucional-candidato.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  leg:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install beautifulsoup4==4.13.4
+      - uses: actions/download-artifact@v4
+        with:
+          name: prueba-legislatura-l1
+          run-id: 49600522438
+          github-token: ${{ github.token }}
+          path: artifacts/l1/
+      - run: bash scripts/build_site.sh
+      - name: Recuperar sesión histórica e integrar vista candidata
+        run: python scripts/extract_leg_institucional.py --previo artifacts/l1 --salida artifacts/l2 --sitio _site
+      - name: Comprobar preservación y rechazo de datos incorrectos
+        run: |
+          git diff --exit-code
+          PYTHONPATH=scripts python - <<'PY'
+          from pathlib import Path
+          from extract_leg_institucional import parse_session,parse_exp
+          raw=Path("artifacts/l1/sesion.html").read_bytes()
+          s=parse_session(raw,"1357")
+          assert s["total_registrados"]==60 and s["asistencia"]["Presente"]==59
+          assert len(s["sanciones"])==64 and s["votaciones_nominales"]["cantidad"]==0
+          assert s["categorias"]=={"ley_numerada":14,"ley_sancion_inicial":6,"resolucion":30,"declaracion":14}
+          try:
+              parse_session(raw,"1355")
+          except ValueError:
+              print("Identidad incorrecta rechazada")
+          else:
+              raise AssertionError("Identidad incorrecta aceptada")
+          try:
+              parse_session(raw.replace(b"Presentes de 60",b"Presentes de 61"),"1357")
+          except ValueError:
+              print("Denominador incorrecto rechazado")
+          else:
+              raise AssertionError("Denominador incorrecto aceptado")
+          e=parse_exp(Path("artifacts/l1/expediente.html").read_bytes(),"3084-J-2026")
+          assert e["fecha_movimiento"]=="2026-12-14" and e["oficina"]=="MEP"
+          print("Controles L2 aprobados")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: monitor-leg-institucional-l2
+          path: artifacts/l2/
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        with:
+          name: monitor-leg-preview-l2
+          path: _site/
+          retention-days: 14
