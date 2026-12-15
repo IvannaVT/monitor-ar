@@ -10,3 +10,7 @@ Lote experimental autorizado; consulta de reglas, hoja de ruta y bitácora previ
 - I2: prueba de rutas candidatas para padrón, votos de leyes clave por legislador y detalle de proyectos. En ejecución al cierre de esta anotación; no asumir conectividad o cobertura hasta leer resultados.
 
 No se ha probado aún la búsqueda avanzada masiva de expedientes ni la extracción de votaciones nominales de otras sesiones. Las fuentes se guardan en artefactos temporales; no constituyen histórico permanente ni datasets publicables. La muestra seleccionada es una prueba técnica, no una certificación de cobertura.
+
+## Cierre de la ejecución I2
+
+Job 152742245520 completado con fallo parcial controlado: padrón HTTP 200 en `legisladores/padron?format=csv`, 2.264 filas históricas y activas, con ID, cámara, provincia (incluye CABA), bloque, inicio/fin de mandato y activo. `leyes-clave/por-legislador?format=csv` y `proyectos/listado?format=csv` respondieron HTTP 200 con CSV, pero superaron el límite de 8 MB; no se recuperó ni validó su estructura completa. Las otras dos rutas candidatas devolvieron 404. Siguiente: acreditar filtros de la API, restringir período/territorio cuando proceda y verificar cobertura; no descargar el universo completo repetidamente. No interpretar los 2.264 registros como legisladores actuales ni como personas únicas. Artefactos temporales: prueba-datacp-i2 (ID 16909700125, vence 2026-12-22T17:18:35Z); prueba-legislatura-l1 (ID 16907094617, vence 2026-12-22T17:18:13Z).
