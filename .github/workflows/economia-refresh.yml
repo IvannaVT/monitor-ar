@@ -1,0 +1,55 @@
+# E6: restauración y prueba incremental de una ejecución anterior, sin cron.
+name: E6 - Restaurar y actualizar candidato económico
+on:
+  push:
+    branches: ['feat/economia-monitor-argy']
+    paths: ['scripts/actualizar_economia_candidata.py','.github/workflows/economia-refresh.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  refresh:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: economia-candidata-e4
+          run-id: 49605511095
+          github-token: ${{ github.token }}
+          path: artifacts/previo/
+      - name: Restaurar, verificar huellas y refrescar catálogo
+        run: python scripts/actualizar_economia_candidata.py --previo artifacts/previo --salida artifacts/actualizado
+      - name: Comprobar rechazo de archivo dañado y ausencia de salida inválida
+        run: |
+          PYTHONPATH=scripts python - <<'PY'
+          import shutil
+          from pathlib import Path
+          from actualizar_economia_candidata import refresh, verify
+          previous=Path("artifacts/previo")
+          corrupt=Path("artifacts/corrupto")
+          shutil.copytree(previous,corrupt)
+          original=next((corrupt/"originales").glob("*.json"))
+          original.write_bytes(b"{}")
+          def forbidden(*args):
+              raise AssertionError("No consultar API con archivo previo inválido")
+          output=Path("artifacts/rechazado")
+          try:
+              refresh(corrupt,output,fetch=forbidden)
+          except ValueError:
+              assert not output.exists()
+              verify(previous)
+              print("Candidato inválido bloqueado; original válido conservado.")
+          else:
+              raise AssertionError("Original corrupto aceptado")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: economia-candidata-e6
+          path: artifacts/actualizado/
+          retention-days: 30
+          if-no-files-found: error
