@@ -788,6 +788,11 @@ def serializar(D, traza):
 
 
 def main():
+    # P2 aún aislado: nunca sobrescribe la versión pública ni el histórico.
+    if '--p2-candidato' in sys.argv:
+        import opinion_p2
+        opinion_p2.main()
+        return
     try:
         D, traza = construir()
     except BuildError as e:
