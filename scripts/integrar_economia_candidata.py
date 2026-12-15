@@ -50,6 +50,12 @@ def integrate(index,report):
     require(full.count("<main>")==1 and full.count("</main>")==1,"Estructura E4 inesperada")
     fragment=full.split("<main>",1)[1].split("</main>",1)[0]
     fragment=fragment.replace("<h1>Economía y confianza</h1>","",1)
+    # La identificación técnica de la muestra, procedencia y reservas queda en el desplegable.
+    # Conservar únicamente el aviso breve de candidato fuera del enlace.
+    disclosure=('<p><strong>Vista previa aislada.</strong> Datos del catálogo de <a href="https://monitorargy.com/datos" target="_blank" rel="noopener">Monitor Argy</a>. Período de referencia por indicador; no equivale a fecha de publicación. Verificación primaria pendiente. El IPC oficial de Nación y CABA y la confianza UTDT se conservan en sus paneles actuales, fuera de esta muestra.</p>')
+    anchor="<summary>Fuentes y criterios metodológicos</summary>"
+    require(fragment.count(anchor)==1,"Enlace metodológico general ausente")
+    fragment=fragment.replace(anchor,anchor+disclosure,1)
     require(fragment.count('<article class="card">')==11,"Número de tarjetas incorrecto")
     parser=VisibleText()
     parser.feed(fragment)
