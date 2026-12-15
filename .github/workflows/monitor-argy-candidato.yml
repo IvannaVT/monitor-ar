@@ -1,0 +1,33 @@
+# E3 — validación de candidato sin publicación, sin cron ni permisos de escritura.
+name: E3 - Extractor incremental Monitor Argy
+on:
+  push:
+    branches: ['feat/economia-monitor-argy']
+    paths: ['scripts/extract_monitor_argy.py','scripts/test_monitor_argy.py','.github/workflows/monitor-argy-candidato.yml']
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Pruebas de persistencia y validación
+        run: python scripts/test_monitor_argy.py -v
+      - name: Extracción real y replay sin cambios
+        shell: bash
+        run: |
+          python scripts/extract_monitor_argy.py --directorio artifacts/monitor-argy
+          cp artifacts/monitor-argy/estado.json /tmp/estado-anterior.json
+          raw=$(find artifacts/monitor-argy/originales -name '*.json' -type f)
+          python scripts/extract_monitor_argy.py --catalogo "$raw" --directorio artifacts/monitor-argy
+          cmp /tmp/estado-anterior.json artifacts/monitor-argy/estado.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: monitor-argy-candidato
+          path: artifacts/monitor-argy/
+          retention-days: 30
+          if-no-files-found: error
