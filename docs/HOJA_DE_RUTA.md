@@ -1,6 +1,6 @@
 # Monitor AR — hoja de ruta de imagen y gestión
 
-**Corte:** 14/12/2026. **Estado:** auditoría documental y control de escritura cerrados según los informes de Claude; diagnóstico técnico de solo lectura realizado por ChatGPT. Consolidación documental propuesta en rama independiente; pendiente revisión y fusión autorizada. No se ha implementado la corrección del generador.
+**Corte:** 16/12/2026. **Estado:** V7 autorizado; sincronización documental en PR separado. PR #108 incorporó la consolidación inicial; PR #109 incorporó una actualización parcial a main. El candidato P2 estricto permanece aislado y no es el código público. No se ha completado la implementación integral de las reglas V7. El estado de producción no se certifica en esta revisión.
 
 Consultar [reglas metodológicas](REGLAS_METODOLOGICAS.md), [circuito de datos](MONITOR_AR_DATOS.md) y [bitácora](BITACORA_MONITOR_AR.md). No repetir la auditoría documental general.
 
@@ -8,18 +8,18 @@ Consultar [reglas metodológicas](REGLAS_METODOLOGICAS.md), [circuito de datos](
 
 - N1 y N2 actualizados y controlados según el informe de cierre de Claude; 19 pares favorables y 17 desfavorables recuperados, no equivalentes a pares publicables. No se reclasificaron todos individualmente.
 - Diagnóstico del código y auditoría documental del repositorio: commit de referencia `ca3016481131b6e2d5daecd0e0aab6dcdbdf7125`, verificado como main en P0. Confirmar nuevamente antes de intervenir.
-- Las reglas nuevas no están aún implementadas en el generador. Los pendientes documentales se preservan sin bloquear el diseño técnico.
+- Las reglas V7 no están aún implementadas integralmente en el generador público. Cierres documentales previos se reutilizan; las cinco incidencias selectivas fueron verificadas por Claude según indicación de Ivanna, no reauditar.
 
-## Secuencia de trabajo
+## Secuencia de trabajo (actualizada al 16/12)
 
 | Etapa | Acción | Estado al corte |
 | --- | --- | --- |
 | P0 | Inventario documental y lectura del código vigente | Cerrada |
-| P1 | Consolidar reglas, hoja de ruta y bitácora; actualizar README y procedimiento | Rama documental, revisión pendiente |
-| P2.1 | Confirmar versión vigente y diseñar esquema de metadatos y validaciones | Pendiente |
-| P2.2 | Abrir rama de implementación autorizada; preparar extractos N1/N2 con publicación, identidad de ola, universo, evidencia, duplicados y estado de validación; preservar maestros | Pendiente |
-| P2.3 | Corregir `scripts/pares_imagen_gestion.py` y `scripts/build_radar_data.py` | Pendiente |
-| P2.4 | Revisar `data/radar_mapping.json` (212 asignaciones IMG/GESTION al commit de referencia); adaptar ejes a diciembre de 2026 y revisar dependencias | Pendiente |
+| P1 | Consolidación inicial y sincronización V7 de reglas, circuito, hoja de ruta y bitácora | Inicial integrada; V7 en PR documental, revisión pendiente |
+| P2.1 | Confirmar versión vigente y diseñar esquema de metadatos y validaciones | Diseño documentado en rama P2 aislada |
+| P2.2 | Captura, extractos y precontrol; mes nominal, identidad de ola, universo, evidencia, duplicados y reservas | Captura y precontrol en candidato aislado; actualizar desde cierres vigentes |
+| P2.3 | Implementar contrato estricto, elegibilidad y controles transversales | Motor candidato aislado probado antes de V7; adaptación V7 y generadores públicos pendientes |
+| P2.4 | Sincronizar mapping, cierres documentales, ejes de diciembre y dependencias | Parcial; PR #109 integrado; no promover candidato P2 completo ni resolver reservas automáticamente |
 | P3.1 | Pruebas de fecha, olas, universos, duplicados, reservas, colisiones mensuales y consistencia transversal; comparar cobertura y documentar retiros | Pendiente |
 | P3.2 | Regenerar una vez el JSON candidato tras controles; comprobar reproducibilidad y ausencia de cambios ajenos | Pendiente |
 | P3.3 | Deploy Preview, revisión visual y funcional en escritorio/móvil, revisión humana | Pendiente |
@@ -29,8 +29,28 @@ Consultar [reglas metodológicas](REGLAS_METODOLOGICAS.md), [circuito de datos](
 
 Solo imagen presidencial, gestión y pares. No modificar bases maestras, diseño visual, economía, intención de voto, escucha social, inflación, Monitor LEG ni otros módulos; si una dependencia compartida requiere cambio fuera del alcance, elevarlo antes. Verificar que los paneles y tablas afectados se refieran a las mismas olas y fechas, y que los no afectados conserven sus datos.
 
-La futura implementación deberá impedir imputaciones sin fecha acreditada, emparejamientos sin universo o identidad suficiente y duplicados confirmados; conservar datos excluidos en auditoría. No resolver colisiones ni reservas por selección arbitraria. Comparar cobertura anterior y candidata y elevar las decisiones de publicación con reserva. Mantener los controles existentes, adaptando los que presuponen ejes hasta noviembre exclusivamente en el ámbito autorizado.
+La futura implementación deberá impedir imputaciones sin mes nominal acreditado, emparejamientos sin universo o identidad suficiente y duplicados confirmados; conservar datos excluidos en auditoría. No resolver colisiones ni reservas por selección arbitraria. Comparar cobertura anterior y candidata y elevar las decisiones de publicación con reserva. Mantener los controles existentes, adaptando los que presuponen ejes hasta noviembre exclusivamente en el ámbito autorizado.
 
 ## Reanudación y mantenimiento
 
 Retomar desde el primer paso pendiente, consultando la versión vigente y las reglas. No iniciar otra auditoría general. Registrar al cierre fecha, alcance, commit/PR, pruebas, decisiones y pendientes. No publicar sin autorización. Los detalles de acceso a fuentes internas permanecen en el entorno de trabajo autorizado.
+
+## Estado contrastado del repositorio y prioridades V7
+
+- Main de referencia de esta sincronización: `60a0d78f880be5c28c95b861efd71b4a70bc4700`, merge del PR #109. El PR figura cerrado y fusionado; no se verifica Netlify ni producción. La rama `feat/opinion-diciembre-p2` diverge de main (26 commits adelante, 2 detrás al cotejo); no se incorpora a esta rama documental.
+- Candidato P2: diseño/captura, motor estricto, revisión integral aditiva y lotes A1/A2 documentados en la rama experimental. A2 reportó CI 49818866372 y 49818866398 exitosas, 323 observaciones, 159 sin reserva, 55 con reserva, 45 pares; cifras de un corte anterior, no elegibilidad V7 ni conteo vigente de producción. Preclasificaciones de 55 reservas y 136 diferencias históricas son antecedentes de trabajo; no utilizarlas como certificación sin control del artefacto y trazabilidad. La equivalencia conceptual de gestión y el umbral de tres requieren recalcular elegibilidad e impactos, incluyendo las celdas sin reserva. Decisión 2 sobre discrepancias no autorizada en bloque; la excepción Pulso 2541/2542 no exime continuidad.
+- PR #109: los controles del PR reportaron éxito; JSON de 67 a 73 pares y 34 a 39 cambios. No implica certificación metodológica. El 56,1 de Zentrix junio y los valores AtlasIntel septiembre se conservan; nota CELAG 60,7 visible. Ver revisión técnica #109, revisión 6375002201, y bitácora.
+
+| Prioridad | Pendiente técnico/documental | Responsable habitual |
+| --- | --- | --- |
+| 1 | Filtro único y pruebas de exclusión de duplicados en todos los generadores; Pulso 2377 → principal 1950. | GPT |
+| 1 | Excluir datos con inconsistencia temporal no resuelta (142,143,1206,1337,1364,1573,2152,2154); controlar mes nominal y colisiones sin promediar. | GPT |
+| 1 | Implementar umbral de tres olas consecutivas equivalentes, separar elegibilidad de reservas y admisión; unificar gestión positiva/negativa sin alterar instrumentos. | GPT |
+| 1 | Sincronizar altas de diciembre ya registradas (Mide, Pulso, QSocial retrospectivo separado), sin dar altas repetidas; no sumar Pulso 2611 y componentes; validar elegibilidad antes de mostrar. Los tres IPC nacionales de noviembre, ya informados en N2, requieren integración en su propio módulo autorizado. | GPT |
+| 2 | Zentrix: cuatro pares desfavorables y tres cambios requieren acreditar identidad y continuidad; evitar preferencia automática por menor fila en pares positivos. | GPT, consulta selectiva a Claude solo si falta evidencia |
+| 2 | AtlasIntel septiembre: vincular 1203/1204 y 2455/2456 a ola acreditada (N1 304/382), distinguir ficha primaria de fuente retrospectiva, muestra y margen de error; no reauditar ni modificar porcentajes. | GPT |
+| 2 | M&F junio 340/341: sincronizar denominación de cierre; CELAG: categorías/trazabilidad y rótulos de valoración negativa en superficies dinámicas, mantener 60,7. | GPT |
+| 3 | Regenerar candidato a partir de maestros vigentes, comparar históricos, pruebas de consistencia y revisión visual; un PR y un Deploy Preview. | GPT |
+| 4 | Resolver excepciones pendientes, aprobar fusión/producción y verificar publicación. | Ivanna → GPT |
+
+La sincronización documental no autoriza ejecutar estos pendientes. No trasladar al sitio automáticamente el candidato experimental. Revisar la documentación y el estado de main de nuevo antes de intervenir. Adecuar tareas programadas por separado si Ivanna lo solicita; GPT secundarias y Claude originales de Drive, sin escritura automática. Los trabajos de otros módulos requieren su propio alcance autorizado.
