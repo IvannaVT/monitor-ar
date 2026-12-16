@@ -11,8 +11,10 @@ def normalize(capture, overlay):
         # Capture is an antecedent, not proof of the additional V7 metadata.
         # Only explicitly reviewed evidence may be supplied by the overlay.
         approved=overlay.get(str(o["fila"]),{})
-        permitted={"evidencia_mes_nominal","evidencia_identidad","universo_id","pregunta_id","denominador_id","metodologia_id","instrumento_id","evidencia_equivalencia","orden_ola","evidencia_orden"}
+        permitted={"id_ola","fila_n1","evidencia_mes_nominal","evidencia_identidad","universo_id","pregunta_id","denominador_id","metodologia_id","instrumento_id","evidencia_equivalencia","orden_ola","evidencia_orden"}
         if set(approved)-permitted: raise ValueError("Overlay cannot change source values or reserves")
+        if ("id_ola" in approved or "fila_n1" in approved) and not approved.get("evidencia_identidad"): raise ValueError("Identity overlay requires evidence")
+        if approved.get("fila_n1") != o.get("fila_n1") and "fila_n1" in approved: o["fila_n1_anterior"]=o.get("fila_n1")
         o.update(approved)
         rows.append(o)
     return rows

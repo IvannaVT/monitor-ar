@@ -1,0 +1,3 @@
+# Recuperación de evidencia V7
+
+Fuente congelada: candidato P2 953fce41a0ac4caec7c9af28046d4bb09d9128f8. Se trasladan exclusivamente vínculos documentales ya registrados, sin publicar enlaces privados ni cambiar valores. Se conservan localizadores anteriores. {"captura":322,"ambito":319,"overlay":102,"conflicts":[],"identityEvidence":102,"nominalEvidence":74,"missingOrder":319,"missingDenominator":319}. Los campos ausentes no se inventan; no hay elegibilidad real certificada todavía. El orden y denominador deben acreditarse con cierres existentes o consulta selectiva. Ejecutar el normalizador con la captura original y el overlay nuevo. No se modifica mapping, JSON ni producto.
