@@ -101,3 +101,7 @@ PR #111 fusionado en main (`bd94f0b547bf16af25a33c8ad46043f719f107fd`). Se prese
 - Intención de voto: mosaico «PASO: qué cambia según cada actor» (paráfrasis de la interpretación de la consultora) y la pregunta «¿Deben existir las PASO?». Sin ficha técnica; no se une a las series ni al cuadro «¿Eliminar las PASO?».
 - La nota «Sin PR, fusión ni despliegue» de la entrada anterior quedó superada: PR #115 fusionado y publicado.
 - Esta entrada: pull request sin fusionar ni publicar.
+
+## 16/12/2026 — Leyenda del mosaico de PASO
+- PR #116 fusionado (a612ac3) y publicado; queda superada la nota «sin fusionar ni publicar».
+- Pedido de Ivanna: se quitó «Es interpretación de la consultora, no encuesta.»; la leyenda queda como «Análisis de escenarios de La Sastrería». También se quitó «resumido».
