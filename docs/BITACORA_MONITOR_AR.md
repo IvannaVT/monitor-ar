@@ -89,3 +89,9 @@ PR #111 fusionado en main (`bd94f0b547bf16af25a33c8ad46043f719f107fd`). Se prese
 - Las notas anteriores que daban estas cargas como pendientes quedan cerradas.
 - Reservas: la ola conserva el ID EQUIPOMIDE_2026_11_NAC y sus filas previas figuran como noviembre; en el repo se la identifica como EQUIPOMIDE_2026_10_NAC. N1 «IPC noviembre 2026» (file_id de ipc_11) parece duplicado del IPC de octubre. No resueltos.
 - Incidencia corregida: el alta en N1 insertó una fila y una actualización cayó en ESPOP; se restauraron sus valores y la numeración.
+
+## 16/12/2026 — PASO (pedido de Ivanna: «Integra a Monitor Ar»)
+- Intención de voto: cuadro «¿Eliminar las PASO?» con cuatro mediciones leídas en originales de Drive (Isasi-Burdman jun y jul, Trends sep, Pulso nov). Sin gráfico, serie ni tendencia: preguntas distintas y menos de tres olas equivalentes.
+- Fuera: Management & Fit may (informe marcado confidencial), julio de M&F y Trends (solo fuente secundaria), Synopsis y Casa Tres (solo prensa), La Sastrería dic (pregunta inversa, sin ficha técnica).
+- Cifras cotejadas contra los originales; check_cifras no las verifica (no hay filas en N2). Pendiente: carga en N1/N2, con autorización.
+- Sin PR, fusión ni despliegue.
