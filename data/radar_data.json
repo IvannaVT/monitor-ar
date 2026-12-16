@@ -2116,9 +2116,9 @@
                 "delta": 4
               },
               "Pulso Research": {
-                "estado": "sube",
-                "detalle": "Nov-26 → Dic-26",
-                "delta": 2.3
+                "estado": "baja",
+                "detalle": "Oct-26 → Nov-26",
+                "delta": -5.9
               },
               "Management & Fit": {
                 "estado": "sin medición anterior",
@@ -2265,9 +2265,9 @@
                 "delta": 1
               },
               "Pulso Research": {
-                "estado": "baja",
-                "detalle": "Nov-26 → Dic-26",
-                "delta": -2.2
+                "estado": "sube",
+                "detalle": "Oct-26 → Nov-26",
+                "delta": 6.2
               },
               "Management & Fit": {
                 "estado": "sin medición anterior",
@@ -2425,8 +2425,8 @@
               },
               "Pulso Research": {
                 "estado": "sube",
-                "detalle": "Nov-26 → Dic-26",
-                "delta": 1.7
+                "detalle": "Oct-26 → Nov-26",
+                "delta": 5.1
               }
             },
             "consultoras": {
@@ -2665,8 +2665,8 @@
               },
               "Pulso Research": {
                 "estado": "sube",
-                "detalle": "Nov-26 → Dic-26",
-                "delta": 1.7
+                "detalle": "Oct-26 → Nov-26",
+                "delta": 5.1
               }
             },
             "consultoras": {
@@ -2758,7 +2758,7 @@
       "tendencia": "may–nov 2026",
       "cobertura": "12 consultoras en oct-26 (mes completo) · 6 en nov-26 (corte al 27/11)",
       "comparabilidad": "MEDIA — misma pregunta de aprobación, pero universo, técnica y escala difieren entre consultoras",
-      "direccion": "sin dirección común entre consultoras: Proyección baja (Oct-26 → Nov-26) · Analogías baja (Oct-26 → Nov-26) · QMonitor sube (Oct-26 → Nov-26) · AtlasIntel sube (Oct-26 → Nov-26) · M&F sube (Oct-26 → Nov-26) · Pulso Research sube (Nov-26 → Dic-26)",
+      "direccion": "sin dirección común entre consultoras: Proyección baja (Oct-26 → Nov-26) · Analogías baja (Oct-26 → Nov-26) · QMonitor sube (Oct-26 → Nov-26) · AtlasIntel sube (Oct-26 → Nov-26) · M&F sube (Oct-26 → Nov-26) · Pulso Research sube (Oct-26 → Nov-26)",
       "nota": "Rango de oct-26: 28,9–42%; no se promedian. Intra-consultora: Proyección 42% en sep → 35,6% en nov; QMonitor 35% → 36%. La cantidad de consultoras acredita cobertura, no dirección."
     },
     {
@@ -2795,9 +2795,9 @@
                 "delta": 1
               },
               "Pulso Research": {
-                "estado": "baja",
-                "detalle": "Nov-26 → Dic-26",
-                "delta": -2.2
+                "estado": "sube",
+                "detalle": "Oct-26 → Nov-26",
+                "delta": 6.2
               },
               "Management & Fit": {
                 "estado": "sin medición anterior",
@@ -2898,7 +2898,7 @@
       "tendencia": "may–nov 2026",
       "cobertura": "12 consultoras en oct-26 · 6 en nov-26 (corte al 27/11)",
       "comparabilidad": "MEDIA — misma pregunta de imagen personal; las escalas difieren (algunas consultoras suman buena + muy buena)",
-      "direccion": "sin dirección común entre consultoras: Analogías estable (Oct-26 → Nov-26) · Proyección baja (Oct-26 → Nov-26) · QMonitor sube (Oct-26 → Nov-26) · Pulso Research baja (Nov-26 → Dic-26) · AtlasIntel sube (Oct-26 → Nov-26) · sin par comparable: Management & Fit",
+      "direccion": "sin dirección común entre consultoras: Analogías estable (Oct-26 → Nov-26) · Proyección baja (Oct-26 → Nov-26) · QMonitor sube (Oct-26 → Nov-26) · Pulso Research sube (Oct-26 → Nov-26) · AtlasIntel sube (Oct-26 → Nov-26) · sin par comparable: Management & Fit",
       "nota": "Rango de oct-26: 31–43,8%. La dispersión entre consultoras supera la variación mensual de cada serie. Imagen personal ≠ aprobación de gestión."
     },
     {
@@ -2935,9 +2935,9 @@
                 "delta": 4
               },
               "Pulso Research": {
-                "estado": "sube",
-                "detalle": "Nov-26 → Dic-26",
-                "delta": 2.3
+                "estado": "baja",
+                "detalle": "Oct-26 → Nov-26",
+                "delta": -5.9
               },
               "Management & Fit": {
                 "estado": "sin medición anterior",
@@ -3038,7 +3038,7 @@
       "tendencia": "may–nov 2026",
       "cobertura": "12 consultoras en oct-26 · 6 en nov-26 (corte al 27/11)",
       "comparabilidad": "MEDIA — misma pregunta; Zentrix agrega mala + muy mala y Giacobbe separa «regular» y «no lo conozco»",
-      "direccion": "sin dirección común entre consultoras: Analogías estable (Oct-26 → Nov-26) · Proyección estable (Oct-26 → Nov-26) · QMonitor sube (Oct-26 → Nov-26) · Pulso Research sube (Nov-26 → Dic-26) · AtlasIntel baja (Oct-26 → Nov-26) · sin par comparable: Management & Fit",
+      "direccion": "sin dirección común entre consultoras: Analogías estable (Oct-26 → Nov-26) · Proyección estable (Oct-26 → Nov-26) · QMonitor sube (Oct-26 → Nov-26) · Pulso Research baja (Oct-26 → Nov-26) · AtlasIntel baja (Oct-26 → Nov-26) · sin par comparable: Management & Fit",
       "nota": "Rango de oct-26: 53–64,6%. Giacobbe oct-26 corregida a 56,8% con el PDF primario (campo 28/10–2/11)."
     },
     {
@@ -3772,9 +3772,9 @@
               "delta": 1
             },
             "Pulso Research": {
-              "estado": "baja",
-              "detalle": "Nov-26 → Dic-26",
-              "delta": -2.2
+              "estado": "sube",
+              "detalle": "Oct-26 → Nov-26",
+              "delta": 6.2
             },
             "Management & Fit": {
               "estado": "sin medición anterior",
@@ -3887,9 +3887,9 @@
               "delta": 4
             },
             "Pulso Research": {
-              "estado": "sube",
-              "detalle": "Nov-26 → Dic-26",
-              "delta": 2.3
+              "estado": "baja",
+              "detalle": "Oct-26 → Nov-26",
+              "delta": -5.9
             },
             "Management & Fit": {
               "estado": "sin medición anterior",
@@ -4411,8 +4411,8 @@
             },
             "Pulso Research": {
               "estado": "sube",
-              "detalle": "Nov-26 → Dic-26",
-              "delta": 1.7
+              "detalle": "Oct-26 → Nov-26",
+              "delta": 5.1
             }
           },
           "consultoras": {
@@ -4526,9 +4526,8 @@
               "delta": 0.0
             },
             "Pulso Research": {
-              "estado": "sube",
-              "detalle": "Nov-26 → Dic-26",
-              "delta": 1.8
+              "estado": "sin medición anterior",
+              "detalle": "serie de un solo punto"
             }
           },
           "consultoras": {
