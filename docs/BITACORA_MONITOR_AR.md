@@ -36,3 +36,14 @@ Conservar las reservas en la auditoría; no imputar fechas ni declarar pares com
 Alcance autorizado: crear rama `docs/monitor-ar-gobernanza`, centralizar reglas, hoja de ruta y bitácora; actualizar README y circuito de datos, preservar antecedentes, abrir PR para revisión. No modificar código, bases, JSON, diseño ni producción. No fusionar sin autorización. Por tratarse de un repositorio público, no añadir enlaces a documentos restringidos ni trasladar archivos internos; esta bitácora es una síntesis, no una copia de toda la auditoría.
 
 **Siguiente etapa:** revisión de la propuesta documental; luego diseño del esquema y autorización independiente de P2. Las pruebas del generador corregido aún no se ejecutaron.
+
+## 16/12/2026 — Actualización esencial (Claude, por delegación de Ivanna)
+
+Rama `feat/monitor-ar-esencial-20261216`. Sin fusión ni publicación.
+
+- Extractos alineados con correcciones de N2: AtlasIntel septiembre (ID, universo, título y archivo), categorías CELAG 1228/1229, Zentrix junio 56,1 (antes 56,2), universo y muestra Zentrix 1546–1549, IDs de imagen nacional sin `_NAC`.
+- Duplicados confirmados en N2 excluidos del extracto de pares; los originales no se modifican.
+- AtlasIntel septiembre: imagen 38/59 (filas 2455–2456, verificada en el informe de septiembre, p. 33) incorporada a pares con la ola de 1203–1204.
+- CELAG octubre 60,7: rótulo «Gestión nacional negativa» y nota «valoración negativa (incluye regular mal)», por decisión de Ivanna.
+- Mes de referencia: nominal de portada, por instrucción de Ivanna. `REGLAS_METODOLOGICAS.md` en `main` todavía indica publicación original: pendiente de actualizar.
+- No incorporado: datos de diciembre (Mide, Pulso, QSocial). Pendiente de decisión. Filas marcadas 142, 143, 1206, 1337, 1364, 1573, 2152 y 2154: sin cambios respecto de lo publicado.

@@ -676,6 +676,7 @@ footer a{color:var(--accent)}
     </div>
   </div>
   <div id="tablaVar" style="margin-bottom:16px"></div>
+  <p class="source" style="margin:-8px 0 16px">CELAG (octubre 2026), 60,7% en gestión nacional negativa: valoración negativa (incluye regular mal). No es una pregunta de desaprobación binaria.</p>
   <p class="source" style="margin-top:-8px;margin-bottom:16px">Tabla por variable desplegable · filas = consultoras · Δ = última medición vs. la anterior de la misma consultora · gestión ≠ imagen personal · preguntas distintas: no comparar niveles entre consultoras · * valor del Radar publicado sin fila en la base (pendiente de cargar)</p>
 
   <!-- ── CO-MOVIMIENTO IMAGEN–GESTIÓN (pares comparables, generado desde PARES) ── -->
@@ -708,11 +709,12 @@ footer a{color:var(--accent)}
       <div class="chart-box med"><canvas id="chartParDesI"></canvas></div>
     </div>
     <div class="chart-wrap">
-      <div class="chart-head"><div><h3>Desaprobación · gestión nacional</h3><p>una línea por consultora · eje común</p></div></div>
+      <div class="chart-head"><div><h3>Gestión nacional negativa</h3><p>una línea por consultora · eje común</p></div></div>
       <div class="chart-box med"><canvas id="chartParDesG"></canvas></div>
     </div>
   </div>
   <div class="legend" id="legendParDes"></div>
+  <p class="source" style="margin:6px 0">CELAG (octubre 2026), 60,7%: valoración negativa (incluye regular mal). No es una pregunta de desaprobación binaria.</p>
   <div class="table-wrap" id="parTabDes" style="margin:8px 0 0"></div>
   <div class="source" id="parLecDes" style="margin:8px 0 14px"></div>
   <p class="source" style="margin:-6px 0 12px">Los huecos del gráfico son olas sin medición comparable (la tabla indica qué falta). Un hueco no se completa por diferencia ni por interpolación.</p>
@@ -2324,7 +2326,7 @@ async function renderCaba(){
 function renderTablaVar(){
   const box=document.getElementById('tablaVar');if(!box)return;
   const EXTRA={}; // Vozna (pos/neg/aprob) retirado el 17/11: no tiene fila en Nivel 1 ni Nivel 2 — ver pendientes
-  const defs=[['Imagen positiva · Milei',IMG,'pos',MI,1],['Imagen negativa · Milei',IMG,'neg',MI,-1],['Aprobación de gestión nacional',GESTION,'aprob',MG,1],['Desaprobación de gestión nacional',GESTION,'desaprob',MG,-1]];
+  const defs=[['Imagen positiva · Milei',IMG,'pos',MI,1],['Imagen negativa · Milei',IMG,'neg',MI,-1],['Aprobación de gestión nacional',GESTION,'aprob',MG,1],['Gestión nacional negativa',GESTION,'desaprob',MG,-1]];
   const f1=v=>v==null?'—':fmt(v);
   box.innerHTML=defs.map(([tit,G,k,M,sg],di)=>{
     const filas=[];
