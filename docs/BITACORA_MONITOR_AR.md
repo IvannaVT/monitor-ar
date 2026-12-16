@@ -110,4 +110,4 @@ PR #111 fusionado en main (`bd94f0b547bf16af25a33c8ad46043f719f107fd`). Se prese
 - Reemplaza el mosaico por actor: selector Con/Sin PASO, actores desplegables, calendario 2027 (lámina del calendario de La Sastrería, verificada visualmente) y contexto. Se conservan Buenos Aires, «ningunos» y la tabla «¿Deben existir las PASO?».
 - «Gana» y «Arriesga» son síntesis propia y así se rotula. Riesgo país: cifra del informe, no verificada con otra fuente.
 - El bloque pasa al inicio de «Intención de voto», enmarcado en un recuadro.
-- Estado: commit local; sin publicar.
+- Publicado a pedido de Ivanna («publica»).
