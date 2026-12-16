@@ -113,6 +113,21 @@ class Integral(unittest.TestCase):
         pares=[x for x in self.v["PARES"]["pares"] if (x["cons"]=="RDT" and x["mes"] in ("Jun-26","Jul-26")) or (x["cons"]=="AtlasIntel" and x["mes"]=="May-26")]
         self.assertEqual(len(pares),6)
         self.assertEqual({(x["cons"],x["mes"],x["panel"],x["gap"]) for x in pares},{("RDT","Jun-26","fav",-7.3),("RDT","Jun-26","des",2.1),("RDT","Jul-26","fav",-6.7),("RDT","Jul-26","des",1.3),("AtlasIntel","May-26","fav",1.9),("AtlasIntel","May-26","des",-2.7)})
+    def test_lote_a2_sin_duplicar_ni_levantar_reservas(self):
+        rows={x["fila"]:x for x in self.strict["auditoria"]}
+        grupos={21:(142,143),93:(1556,1578),173:(383,1579),98:(2498,2499),214:(693,694,713)}
+        for n1,fs in grupos.items():
+            for f in fs:
+                self.assertEqual(rows[f]["fila_n1"],n1)
+                self.assertTrue(rows[f]["id_ola"])
+                self.assertEqual(rows[f]["estado_p2"],"candidato_con_reserva")
+                self.assertTrue(rows[f]["reserva"])
+        for f in (2498,2499):
+            self.assertTrue(any("quienes conocen" in r for r in rows[f]["reserva"]))
+        self.assertEqual(rows[470]["estado_p2"],"pendiente_identidad")
+        self.assertIn("965",rows[470]["evidencia_visual_ivanna"])
+        self.assertEqual(rows[965]["estado_p2"],"candidato_sin_reserva")
+        self.assertEqual(len({x["fila"] for x in self.strict["auditoria"]}),self.strict["control"]["observaciones"])
     def test_preview_determinista(self):
         self.assertEqual(self.result,i.adaptar(self.base,self.strict))
         h=i.render(self.result)

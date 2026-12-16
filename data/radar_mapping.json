@@ -7649,6 +7649,42 @@
         "n1": 333,
         "id_ola": "PULSORESEARCH_2026_10_NAC|N1:333|2026-10-10|2026-10-17",
         "evidencia": "Cotejo selectivo N1/N2 lote A1: edición nominal 10/2026 y archivo propio 1SYJnQQ_LTJGcLQV4hkx0PjLOwmDmP-aj coincidentes. Pregunta, valor y universo registrados en N2; no implica nueva lectura del PDF ni continuidad longitudinal."
+      },
+      {
+        "filas": [
+          142,
+          143
+        ],
+        "n1": 21,
+        "id_ola": "Giacobbe|2026-05|N1:21",
+        "evidencia": "Lote A2, relectura N1/N2 16/12/2026: mismo archivo 1NbMcN4OLAFo8ke4eRMtrUXpsHKFpK8Ef, edición nominal 05/2026 y medición nacional registrada. Universo no informado; se mantiene reserva."
+      },
+      {
+        "filas": [
+          1556,
+          1578
+        ],
+        "n1": 93,
+        "id_ola": "Giacobbe|2026-07|N1:93",
+        "evidencia": "Lote A2, relectura N1/N2 16/12/2026: mismo archivo 1XM6_vHGl894uTRp7PLBqJJyX-LmRnATJ, edición nominal 07/2026 y medición nacional registrada. Universo no informado; se mantiene reserva."
+      },
+      {
+        "filas": [
+          383,
+          1579
+        ],
+        "n1": 173,
+        "id_ola": "Giacobbe|2026-08|N1:173",
+        "evidencia": "Lote A2, relectura N1/N2 16/12/2026: mismo archivo 1pND83yigPanXGxWJGG01XIbYsYPKg2eU, edición nominal 08/2026 y medición nacional registrada. Universo no informado; se mantiene reserva."
+      },
+      {
+        "filas": [
+          2498,
+          2499
+        ],
+        "n1": 98,
+        "id_ola": "Rubikon Intel|2026-07|N1:98",
+        "evidencia": "Lote A2, relectura N1/N2 16/12/2026: mismo archivo 13j346rNTY9QcLV_a_P-vbkaued_Y-UtR, edición nominal 07/2026 y medición nacional registrada. N1 documenta denominador sobre quienes conocen al dirigente; N2 registra cálculo por suma de categorías p.5, comparabilidad BAJA; no recalcular ni equiparar al total."
       }
     ],
     "alta": {
@@ -7708,6 +7744,12 @@
       ],
       "2208": [
         "Cotejo Claude 15/12 21:23: junio p.13 gráfico principal 51,6 (12,9 + 38,7); barra mensual misma página 51,5, causa no acreditada. Mantener 51,6. AE y J corregidas con autorización de Ivanna, verificadas por GPT tras transferencia 21:34."
+      ],
+      "2498": [
+        "Denominador de imagen sobre quienes conocen al dirigente, no muestra total (N1 98). N2 registra suma de categorías de p.5 y comparabilidad BAJA. Conservar porcentajes; no homologar con imagen sobre total ni construir pares sin equivalencia acreditada."
+      ],
+      "2499": [
+        "Denominador de imagen sobre quienes conocen al dirigente, no muestra total (N1 98). N2 registra suma de categorías de p.5 y comparabilidad BAJA. Conservar porcentajes; no homologar con imagen sobre total ni construir pares sin equivalencia acreditada."
       ]
     },
     "alias_indicador": {
@@ -8231,6 +8273,71 @@
         1557
       ],
       "nota": "En RDT mayo solo imagen. En RDT junio y julio universo nacional común; no inferir continuidad. En M&F mayo mantener producto temático CEIL-CONICET separado. Junio, identidad de archivo acreditada pero producto no inequívoco. Pulso 1557 comparte fuente y edición de 1246/1247; N1 333 tiene ficha de campo y universo, cerrar reserva de campo sin escribir fecha a N2 ni a captura. Giacobbe junio se rige por rótulo de portada pese al campo entre meses."
+    },
+    "lote_a2": {
+      "fuente": "Matriz Monitor_AR_P2_4_clasificacion_116_pendientes.xlsx, pestaña 116 pendientes, grupo A2; relectura selectiva N1/N2 16/12/2026; continuidad autorizada por Ivanna.",
+      "total_original": 12,
+      "grupos_nuevos": [
+        {
+          "n1": 21,
+          "serie": "Giacobbe",
+          "mes": "05",
+          "filas": [
+            142,
+            143
+          ],
+          "file_id": "1NbMcN4OLAFo8ke4eRMtrUXpsHKFpK8Ef"
+        },
+        {
+          "n1": 93,
+          "serie": "Giacobbe",
+          "mes": "07",
+          "filas": [
+            1556,
+            1578
+          ],
+          "file_id": "1XM6_vHGl894uTRp7PLBqJJyX-LmRnATJ"
+        },
+        {
+          "n1": 173,
+          "serie": "Giacobbe",
+          "mes": "08",
+          "filas": [
+            383,
+            1579
+          ],
+          "file_id": "1pND83yigPanXGxWJGG01XIbYsYPKg2eU"
+        },
+        {
+          "n1": 98,
+          "serie": "Rubikon Intel",
+          "mes": "07",
+          "filas": [
+            2498,
+            2499
+          ],
+          "file_id": "13j346rNTY9QcLV_a_P-vbkaued_Y-UtR"
+        }
+      ],
+      "filas_nuevas": [
+        142,
+        143,
+        1556,
+        1578,
+        383,
+        1579,
+        2498,
+        2499
+      ],
+      "ya_vinculadas": [
+        693,
+        694,
+        713
+      ],
+      "pendiente_duplicado": [
+        470
+      ],
+      "nota": "OPSA se vinculó en segunda revisión visual; no repetir. Synopsis 470 tiene mes confirmado por titular y posible duplicado de 965; conservar pendiente sin segunda celda, ya representado por 965/967. Giacobbe mayo, julio, agosto sin universo explícito, no inferirlo de junio ni cuotas. Rubikon julio denominador específico; conservar reserva. No modificar datos maestros."
     }
   }
 }

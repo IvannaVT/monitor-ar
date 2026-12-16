@@ -74,3 +74,7 @@ Corrección de lectura del estrato OPSA 16–20: 8%, no 6%; distribución suma 9
 ## P2.4 — integración lote A1
 
 22 vínculos N1/N2 de 9 ediciones acreditados en overlay; 20 sin reserva adicional y 2 con reserva de producto (M&F junio, N1 49/N2 340–341). Se preservan porcentajes, series y fuente; Pulso octubre 1557 recibe identidad existente N1 333 y se cierra reserva de campo por ficha propia, sin imputar fechas. No se infiere continuidad. A1 aplicado; A2 requiere clasificación selectiva de reservas; no promover a producción.
+
+## P2.4 — lote A2 (16/12/2026)
+
+Sobre los 12 registros del lote original, 3 OPSA ya vinculados, 8 nuevos vínculos con reserva (Giacobbe mayo/julio/agosto y Rubikon julio) y 1 posible duplicado Synopsis 470→965 pendiente de decisión. No generar segunda celda. Se mantienen universo y denominador bajo reserva, sin nuevas extracciones ni modificaciones maestras. Próximo paso: clasificar reservas según impacto individual/pares y preparar decisiones de publicación; conservar histórico. Sin despliegue.
