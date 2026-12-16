@@ -77,6 +77,37 @@ class RadarDataTests(unittest.TestCase):
                 i=self.D[t['eje']].index(next(m for m in self.D[t['eje']] if m.lower()==t['periodo']))
                 self.assertEqual(t['valor'],self.D[t['serie']][i])
 
+    def test_cp_nota_en_fuentes_y_metodologia(self):
+        html = (ROOT / 'index.html').read_text(encoding='utf-8')
+        self.assertEqual(html.count('C-P Consultora es una consultora económica; informe propio sobre series oficiales de empleo e ingresos'), 2)
+        self.assertIn('id="fuentesCp"', html)
+        self.assertIn('id="metodoCp"', html)
+        self.assertNotIn('notaCp(', html)
+
+    def test_economia_percibida_nota_desplegable(self):
+        html = (ROOT / 'index.html').read_text(encoding='utf-8')
+        self.assertIn("['Economía percibida · series por consultora','Expectativas · series por consultora','Agenda pública · problema principal por consultora','Intención de voto · series por consultora (no se promedian entre consultoras)'].includes(g.titulo)", html)
+        self.assertIn('<summary>Ver fuentes y notas del gráfico</summary>', html)
+
+    def test_notas_imagen_horizontales(self):
+        html = (ROOT / 'index.html').read_text(encoding='utf-8')
+        self.assertIn('#tab-imagen .notas-horizontales{display:flex;flex-wrap:wrap',html)
+        self.assertIn("group.className='notas-horizontales'",html)
+        for label in ('Nota CELAG','Nota de lectura','Nota sobre huecos'):
+            self.assertIn('data-nota-titulo="'+label+'"',html)
+
+    def test_nota_origen_semaforo_desplegable(self):
+        html = (ROOT / 'index.html').read_text(encoding='utf-8')
+        self.assertIn('id="notaOrigenSemaforo"',html)
+        self.assertIn('<summary>Ver fuentes y notas del semáforo</summary>',html)
+        self.assertIn('Semáforo generado desde data/radar_data.json:',html)
+
+    def test_nota_qmonitor_balotaje_desplegable(self):
+        html = (ROOT / 'index.html').read_text(encoding='utf-8')
+        self.assertIn("const qmonitorBalotaje=g.titulo==='QMonitor · balotaje Milei–Kicillof'",html)
+        self.assertIn('<summary>Ver notas de evolución de QMonitor</summary>',html)
+        self.assertIn("qmonitorBalotaje?'':",html)
+
 
 class NormalizacionIndicadoresTests(unittest.TestCase):
     """El control que impide fusionar series distintas tiene que seguir fallando.
