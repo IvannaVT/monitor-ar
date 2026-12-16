@@ -676,7 +676,7 @@ footer a{color:var(--accent)}
     </div>
   </div>
   <div id="tablaVar" style="margin-bottom:16px"></div>
-  <p class="source" style="margin:-8px 0 16px">CELAG (octubre 2026), 60,7% en gestión nacional negativa: valoración negativa (incluye regular mal). No es una pregunta de desaprobación binaria.</p>
+  <p class="source" style="margin:-8px 0 16px">Equipo Mide: octubre de 2026 es fuente secundaria; diciembre es el primer dato del mes y no hay edición de noviembre. CELAG (octubre 2026), 60,7% en gestión nacional negativa: valoración negativa (incluye regular mal). No es una pregunta de desaprobación binaria.</p>
   <p class="source" style="margin-top:-8px;margin-bottom:16px">Tabla por variable desplegable · filas = consultoras · Δ = última medición vs. la anterior de la misma consultora · gestión ≠ imagen personal · preguntas distintas: no comparar niveles entre consultoras · * valor del Radar publicado sin fila en la base (pendiente de cargar)</p>
 
   <!-- ── CO-MOVIMIENTO IMAGEN–GESTIÓN (pares comparables, generado desde PARES) ── -->
@@ -2340,7 +2340,7 @@ function renderTablaVar(){
       let d='⚪',cl='';if(idx.length>1){const dv=r.v[idx[idx.length-1]]-r.v[idx[idx.length-2]];const good=dv*sg>0;
         d=(dv>0?'+':dv<0?'−':'')+fmt(Math.abs(dv))+(dv===0?'':good?' 🟢':' 🔴');cl=dv===0?'':good?'up':'down';}
       return `<tr><td>${esc(r.c)}</td>${r.v.map((x,i)=>`<td class="num">${f1(x)}${r.st[i]?'*':''}</td>`).join('')}<td class="num ${cl}">${d}</td></tr>`}).join('');
-    const ult=filas.filter(r=>r.v[M.length-2]!=null||r.v[M.length-1]!=null).length;
+    const ult=filas.filter(r=>r.v[M.indexOf('Oct-26')]!=null||r.v[M.indexOf('Nov-26')]!=null).length;
     return `<details class="det-var"${di===0?' open':''}><summary><b>${tit}</b> · ${filas.length} consultoras · ${ult} con dato oct–nov</summary>
       <div class="table-wrap"><table><thead><tr><th>Consultora</th>${M.map(m=>`<th>${m.slice(0,3)}</th>`).join('')}<th>Δ</th></tr></thead><tbody>${body}</tbody></table></div></details>`}).join('');
 }

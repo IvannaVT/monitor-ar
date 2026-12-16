@@ -6,6 +6,7 @@
     "etiqueta": "Noviembre 2026 · corte al 27/11/2026",
     "base_publicada": "b43fcb8 (index.html publicado en ivannavt.github.io/monitor-ar)"
   },
+  "extender_ejes_diciembre": {"MI": {"mes": "Dic-26", "grupos": ["IMG"]}, "MG": {"mes": "Dic-26", "grupos": ["GESTION"]}},
   "extender_ejes": {
     "MINFL": {
       "mes": "Nov-26",
@@ -271,6 +272,54 @@
     }
   },
   "asignaciones": [
+    {
+      "modulo": "Imagen Milei",
+      "ruta": "IMG.Equipo Mide.pos",
+      "eje": "MI",
+      "fuente_complementaria": "MIDE_OCT26_POS"
+    },
+    {
+      "modulo": "Imagen Milei",
+      "ruta": "IMG.Equipo Mide.pos",
+      "eje": "MI",
+      "fila": 2536
+    },
+    {
+      "modulo": "Imagen Milei",
+      "ruta": "IMG.Equipo Mide.neg",
+      "eje": "MI",
+      "fuente_complementaria": "MIDE_OCT26_NEG"
+    },
+    {
+      "modulo": "Imagen Milei",
+      "ruta": "IMG.Equipo Mide.neg",
+      "eje": "MI",
+      "fila": 2537
+    },
+    {
+      "modulo": "Gestión nacional",
+      "ruta": "GESTION.Equipo Mide.aprob",
+      "eje": "MG",
+      "fuente_complementaria": "MIDE_OCT26_GPOS"
+    },
+    {
+      "modulo": "Gestión nacional",
+      "ruta": "GESTION.Equipo Mide.aprob",
+      "eje": "MG",
+      "fila": 2534
+    },
+    {
+      "modulo": "Gestión nacional",
+      "ruta": "GESTION.Equipo Mide.desaprob",
+      "eje": "MG",
+      "fuente_complementaria": "MIDE_OCT26_GNEG"
+    },
+    {
+      "modulo": "Gestión nacional",
+      "ruta": "GESTION.Equipo Mide.desaprob",
+      "eje": "MG",
+      "fila": 2535
+    },
     {
       "modulo": "ICG",
       "ruta": "ICG",

@@ -36,7 +36,7 @@ Procesar solo archivos nuevos/modificados.Reutilizar extracciones.No enviar base
 
 ## Gobernanza y publicación de imagen–gestión · 14/12/2026
 
-Las [reglas metodológicas](REGLAS_METODOLOGICAS.md) consolidan el criterio posterior de la titular: para el producto público se utiliza la publicación original acreditada, no el mes nominal ni el campo. Esta decisión precisa los antecedentes del 11/11/2026. Su implementación en IMG, GESTION y PARES todavía está pendiente; no se debe interpretar la documentación como evidencia de que el código actual ya la aplica.
+Las [reglas metodológicas](REGLAS_METODOLOGICAS.md) consolidan el criterio vigente de la titular (16/12/2026): para el producto público se utiliza el mes nominal de portada del informe. Esta decisión precisa los antecedentes del 11/11/2026. Su implementación en IMG, GESTION y PARES todavía está pendiente; no se debe interpretar la documentación como evidencia de que el código actual ya la aplica.
 
 Circuito vigente a nivel técnico (ver también [actualización del 11/11](ACTUALIZACION-2026-11-11.md)):
 

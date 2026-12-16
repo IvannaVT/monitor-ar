@@ -764,7 +764,8 @@
     "Ago-26",
     "Sep-26",
     "Oct-26",
-    "Nov-26"
+    "Nov-26",
+    "Dic-26"
   ],
   "IMG": {
     "Synopsis": {
@@ -776,6 +777,7 @@
         55.3,
         null,
         null,
+        null,
         null
       ],
       "pos": [
@@ -783,6 +785,7 @@
         null,
         null,
         33.9,
+        null,
         null,
         null,
         null
@@ -797,11 +800,13 @@
         null,
         null,
         null,
+        null,
         null
       ],
       "pos": [
         null,
         42,
+        null,
         null,
         null,
         null,
@@ -818,6 +823,7 @@
         55.7,
         56,
         56.8,
+        null,
         null
       ],
       "pos": [
@@ -827,6 +833,7 @@
         36.1,
         36,
         34.9,
+        null,
         null
       ]
     },
@@ -839,6 +846,7 @@
         46,
         null,
         null,
+        null,
         null
       ],
       "pos": [
@@ -846,6 +854,7 @@
         42,
         43,
         38,
+        null,
         null,
         null,
         null
@@ -860,6 +869,7 @@
         62,
         62,
         null,
+        null,
         null
       ],
       "pos": [
@@ -868,6 +878,7 @@
         35,
         34,
         35,
+        null,
         null,
         null
       ]
@@ -881,6 +892,7 @@
         null,
         61.8,
         64.1,
+        null,
         null
       ],
       "pos": [
@@ -890,6 +902,7 @@
         null,
         36,
         34.9,
+        null,
         null
       ]
     },
@@ -902,7 +915,8 @@
         null,
         null,
         38.9,
-        39.2
+        39.2,
+        null
       ],
       "neg": [
         null,
@@ -911,7 +925,8 @@
         null,
         null,
         56.7,
-        56.7
+        56.7,
+        null
       ]
     },
     "Proyección": {
@@ -923,7 +938,8 @@
         40.6,
         39.3,
         41.9,
-        38.9
+        38.9,
+        null
       ],
       "neg": [
         null,
@@ -932,7 +948,8 @@
         54.1,
         57.1,
         55.2,
-        56.1
+        56.1,
+        null
       ]
     },
     "CELAG": {
@@ -944,6 +961,7 @@
         null,
         null,
         38.6,
+        null,
         null
       ],
       "neg": [
@@ -953,6 +971,7 @@
         null,
         null,
         58.2,
+        null,
         null
       ]
     },
@@ -965,7 +984,8 @@
         27,
         30,
         31,
-        32
+        32,
+        null
       ],
       "neg": [
         55,
@@ -974,7 +994,8 @@
         55,
         54,
         53,
-        57
+        57,
+        null
       ]
     },
     "Zentrix": {
@@ -986,6 +1007,7 @@
         32.7,
         34.9,
         35.9,
+        null,
         null
       ],
       "neg": [
@@ -995,6 +1017,7 @@
         56.4,
         58.5,
         58,
+        null,
         null
       ]
     },
@@ -1007,7 +1030,8 @@
         null,
         null,
         32.4,
-        38.6
+        38.6,
+        null
       ],
       "neg": [
         null,
@@ -1016,7 +1040,8 @@
         null,
         null,
         64.6,
-        58.7
+        58.7,
+        null
       ]
     },
     "DC Consultores": {
@@ -1028,6 +1053,7 @@
         null,
         null,
         43.8,
+        null,
         null
       ],
       "neg": [
@@ -1037,6 +1063,7 @@
         null,
         null,
         55.1,
+        null,
         null
       ]
     },
@@ -1049,7 +1076,8 @@
         null,
         null,
         null,
-        34
+        34,
+        null
       ],
       "neg": [
         null,
@@ -1058,7 +1086,8 @@
         null,
         null,
         null,
-        54.1
+        54.1,
+        null
       ]
     },
     "RDT": {
@@ -1070,6 +1099,7 @@
         35.0,
         null,
         null,
+        null,
         null
       ],
       "neg": [
@@ -1077,6 +1107,7 @@
         52.4,
         53.1,
         56.4,
+        null,
         null,
         null,
         null
@@ -1091,6 +1122,7 @@
         null,
         null,
         34,
+        null,
         null
       ],
       "neg": [
@@ -1100,6 +1132,7 @@
         null,
         null,
         60,
+        null,
         null
       ]
     },
@@ -1112,7 +1145,8 @@
         35,
         38,
         36,
-        37
+        37,
+        null
       ],
       "neg": [
         61,
@@ -1121,7 +1155,8 @@
         62,
         59,
         62,
-        61
+        61,
+        null
       ]
     },
     "Equipo Mide": {
@@ -1132,8 +1167,9 @@
         null,
         38,
         39,
+        39,
         null,
-        null
+        41
       ],
       "neg": [
         60,
@@ -1141,8 +1177,9 @@
         null,
         59,
         57,
+        59,
         null,
-        null
+        55
       ]
     }
   },
@@ -1153,7 +1190,8 @@
     "Ago-26",
     "Sep-26",
     "Oct-26",
-    "Nov-26"
+    "Nov-26",
+    "Dic-26"
   ],
   "GESTION": {
     "Proyección": {
@@ -1165,7 +1203,8 @@
         39.7,
         42,
         42.0,
-        35.6
+        35.6,
+        null
       ],
       "desaprob": [
         58.5,
@@ -1174,7 +1213,8 @@
         53.3,
         52.6,
         52.4,
-        55.9
+        55.9,
+        null
       ]
     },
     "Isasi": {
@@ -1186,6 +1226,7 @@
         42,
         null,
         null,
+        null,
         null
       ],
       "desaprob": [
@@ -1195,12 +1236,14 @@
         48,
         null,
         null,
+        null,
         null
       ]
     },
     "Vozna": {
       "color": "var(--c5)",
       "aprob": [
+        null,
         null,
         null,
         null,
@@ -1216,6 +1259,7 @@
         null,
         61.9,
         null,
+        null,
         null
       ]
     },
@@ -1228,6 +1272,7 @@
         33.4,
         null,
         null,
+        null,
         null
       ],
       "desaprob": [
@@ -1235,6 +1280,7 @@
         null,
         null,
         53.3,
+        null,
         null,
         null,
         null
@@ -1249,6 +1295,7 @@
         36.8,
         35.3,
         34.1,
+        null,
         null
       ],
       "desaprob": [
@@ -1258,6 +1305,7 @@
         62.3,
         63.6,
         65.2,
+        null,
         null
       ]
     },
@@ -1270,7 +1318,8 @@
         null,
         null,
         31.5,
-        30.3
+        30.3,
+        null
       ],
       "desaprob": [
         null,
@@ -1279,7 +1328,8 @@
         null,
         null,
         59.5,
-        59.7
+        59.7,
+        null
       ]
     },
     "CELAG": {
@@ -1291,6 +1341,7 @@
         null,
         null,
         38.7,
+        null,
         null
       ],
       "desaprob": [
@@ -1300,6 +1351,7 @@
         null,
         null,
         60.7,
+        null,
         null
       ]
     },
@@ -1312,7 +1364,8 @@
         34,
         35,
         35,
-        36
+        36,
+        null
       ],
       "desaprob": [
         59,
@@ -1321,7 +1374,8 @@
         61,
         59,
         61,
-        62
+        62,
+        null
       ]
     },
     "AtlasIntel": {
@@ -1333,7 +1387,8 @@
         38.1,
         38.5,
         36.2,
-        40.4
+        40.4,
+        null
       ],
       "desaprob": [
         58.3,
@@ -1342,7 +1397,8 @@
         58,
         57.2,
         60.6,
-        57.2
+        57.2,
+        null
       ]
     },
     "M&F": {
@@ -1354,7 +1410,8 @@
         null,
         null,
         36.6,
-        37.6
+        37.6,
+        null
       ],
       "desaprob": [
         58.1,
@@ -1363,7 +1420,8 @@
         null,
         null,
         58.1,
-        58.1
+        58.1,
+        null
       ]
     },
     "Zentrix": {
@@ -1375,6 +1433,7 @@
         32.2,
         35.2,
         36.2,
+        null,
         null
       ],
       "desaprob": [
@@ -1384,6 +1443,7 @@
         54.1,
         56.8,
         55.5,
+        null,
         null
       ]
     },
@@ -1396,12 +1456,14 @@
         null,
         null,
         29.5,
+        null,
         null
       ],
       "desaprob": [
         null,
         54.5,
         54.4,
+        null,
         null,
         null,
         null,
@@ -1417,7 +1479,8 @@
         null,
         null,
         28.9,
-        34
+        34,
+        null
       ],
       "desaprob": [
         null,
@@ -1426,7 +1489,8 @@
         null,
         null,
         null,
-        59.6
+        59.6,
+        null
       ]
     },
     "D'Alessio": {
@@ -1438,6 +1502,7 @@
         40,
         39,
         null,
+        null,
         null
       ],
       "desaprob": [
@@ -1446,6 +1511,7 @@
         null,
         58,
         60,
+        null,
         null,
         null
       ]
@@ -1459,6 +1525,7 @@
         35,
         35,
         36,
+        null,
         null
       ],
       "desaprob": [
@@ -1468,6 +1535,7 @@
         null,
         null,
         60,
+        null,
         null
       ]
     },
@@ -1479,8 +1547,9 @@
         null,
         38,
         38,
+        31,
         null,
-        null
+        34
       ],
       "desaprob": [
         57,
@@ -1488,8 +1557,9 @@
         null,
         58,
         59,
+        55,
         null,
-        null
+        52
       ]
     }
   },
@@ -2686,7 +2756,7 @@
         "una_composicion": true
       },
       "tendencia": "may–nov 2026",
-      "cobertura": "11 consultoras en oct-26 (mes completo) · 6 en nov-26 (corte al 27/11)",
+      "cobertura": "12 consultoras en oct-26 (mes completo) · 6 en nov-26 (corte al 27/11)",
       "comparabilidad": "MEDIA — misma pregunta de aprobación, pero universo, técnica y escala difieren entre consultoras",
       "direccion": "sin dirección común entre consultoras: Proyección baja (Oct-26 → Nov-26) · Analogías baja (Oct-26 → Nov-26) · QMonitor sube (Oct-26 → Nov-26) · AtlasIntel sube (Oct-26 → Nov-26) · M&F sube (Oct-26 → Nov-26) · Pulso Research sube (Oct-26 → Nov-26)",
       "nota": "Rango de oct-26: 28,9–42%; no se promedian. Intra-consultora: Proyección 42% en sep → 35,6% en nov; QMonitor 35% → 36%. La cantidad de consultoras acredita cobertura, no dirección."
@@ -2826,7 +2896,7 @@
         "una_composicion": true
       },
       "tendencia": "may–nov 2026",
-      "cobertura": "11 consultoras en oct-26 · 6 en nov-26 (corte al 27/11)",
+      "cobertura": "12 consultoras en oct-26 · 6 en nov-26 (corte al 27/11)",
       "comparabilidad": "MEDIA — misma pregunta de imagen personal; las escalas difieren (algunas consultoras suman buena + muy buena)",
       "direccion": "sin dirección común entre consultoras: Analogías estable (Oct-26 → Nov-26) · Proyección baja (Oct-26 → Nov-26) · QMonitor sube (Oct-26 → Nov-26) · Pulso Research sube (Oct-26 → Nov-26) · AtlasIntel sube (Oct-26 → Nov-26) · sin par comparable: Management & Fit",
       "nota": "Rango de oct-26: 31–43,8%. La dispersión entre consultoras supera la variación mensual de cada serie. Imagen personal ≠ aprobación de gestión."
@@ -2966,7 +3036,7 @@
         "una_composicion": true
       },
       "tendencia": "may–nov 2026",
-      "cobertura": "11 consultoras en oct-26 · 6 en nov-26 (corte al 27/11)",
+      "cobertura": "12 consultoras en oct-26 · 6 en nov-26 (corte al 27/11)",
       "comparabilidad": "MEDIA — misma pregunta; Zentrix agrega mala + muy mala y Giacobbe separa «regular» y «no lo conozco»",
       "direccion": "sin dirección común entre consultoras: Analogías estable (Oct-26 → Nov-26) · Proyección estable (Oct-26 → Nov-26) · QMonitor sube (Oct-26 → Nov-26) · Pulso Research baja (Oct-26 → Nov-26) · AtlasIntel baja (Oct-26 → Nov-26) · sin par comparable: Management & Fit",
       "nota": "Rango de oct-26: 53–64,6%. Giacobbe oct-26 corregida a 56,8% con el PDF primario (campo 28/10–2/11)."
@@ -8423,7 +8493,7 @@
       "min12": 1.94
     },
     "GESTION_OCT": {
-      "n": 11,
+      "n": 12,
       "min": 28.9,
       "max": 42.0,
       "rango": 13.1,
@@ -8439,11 +8509,48 @@
         "Zentrix": 36.2,
         "RDT": 29.5,
         "Pulso Research": 28.9,
-        "ESPOP": 36
+        "ESPOP": 36,
+        "Equipo Mide": 31
       }
     }
   },
   "SECUNDARIA": [
+    {
+      "ruta": "IMG.Equipo Mide.pos",
+      "mes": "Oct-26",
+      "valor": 39,
+      "fila": "",
+      "rotulo": "FUENTE SECUNDARIA · Equipo Mide, estudio de octubre 2026, publicado por Perfil e Infoplatense; comparabilidad máxima MEDIA",
+      "modulo": "Imagen Milei",
+      "fuente_original": "Equipo Mide"
+    },
+    {
+      "ruta": "IMG.Equipo Mide.neg",
+      "mes": "Oct-26",
+      "valor": 59,
+      "fila": "",
+      "rotulo": "FUENTE SECUNDARIA · Equipo Mide, estudio de octubre 2026, publicado por Perfil e Infoplatense; comparabilidad máxima MEDIA",
+      "modulo": "Imagen Milei",
+      "fuente_original": "Equipo Mide"
+    },
+    {
+      "ruta": "GESTION.Equipo Mide.aprob",
+      "mes": "Oct-26",
+      "valor": 31,
+      "fila": "",
+      "rotulo": "FUENTE SECUNDARIA · Equipo Mide, estudio de octubre 2026, publicado por Perfil e Infoplatense; comparabilidad máxima MEDIA",
+      "modulo": "Gestión nacional",
+      "fuente_original": "Equipo Mide"
+    },
+    {
+      "ruta": "GESTION.Equipo Mide.desaprob",
+      "mes": "Oct-26",
+      "valor": 55,
+      "fila": "",
+      "rotulo": "FUENTE SECUNDARIA · Equipo Mide, estudio de octubre 2026, publicado por Perfil e Infoplatense; comparabilidad máxima MEDIA",
+      "modulo": "Gestión nacional",
+      "fuente_original": "Equipo Mide"
+    },
     {
       "ruta": "IPC_FULL",
       "mes": "Sep-26",
@@ -17104,6 +17211,13 @@
   ],
   "NOTA_SECUNDARIA": [
     {
+      "indicador": "IMG.Equipo Mide.pos",
+      "mes": "Oct-26",
+      "valor": 39,
+      "fila": "",
+      "rotulo": "FUENTE SECUNDARIA · Equipo Mide, estudio de octubre 2026, publicado por Perfil e Infoplatense; comparabilidad máxima MEDIA"
+    },
+    {
       "indicador": "IPC Nación mensual",
       "mes": "Sep-26",
       "valor": 1.9,
@@ -17378,1191 +17492,76 @@
     }
   ],
   "UPD": {
-    "indicadores": {
-      "May-26": [
-        {
-          "tipo": "serie",
-          "modulo": "ICG",
-          "etiqueta": "ICG",
-          "valor": 1.99,
-          "anterior": 2,
-          "estado": "corregido",
-          "consultora": "UTDT - Escuela de Gobierno",
-          "fila": 1030,
-          "base": "nivel2_indicadores",
-          "file_id": "1BqUdsBfX9b_otvyQcMyWm179nWYcD5CV",
-          "campo": "2026-05-01→2026-05-31",
-          "unidad": "puntos (escala 0-5)",
-          "nota": "",
-          "secundaria": "",
-          "categoria": "valor mensual"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "ICC",
-          "etiqueta": "ICC",
-          "valor": 40.14,
-          "anterior": 40.1,
-          "estado": "corregido",
-          "consultora": "UTDT - CIF",
-          "fila": 1035,
-          "base": "nivel2_indicadores",
-          "file_id": "1wwmhcomrJWwpRn_33j_TVEL6UEQ-GhxC",
-          "campo": "2026-05-01→2026-05-31",
-          "unidad": "puntos (escala 0-100)",
-          "nota": "",
-          "secundaria": "",
-          "categoria": "valor mensual"
-        }
-      ],
-      "Jun-26": [
-        {
-          "tipo": "serie",
-          "modulo": "ICG",
-          "etiqueta": "ICG",
-          "valor": 2.07,
-          "anterior": 2.1,
-          "estado": "corregido",
-          "consultora": "UTDT - Escuela de Gobierno",
-          "fila": 1031,
-          "base": "nivel2_indicadores",
-          "file_id": "18CTJhuDRWYttJAuUoMVZG0ggYWR2IEh7",
-          "campo": "2026-06-01→2026-06-30",
-          "unidad": "puntos (escala 0-5)",
-          "nota": "",
-          "secundaria": "",
-          "categoria": "valor mensual"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "ICC",
-          "etiqueta": "ICC",
-          "valor": 42.71,
-          "anterior": 42.7,
-          "estado": "corregido",
-          "consultora": "UTDT - CIF",
-          "fila": 1036,
-          "base": "nivel2_indicadores",
-          "file_id": "1QWoonWiHosybR6yfE24TSSbRmAnFlqac",
-          "campo": "2026-06-01→2026-06-30",
-          "unidad": "puntos (escala 0-100)",
-          "nota": "",
-          "secundaria": "",
-          "categoria": "valor mensual"
-        }
-      ],
-      "Jul-26": [
-        {
-          "tipo": "serie",
-          "modulo": "ICG",
-          "etiqueta": "ICG",
-          "valor": 1.94,
-          "anterior": 1.9,
-          "estado": "corregido",
-          "consultora": "UTDT - Escuela de Gobierno",
-          "fila": 1032,
-          "base": "nivel2_indicadores",
-          "file_id": "1VOzOfCbcVMkFG_kxg5JyFtPYWOjRO1IS",
-          "campo": "2026-07-01→2026-07-31",
-          "unidad": "puntos (escala 0-5)",
-          "nota": "",
-          "secundaria": "",
-          "categoria": "valor mensual"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "ICC",
-          "etiqueta": "ICC",
-          "valor": 40.67,
-          "anterior": 40.7,
-          "estado": "corregido",
-          "consultora": "UTDT - CIF",
-          "fila": 1037,
-          "base": "nivel2_indicadores",
-          "file_id": "16kZvKZZye-pAV-1bfWGvpm9bFEo04o0P",
-          "campo": "2026-07-01→2026-07-31",
-          "unidad": "puntos (escala 0-100)",
-          "nota": "",
-          "secundaria": "",
-          "categoria": "valor mensual"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "ICC",
-          "etiqueta": "ICC_CABA_13",
-          "valor": 39.83,
-          "anterior": null,
-          "estado": "nuevo",
-          "consultora": "CIF (UTDT) / Poliarquía",
-          "fila": 825,
-          "base": "nivel2_indicadores",
-          "file_id": "16kZvKZZye-pAV-1bfWGvpm9bFEo04o0P",
-          "campo": "2026-07-02→2026-07-16",
-          "unidad": "puntos",
-          "nota": "",
-          "secundaria": "",
-          "categoria": "CABA"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "ICC",
-          "etiqueta": "ICC_GBA_14",
-          "valor": 38.12,
-          "anterior": null,
-          "estado": "nuevo",
-          "consultora": "CIF (UTDT) / Poliarquía",
-          "fila": 826,
-          "base": "nivel2_indicadores",
-          "file_id": "16kZvKZZye-pAV-1bfWGvpm9bFEo04o0P",
-          "campo": "2026-07-02→2026-07-16",
-          "unidad": "puntos",
-          "nota": "",
-          "secundaria": "",
-          "categoria": "GBA"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "ICC",
-          "etiqueta": "ICC_INT_13",
-          "valor": 45.55,
-          "anterior": null,
-          "estado": "nuevo",
-          "consultora": "CIF (UTDT) / Poliarquía",
-          "fila": 827,
-          "base": "nivel2_indicadores",
-          "file_id": "16kZvKZZye-pAV-1bfWGvpm9bFEo04o0P",
-          "campo": "2026-07-02→2026-07-16",
-          "unidad": "puntos",
-          "nota": "",
-          "secundaria": "",
-          "categoria": "Interior"
-        }
-      ],
-      "Ago-26": [
-        {
-          "tipo": "serie",
-          "modulo": "ICG",
-          "etiqueta": "ICG",
-          "valor": 2.06,
-          "anterior": 2.1,
-          "estado": "corregido",
-          "consultora": "UTDT - Escuela de Gobierno",
-          "fila": 1033,
-          "base": "nivel2_indicadores",
-          "file_id": "1-krifcHglRGvBz5Y288aT9Lfr4SQZp_7",
-          "campo": "2026-08-01→2026-08-31",
-          "unidad": "puntos (escala 0-5)",
-          "nota": "",
-          "secundaria": "",
-          "categoria": "valor mensual"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "ICC",
-          "etiqueta": "ICC",
-          "valor": 40.23,
-          "anterior": 40.2,
-          "estado": "corregido",
-          "consultora": "UTDT - CIF",
-          "fila": 1038,
-          "base": "nivel2_indicadores",
-          "file_id": "14LBekUNj3iNKJNtw96CtB00yVqvHLD-J",
-          "campo": "2026-08-01→2026-08-31",
-          "unidad": "puntos (escala 0-100)",
-          "nota": "",
-          "secundaria": "",
-          "categoria": "valor mensual"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "ICC",
-          "etiqueta": "ICC_CABA_13",
-          "valor": 39.87,
-          "anterior": null,
-          "estado": "nuevo",
-          "consultora": "CIF (UTDT) / Poliarquía",
-          "fila": 831,
-          "base": "nivel2_indicadores",
-          "file_id": "14LBekUNj3iNKJNtw96CtB00yVqvHLD-J",
-          "campo": "2026-08-04→2026-08-13",
-          "unidad": "puntos",
-          "nota": "",
-          "secundaria": "",
-          "categoria": "CABA"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "ICC",
-          "etiqueta": "ICC_GBA_14",
-          "valor": 38.27,
-          "anterior": null,
-          "estado": "nuevo",
-          "consultora": "CIF (UTDT) / Poliarquía",
-          "fila": 832,
-          "base": "nivel2_indicadores",
-          "file_id": "14LBekUNj3iNKJNtw96CtB00yVqvHLD-J",
-          "campo": "2026-08-04→2026-08-13",
-          "unidad": "puntos",
-          "nota": "",
-          "secundaria": "",
-          "categoria": "GBA"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "ICC",
-          "etiqueta": "ICC_INT_13",
-          "valor": 43.82,
-          "anterior": null,
-          "estado": "nuevo",
-          "consultora": "CIF (UTDT) / Poliarquía",
-          "fila": 833,
-          "base": "nivel2_indicadores",
-          "file_id": "14LBekUNj3iNKJNtw96CtB00yVqvHLD-J",
-          "campo": "2026-08-04→2026-08-13",
-          "unidad": "puntos",
-          "nota": "",
-          "secundaria": "",
-          "categoria": "Interior"
-        }
-      ],
-      "Sep-26": [
-        {
-          "tipo": "serie",
-          "modulo": "ICG",
-          "etiqueta": "ICG",
-          "valor": 1.94,
-          "anterior": 1.9,
-          "estado": "corregido",
-          "consultora": "UTDT - Escuela de Gobierno",
-          "fila": 1034,
-          "base": "nivel2_indicadores",
-          "file_id": "1NVTmjHmIjrlr5Ob6vIzoQroXnUJf4HDx",
-          "campo": "2026-09-01→2026-09-30",
-          "unidad": "puntos (escala 0-5)",
-          "nota": "",
-          "secundaria": "",
-          "categoria": "valor mensual"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "IPC Nación",
-          "etiqueta": "IPC_FULL",
-          "valor": 1.9,
-          "anterior": 1.9,
-          "estado": "sin cambio",
-          "consultora": "INDEC",
-          "fila": 1365,
-          "base": "nivel2_indicadores",
-          "file_id": "No aplica (fuente secundaria)",
-          "campo": "2026-09-01→2026-09-30",
-          "unidad": "%",
-          "nota": "Completado desde fuente secundaria; sin informe primario en Drive. Evidencia máxima MEDIA.",
-          "secundaria": "FUENTE SECUNDARIA · monitorargy.com · https://monitorargy.com/serie/ipc_mensual · consultado 2026-11-11 · fuente original: INDEC",
-          "categoria": "valor mensual"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "IPC Nación",
-          "etiqueta": "IPC",
-          "valor": 1.9,
-          "anterior": 1.9,
-          "estado": "sin cambio",
-          "consultora": "INDEC",
-          "fila": 1365,
-          "base": "nivel2_indicadores",
-          "file_id": "No aplica (fuente secundaria)",
-          "campo": "2026-09-01→2026-09-30",
-          "unidad": "%",
-          "nota": "Completado desde fuente secundaria; sin informe primario en Drive. Evidencia máxima MEDIA.",
-          "secundaria": "FUENTE SECUNDARIA · monitorargy.com · https://monitorargy.com/serie/ipc_mensual · consultado 2026-11-11 · fuente original: INDEC",
-          "categoria": "valor mensual"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "ICC",
-          "etiqueta": "ICC_GBA_14",
-          "valor": 39.55,
-          "anterior": null,
-          "estado": "nuevo",
-          "consultora": "CIF (UTDT) / Poliarquía",
-          "fila": 1367,
-          "base": "nivel2_indicadores",
-          "file_id": "1uD_RKIA3E5i3Hm0WU6347wZ_A_rGrkEg",
-          "campo": "",
-          "unidad": "puntos",
-          "nota": "",
-          "secundaria": "",
-          "categoria": "GBA"
-        }
-      ],
-      "Oct-26": [
-        {
-          "tipo": "serie",
-          "modulo": "ICG",
-          "etiqueta": "ICG",
-          "valor": 1.95,
-          "anterior": 1.95,
-          "estado": "sin cambio",
-          "consultora": "UTdT / Poliarquía Consultores",
-          "fila": 1086,
-          "base": "nivel2_indicadores",
-          "file_id": "1DDjurK-G4liSV0Z8ne17-MYXdp4jPxOg",
-          "campo": "2026-10-05→2026-10-16",
-          "unidad": "puntos (0-5)",
-          "nota": "",
-          "secundaria": "",
-          "categoria": "Índice total"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "IPCBA CABA",
-          "etiqueta": "IPCBA_FULL",
-          "valor": 1.9,
-          "anterior": 1.9,
-          "estado": "sin cambio",
-          "consultora": "IDECBA",
-          "fila": 1260,
-          "base": "nivel2_indicadores",
-          "file_id": "1AtaqaBQri3qBugGjVA9xDBfus9E5aMD2",
-          "campo": "2026-10-01→2026-10-31",
-          "unidad": "%",
-          "nota": "",
-          "secundaria": "",
-          "categoria": "Nivel General"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "IPCBA CABA",
-          "etiqueta": "TIPCBA_VAR",
-          "valor": 1.9,
-          "anterior": 1.9,
-          "estado": "sin cambio",
-          "consultora": "IDECBA",
-          "fila": 1260,
-          "base": "nivel2_indicadores",
-          "file_id": "1AtaqaBQri3qBugGjVA9xDBfus9E5aMD2",
-          "campo": "2026-10-01→2026-10-31",
-          "unidad": "%",
-          "nota": "",
-          "secundaria": "",
-          "categoria": "Nivel General"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "IPCBA CABA",
-          "etiqueta": "TIPCBA_IA",
-          "valor": 32.5,
-          "anterior": 32.5,
-          "estado": "sin cambio",
-          "consultora": "IDECBA",
-          "fila": 1261,
-          "base": "nivel2_indicadores",
-          "file_id": "1AtaqaBQri3qBugGjVA9xDBfus9E5aMD2",
-          "campo": "2026-10-01→2026-10-31",
-          "unidad": "%",
-          "nota": "",
-          "secundaria": "",
-          "categoria": "Nivel General"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "IPCBA CABA",
-          "etiqueta": "TIPCBA_ACUM",
-          "valor": 26.1,
-          "anterior": 26.1,
-          "estado": "sin cambio",
-          "consultora": "IDECBA",
-          "fila": 1262,
-          "base": "nivel2_indicadores",
-          "file_id": "1AtaqaBQri3qBugGjVA9xDBfus9E5aMD2",
-          "campo": "2026-10-01→2026-10-31",
-          "unidad": "%",
-          "nota": "",
-          "secundaria": "",
-          "categoria": "Nivel General"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "IPCBA CABA",
-          "etiqueta": "TIPCBA_BIENES",
-          "valor": 1.9,
-          "anterior": 1.9,
-          "estado": "sin cambio",
-          "consultora": "IDECBA",
-          "fila": 1264,
-          "base": "nivel2_indicadores",
-          "file_id": "1AtaqaBQri3qBugGjVA9xDBfus9E5aMD2",
-          "campo": "2026-10-01→2026-10-31",
-          "unidad": "%",
-          "nota": "",
-          "secundaria": "",
-          "categoria": "Bienes"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "IPCBA CABA",
-          "etiqueta": "TIPCBA_SERV",
-          "valor": 1.9,
-          "anterior": 1.9,
-          "estado": "sin cambio",
-          "consultora": "IDECBA",
-          "fila": 1265,
-          "base": "nivel2_indicadores",
-          "file_id": "1AtaqaBQri3qBugGjVA9xDBfus9E5aMD2",
-          "campo": "2026-10-01→2026-10-31",
-          "unidad": "%",
-          "nota": "",
-          "secundaria": "",
-          "categoria": "Servicios"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "IPCBA CABA",
-          "etiqueta": "TIPCBA_ESTAC",
-          "valor": 3.3,
-          "anterior": 3.3,
-          "estado": "sin cambio",
-          "consultora": "IDECBA",
-          "fila": 1266,
-          "base": "nivel2_indicadores",
-          "file_id": "1AtaqaBQri3qBugGjVA9xDBfus9E5aMD2",
-          "campo": "2026-10-01→2026-10-31",
-          "unidad": "%",
-          "nota": "",
-          "secundaria": "",
-          "categoria": "Estacionales"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "IPCBA CABA",
-          "etiqueta": "TIPCBA_REG",
-          "valor": 1.8,
-          "anterior": 1.8,
-          "estado": "sin cambio",
-          "consultora": "IDECBA",
-          "fila": 1267,
-          "base": "nivel2_indicadores",
-          "file_id": "1AtaqaBQri3qBugGjVA9xDBfus9E5aMD2",
-          "campo": "2026-10-01→2026-10-31",
-          "unidad": "%",
-          "nota": "",
-          "secundaria": "",
-          "categoria": "Regulados"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "IPCBA CABA",
-          "etiqueta": "IPCBA_ACUM_FULL",
-          "valor": 26.1,
-          "anterior": 26.1,
-          "estado": "sin cambio",
-          "consultora": "IDECBA",
-          "fila": 1262,
-          "base": "nivel2_indicadores",
-          "file_id": "1AtaqaBQri3qBugGjVA9xDBfus9E5aMD2",
-          "campo": "2026-10-01→2026-10-31",
-          "unidad": "%",
-          "nota": "",
-          "secundaria": "",
-          "categoria": "Nivel General"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "IPCBA CABA",
-          "etiqueta": "IPCBA_ACUM_9",
-          "valor": 26.1,
-          "anterior": 26.1,
-          "estado": "sin cambio",
-          "consultora": "IDECBA",
-          "fila": 1262,
-          "base": "nivel2_indicadores",
-          "file_id": "1AtaqaBQri3qBugGjVA9xDBfus9E5aMD2",
-          "campo": "2026-10-01→2026-10-31",
-          "unidad": "%",
-          "nota": "",
-          "secundaria": "",
-          "categoria": "Nivel General"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "IPCBA CABA",
-          "etiqueta": "IPCBA_IA_9",
-          "valor": 32.5,
-          "anterior": 32.5,
-          "estado": "sin cambio",
-          "consultora": "IDECBA",
-          "fila": 1261,
-          "base": "nivel2_indicadores",
-          "file_id": "1AtaqaBQri3qBugGjVA9xDBfus9E5aMD2",
-          "campo": "2026-10-01→2026-10-31",
-          "unidad": "%",
-          "nota": "",
-          "secundaria": "",
-          "categoria": "Nivel General"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "ICC",
-          "etiqueta": "ICC",
-          "valor": 41.52,
-          "anterior": 41.52,
-          "estado": "sin cambio",
-          "consultora": "UTDT - CIF",
-          "fila": 1345,
-          "base": "nivel2_indicadores",
-          "file_id": "1uD_RKIA3E5i3Hm0WU6347wZ_A_rGrkEg",
-          "campo": "2026-10-05→2026-10-16",
-          "unidad": "puntos (escala 0-100)",
-          "nota": "",
-          "secundaria": "",
-          "categoria": "valor mensual"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "ICC",
-          "etiqueta": "ICC_CABA_13",
-          "valor": 39.68,
-          "anterior": 39.68,
-          "estado": "sin cambio",
-          "consultora": "UTDT - CIF",
-          "fila": 1346,
-          "base": "nivel2_indicadores",
-          "file_id": "1uD_RKIA3E5i3Hm0WU6347wZ_A_rGrkEg",
-          "campo": "2026-10-05→2026-10-16",
-          "unidad": "puntos (escala 0-100)",
-          "nota": "",
-          "secundaria": "",
-          "categoria": "valor mensual"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "ICC",
-          "etiqueta": "ICC_GBA_14",
-          "valor": 39.49,
-          "anterior": 39.49,
-          "estado": "sin cambio",
-          "consultora": "UTDT - CIF",
-          "fila": 1347,
-          "base": "nivel2_indicadores",
-          "file_id": "1uD_RKIA3E5i3Hm0WU6347wZ_A_rGrkEg",
-          "campo": "2026-10-05→2026-10-16",
-          "unidad": "puntos (escala 0-100)",
-          "nota": "",
-          "secundaria": "",
-          "categoria": "valor mensual"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "ICC",
-          "etiqueta": "ICC_INT_13",
-          "valor": 46.0,
-          "anterior": 46,
-          "estado": "sin cambio",
-          "consultora": "UTDT - CIF",
-          "fila": 1348,
-          "base": "nivel2_indicadores",
-          "file_id": "1uD_RKIA3E5i3Hm0WU6347wZ_A_rGrkEg",
-          "campo": "2026-10-05→2026-10-16",
-          "unidad": "puntos (escala 0-100)",
-          "nota": "",
-          "secundaria": "",
-          "categoria": "valor mensual"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "IPC Nación",
-          "etiqueta": "IPC",
-          "valor": 2.2,
-          "anterior": null,
-          "estado": "nuevo",
-          "consultora": "INDEC",
-          "fila": 1384,
-          "base": "nivel2_indicadores",
-          "file_id": "No aplica (informe en línea; no descargado a Drive)",
-          "campo": "2026-10-01→2026-10-31",
-          "unidad": "%",
-          "nota": "",
-          "secundaria": "",
-          "categoria": "valor mensual"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "IPC Nación",
-          "etiqueta": "IPC_FULL",
-          "valor": 2.2,
-          "anterior": null,
-          "estado": "nuevo",
-          "consultora": "INDEC",
-          "fila": 1384,
-          "base": "nivel2_indicadores",
-          "file_id": "No aplica (informe en línea; no descargado a Drive)",
-          "campo": "2026-10-01→2026-10-31",
-          "unidad": "%",
-          "nota": "",
-          "secundaria": "",
-          "categoria": "valor mensual"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "IPC Nación",
-          "etiqueta": "IPC_IA",
-          "valor": 33.1,
-          "anterior": null,
-          "estado": "nuevo",
-          "consultora": "INDEC",
-          "fila": 1385,
-          "base": "nivel2_indicadores",
-          "file_id": "No aplica (informe en línea del INDEC)",
-          "campo": "2026-10-01→2026-10-31",
-          "unidad": "%",
-          "nota": "",
-          "secundaria": "",
-          "categoria": "valor interanual"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "IPC Nación",
-          "etiqueta": "IPC_IA_9",
-          "valor": 33.1,
-          "anterior": null,
-          "estado": "nuevo",
-          "consultora": "INDEC",
-          "fila": 1385,
-          "base": "nivel2_indicadores",
-          "file_id": "No aplica (informe en línea del INDEC)",
-          "campo": "2026-10-01→2026-10-31",
-          "unidad": "%",
-          "nota": "",
-          "secundaria": "",
-          "categoria": "valor interanual"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "IPC Nación",
-          "etiqueta": "IPC_ACUM",
-          "valor": 26.3,
-          "anterior": null,
-          "estado": "nuevo",
-          "consultora": "INDEC",
-          "fila": 1386,
-          "base": "nivel2_indicadores",
-          "file_id": "No aplica (informe en línea del INDEC)",
-          "campo": "2026-10-01→2026-10-31",
-          "unidad": "%",
-          "nota": "",
-          "secundaria": "",
-          "categoria": "acumulado ene–oct"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "IPCBA CABA",
-          "etiqueta": "BRECHA_ACUM",
-          "valor": -0.2,
-          "anterior": null,
-          "estado": "nuevo",
-          "consultora": "IDECBA / INDEC",
-          "fila": "",
-          "base": "derivado",
-          "file_id": "",
-          "campo": "",
-          "unidad": "",
-          "nota": "brecha calculada: IPCBA acumulado − IPC Nación acumulado (p.p.), Parte XIV.42",
-          "secundaria": "",
-          "categoria": ""
-        }
-      ],
-      "Oct-25": [
-        {
-          "tipo": "serie",
-          "modulo": "ICC",
-          "etiqueta": "ICC_CABA_13",
-          "valor": 40.33,
-          "anterior": null,
-          "estado": "nuevo",
-          "consultora": "CIF (UTDT) / Poliarquía",
-          "fila": 1371,
-          "base": "nivel2_indicadores",
-          "file_id": "1uD_RKIA3E5i3Hm0WU6347wZ_A_rGrkEg",
-          "campo": "",
-          "unidad": "puntos",
-          "nota": "",
-          "secundaria": "",
-          "categoria": "CABA"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "ICC",
-          "etiqueta": "ICC_GBA_14",
-          "valor": 39.67,
-          "anterior": null,
-          "estado": "nuevo",
-          "consultora": "CIF (UTDT) / Poliarquía",
-          "fila": 1372,
-          "base": "nivel2_indicadores",
-          "file_id": "1uD_RKIA3E5i3Hm0WU6347wZ_A_rGrkEg",
-          "campo": "",
-          "unidad": "puntos",
-          "nota": "",
-          "secundaria": "",
-          "categoria": "GBA"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "ICC",
-          "etiqueta": "ICC_INT_13",
-          "valor": 47.97,
-          "anterior": null,
-          "estado": "nuevo",
-          "consultora": "CIF (UTDT) / Poliarquía",
-          "fila": 1373,
-          "base": "nivel2_indicadores",
-          "file_id": "1uD_RKIA3E5i3Hm0WU6347wZ_A_rGrkEg",
-          "campo": "",
-          "unidad": "puntos",
-          "nota": "",
-          "secundaria": "",
-          "categoria": "Interior"
-        }
-      ],
-      "Ene-26": [
-        {
-          "tipo": "serie",
-          "modulo": "IPC Nación",
-          "etiqueta": "IPC_IA_9",
-          "valor": 32.4,
-          "anterior": null,
-          "estado": "nuevo",
-          "consultora": "INDEC",
-          "fila": 1376,
-          "base": "nivel2_indicadores",
-          "file_id": "1fnWgA7LRN1z802DKn-LdU9-p_VaJrp9C",
-          "campo": "2026-01-01→2026-01-31",
-          "unidad": "%",
-          "nota": "",
-          "secundaria": "",
-          "categoria": "valor interanual"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "IPCBA CABA",
-          "etiqueta": "BRECHA_ACUM",
-          "valor": 0.2,
-          "anterior": null,
-          "estado": "nuevo",
-          "consultora": "IDECBA / INDEC",
-          "fila": "",
-          "base": "derivado",
-          "file_id": "",
-          "campo": "",
-          "unidad": "",
-          "nota": "brecha calculada: IPCBA acumulado − IPC Nación acumulado (p.p.), Parte XIV.42",
-          "secundaria": "",
-          "categoria": ""
-        }
-      ],
-      "Feb-26": [
-        {
-          "tipo": "serie",
-          "modulo": "IPC Nación",
-          "etiqueta": "IPC_IA_9",
-          "valor": 33.1,
-          "anterior": null,
-          "estado": "nuevo",
-          "consultora": "INDEC",
-          "fila": 1377,
-          "base": "nivel2_indicadores",
-          "file_id": "1fnWgA7LRN1z802DKn-LdU9-p_VaJrp9C",
-          "campo": "2026-02-01→2026-02-28",
-          "unidad": "%",
-          "nota": "",
-          "secundaria": "",
-          "categoria": "valor interanual"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "IPCBA CABA",
-          "etiqueta": "BRECHA_ACUM",
-          "valor": -0.1,
-          "anterior": null,
-          "estado": "nuevo",
-          "consultora": "IDECBA / INDEC",
-          "fila": "",
-          "base": "derivado",
-          "file_id": "",
-          "campo": "",
-          "unidad": "",
-          "nota": "brecha calculada: IPCBA acumulado − IPC Nación acumulado (p.p.), Parte XIV.42",
-          "secundaria": "",
-          "categoria": ""
-        }
-      ],
-      "Mar-26": [
-        {
-          "tipo": "serie",
-          "modulo": "IPC Nación",
-          "etiqueta": "IPC_IA_9",
-          "valor": 32.6,
-          "anterior": null,
-          "estado": "nuevo",
-          "consultora": "INDEC",
-          "fila": 1378,
-          "base": "nivel2_indicadores",
-          "file_id": "1fnWgA7LRN1z802DKn-LdU9-p_VaJrp9C",
-          "campo": "2026-03-01→2026-03-31",
-          "unidad": "%",
-          "nota": "",
-          "secundaria": "",
-          "categoria": "valor interanual"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "IPCBA CABA",
-          "etiqueta": "BRECHA_ACUM",
-          "valor": -0.4,
-          "anterior": null,
-          "estado": "nuevo",
-          "consultora": "IDECBA / INDEC",
-          "fila": "",
-          "base": "derivado",
-          "file_id": "",
-          "campo": "",
-          "unidad": "",
-          "nota": "brecha calculada: IPCBA acumulado − IPC Nación acumulado (p.p.), Parte XIV.42",
-          "secundaria": "",
-          "categoria": ""
-        }
-      ],
-      "Abr-26": [
-        {
-          "tipo": "serie",
-          "modulo": "IPC Nación",
-          "etiqueta": "IPC_IA_9",
-          "valor": 32.4,
-          "anterior": null,
-          "estado": "nuevo",
-          "consultora": "INDEC",
-          "fila": 1379,
-          "base": "nivel2_indicadores",
-          "file_id": "1fnWgA7LRN1z802DKn-LdU9-p_VaJrp9C",
-          "campo": "2026-04-01→2026-04-30",
-          "unidad": "%",
-          "nota": "",
-          "secundaria": "",
-          "categoria": "valor interanual"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "IPCBA CABA",
-          "etiqueta": "BRECHA_ACUM",
-          "valor": -0.6,
-          "anterior": null,
-          "estado": "nuevo",
-          "consultora": "IDECBA / INDEC",
-          "fila": "",
-          "base": "derivado",
-          "file_id": "",
-          "campo": "",
-          "unidad": "",
-          "nota": "brecha calculada: IPCBA acumulado − IPC Nación acumulado (p.p.), Parte XIV.42",
-          "secundaria": "",
-          "categoria": ""
-        }
-      ],
-      "Nov-26": [
-        {
-          "tipo": "serie",
-          "modulo": "ICG",
-          "etiqueta": "ICG",
-          "valor": 2.04,
-          "anterior": null,
-          "estado": "nuevo",
-          "consultora": "UTdT / Poliarquía Consultores",
-          "fila": 1788,
-          "base": "nivel2_indicadores",
-          "file_id": "1B1U8TC2nSgI-2x1c1OfuVn_pfxyNpNrg",
-          "campo": "2026-11-03→2026-11-17",
-          "unidad": "puntos (0-5)",
-          "nota": "",
-          "secundaria": "",
-          "categoria": "Índice total"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "ICC",
-          "etiqueta": "ICC",
-          "valor": 40.99,
-          "anterior": null,
-          "estado": "nuevo",
-          "consultora": "CIF/UTDT",
-          "fila": "",
-          "base": "radar_fuentes_complementarias",
-          "file_id": "",
-          "campo": "2026-11-03→2026-11-17",
-          "unidad": "puntos (0–100)",
-          "nota": "",
-          "secundaria": "FUENTE SECUNDARIA · Perfil (reproduce la nota de prensa de UTDT, publicada 19/11/2026) · https://www.utdt.edu/ver_nota_prensa.php?id_item_menu=6&id_nota_prensa=23683 · consultado 2026-11-27 · fuente original: UTDT, Índice de Confianza del Consumidor (campo 3–17/11, Poliarquía)",
-          "categoria": "Nacional"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "ICC",
-          "etiqueta": "ICC_CABA_13",
-          "valor": 43.41,
-          "anterior": null,
-          "estado": "nuevo",
-          "consultora": "CIF/UTDT",
-          "fila": "",
-          "base": "radar_fuentes_complementarias",
-          "file_id": "",
-          "campo": "2026-11-03→2026-11-17",
-          "unidad": "puntos (0–100)",
-          "nota": "",
-          "secundaria": "FUENTE SECUNDARIA · Perfil (reproduce la nota de prensa de UTDT, publicada 19/11/2026) · https://www.utdt.edu/ver_nota_prensa.php?id_item_menu=6&id_nota_prensa=23683 · consultado 2026-11-27 · fuente original: UTDT, Índice de Confianza del Consumidor (campo 3–17/11, Poliarquía)",
-          "categoria": "CABA"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "ICC",
-          "etiqueta": "ICC_INT_13",
-          "valor": 47.52,
-          "anterior": null,
-          "estado": "nuevo",
-          "consultora": "CIF/UTDT",
-          "fila": "",
-          "base": "radar_fuentes_complementarias",
-          "file_id": "",
-          "campo": "2026-11-03→2026-11-17",
-          "unidad": "puntos (0–100)",
-          "nota": "",
-          "secundaria": "FUENTE SECUNDARIA · Perfil (reproduce la nota de prensa de UTDT, publicada 19/11/2026) · https://www.utdt.edu/ver_nota_prensa.php?id_item_menu=6&id_nota_prensa=23683 · consultado 2026-11-27 · fuente original: UTDT, Índice de Confianza del Consumidor (campo 3–17/11, Poliarquía)",
-          "categoria": "Interior"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "ICC",
-          "etiqueta": "ICC_GBA_14",
-          "valor": 36.51,
-          "anterior": null,
-          "estado": "nuevo",
-          "consultora": "CIF/UTDT",
-          "fila": "",
-          "base": "radar_fuentes_complementarias",
-          "file_id": "",
-          "campo": "2026-11-03→2026-11-17",
-          "unidad": "puntos (0–100)",
-          "nota": "",
-          "secundaria": "FUENTE SECUNDARIA · Perfil (reproduce la nota de prensa de UTDT, publicada 19/11/2026) · https://www.utdt.edu/ver_nota_prensa.php?id_item_menu=6&id_nota_prensa=23683 · consultado 2026-11-27 · fuente original: UTDT, Índice de Confianza del Consumidor (campo 3–17/11, Poliarquía)",
-          "categoria": "GBA"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "IPCBA CABA",
-          "etiqueta": "IPCBA_FULL",
-          "valor": 1.6,
-          "anterior": null,
-          "estado": "nuevo",
-          "consultora": "IDECBA",
-          "fila": "",
-          "base": "radar_fuentes_complementarias",
-          "file_id": "",
-          "campo": "2026-11-01→2026-11-30",
-          "unidad": "%",
-          "nota": "IDECBA, IR 2077, publicado 10/12/2026; período noviembre 2026. Fuente primaria oficial: https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/12/ir_2026_2077.pdf",
-          "secundaria": "",
-          "categoria": "Nivel General"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "IPCBA CABA",
-          "etiqueta": "TIPCBA_VAR",
-          "valor": 1.6,
-          "anterior": null,
-          "estado": "nuevo",
-          "consultora": "IDECBA",
-          "fila": "",
-          "base": "radar_fuentes_complementarias",
-          "file_id": "",
-          "campo": "2026-11-01→2026-11-30",
-          "unidad": "%",
-          "nota": "IDECBA, IR 2077, publicado 10/12/2026; período noviembre 2026. Fuente primaria oficial: https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/12/ir_2026_2077.pdf",
-          "secundaria": "",
-          "categoria": "Nivel General"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "IPCBA CABA",
-          "etiqueta": "TIPCBA_IA",
-          "valor": 31.5,
-          "anterior": null,
-          "estado": "nuevo",
-          "consultora": "IDECBA",
-          "fila": "",
-          "base": "radar_fuentes_complementarias",
-          "file_id": "",
-          "campo": "2026-11-01→2026-11-30",
-          "unidad": "%",
-          "nota": "IDECBA, IR 2077, publicado 10/12/2026; período noviembre 2026. Fuente primaria oficial: https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/12/ir_2026_2077.pdf",
-          "secundaria": "",
-          "categoria": "Nivel General"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "IPCBA CABA",
-          "etiqueta": "IPCBA_IA_9",
-          "valor": 31.5,
-          "anterior": null,
-          "estado": "nuevo",
-          "consultora": "IDECBA",
-          "fila": "",
-          "base": "radar_fuentes_complementarias",
-          "file_id": "",
-          "campo": "2026-11-01→2026-11-30",
-          "unidad": "%",
-          "nota": "IDECBA, IR 2077, publicado 10/12/2026; período noviembre 2026. Fuente primaria oficial: https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/12/ir_2026_2077.pdf",
-          "secundaria": "",
-          "categoria": "Nivel General"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "IPCBA CABA",
-          "etiqueta": "TIPCBA_ACUM",
-          "valor": 28.1,
-          "anterior": null,
-          "estado": "nuevo",
-          "consultora": "IDECBA",
-          "fila": "",
-          "base": "radar_fuentes_complementarias",
-          "file_id": "",
-          "campo": "2026-11-01→2026-11-30",
-          "unidad": "%",
-          "nota": "IDECBA, IR 2077, publicado 10/12/2026; período noviembre 2026. Fuente primaria oficial: https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/12/ir_2026_2077.pdf",
-          "secundaria": "",
-          "categoria": "Nivel General"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "IPCBA CABA",
-          "etiqueta": "IPCBA_ACUM_FULL",
-          "valor": 28.1,
-          "anterior": null,
-          "estado": "nuevo",
-          "consultora": "IDECBA",
-          "fila": "",
-          "base": "radar_fuentes_complementarias",
-          "file_id": "",
-          "campo": "2026-11-01→2026-11-30",
-          "unidad": "%",
-          "nota": "IDECBA, IR 2077, publicado 10/12/2026; período noviembre 2026. Fuente primaria oficial: https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/12/ir_2026_2077.pdf",
-          "secundaria": "",
-          "categoria": "Nivel General"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "IPCBA CABA",
-          "etiqueta": "IPCBA_ACUM_9",
-          "valor": 28.1,
-          "anterior": null,
-          "estado": "nuevo",
-          "consultora": "IDECBA",
-          "fila": "",
-          "base": "radar_fuentes_complementarias",
-          "file_id": "",
-          "campo": "2026-11-01→2026-11-30",
-          "unidad": "%",
-          "nota": "IDECBA, IR 2077, publicado 10/12/2026; período noviembre 2026. Fuente primaria oficial: https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/12/ir_2026_2077.pdf",
-          "secundaria": "",
-          "categoria": "Nivel General"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "IPCBA CABA",
-          "etiqueta": "TIPCBA_BIENES",
-          "valor": 0.5,
-          "anterior": null,
-          "estado": "nuevo",
-          "consultora": "IDECBA",
-          "fila": "",
-          "base": "radar_fuentes_complementarias",
-          "file_id": "",
-          "campo": "2026-11-01→2026-11-30",
-          "unidad": "%",
-          "nota": "IDECBA, IR 2077, publicado 10/12/2026; período noviembre 2026. Fuente primaria oficial: https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/12/ir_2026_2077.pdf",
-          "secundaria": "",
-          "categoria": "Bienes"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "IPCBA CABA",
-          "etiqueta": "TIPCBA_SERV",
-          "valor": 2.3,
-          "anterior": null,
-          "estado": "nuevo",
-          "consultora": "IDECBA",
-          "fila": "",
-          "base": "radar_fuentes_complementarias",
-          "file_id": "",
-          "campo": "2026-11-01→2026-11-30",
-          "unidad": "%",
-          "nota": "IDECBA, IR 2077, publicado 10/12/2026; período noviembre 2026. Fuente primaria oficial: https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/12/ir_2026_2077.pdf",
-          "secundaria": "",
-          "categoria": "Servicios"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "IPCBA CABA",
-          "etiqueta": "TIPCBA_ESTAC",
-          "valor": -4.4,
-          "anterior": null,
-          "estado": "nuevo",
-          "consultora": "IDECBA",
-          "fila": "",
-          "base": "radar_fuentes_complementarias",
-          "file_id": "",
-          "campo": "2026-11-01→2026-11-30",
-          "unidad": "%",
-          "nota": "IDECBA, IR 2077, publicado 10/12/2026; período noviembre 2026. Fuente primaria oficial: https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/12/ir_2026_2077.pdf",
-          "secundaria": "",
-          "categoria": "Estacionales"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "IPCBA CABA",
-          "etiqueta": "TIPCBA_REG",
-          "valor": 2.9,
-          "anterior": null,
-          "estado": "nuevo",
-          "consultora": "IDECBA",
-          "fila": "",
-          "base": "radar_fuentes_complementarias",
-          "file_id": "",
-          "campo": "2026-11-01→2026-11-30",
-          "unidad": "%",
-          "nota": "IDECBA, IR 2077, publicado 10/12/2026; período noviembre 2026. Fuente primaria oficial: https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/12/ir_2026_2077.pdf",
-          "secundaria": "",
-          "categoria": "Regulados"
-        },
-        {
-          "tipo": "pendiente",
-          "modulo": "Indicadores",
-          "etiqueta": "IPIM 3,2% (sep-26) figuraba en el encabezado de últimos publicados sin fila en ninguna base. Retirado del encabezado: no es un indicador del sistema (Parte XIV) y una fuente secundaria no abre series nuevas.",
-          "necesita": "informe del INDEC con el IPIM, si se decide incorporar la serie"
-        },
-        {
-          "tipo": "pendiente",
-          "modulo": "Indicadores",
-          "etiqueta": "IPC de septiembre (1,9%, N2 1365) sigue como fuente secundaria de monitorargy: no se coteja aquí contra el informe del INDEC de septiembre, que no se verificó en esta corrida.",
-          "necesita": "el informe de prensa del INDEC de septiembre de 2026 para ascenderlo a primaria"
-        },
-        {
-          "tipo": "pendiente",
-          "modulo": "Indicadores",
-          "etiqueta": "IPC núcleo (1,5%) y regulados (2,9%) de oct-26 ascienden a fuente primaria el 18/11, verificados contra el informe de prensa del INDEC del 12/11/2026. Salen de la nota de fuentes secundarias junto con el interanual (33,1%) y el acumulado (26,3%).",
-          "necesita": "subir el PDF del informe del INDEC de octubre a Drive para cerrar la ficha"
-        }
-      ]
-    },
     "imagen": {
       "Oct-26": [
+        {
+          "tipo": "serie",
+          "modulo": "Imagen Milei",
+          "etiqueta": "IMG · Equipo Mide · pos",
+          "valor": 39,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "Equipo Mide",
+          "fila": "",
+          "base": "radar_fuentes_complementarias",
+          "file_id": "",
+          "campo": "2026-10-28→2026-11-06",
+          "unidad": "%",
+          "nota": "",
+          "secundaria": "FUENTE SECUNDARIA · Equipo Mide, estudio de octubre 2026, publicado por Perfil e Infoplatense; comparabilidad máxima MEDIA",
+          "categoria": "Positiva"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "Imagen Milei",
+          "etiqueta": "IMG · Equipo Mide · neg",
+          "valor": 59,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "Equipo Mide",
+          "fila": "",
+          "base": "radar_fuentes_complementarias",
+          "file_id": "",
+          "campo": "2026-10-28→2026-11-06",
+          "unidad": "%",
+          "nota": "",
+          "secundaria": "FUENTE SECUNDARIA · Equipo Mide, estudio de octubre 2026, publicado por Perfil e Infoplatense; comparabilidad máxima MEDIA",
+          "categoria": "Negativa"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "Gestión nacional",
+          "etiqueta": "GESTION · Equipo Mide · aprob",
+          "valor": 31,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "Equipo Mide",
+          "fila": "",
+          "base": "radar_fuentes_complementarias",
+          "file_id": "",
+          "campo": "2026-10-28→2026-11-06",
+          "unidad": "%",
+          "nota": "",
+          "secundaria": "FUENTE SECUNDARIA · Equipo Mide, estudio de octubre 2026, publicado por Perfil e Infoplatense; comparabilidad máxima MEDIA",
+          "categoria": "Aprobación (31%; regular 14% aparte)"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "Gestión nacional",
+          "etiqueta": "GESTION · Equipo Mide · desaprob",
+          "valor": 55,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "Equipo Mide",
+          "fila": "",
+          "base": "radar_fuentes_complementarias",
+          "file_id": "",
+          "campo": "2026-10-28→2026-11-06",
+          "unidad": "%",
+          "nota": "",
+          "secundaria": "FUENTE SECUNDARIA · Equipo Mide, estudio de octubre 2026, publicado por Perfil e Infoplatense; comparabilidad máxima MEDIA",
+          "categoria": "Rechazo"
+        },
         {
           "tipo": "serie",
           "modulo": "Imagen Milei",
@@ -19288,6 +18287,76 @@
           "modulo": "Imagen Milei",
           "etiqueta": "CB Global Data octubre (ranking LATAM): valor en gráfico, no extraíble.",
           "necesita": "relevar a mano (N2 fila 1177)"
+        }
+      ],
+      "Dic-26": [
+        {
+          "tipo": "serie",
+          "modulo": "Imagen Milei",
+          "etiqueta": "IMG · Equipo Mide · pos",
+          "valor": 41,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "Equipo Mide",
+          "fila": 2536,
+          "base": "nivel2_indicadores",
+          "file_id": "1hkj6JiA3CEDPzWhfClZz_1u-nEwQxiW5",
+          "campo": "2026-12-02→2026-12-11",
+          "unidad": "%",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "Positiva"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "Imagen Milei",
+          "etiqueta": "IMG · Equipo Mide · neg",
+          "valor": 55,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "Equipo Mide",
+          "fila": 2537,
+          "base": "nivel2_indicadores",
+          "file_id": "1hkj6JiA3CEDPzWhfClZz_1u-nEwQxiW5",
+          "campo": "2026-12-02→2026-12-11",
+          "unidad": "%",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "Negativa"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "Gestión nacional",
+          "etiqueta": "GESTION · Equipo Mide · aprob",
+          "valor": 34,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "Equipo Mide",
+          "fila": 2534,
+          "base": "nivel2_indicadores",
+          "file_id": "1hkj6JiA3CEDPzWhfClZz_1u-nEwQxiW5",
+          "campo": "2026-12-02→2026-12-11",
+          "unidad": "%",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "Positiva (muy buena+buena)"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "Gestión nacional",
+          "etiqueta": "GESTION · Equipo Mide · desaprob",
+          "valor": 52,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "Equipo Mide",
+          "fila": 2535,
+          "base": "nivel2_indicadores",
+          "file_id": "1hkj6JiA3CEDPzWhfClZz_1u-nEwQxiW5",
+          "campo": "2026-12-02→2026-12-11",
+          "unidad": "%",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "Negativa (mala+muy mala)"
         }
       ],
       "Jul-26": [
@@ -22291,6 +21360,1189 @@
         }
       ]
     },
+    "indicadores": {
+      "May-26": [
+        {
+          "tipo": "serie",
+          "modulo": "ICG",
+          "etiqueta": "ICG",
+          "valor": 1.99,
+          "anterior": 2,
+          "estado": "corregido",
+          "consultora": "UTDT - Escuela de Gobierno",
+          "fila": 1030,
+          "base": "nivel2_indicadores",
+          "file_id": "1BqUdsBfX9b_otvyQcMyWm179nWYcD5CV",
+          "campo": "2026-05-01→2026-05-31",
+          "unidad": "puntos (escala 0-5)",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "valor mensual"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "ICC",
+          "etiqueta": "ICC",
+          "valor": 40.14,
+          "anterior": 40.1,
+          "estado": "corregido",
+          "consultora": "UTDT - CIF",
+          "fila": 1035,
+          "base": "nivel2_indicadores",
+          "file_id": "1wwmhcomrJWwpRn_33j_TVEL6UEQ-GhxC",
+          "campo": "2026-05-01→2026-05-31",
+          "unidad": "puntos (escala 0-100)",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "valor mensual"
+        }
+      ],
+      "Jun-26": [
+        {
+          "tipo": "serie",
+          "modulo": "ICG",
+          "etiqueta": "ICG",
+          "valor": 2.07,
+          "anterior": 2.1,
+          "estado": "corregido",
+          "consultora": "UTDT - Escuela de Gobierno",
+          "fila": 1031,
+          "base": "nivel2_indicadores",
+          "file_id": "18CTJhuDRWYttJAuUoMVZG0ggYWR2IEh7",
+          "campo": "2026-06-01→2026-06-30",
+          "unidad": "puntos (escala 0-5)",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "valor mensual"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "ICC",
+          "etiqueta": "ICC",
+          "valor": 42.71,
+          "anterior": 42.7,
+          "estado": "corregido",
+          "consultora": "UTDT - CIF",
+          "fila": 1036,
+          "base": "nivel2_indicadores",
+          "file_id": "1QWoonWiHosybR6yfE24TSSbRmAnFlqac",
+          "campo": "2026-06-01→2026-06-30",
+          "unidad": "puntos (escala 0-100)",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "valor mensual"
+        }
+      ],
+      "Jul-26": [
+        {
+          "tipo": "serie",
+          "modulo": "ICG",
+          "etiqueta": "ICG",
+          "valor": 1.94,
+          "anterior": 1.9,
+          "estado": "corregido",
+          "consultora": "UTDT - Escuela de Gobierno",
+          "fila": 1032,
+          "base": "nivel2_indicadores",
+          "file_id": "1VOzOfCbcVMkFG_kxg5JyFtPYWOjRO1IS",
+          "campo": "2026-07-01→2026-07-31",
+          "unidad": "puntos (escala 0-5)",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "valor mensual"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "ICC",
+          "etiqueta": "ICC",
+          "valor": 40.67,
+          "anterior": 40.7,
+          "estado": "corregido",
+          "consultora": "UTDT - CIF",
+          "fila": 1037,
+          "base": "nivel2_indicadores",
+          "file_id": "16kZvKZZye-pAV-1bfWGvpm9bFEo04o0P",
+          "campo": "2026-07-01→2026-07-31",
+          "unidad": "puntos (escala 0-100)",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "valor mensual"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "ICC",
+          "etiqueta": "ICC_CABA_13",
+          "valor": 39.83,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "CIF (UTDT) / Poliarquía",
+          "fila": 825,
+          "base": "nivel2_indicadores",
+          "file_id": "16kZvKZZye-pAV-1bfWGvpm9bFEo04o0P",
+          "campo": "2026-07-02→2026-07-16",
+          "unidad": "puntos",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "CABA"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "ICC",
+          "etiqueta": "ICC_GBA_14",
+          "valor": 38.12,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "CIF (UTDT) / Poliarquía",
+          "fila": 826,
+          "base": "nivel2_indicadores",
+          "file_id": "16kZvKZZye-pAV-1bfWGvpm9bFEo04o0P",
+          "campo": "2026-07-02→2026-07-16",
+          "unidad": "puntos",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "GBA"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "ICC",
+          "etiqueta": "ICC_INT_13",
+          "valor": 45.55,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "CIF (UTDT) / Poliarquía",
+          "fila": 827,
+          "base": "nivel2_indicadores",
+          "file_id": "16kZvKZZye-pAV-1bfWGvpm9bFEo04o0P",
+          "campo": "2026-07-02→2026-07-16",
+          "unidad": "puntos",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "Interior"
+        }
+      ],
+      "Ago-26": [
+        {
+          "tipo": "serie",
+          "modulo": "ICG",
+          "etiqueta": "ICG",
+          "valor": 2.06,
+          "anterior": 2.1,
+          "estado": "corregido",
+          "consultora": "UTDT - Escuela de Gobierno",
+          "fila": 1033,
+          "base": "nivel2_indicadores",
+          "file_id": "1-krifcHglRGvBz5Y288aT9Lfr4SQZp_7",
+          "campo": "2026-08-01→2026-08-31",
+          "unidad": "puntos (escala 0-5)",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "valor mensual"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "ICC",
+          "etiqueta": "ICC",
+          "valor": 40.23,
+          "anterior": 40.2,
+          "estado": "corregido",
+          "consultora": "UTDT - CIF",
+          "fila": 1038,
+          "base": "nivel2_indicadores",
+          "file_id": "14LBekUNj3iNKJNtw96CtB00yVqvHLD-J",
+          "campo": "2026-08-01→2026-08-31",
+          "unidad": "puntos (escala 0-100)",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "valor mensual"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "ICC",
+          "etiqueta": "ICC_CABA_13",
+          "valor": 39.87,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "CIF (UTDT) / Poliarquía",
+          "fila": 831,
+          "base": "nivel2_indicadores",
+          "file_id": "14LBekUNj3iNKJNtw96CtB00yVqvHLD-J",
+          "campo": "2026-08-04→2026-08-13",
+          "unidad": "puntos",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "CABA"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "ICC",
+          "etiqueta": "ICC_GBA_14",
+          "valor": 38.27,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "CIF (UTDT) / Poliarquía",
+          "fila": 832,
+          "base": "nivel2_indicadores",
+          "file_id": "14LBekUNj3iNKJNtw96CtB00yVqvHLD-J",
+          "campo": "2026-08-04→2026-08-13",
+          "unidad": "puntos",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "GBA"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "ICC",
+          "etiqueta": "ICC_INT_13",
+          "valor": 43.82,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "CIF (UTDT) / Poliarquía",
+          "fila": 833,
+          "base": "nivel2_indicadores",
+          "file_id": "14LBekUNj3iNKJNtw96CtB00yVqvHLD-J",
+          "campo": "2026-08-04→2026-08-13",
+          "unidad": "puntos",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "Interior"
+        }
+      ],
+      "Sep-26": [
+        {
+          "tipo": "serie",
+          "modulo": "ICG",
+          "etiqueta": "ICG",
+          "valor": 1.94,
+          "anterior": 1.9,
+          "estado": "corregido",
+          "consultora": "UTDT - Escuela de Gobierno",
+          "fila": 1034,
+          "base": "nivel2_indicadores",
+          "file_id": "1NVTmjHmIjrlr5Ob6vIzoQroXnUJf4HDx",
+          "campo": "2026-09-01→2026-09-30",
+          "unidad": "puntos (escala 0-5)",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "valor mensual"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "IPC Nación",
+          "etiqueta": "IPC_FULL",
+          "valor": 1.9,
+          "anterior": 1.9,
+          "estado": "sin cambio",
+          "consultora": "INDEC",
+          "fila": 1365,
+          "base": "nivel2_indicadores",
+          "file_id": "No aplica (fuente secundaria)",
+          "campo": "2026-09-01→2026-09-30",
+          "unidad": "%",
+          "nota": "Completado desde fuente secundaria; sin informe primario en Drive. Evidencia máxima MEDIA.",
+          "secundaria": "FUENTE SECUNDARIA · monitorargy.com · https://monitorargy.com/serie/ipc_mensual · consultado 2026-11-11 · fuente original: INDEC",
+          "categoria": "valor mensual"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "IPC Nación",
+          "etiqueta": "IPC",
+          "valor": 1.9,
+          "anterior": 1.9,
+          "estado": "sin cambio",
+          "consultora": "INDEC",
+          "fila": 1365,
+          "base": "nivel2_indicadores",
+          "file_id": "No aplica (fuente secundaria)",
+          "campo": "2026-09-01→2026-09-30",
+          "unidad": "%",
+          "nota": "Completado desde fuente secundaria; sin informe primario en Drive. Evidencia máxima MEDIA.",
+          "secundaria": "FUENTE SECUNDARIA · monitorargy.com · https://monitorargy.com/serie/ipc_mensual · consultado 2026-11-11 · fuente original: INDEC",
+          "categoria": "valor mensual"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "ICC",
+          "etiqueta": "ICC_GBA_14",
+          "valor": 39.55,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "CIF (UTDT) / Poliarquía",
+          "fila": 1367,
+          "base": "nivel2_indicadores",
+          "file_id": "1uD_RKIA3E5i3Hm0WU6347wZ_A_rGrkEg",
+          "campo": "",
+          "unidad": "puntos",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "GBA"
+        }
+      ],
+      "Oct-26": [
+        {
+          "tipo": "serie",
+          "modulo": "ICG",
+          "etiqueta": "ICG",
+          "valor": 1.95,
+          "anterior": 1.95,
+          "estado": "sin cambio",
+          "consultora": "UTdT / Poliarquía Consultores",
+          "fila": 1086,
+          "base": "nivel2_indicadores",
+          "file_id": "1DDjurK-G4liSV0Z8ne17-MYXdp4jPxOg",
+          "campo": "2026-10-05→2026-10-16",
+          "unidad": "puntos (0-5)",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "Índice total"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "IPCBA CABA",
+          "etiqueta": "IPCBA_FULL",
+          "valor": 1.9,
+          "anterior": 1.9,
+          "estado": "sin cambio",
+          "consultora": "IDECBA",
+          "fila": 1260,
+          "base": "nivel2_indicadores",
+          "file_id": "1AtaqaBQri3qBugGjVA9xDBfus9E5aMD2",
+          "campo": "2026-10-01→2026-10-31",
+          "unidad": "%",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "Nivel General"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "IPCBA CABA",
+          "etiqueta": "TIPCBA_VAR",
+          "valor": 1.9,
+          "anterior": 1.9,
+          "estado": "sin cambio",
+          "consultora": "IDECBA",
+          "fila": 1260,
+          "base": "nivel2_indicadores",
+          "file_id": "1AtaqaBQri3qBugGjVA9xDBfus9E5aMD2",
+          "campo": "2026-10-01→2026-10-31",
+          "unidad": "%",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "Nivel General"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "IPCBA CABA",
+          "etiqueta": "TIPCBA_IA",
+          "valor": 32.5,
+          "anterior": 32.5,
+          "estado": "sin cambio",
+          "consultora": "IDECBA",
+          "fila": 1261,
+          "base": "nivel2_indicadores",
+          "file_id": "1AtaqaBQri3qBugGjVA9xDBfus9E5aMD2",
+          "campo": "2026-10-01→2026-10-31",
+          "unidad": "%",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "Nivel General"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "IPCBA CABA",
+          "etiqueta": "TIPCBA_ACUM",
+          "valor": 26.1,
+          "anterior": 26.1,
+          "estado": "sin cambio",
+          "consultora": "IDECBA",
+          "fila": 1262,
+          "base": "nivel2_indicadores",
+          "file_id": "1AtaqaBQri3qBugGjVA9xDBfus9E5aMD2",
+          "campo": "2026-10-01→2026-10-31",
+          "unidad": "%",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "Nivel General"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "IPCBA CABA",
+          "etiqueta": "TIPCBA_BIENES",
+          "valor": 1.9,
+          "anterior": 1.9,
+          "estado": "sin cambio",
+          "consultora": "IDECBA",
+          "fila": 1264,
+          "base": "nivel2_indicadores",
+          "file_id": "1AtaqaBQri3qBugGjVA9xDBfus9E5aMD2",
+          "campo": "2026-10-01→2026-10-31",
+          "unidad": "%",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "Bienes"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "IPCBA CABA",
+          "etiqueta": "TIPCBA_SERV",
+          "valor": 1.9,
+          "anterior": 1.9,
+          "estado": "sin cambio",
+          "consultora": "IDECBA",
+          "fila": 1265,
+          "base": "nivel2_indicadores",
+          "file_id": "1AtaqaBQri3qBugGjVA9xDBfus9E5aMD2",
+          "campo": "2026-10-01→2026-10-31",
+          "unidad": "%",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "Servicios"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "IPCBA CABA",
+          "etiqueta": "TIPCBA_ESTAC",
+          "valor": 3.3,
+          "anterior": 3.3,
+          "estado": "sin cambio",
+          "consultora": "IDECBA",
+          "fila": 1266,
+          "base": "nivel2_indicadores",
+          "file_id": "1AtaqaBQri3qBugGjVA9xDBfus9E5aMD2",
+          "campo": "2026-10-01→2026-10-31",
+          "unidad": "%",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "Estacionales"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "IPCBA CABA",
+          "etiqueta": "TIPCBA_REG",
+          "valor": 1.8,
+          "anterior": 1.8,
+          "estado": "sin cambio",
+          "consultora": "IDECBA",
+          "fila": 1267,
+          "base": "nivel2_indicadores",
+          "file_id": "1AtaqaBQri3qBugGjVA9xDBfus9E5aMD2",
+          "campo": "2026-10-01→2026-10-31",
+          "unidad": "%",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "Regulados"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "IPCBA CABA",
+          "etiqueta": "IPCBA_ACUM_FULL",
+          "valor": 26.1,
+          "anterior": 26.1,
+          "estado": "sin cambio",
+          "consultora": "IDECBA",
+          "fila": 1262,
+          "base": "nivel2_indicadores",
+          "file_id": "1AtaqaBQri3qBugGjVA9xDBfus9E5aMD2",
+          "campo": "2026-10-01→2026-10-31",
+          "unidad": "%",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "Nivel General"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "IPCBA CABA",
+          "etiqueta": "IPCBA_ACUM_9",
+          "valor": 26.1,
+          "anterior": 26.1,
+          "estado": "sin cambio",
+          "consultora": "IDECBA",
+          "fila": 1262,
+          "base": "nivel2_indicadores",
+          "file_id": "1AtaqaBQri3qBugGjVA9xDBfus9E5aMD2",
+          "campo": "2026-10-01→2026-10-31",
+          "unidad": "%",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "Nivel General"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "IPCBA CABA",
+          "etiqueta": "IPCBA_IA_9",
+          "valor": 32.5,
+          "anterior": 32.5,
+          "estado": "sin cambio",
+          "consultora": "IDECBA",
+          "fila": 1261,
+          "base": "nivel2_indicadores",
+          "file_id": "1AtaqaBQri3qBugGjVA9xDBfus9E5aMD2",
+          "campo": "2026-10-01→2026-10-31",
+          "unidad": "%",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "Nivel General"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "ICC",
+          "etiqueta": "ICC",
+          "valor": 41.52,
+          "anterior": 41.52,
+          "estado": "sin cambio",
+          "consultora": "UTDT - CIF",
+          "fila": 1345,
+          "base": "nivel2_indicadores",
+          "file_id": "1uD_RKIA3E5i3Hm0WU6347wZ_A_rGrkEg",
+          "campo": "2026-10-05→2026-10-16",
+          "unidad": "puntos (escala 0-100)",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "valor mensual"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "ICC",
+          "etiqueta": "ICC_CABA_13",
+          "valor": 39.68,
+          "anterior": 39.68,
+          "estado": "sin cambio",
+          "consultora": "UTDT - CIF",
+          "fila": 1346,
+          "base": "nivel2_indicadores",
+          "file_id": "1uD_RKIA3E5i3Hm0WU6347wZ_A_rGrkEg",
+          "campo": "2026-10-05→2026-10-16",
+          "unidad": "puntos (escala 0-100)",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "valor mensual"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "ICC",
+          "etiqueta": "ICC_GBA_14",
+          "valor": 39.49,
+          "anterior": 39.49,
+          "estado": "sin cambio",
+          "consultora": "UTDT - CIF",
+          "fila": 1347,
+          "base": "nivel2_indicadores",
+          "file_id": "1uD_RKIA3E5i3Hm0WU6347wZ_A_rGrkEg",
+          "campo": "2026-10-05→2026-10-16",
+          "unidad": "puntos (escala 0-100)",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "valor mensual"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "ICC",
+          "etiqueta": "ICC_INT_13",
+          "valor": 46.0,
+          "anterior": 46,
+          "estado": "sin cambio",
+          "consultora": "UTDT - CIF",
+          "fila": 1348,
+          "base": "nivel2_indicadores",
+          "file_id": "1uD_RKIA3E5i3Hm0WU6347wZ_A_rGrkEg",
+          "campo": "2026-10-05→2026-10-16",
+          "unidad": "puntos (escala 0-100)",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "valor mensual"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "IPC Nación",
+          "etiqueta": "IPC",
+          "valor": 2.2,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "INDEC",
+          "fila": 1384,
+          "base": "nivel2_indicadores",
+          "file_id": "No aplica (informe en línea; no descargado a Drive)",
+          "campo": "2026-10-01→2026-10-31",
+          "unidad": "%",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "valor mensual"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "IPC Nación",
+          "etiqueta": "IPC_FULL",
+          "valor": 2.2,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "INDEC",
+          "fila": 1384,
+          "base": "nivel2_indicadores",
+          "file_id": "No aplica (informe en línea; no descargado a Drive)",
+          "campo": "2026-10-01→2026-10-31",
+          "unidad": "%",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "valor mensual"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "IPC Nación",
+          "etiqueta": "IPC_IA",
+          "valor": 33.1,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "INDEC",
+          "fila": 1385,
+          "base": "nivel2_indicadores",
+          "file_id": "No aplica (informe en línea del INDEC)",
+          "campo": "2026-10-01→2026-10-31",
+          "unidad": "%",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "valor interanual"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "IPC Nación",
+          "etiqueta": "IPC_IA_9",
+          "valor": 33.1,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "INDEC",
+          "fila": 1385,
+          "base": "nivel2_indicadores",
+          "file_id": "No aplica (informe en línea del INDEC)",
+          "campo": "2026-10-01→2026-10-31",
+          "unidad": "%",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "valor interanual"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "IPC Nación",
+          "etiqueta": "IPC_ACUM",
+          "valor": 26.3,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "INDEC",
+          "fila": 1386,
+          "base": "nivel2_indicadores",
+          "file_id": "No aplica (informe en línea del INDEC)",
+          "campo": "2026-10-01→2026-10-31",
+          "unidad": "%",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "acumulado ene–oct"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "IPCBA CABA",
+          "etiqueta": "BRECHA_ACUM",
+          "valor": -0.2,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "IDECBA / INDEC",
+          "fila": "",
+          "base": "derivado",
+          "file_id": "",
+          "campo": "",
+          "unidad": "",
+          "nota": "brecha calculada: IPCBA acumulado − IPC Nación acumulado (p.p.), Parte XIV.42",
+          "secundaria": "",
+          "categoria": ""
+        }
+      ],
+      "Oct-25": [
+        {
+          "tipo": "serie",
+          "modulo": "ICC",
+          "etiqueta": "ICC_CABA_13",
+          "valor": 40.33,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "CIF (UTDT) / Poliarquía",
+          "fila": 1371,
+          "base": "nivel2_indicadores",
+          "file_id": "1uD_RKIA3E5i3Hm0WU6347wZ_A_rGrkEg",
+          "campo": "",
+          "unidad": "puntos",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "CABA"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "ICC",
+          "etiqueta": "ICC_GBA_14",
+          "valor": 39.67,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "CIF (UTDT) / Poliarquía",
+          "fila": 1372,
+          "base": "nivel2_indicadores",
+          "file_id": "1uD_RKIA3E5i3Hm0WU6347wZ_A_rGrkEg",
+          "campo": "",
+          "unidad": "puntos",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "GBA"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "ICC",
+          "etiqueta": "ICC_INT_13",
+          "valor": 47.97,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "CIF (UTDT) / Poliarquía",
+          "fila": 1373,
+          "base": "nivel2_indicadores",
+          "file_id": "1uD_RKIA3E5i3Hm0WU6347wZ_A_rGrkEg",
+          "campo": "",
+          "unidad": "puntos",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "Interior"
+        }
+      ],
+      "Ene-26": [
+        {
+          "tipo": "serie",
+          "modulo": "IPC Nación",
+          "etiqueta": "IPC_IA_9",
+          "valor": 32.4,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "INDEC",
+          "fila": 1376,
+          "base": "nivel2_indicadores",
+          "file_id": "1fnWgA7LRN1z802DKn-LdU9-p_VaJrp9C",
+          "campo": "2026-01-01→2026-01-31",
+          "unidad": "%",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "valor interanual"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "IPCBA CABA",
+          "etiqueta": "BRECHA_ACUM",
+          "valor": 0.2,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "IDECBA / INDEC",
+          "fila": "",
+          "base": "derivado",
+          "file_id": "",
+          "campo": "",
+          "unidad": "",
+          "nota": "brecha calculada: IPCBA acumulado − IPC Nación acumulado (p.p.), Parte XIV.42",
+          "secundaria": "",
+          "categoria": ""
+        }
+      ],
+      "Feb-26": [
+        {
+          "tipo": "serie",
+          "modulo": "IPC Nación",
+          "etiqueta": "IPC_IA_9",
+          "valor": 33.1,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "INDEC",
+          "fila": 1377,
+          "base": "nivel2_indicadores",
+          "file_id": "1fnWgA7LRN1z802DKn-LdU9-p_VaJrp9C",
+          "campo": "2026-02-01→2026-02-28",
+          "unidad": "%",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "valor interanual"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "IPCBA CABA",
+          "etiqueta": "BRECHA_ACUM",
+          "valor": -0.1,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "IDECBA / INDEC",
+          "fila": "",
+          "base": "derivado",
+          "file_id": "",
+          "campo": "",
+          "unidad": "",
+          "nota": "brecha calculada: IPCBA acumulado − IPC Nación acumulado (p.p.), Parte XIV.42",
+          "secundaria": "",
+          "categoria": ""
+        }
+      ],
+      "Mar-26": [
+        {
+          "tipo": "serie",
+          "modulo": "IPC Nación",
+          "etiqueta": "IPC_IA_9",
+          "valor": 32.6,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "INDEC",
+          "fila": 1378,
+          "base": "nivel2_indicadores",
+          "file_id": "1fnWgA7LRN1z802DKn-LdU9-p_VaJrp9C",
+          "campo": "2026-03-01→2026-03-31",
+          "unidad": "%",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "valor interanual"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "IPCBA CABA",
+          "etiqueta": "BRECHA_ACUM",
+          "valor": -0.4,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "IDECBA / INDEC",
+          "fila": "",
+          "base": "derivado",
+          "file_id": "",
+          "campo": "",
+          "unidad": "",
+          "nota": "brecha calculada: IPCBA acumulado − IPC Nación acumulado (p.p.), Parte XIV.42",
+          "secundaria": "",
+          "categoria": ""
+        }
+      ],
+      "Abr-26": [
+        {
+          "tipo": "serie",
+          "modulo": "IPC Nación",
+          "etiqueta": "IPC_IA_9",
+          "valor": 32.4,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "INDEC",
+          "fila": 1379,
+          "base": "nivel2_indicadores",
+          "file_id": "1fnWgA7LRN1z802DKn-LdU9-p_VaJrp9C",
+          "campo": "2026-04-01→2026-04-30",
+          "unidad": "%",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "valor interanual"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "IPCBA CABA",
+          "etiqueta": "BRECHA_ACUM",
+          "valor": -0.6,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "IDECBA / INDEC",
+          "fila": "",
+          "base": "derivado",
+          "file_id": "",
+          "campo": "",
+          "unidad": "",
+          "nota": "brecha calculada: IPCBA acumulado − IPC Nación acumulado (p.p.), Parte XIV.42",
+          "secundaria": "",
+          "categoria": ""
+        }
+      ],
+      "Nov-26": [
+        {
+          "tipo": "serie",
+          "modulo": "ICG",
+          "etiqueta": "ICG",
+          "valor": 2.04,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "UTdT / Poliarquía Consultores",
+          "fila": 1788,
+          "base": "nivel2_indicadores",
+          "file_id": "1B1U8TC2nSgI-2x1c1OfuVn_pfxyNpNrg",
+          "campo": "2026-11-03→2026-11-17",
+          "unidad": "puntos (0-5)",
+          "nota": "",
+          "secundaria": "",
+          "categoria": "Índice total"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "ICC",
+          "etiqueta": "ICC",
+          "valor": 40.99,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "CIF/UTDT",
+          "fila": "",
+          "base": "radar_fuentes_complementarias",
+          "file_id": "",
+          "campo": "2026-11-03→2026-11-17",
+          "unidad": "puntos (0–100)",
+          "nota": "",
+          "secundaria": "FUENTE SECUNDARIA · Perfil (reproduce la nota de prensa de UTDT, publicada 19/11/2026) · https://www.utdt.edu/ver_nota_prensa.php?id_item_menu=6&id_nota_prensa=23683 · consultado 2026-11-27 · fuente original: UTDT, Índice de Confianza del Consumidor (campo 3–17/11, Poliarquía)",
+          "categoria": "Nacional"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "ICC",
+          "etiqueta": "ICC_CABA_13",
+          "valor": 43.41,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "CIF/UTDT",
+          "fila": "",
+          "base": "radar_fuentes_complementarias",
+          "file_id": "",
+          "campo": "2026-11-03→2026-11-17",
+          "unidad": "puntos (0–100)",
+          "nota": "",
+          "secundaria": "FUENTE SECUNDARIA · Perfil (reproduce la nota de prensa de UTDT, publicada 19/11/2026) · https://www.utdt.edu/ver_nota_prensa.php?id_item_menu=6&id_nota_prensa=23683 · consultado 2026-11-27 · fuente original: UTDT, Índice de Confianza del Consumidor (campo 3–17/11, Poliarquía)",
+          "categoria": "CABA"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "ICC",
+          "etiqueta": "ICC_INT_13",
+          "valor": 47.52,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "CIF/UTDT",
+          "fila": "",
+          "base": "radar_fuentes_complementarias",
+          "file_id": "",
+          "campo": "2026-11-03→2026-11-17",
+          "unidad": "puntos (0–100)",
+          "nota": "",
+          "secundaria": "FUENTE SECUNDARIA · Perfil (reproduce la nota de prensa de UTDT, publicada 19/11/2026) · https://www.utdt.edu/ver_nota_prensa.php?id_item_menu=6&id_nota_prensa=23683 · consultado 2026-11-27 · fuente original: UTDT, Índice de Confianza del Consumidor (campo 3–17/11, Poliarquía)",
+          "categoria": "Interior"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "ICC",
+          "etiqueta": "ICC_GBA_14",
+          "valor": 36.51,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "CIF/UTDT",
+          "fila": "",
+          "base": "radar_fuentes_complementarias",
+          "file_id": "",
+          "campo": "2026-11-03→2026-11-17",
+          "unidad": "puntos (0–100)",
+          "nota": "",
+          "secundaria": "FUENTE SECUNDARIA · Perfil (reproduce la nota de prensa de UTDT, publicada 19/11/2026) · https://www.utdt.edu/ver_nota_prensa.php?id_item_menu=6&id_nota_prensa=23683 · consultado 2026-11-27 · fuente original: UTDT, Índice de Confianza del Consumidor (campo 3–17/11, Poliarquía)",
+          "categoria": "GBA"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "IPCBA CABA",
+          "etiqueta": "IPCBA_FULL",
+          "valor": 1.6,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "IDECBA",
+          "fila": "",
+          "base": "radar_fuentes_complementarias",
+          "file_id": "",
+          "campo": "2026-11-01→2026-11-30",
+          "unidad": "%",
+          "nota": "IDECBA, IR 2077, publicado 10/12/2026; período noviembre 2026. Fuente primaria oficial: https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/12/ir_2026_2077.pdf",
+          "secundaria": "",
+          "categoria": "Nivel General"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "IPCBA CABA",
+          "etiqueta": "TIPCBA_VAR",
+          "valor": 1.6,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "IDECBA",
+          "fila": "",
+          "base": "radar_fuentes_complementarias",
+          "file_id": "",
+          "campo": "2026-11-01→2026-11-30",
+          "unidad": "%",
+          "nota": "IDECBA, IR 2077, publicado 10/12/2026; período noviembre 2026. Fuente primaria oficial: https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/12/ir_2026_2077.pdf",
+          "secundaria": "",
+          "categoria": "Nivel General"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "IPCBA CABA",
+          "etiqueta": "TIPCBA_IA",
+          "valor": 31.5,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "IDECBA",
+          "fila": "",
+          "base": "radar_fuentes_complementarias",
+          "file_id": "",
+          "campo": "2026-11-01→2026-11-30",
+          "unidad": "%",
+          "nota": "IDECBA, IR 2077, publicado 10/12/2026; período noviembre 2026. Fuente primaria oficial: https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/12/ir_2026_2077.pdf",
+          "secundaria": "",
+          "categoria": "Nivel General"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "IPCBA CABA",
+          "etiqueta": "IPCBA_IA_9",
+          "valor": 31.5,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "IDECBA",
+          "fila": "",
+          "base": "radar_fuentes_complementarias",
+          "file_id": "",
+          "campo": "2026-11-01→2026-11-30",
+          "unidad": "%",
+          "nota": "IDECBA, IR 2077, publicado 10/12/2026; período noviembre 2026. Fuente primaria oficial: https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/12/ir_2026_2077.pdf",
+          "secundaria": "",
+          "categoria": "Nivel General"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "IPCBA CABA",
+          "etiqueta": "TIPCBA_ACUM",
+          "valor": 28.1,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "IDECBA",
+          "fila": "",
+          "base": "radar_fuentes_complementarias",
+          "file_id": "",
+          "campo": "2026-11-01→2026-11-30",
+          "unidad": "%",
+          "nota": "IDECBA, IR 2077, publicado 10/12/2026; período noviembre 2026. Fuente primaria oficial: https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/12/ir_2026_2077.pdf",
+          "secundaria": "",
+          "categoria": "Nivel General"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "IPCBA CABA",
+          "etiqueta": "IPCBA_ACUM_FULL",
+          "valor": 28.1,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "IDECBA",
+          "fila": "",
+          "base": "radar_fuentes_complementarias",
+          "file_id": "",
+          "campo": "2026-11-01→2026-11-30",
+          "unidad": "%",
+          "nota": "IDECBA, IR 2077, publicado 10/12/2026; período noviembre 2026. Fuente primaria oficial: https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/12/ir_2026_2077.pdf",
+          "secundaria": "",
+          "categoria": "Nivel General"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "IPCBA CABA",
+          "etiqueta": "IPCBA_ACUM_9",
+          "valor": 28.1,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "IDECBA",
+          "fila": "",
+          "base": "radar_fuentes_complementarias",
+          "file_id": "",
+          "campo": "2026-11-01→2026-11-30",
+          "unidad": "%",
+          "nota": "IDECBA, IR 2077, publicado 10/12/2026; período noviembre 2026. Fuente primaria oficial: https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/12/ir_2026_2077.pdf",
+          "secundaria": "",
+          "categoria": "Nivel General"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "IPCBA CABA",
+          "etiqueta": "TIPCBA_BIENES",
+          "valor": 0.5,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "IDECBA",
+          "fila": "",
+          "base": "radar_fuentes_complementarias",
+          "file_id": "",
+          "campo": "2026-11-01→2026-11-30",
+          "unidad": "%",
+          "nota": "IDECBA, IR 2077, publicado 10/12/2026; período noviembre 2026. Fuente primaria oficial: https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/12/ir_2026_2077.pdf",
+          "secundaria": "",
+          "categoria": "Bienes"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "IPCBA CABA",
+          "etiqueta": "TIPCBA_SERV",
+          "valor": 2.3,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "IDECBA",
+          "fila": "",
+          "base": "radar_fuentes_complementarias",
+          "file_id": "",
+          "campo": "2026-11-01→2026-11-30",
+          "unidad": "%",
+          "nota": "IDECBA, IR 2077, publicado 10/12/2026; período noviembre 2026. Fuente primaria oficial: https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/12/ir_2026_2077.pdf",
+          "secundaria": "",
+          "categoria": "Servicios"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "IPCBA CABA",
+          "etiqueta": "TIPCBA_ESTAC",
+          "valor": -4.4,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "IDECBA",
+          "fila": "",
+          "base": "radar_fuentes_complementarias",
+          "file_id": "",
+          "campo": "2026-11-01→2026-11-30",
+          "unidad": "%",
+          "nota": "IDECBA, IR 2077, publicado 10/12/2026; período noviembre 2026. Fuente primaria oficial: https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/12/ir_2026_2077.pdf",
+          "secundaria": "",
+          "categoria": "Estacionales"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "IPCBA CABA",
+          "etiqueta": "TIPCBA_REG",
+          "valor": 2.9,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "IDECBA",
+          "fila": "",
+          "base": "radar_fuentes_complementarias",
+          "file_id": "",
+          "campo": "2026-11-01→2026-11-30",
+          "unidad": "%",
+          "nota": "IDECBA, IR 2077, publicado 10/12/2026; período noviembre 2026. Fuente primaria oficial: https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/12/ir_2026_2077.pdf",
+          "secundaria": "",
+          "categoria": "Regulados"
+        },
+        {
+          "tipo": "pendiente",
+          "modulo": "Indicadores",
+          "etiqueta": "IPIM 3,2% (sep-26) figuraba en el encabezado de últimos publicados sin fila en ninguna base. Retirado del encabezado: no es un indicador del sistema (Parte XIV) y una fuente secundaria no abre series nuevas.",
+          "necesita": "informe del INDEC con el IPIM, si se decide incorporar la serie"
+        },
+        {
+          "tipo": "pendiente",
+          "modulo": "Indicadores",
+          "etiqueta": "IPC de septiembre (1,9%, N2 1365) sigue como fuente secundaria de monitorargy: no se coteja aquí contra el informe del INDEC de septiembre, que no se verificó en esta corrida.",
+          "necesita": "el informe de prensa del INDEC de septiembre de 2026 para ascenderlo a primaria"
+        },
+        {
+          "tipo": "pendiente",
+          "modulo": "Indicadores",
+          "etiqueta": "IPC núcleo (1,5%) y regulados (2,9%) de oct-26 ascienden a fuente primaria el 18/11, verificados contra el informe de prensa del INDEC del 12/11/2026. Salen de la nota de fuentes secundarias junto con el interanual (33,1%) y el acumulado (26,3%).",
+          "necesita": "subir el PDF del informe del INDEC de octubre a Drive para cerrar la ficha"
+        }
+      ]
+    },
     "voto": {
       "Oct-26": [
         {
@@ -23575,12 +23827,13 @@
       "seccion": "Gestión nacional",
       "Oct-26": {
         "estado": "parcial",
-        "n_fuentes": 11,
+        "n_fuentes": 12,
         "fuentes": [
           "Analogías",
           "AtlasIntel",
           "CELAG",
           "ESPOP (UdeSA)",
+          "Equipo Mide",
           "Management & Fit",
           "Proyección",
           "Pulso Research",
@@ -23646,20 +23899,22 @@
         ]
       },
       "bases": [
-        "nivel2_indicadores"
+        "nivel2_indicadores",
+        "radar_fuentes_complementarias"
       ]
     },
     {
       "seccion": "Imagen Milei",
       "Oct-26": {
         "estado": "parcial",
-        "n_fuentes": 11,
+        "n_fuentes": 12,
         "fuentes": [
           "Analogías",
           "AtlasIntel",
           "CELAG",
           "DC Consultores",
           "ESPOP (UdeSA)",
+          "Equipo Mide",
           "Giacobbe",
           "Proyección",
           "Pulso Research",
@@ -23727,7 +23982,8 @@
         ]
       },
       "bases": [
-        "nivel2_indicadores"
+        "nivel2_indicadores",
+        "radar_fuentes_complementarias"
       ]
     },
     {
@@ -24328,13 +24584,14 @@
       "data/bases/radar_fuentes_complementarias.tsv",
       "data/radar_mapping.json"
     ],
-    "valores_trazados": 781,
-    "nuevos": 324,
+    "valores_trazados": 789,
+    "nuevos": 332,
     "corregidos": 15,
     "retirados": 0,
     "puntuales": 0,
     "en_series_de_evolucion": 396,
     "fuente_secundaria": [
+      "FUENTE SECUNDARIA · Equipo Mide, estudio de octubre 2026, publicado por Perfil e Infoplatense; comparabilidad máxima MEDIA",
       "FUENTE SECUNDARIA · Perfil (reproduce la nota de prensa de UTDT, publicada 19/11/2026) · https://www.utdt.edu/ver_nota_prensa.php?id_item_menu=6&id_nota_prensa=23683 · consultado 2026-11-27 · fuente original: UTDT, Índice de Confianza del Consumidor (campo 3–17/11, Poliarquía)",
       "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (ficha del 03/10/2026; hilo X: https://x.com/_EncuestAR_/status/2106382609651577156) · consultado 2026-11-27 · fuente original: DC Consultores",
       "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (ficha del 04/08/2026, registro sin URL propia en el listado) · consultado 2026-11-18 · fuente original: Zuban Córdoba",

@@ -9,12 +9,14 @@
 - Priorizar fuente original acreditada y registros mejor documentados. Identificar fuentes secundarias y sus límites (evidencia como máximo MEDIA según los antecedentes); no equipararlas automáticamente a fuente primaria. Conservar su trazabilidad y la nota metodológica general vigente. No sustituir un original por un agregador sin justificación.
 - Verificar el año efectivo, la ola y la identidad del documento: nombre, carpeta, archivo comprimido o fecha de carga no acreditan por sí mismos identidad. Una copia documental solo equivale al original cuando está acreditada.
 
+- Fuentes secundarias válidas (Ivanna, 16/12/2026): incluye https://encuestas-argentinas.com/encuestas/. Rige el mismo límite: identificadas como secundarias y con comparabilidad máxima MEDIA.
+
 ## 2. Temporalidad
 
-- En el producto público, el mes y la fecha de referencia de una medición se determinan por la **publicación original acreditada de la consultora**, no por el mes nominal ni por el trabajo de campo.
-- Registrar por separado el período de campo, el mes nominal, la fecha de publicación original, la difusión secundaria y la consulta. No deducir una fecha de publicación de los nombres o rutas de archivo, su creación, el inicio o fin de campo ni una difusión de terceros.
-- Una fecha desconocida queda pendiente de imputación temporal; conservar el registro y su evidencia. No convertir un dato pendiente en publicable por el mero hecho de tener un porcentaje. Las fechas parciales no se completan inventando un día.
-- Mantener coherencia temporal entre IMG, GESTION y PARES; extender los ejes según las publicaciones admitidas y el corte autorizado. Si dos olas válidas se publican en el mismo mes, preservar ambas identidades y elevar la decisión de representación antes de elegir una celda mensual. No promediar.
+- Decisión de Ivanna (15/12/2026, reafirmada el 16/12/2026): la referencia del producto es el **mes nominal de portada del informe**, con año acreditado. Sustituye el criterio anterior de publicación original.
+- Registrar por separado el período de campo, el mes nominal, la fecha de publicación original, la difusión secundaria y la consulta. No deducir el mes nominal de nombres o rutas de archivo, su creación ni el campo. La falta de fecha de publicación no impide imputar el mes nominal.
+- Un mes nominal no acreditado queda pendiente de imputación temporal; conservar el registro y su evidencia. No convertir un dato pendiente en publicable por el mero hecho de tener un porcentaje. Las fechas parciales no se completan inventando un día.
+- Mantener coherencia temporal entre IMG, GESTION y PARES; extender los ejes según las ediciones admitidas y el corte autorizado. Si dos olas válidas comparten mes nominal, preservar ambas identidades y elevar la decisión de representación antes de elegir una celda mensual. No promediar.
 
 ## 3. Medición y comparabilidad
 
@@ -30,7 +32,7 @@
 - Normalizar variantes acreditadas de una misma consultora/serie (p. ej. QSocial/QMonitor cuando se acredite que es la misma serie), no fusionar series o preguntas distintas.
 - Excluir duplicados confirmados de la representación pública sin borrar registros. Identificar posibles duplicados sin resolución automática. No seleccionar por menor número de fila ni por mera coincidencia numérica.
 - Distinguir **recuperado** (hay evidencia del valor), **comparable** (identidad, pregunta y universo acreditados) y **publicable** (además, cumple los requisitos del producto, temporalidad y revisión correspondiente). Conservar reservas explícitas; no declarar comparable sin reserva un dato con discrepancias pendientes.
-- Una eventual publicación con reserva requiere justificación específica y revisión de la titular. No convertir las reservas en permisos automáticos. Una reserva que impide acreditar publicación original o identidad de ola no se resuelve con una nota.
+- Una eventual publicación con reserva requiere justificación específica y revisión de la titular. No convertir las reservas en permisos automáticos. Una reserva que impide acreditar mes nominal o identidad de ola no se resuelve con una nota.
 - Los históricos no se arrastran automáticamente si incumplen reglas vigentes. Documentar los cambios de cobertura, reubicaciones y exclusiones antes de publicar; preservar el antecedente.
 
 ## 5. Intervención y publicación

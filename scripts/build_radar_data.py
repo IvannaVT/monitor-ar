@@ -99,7 +99,7 @@ def construir():
     D.pop('GAP_STATUS', None)
 
     # 1. ejes nuevos (noviembre, corte parcial)
-    for eje, spec in cfg['extender_ejes'].items():
+    for eje, spec in [*cfg['extender_ejes'].items(), *cfg.get('extender_ejes_diciembre', {}).items()]:
         if spec['mes'] in D[eje]:
             continue
         D[eje].append(spec['mes'])
@@ -332,7 +332,9 @@ def construir():
         eje = EJE_DE_GRUPO[grupo]
         for i in range(len(D[eje]) - 1, -1, -1):
             vals = {n: ser[campo][i] for n, ser in D[grupo].items() if ser.get(campo) and ser[campo][i] is not None}
-            if not vals:
+            # Un mes recién abierto con una sola consultora no reemplaza la lectura comparada.
+            recien = {s['mes'] for s in cfg.get('extender_ejes_diciembre', {}).values()}
+            if not vals or (D[eje][i] in recien and len(vals) < 2):
                 continue
             mes = D[eje][i]
             subs = {}

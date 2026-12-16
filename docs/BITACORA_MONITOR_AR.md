@@ -47,3 +47,9 @@ Rama `feat/monitor-ar-esencial-20261216`. Sin fusión ni publicación.
 - CELAG octubre 60,7: rótulo «Gestión nacional negativa» y nota «valoración negativa (incluye regular mal)», por decisión de Ivanna.
 - Mes de referencia: nominal de portada, por instrucción de Ivanna. `REGLAS_METODOLOGICAS.md` en `main` todavía indica publicación original: pendiente de actualizar.
 - No incorporado: datos de diciembre (Mide, Pulso, QSocial). Pendiente de decisión. Filas marcadas 142, 143, 1206, 1337, 1364, 1573, 2152 y 2154: sin cambios respecto de lo publicado.
+
+### 16/12/2026 — Equipo Mide y criterio de fecha (misma rama)
+- REGLAS §2 y MONITOR_AR_DATOS: la referencia es el mes nominal de portada (decisión de Ivanna). Fuentes secundarias válidas incluyen encuestas-argentinas.com.
+- Mide octubre (secundaria: Perfil 17/11 e Infoplatense 10/11; campo 28/10–6/11, n=1911): imagen 39/59; gestión 31/55 (regular 14 aparte). encuestas-argentinas lista el estudio solo con voto.
+- Mide diciembre (N2 2534–2537, informe propio): imagen 41/55; gestión 34/52. El informe no declara universo.
+- Sin edición de Mide de noviembre identificada. N1 y N2 sin cambios.

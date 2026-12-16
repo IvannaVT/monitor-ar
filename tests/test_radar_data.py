@@ -52,7 +52,7 @@ class RadarDataTests(unittest.TestCase):
 
     def test_noviembre_parcial_presente(self):
         for eje in ('MESI', 'MI', 'MG', 'MV'):
-            self.assertEqual(self.D[eje][-1], 'Nov-26')
+            self.assertEqual(self.D[eje][-1], 'Dic-26' if eje in ('MI', 'MG') else 'Nov-26')
         corte = self.D['META']['corte']
         fecha = date.fromisoformat(corte['fecha'])
         self.assertIn(f'corte al {fecha:%d/%m/%Y}', corte['etiqueta'])
