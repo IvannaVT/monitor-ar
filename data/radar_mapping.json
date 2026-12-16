@@ -724,7 +724,8 @@
       "modulo": "Gestión nacional",
       "ruta": "GESTION.CELAG.desaprob",
       "eje": "MG",
-      "fila": 1229
+      "fila": 1229,
+      "nota": "valoración negativa (incluye regular mal); no es una pregunta de desaprobación binaria"
     },
     {
       "modulo": "Gestión nacional",
