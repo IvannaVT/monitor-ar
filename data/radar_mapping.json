@@ -7309,4 +7309,199 @@
       }
     ]
   }
+,
+  "opinion_p2_nominal": {
+    "version": 1,
+    "corte": "2026-12-15",
+    "fuente": "Transferencia Claude 15/12 21:10; relecturas selectivas N1/N2 por identidad y decisión expresa de Ivanna",
+    "ejes": {
+      "MI": "Dic-26",
+      "MG": "Dic-26"
+    },
+    "duplicados_confirmados": {
+      "382": 1579,
+      "972": 471,
+      "998": 296,
+      "999": 298,
+      "1000": 297,
+      "1002": 299,
+      "1003": 300,
+      "1008": 301,
+      "1009": 303,
+      "1010": 302,
+      "1012": 304,
+      "1013": 305,
+      "1566": 1578,
+      "1567": 1580,
+      "1568": 1588
+    },
+    "filas_unicas_isasi": [
+      1001,
+      1004,
+      1005,
+      1006,
+      1007,
+      1011
+    ],
+    "identidades_documentales": [
+      {
+        "filas": [
+          296,
+          297,
+          299,
+          300
+        ],
+        "n1": 44,
+        "id_ola": "Isasi|2026-06|N1:44"
+      },
+      {
+        "filas": [
+          301,
+          302,
+          304,
+          305
+        ],
+        "n1": 102,
+        "id_ola": "Isasi|2026-07|N1:102"
+      },
+      {
+        "filas": [
+          2,
+          4,
+          6,
+          7
+        ],
+        "n1": 149,
+        "id_ola": "Isasi|2026-08|N1:149"
+      },
+      {
+        "filas": [
+          471,
+          965,
+          967,
+          1043
+        ],
+        "n1": 190,
+        "id_ola": "Synopsis|2026-08|N1:190"
+      },
+      {
+        "filas": [
+          482
+        ],
+        "n1": 57,
+        "id_ola": "Proyección|2026-06|N1:57"
+      },
+      {
+        "filas": [
+          484,
+          2210,
+          2214,
+          2215
+        ],
+        "n1": 133,
+        "id_ola": "Proyección|2026-08|N1:133"
+      }
+    ],
+    "alta": {
+      "fila": 2615,
+      "plantilla": 2207,
+      "id_indicador": "GESTION_NAC_POSITIVA_MILEI_ICP",
+      "rol": "gest_aprob",
+      "categoria": "Muy bueno + Bueno",
+      "resultado": "34",
+      "resultado_anterior": "40.4",
+      "variacion_mensual": "-6.4",
+      "nota": "N1 456, X=2, Y=2207 y 2615; N2 2615 releída. Informe mayo, 1871 casos."
+    },
+    "reservas_adicionales": {
+      "6": [
+        "Ratificación visual Isasi agosto p.3 pendiente (42/48)"
+      ],
+      "7": [
+        "Ratificación visual Isasi agosto p.3 pendiente (42/48)"
+      ],
+      "516": [
+        "Zubán septiembre: 36,0 original vs 36,1 retrospectivo, discrepancia abierta"
+      ],
+      "2208": [
+        "Proyección junio: 51,6 serie retrospectiva vs 51,5 nota del informe propio; no elegir"
+      ]
+    },
+    "alias_indicador": {
+      "Proyección": {
+        "GESTION_NACIONAL_APROBACION_PROYECCION": "GESTION_NACIONAL_POSITIVA_MILEI_ICP",
+        "GESTION_NAC_POSITIVA_MILEI_ICP": "GESTION_NACIONAL_POSITIVA_MILEI_ICP",
+        "GESTION_NAC_NEGATIVA_MILEI_ICP": "GESTION_NACIONAL_NEGATIVA_MILEI_ICP"
+      },
+      "Synopsis": {
+        "IMG_MILEI_POSITIVA_SYNOPSIS": "IMG_MILEI_POSITIVA"
+      },
+      "QSocial": {
+        "GESTION_DESAPROBACION_QSOCIAL": "GESTION_DESAPROBACION",
+        "ECONO_SITUACION_PAIS_POSITIVA_QSOCIAL": "ECONOMIA_SITUACION_PAIS_POSITIVA",
+        "ECONO_SITUACION_PAIS_NEGATIVA_QSOCIAL": "ECONOMIA_SITUACION_PAIS_NEGATIVA"
+      }
+    },
+    "alias_informe": {
+      "ISASIBURDMAN_": "ISASI_BURDMAN_"
+    },
+    "mapeo_proyeccion": [
+      {
+        "mes": "May-26",
+        "positiva": 2615,
+        "negativa": 2207
+      },
+      {
+        "mes": "Jun-26",
+        "positiva": 482,
+        "negativa": 2208
+      },
+      {
+        "mes": "Jul-26",
+        "positiva": 2524,
+        "negativa": 2209
+      },
+      {
+        "mes": "Ago-26",
+        "positiva": 484,
+        "negativa": 2210
+      },
+      {
+        "mes": "Sep-26",
+        "positiva": 454,
+        "negativa": 2211
+      },
+      {
+        "mes": "Oct-26",
+        "positiva": 2525,
+        "negativa": 1128
+      },
+      {
+        "mes": "Nov-26",
+        "positiva": 1460,
+        "negativa": 1461
+      }
+    ],
+    "dependencias": {
+      "IMG": "Candidato aislado por mes nominal; no sustituir histórico.",
+      "GESTION": "Separar valoración de aprobación; conservar histórico.",
+      "PARES": "Misma ola y universo; equivalencia específica de medida.",
+      "EVOL": "No promover series del generador anterior; revisión de filas, etiquetas y continuidad en integración.",
+      "CROSS": "Corrección histórica Isasi 42/48 preservada; ratificación pendiente; no regenerar a producción."
+    },
+    "fuera_serie_nacional": {
+      "Vozna": [
+        631
+      ],
+      "notas": "57,6 julio y 61,9 septiembre de muestra PBA no son ola nacional; no retirar histórico automáticamente."
+    },
+    "ambiguos_qsocial": [
+      1940,
+      1941,
+      1942,
+      2383,
+      2384
+    ],
+    "id_informe_ambiguo": "QMONITOR_QSOCIAL_2026_08_NAC"
+  }
 }

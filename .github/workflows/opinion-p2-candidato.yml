@@ -2,7 +2,7 @@ name: P2 - candidato metodológico aislado
 on:
   push:
     branches: ['feat/opinion-diciembre-p2']
-    paths: ['data/bases/opinion_p2_captura_20261215.json','scripts/opinion_p2.py','scripts/build_radar_data.py','tests/test_opinion_p2.py','.github/workflows/opinion-p2-candidato.yml']
+    paths: ['data/bases/opinion_p2_captura_20261215.json','data/radar_mapping.json','scripts/opinion_p2.py','scripts/build_radar_data.py','tests/test_opinion_p2.py','.github/workflows/opinion-p2-candidato.yml']
 permissions:
   contents: read
 jobs:

@@ -11,6 +11,7 @@ def obs(f,rol="img_pos",**kw):
         "pregunta":"Imagen de Milei" if (rol or "").startswith("img") else "Aprueba la gestión nacional",
         "universo":"Mayores de 18 años en Argentina","universo_acreditado":True,
         "publicacion_original":"2026-12","evidencia_publicacion":"Fuente acreditada",
+        "anio":"2026","mes_nominal":"12",
         "fila_n1":10,"id_ola":"ola A","medida":"imagen_personal" if (rol or "").startswith("img") else "aprobacion_gestion",
         "estado_origen":"recuperado","duplicado_de":None,"reserva":[]}
     x.update(kw);return x
@@ -18,13 +19,17 @@ def run(*xs):
     return p.generar({"version":1,"corte":"2026-12-15","observaciones":list(xs),"lote":{}},BASE)
 
 class P2(unittest.TestCase):
-    def test_publicacion_no_nominal_ni_campo(self):
-        self.assertEqual(p.mes_publicacion("2026-12"),"Dic-26")
-        self.assertEqual(p.mes_publicacion("2025-12-31"),"Dic-25")
-        self.assertIsNone(p.mes_publicacion("2026-02-30"))
-        d=run(obs(1,publicacion_original=None,mes_nominal="12",campo_inicio="2026-12-01"))
-        self.assertEqual(d["auditoria"][0]["estado_p2"],"pendiente_publicacion")
+    def test_mes_nominal_no_publicacion_ni_campo(self):
+        d=run(obs(1,publicacion_original=None,mes_nominal="11",campo_inicio="2026-12-01"))
+        self.assertEqual(d["auditoria"][0]["estado_p2"],"candidato_sin_reserva")
+        self.assertEqual(d["celdas_candidatas"][0]["mes"],"Nov-26")
+        d=run(obs(1,publicacion_original="2026-12",mes_nominal="13"))
+        self.assertEqual(d["auditoria"][0]["estado_p2"],"pendiente_mes_nominal")
         self.assertFalse(d["celdas_candidatas"])
+    def test_publicaciones_distintas_no_bloquean_par_misma_ola(self):
+        d=run(obs(1,publicacion_original=None),obs(2,"gest_aprob",publicacion_original="2027-01"))
+        self.assertEqual(len(d["PARES"]["pares"]),1)
+        self.assertFalse(run(obs(1),obs(2,"gest_aprob",mes_nominal="11"))["PARES"]["pares"])
     def test_universo_no_informado(self):
         a=obs(1,universo="No informado",universo_acreditado=False)
         b=obs(2,"gest_aprob",universo="No informado",universo_acreditado=False)
@@ -57,7 +62,7 @@ class P2(unittest.TestCase):
         self.assertEqual(len(d["retrospectivas_QSocial"]),1)
         self.assertEqual(list(d["IMG"]),["QMonitor"])
     def test_valoraciones_en_series_separadas(self):
-        d=run(obs(1,"gest_aprob"),obs(2,"gest_aprob",medida="valoracion_gestion",publicacion_original="2026-11",id_ola="previa"))
+        d=run(obs(1,"gest_aprob"),obs(2,"gest_aprob",medida="valoracion_gestion",publicacion_original="2026-11",mes_nominal="11",id_ola="previa"))
         self.assertEqual(set(d["GESTION"]),{"Serie A","Serie A · valoración"})
     def test_equivalencia_especifica(self):
         a=obs(1,equivalencia_par_acreditada="confirmada",evidencia_equivalencia_par="reporte")
@@ -65,7 +70,7 @@ class P2(unittest.TestCase):
         self.assertEqual(len(run(a,b)["PARES"]["pares"]),1)
         self.assertFalse(run(a,dict(b,equivalencia_par_acreditada="otra"))["PARES"]["pares"])
     def test_captura_real(self):
-        s=json.loads(p.SOURCE.read_text());a=json.loads((ROOT/"data/radar_data.json").read_text());d=p.generar(s,a)
+        s=p.cargar_captura();a=json.loads((ROOT/"data/radar_data.json").read_text());d=p.generar(s,a)
         self.assertEqual(sorted(s["lote"].values()),[3,6,10,62])
         rows={x["fila"]:x for x in d["auditoria"]}
         for f,v in {2534:"34",2535:"52",2536:"41",2537:"55",2539:"35.7",2540:"61.4",2541:"36.4",2542:"61"}.items():
@@ -78,5 +83,21 @@ class P2(unittest.TestCase):
         self.assertEqual(rows[2457]["fila_n1_fuente"],392)
         self.assertEqual(rows[2453]["publicacion_original"],"2026-12-02")
         self.assertTrue(all(rows[f]["estado_p2"]=="candidato_con_reserva" for f in (2453,2454,2459,2460)))
+        self.assertEqual(len(rows),323)
+        self.assertEqual(rows[2615]["resultado"],"34")
+        self.assertEqual(rows[2615]["mes_referencia"],"May-26")
+        self.assertEqual(rows[2615]["id_indicador_canonico"],"GESTION_NACIONAL_POSITIVA_MILEI_ICP")
+        self.assertEqual(rows[471]["id_indicador_canonico"],"IMG_MILEI_POSITIVA")
+        self.assertEqual(rows[471]["id_indicador"],"IMG_MILEI_POSITIVA_SYNOPSIS")
+        for f in (998,1000,1002,1003,1008,1010,1012,1013,972,1567):
+            self.assertEqual(rows[f]["estado_p2"],"excluido_duplicado")
+        for f in (6,7,516):
+            self.assertEqual(rows[f]["estado_p2"],"candidato_con_reserva")
+        self.assertTrue(rows[2208]["reserva"])
+        self.assertEqual(rows[2457]["mes_referencia"],"Oct-26")
+        self.assertEqual(rows[2459]["mes_referencia"],"Nov-26")
+        self.assertEqual(d["MI"][-1],"Dic-26")
+        self.assertEqual(len(d["revision_mapping"]),14)
+        self.assertFalse(any(x["fila"] in (483,2478) for x in d["revision_mapping"]))
         self.assertEqual(d,p.generar(s,a))
 if __name__=="__main__":unittest.main()

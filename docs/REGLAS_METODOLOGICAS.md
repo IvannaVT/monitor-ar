@@ -1,6 +1,6 @@
 # Monitor AR — reglas metodológicas
 
-**Fecha de consolidación:** 14/12/2026. **Ámbito:** Monitor AR; implementación prioritaria en imagen presidencial, gestión nacional y sus pares (IMG, GESTION y PARES). Las reglas siguientes consolidan decisiones de la titular registradas en el proyecto; no sustituyen sin revisión las reglas específicas de otros módulos ni constituyen una certificación de los datos ya publicados. Consultar también [circuito de datos](MONITOR_AR_DATOS.md), [hoja de ruta](HOJA_DE_RUTA.md), [bitácora](BITACORA_MONITOR_AR.md) y antecedentes. Ante conflicto dentro del ámbito indicado, prevalece la decisión metodológica posterior expresamente autorizada; elevar los casos no definidos.
+**Fecha de consolidación:** 15/12/2026 (revisión temporal autorizada por Ivanna). **Ámbito:** Monitor AR; implementación prioritaria en imagen presidencial, gestión nacional y sus pares (IMG, GESTION y PARES). Las reglas siguientes consolidan decisiones de la titular registradas en el proyecto; no sustituyen sin revisión las reglas específicas de otros módulos ni constituyen una certificación de los datos ya publicados. Consultar también [circuito de datos](MONITOR_AR_DATOS.md), [hoja de ruta](HOJA_DE_RUTA.md), [bitácora](BITACORA_MONITOR_AR.md) y antecedentes. Ante conflicto dentro del ámbito indicado, prevalece la decisión metodológica posterior expresamente autorizada; elevar los casos no definidos.
 
 ## 1. Fuentes y trazabilidad
 
@@ -11,10 +11,10 @@
 
 ## 2. Temporalidad
 
-- En el producto público, el mes y la fecha de referencia de una medición se determinan por la **publicación original acreditada de la consultora**, no por el mes nominal ni por el trabajo de campo.
-- Registrar por separado el período de campo, el mes nominal, la fecha de publicación original, la difusión secundaria y la consulta. No deducir una fecha de publicación de los nombres o rutas de archivo, su creación, el inicio o fin de campo ni una difusión de terceros.
-- Una fecha desconocida queda pendiente de imputación temporal; conservar el registro y su evidencia. No convertir un dato pendiente en publicable por el mero hecho de tener un porcentaje. Las fechas parciales no se completan inventando un día.
-- Mantener coherencia temporal entre IMG, GESTION y PARES; extender los ejes según las publicaciones admitidas y el corte autorizado. Si dos olas válidas se publican en el mismo mes, preservar ambas identidades y elevar la decisión de representación antes de elegir una celda mensual. No promediar.
+- Decisión de Ivanna 15/12/2026, 21:04–21:10 ART: la referencia del producto es el **mes nominal de portada del informe**, con año acreditado; se representa el mes completo. Sustituye el criterio anterior de publicación original.
+- La falta de día o fecha original de publicación no bloquea el registro. No se inventa día. El campo no determina el mes ni se registra en el producto público; se conserva en los insumos históricos de trazabilidad sin modificar maestros.
+- No imputar un mes si no consta la identidad temporal de la ola. Una serie retrospectiva no hereda automáticamente el mes de portada del informe que la reproduce; acreditar su identidad y período. QSocial Balance del año se conserva como retrospectiva enero–noviembre, no como ola diciembre.
+- Mantener coherencia temporal entre IMG, GESTION y PARES. Si dos olas válidas coinciden en un mes nominal, preservar ambas identidades y elevar la decisión de representación. No promediar.
 
 ## 3. Medición y comparabilidad
 
@@ -30,7 +30,7 @@
 - Normalizar variantes acreditadas de una misma consultora/serie; no fusionar series o preguntas distintas. QSocial y QMonitor son productos distintos, con series independientes (decisión de la titular, 15/12/2026). Los IDs de imagen nacional de Javier Milei se canonizan sin `_NAC`; se conservan los territoriales. La regla general de IDs nacionales se aplicará al resto solo con revisión de equivalencias y autorización de cada lote.
 - Excluir duplicados confirmados de la representación pública sin borrar registros. Identificar posibles duplicados sin resolución automática. No seleccionar por menor número de fila ni por mera coincidencia numérica.
 - Distinguir **recuperado** (hay evidencia del valor), **comparable** (identidad, pregunta y universo acreditados) y **publicable** (además, cumple los requisitos del producto, temporalidad y revisión correspondiente). Conservar reservas explícitas; no declarar comparable sin reserva un dato con discrepancias pendientes.
-- Una eventual publicación con reserva requiere justificación específica y revisión de la titular. No convertir las reservas en permisos automáticos. Una reserva que impide acreditar publicación original o identidad de ola no se resuelve con una nota.
+- Una eventual publicación con reserva requiere justificación específica y revisión de la titular. No convertir las reservas en permisos automáticos. Una reserva que impide acreditar mes nominal o identidad de ola no se resuelve con una nota.
 - Los históricos no se arrastran automáticamente si incumplen reglas vigentes. Documentar los cambios de cobertura, reubicaciones y exclusiones antes de publicar; preservar el antecedente.
 
 ## 5. Intervención y publicación

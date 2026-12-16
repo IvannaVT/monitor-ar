@@ -29,7 +29,7 @@ Consultar [reglas metodológicas](REGLAS_METODOLOGICAS.md), [circuito de datos](
 
 Solo imagen presidencial, gestión y pares. No modificar bases maestras, diseño visual, economía, intención de voto, escucha social, inflación, Monitor LEG ni otros módulos; si una dependencia compartida requiere cambio fuera del alcance, elevarlo antes. Verificar que los paneles y tablas afectados se refieran a las mismas olas y fechas, y que los no afectados conserven sus datos.
 
-La futura implementación deberá impedir imputaciones sin fecha acreditada, emparejamientos sin universo o identidad suficiente y duplicados confirmados; conservar datos excluidos en auditoría. No resolver colisiones ni reservas por selección arbitraria. Comparar cobertura anterior y candidata y elevar las decisiones de publicación con reserva. Mantener los controles existentes, adaptando los que presuponen ejes hasta noviembre exclusivamente en el ámbito autorizado.
+La implementación deberá impedir imputaciones sin mes nominal acreditado, emparejamientos sin universo o identidad suficiente y duplicados confirmados; conservar datos excluidos en auditoría. No resolver colisiones ni reservas por selección arbitraria. Comparar cobertura anterior y candidata y elevar las decisiones de publicación con reserva. Mantener los controles existentes, adaptando los que presuponen ejes hasta noviembre exclusivamente en el ámbito autorizado.
 
 ## Reanudación y mantenimiento
 
@@ -38,3 +38,7 @@ Retomar desde el primer paso pendiente, consultando la versión vigente y las re
 ## Actualización de estado — 15/12/2026
 
 P1 cerrada (PR #108). P2.1 diseño y contrato documentados; P2.2 captura de N1/N2 y precontrol de duplicados completados para este alcance; P2.3 motor P2 estricto implementado como candidato aislado, pruebas exitosas. P2.4 pendiente: revisión de las 226 diferencias de representación histórica, resolución de reservas e identidades pendientes mediante evidencia ya disponible, mapping y adaptación de las dependencias de IMG/GESTION/PARES. No sustituir las series del sitio por el candidato estricto todavía. P3 y P4 siguen pendientes. Ver [candidato P2](P2_CANDIDATO_20261215.md) y bitácora; no confundir el artefacto candidato con publicación ni iniciar nuevos despliegues.
+
+## Actualización P2.4 — transferencia 15/12/2026, 21:10 ART
+
+Decisión posterior de Ivanna: mes nominal de portada, no fecha original de publicación. Se conserva la captura previa y se aplica una capa incremental aislada en `data/radar_mapping.json` (opinion_p2_nominal), con N2 2615, duplicados confirmados, identidades acreditadas, reservas y alias sin alterar maestros. Ejes MI/MG candidatos hasta diciembre. No se altera el mapping heredado consumido por el sitio ni se promueve el candidato. EVOL y CROSS siguen pendientes de integración y prueba visual; conservar históricos y resolver diferencias/identidades y reservas antes de P3. No fusionar ni desplegar sin autorización.
