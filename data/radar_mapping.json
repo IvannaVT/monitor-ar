@@ -273,6 +273,32 @@
   },
   "asignaciones": [
     {
+      "modulo": "Imagen Milei",
+      "ruta": "IMG.Pulso Research.pos",
+      "eje": "MI",
+      "fila": 2541,
+      "nota": "pregunta literal no disponible"
+    },
+    {
+      "modulo": "Imagen Milei",
+      "ruta": "IMG.Pulso Research.neg",
+      "eje": "MI",
+      "fila": 2542,
+      "nota": "pregunta literal no disponible"
+    },
+    {
+      "modulo": "Gestión nacional",
+      "ruta": "GESTION.Pulso Research.aprob",
+      "eje": "MG",
+      "fila": 2539
+    },
+    {
+      "modulo": "Gestión nacional",
+      "ruta": "GESTION.Pulso Research.desaprob",
+      "eje": "MG",
+      "fila": 2540
+    },
+    {
       "modulo": "IPC Nación",
       "ruta": "IPC",
       "eje": "MIPC",

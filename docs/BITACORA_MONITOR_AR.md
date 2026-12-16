@@ -62,3 +62,9 @@ Rama `feat/monitor-ar-esencial-20261216`. Sin fusión ni publicación.
 ### 16/12/2026 — Lectura y navegación (pedido de Ivanna)
 - Señales clave: la explicación se abre desde «Cómo leerlo», junto al título. Imagen: los textos al pie de los cuadros se abren desde «Ver notas».
 - «Intención de voto» sin itálica. Próxima publicación IPC Nación (dic-26): 14/01/2027 16:00, según calendario INDEC citado por iProUP.
+
+### 16/12/2026 — Cierre de pendientes (pedido de Ivanna)
+- Pulso Research diciembre (N2 2539–2542): imagen 36,4/61,0; gestión 35,7/61,4. No se agregan pares.
+- Diciembre queda parcial y no reemplaza la comparación de noviembre. Explanans y QSocial de diciembre no entran a series.
+- Nota metodológica: el 38,7 de CELAG incluye regular bien. Semáforo: corte unificado al 27/11.
+- Pendiente de autorización: Mide octubre en N2 e IPC noviembre en N1/N2.

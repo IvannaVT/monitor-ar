@@ -332,9 +332,9 @@ def construir():
         eje = EJE_DE_GRUPO[grupo]
         for i in range(len(D[eje]) - 1, -1, -1):
             vals = {n: ser[campo][i] for n, ser in D[grupo].items() if ser.get(campo) and ser[campo][i] is not None}
-            # Un mes recién abierto con una sola consultora no reemplaza la lectura comparada.
+            # Un mes todavía parcial (recién abierto) no reemplaza la lectura comparada.
             recien = {s['mes'] for s in cfg.get('extender_ejes_diciembre', {}).values()}
-            if not vals or (D[eje][i] in recien and len(vals) < 2):
+            if not vals or D[eje][i] in recien:
                 continue
             mes = D[eje][i]
             subs = {}
