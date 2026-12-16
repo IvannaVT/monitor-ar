@@ -57,3 +57,35 @@ Ivanna autoriza sincronizar los cuatro documentos de gobernanza con Prompt Maest
 **Estado posterior al antecedente #109:** la anotación anterior «Sin fusión ni publicación» describe el estado informado al preparar aquel lote, no el actual. GitHub confirma PR #109 cerrado y fusionado en `60a0d78f880be5c28c95b861efd71b4a70bc4700` el 16/12; no se comprueba producción aquí. Auditoría técnica posterior: revisión 6375002201, sin commits ni cambios de datos. 67→73 pares, 34→39 cambios en JSON, no prueba de comparabilidad. Los cuatro pares Zentrix jun–sep y tres cambios requieren reserva de identidad/continuidad; AtlasIntel septiembre valores acreditados, falta separar fuente retrospectiva de ola primaria; 2377 Pulso sigue operativo en Radar aunque duplicado confirmado, debe apuntar a 1950; CELAG 1228/1230 excluidos de pares, control global pendiente. M&F junio, ocho marcas temporales y altas diciembre quedan pendientes de sincronización según hoja de ruta. Se conserva la rama experimental P2 y su bitácora como antecedente independiente, sin fusionarla; sus cifras y clasificaciones preliminares no certifican el producto vigente.
 
 **Control de disparadores:** `pages.yml` ejecuta chequeo ante PR, despliegue Pages solo en main fuera de PR; `inflacion-ar.yml` restringe PR/push a archivos de datos/código relevantes (estos cuatro Markdown no coinciden); `netlify.toml` invoca build común sin filtro documental. Para evitar preview/build innecesario se utiliza `[skip netlify]` en commit y título del PR conforme al mecanismo oficial. No se modifica configuración ni se solicita despliegue. No se inspecciona configuración externa de Netlify; no afirmar estado efectivo sin evidencia. Rama documental `docs/monitor-ar-v7-20261216`; el PR queda para revisión humana sin fusión automática.
+
+## 16/12/2026 — Conciliación de PR #110 con V7
+
+PR #111 fusionado en main (`bd94f0b547bf16af25a33c8ad46043f719f107fd`). Se preservan las reglas V7 y se incorporan los antecedentes reportados en la rama #110 a continuación, sin certificar las escrituras en maestros ni la elegibilidad de las series. Las reservas temporales, de universo y de continuidad siguen sujetas a V7. La resolución de conflictos no autoriza fusión ni publicación de #110.
+
+### 16/12/2026 — Equipo Mide y criterio de fecha (misma rama)
+- REGLAS §2 y MONITOR_AR_DATOS: la referencia es el mes nominal de portada (decisión de Ivanna). Fuentes secundarias válidas incluyen encuestas-argentinas.com.
+- Mide octubre (secundaria: Perfil 17/11 e Infoplatense 10/11; campo 28/10–6/11, n=1911): imagen 39/59; gestión 31/55 (regular 14 aparte). encuestas-argentinas lista el estudio solo con voto.
+- Mide diciembre (N2 2534–2537, informe propio): imagen 41/55; gestión 34/52. El informe no declara universo.
+- Sin edición de Mide de noviembre identificada. N1 y N2 sin cambios.
+
+### 16/12/2026 — Encabezado, G20 y notas (pedido de Ivanna)
+- Encabezado y pie: corte al 16/12/2026. IPC Nación nov-26 desde el informe de INDEC del 15/12: 1,5% mensual, 28,3% acumulado, 31,9% interanual; núcleo 1,4%, regulados 2,6%.
+- Botón 29N reemplazado por G20 (g20.html, en preparación). espana_29n.html se conserva publicada, sin botón.
+- Nuevas notas metodológicas: universos por fuente (según N2) y aclaraciones CELAG y Mide; texto visible reducido.
+
+### 16/12/2026 — Lectura y navegación (pedido de Ivanna)
+- Señales clave: la explicación se abre desde «Cómo leerlo», junto al título. Imagen: los textos al pie de los cuadros se abren desde «Ver notas».
+- «Intención de voto» sin itálica. Próxima publicación IPC Nación (dic-26): 14/01/2027 16:00, según calendario INDEC citado por iProUP.
+
+### 16/12/2026 — Cierre de pendientes (pedido de Ivanna)
+- Pulso Research diciembre (N2 2539–2542): imagen 36,4/61,0; gestión 35,7/61,4. No se agregan pares.
+- Diciembre queda parcial y no reemplaza la comparación de noviembre. Explanans y QSocial de diciembre no entran a series.
+- Nota metodológica: el 38,7 de CELAG incluye regular bien. Semáforo: corte unificado al 27/11.
+- Pendiente de autorización: Mide octubre en N2 e IPC noviembre en N1/N2.
+
+### 16/12/2026 · Altas autorizadas en bases maestras
+- N2 filas 2616–2618: IPC noviembre INDEC (1,5 mensual; 31,9 interanual; 28,3 acumulado). N1 fila 435.
+- N2 filas 2619–2622: Mide, campo 28/10–6/11, imagen 39/59 y gestión 31/55 (fuente secundaria, MEDIA), mes 10. N1 fila 477 actualizada (6 indicadores).
+- Las notas anteriores que daban estas cargas como pendientes quedan cerradas.
+- Reservas: la ola conserva el ID EQUIPOMIDE_2026_11_NAC y sus filas previas figuran como noviembre; en el repo se la identifica como EQUIPOMIDE_2026_10_NAC. N1 «IPC noviembre 2026» (file_id de ipc_11) parece duplicado del IPC de octubre. No resueltos.
+- Incidencia corregida: el alta en N1 insertó una fila y una actualización cayó en ESPOP; se restauraron sus valores y la numeración.

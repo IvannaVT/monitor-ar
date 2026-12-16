@@ -337,16 +337,22 @@ footer a{color:var(--accent)}
 }
 @media(max-width:420px){.site-header{padding:0 10px}.header-inner{gap:6px}.header-tools{gap:2px;min-width:0}.site-nav-link{padding:0 6px;font-size:12px}.logo{font-size:14px}.logo small{font-size:8.5px}.theme-btn{padding:4px 9px;min-height:30px}}
 @media(max-width:380px){.site-nav-link{padding:0 4px;font-size:11.5px}.logo{font-size:13px}.logo small{display:none}.theme-btn{padding:4px 8px}}
+#notaUniversos td{white-space:normal;overflow-wrap:anywhere}
+.sec-row{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.lk-nota,.det-txt>summary{background:none;border:0;padding:0;font:inherit;font-size:11px;color:var(--accent);text-decoration:underline;cursor:pointer;list-style:none;width:max-content}
+.lk-nota{margin-bottom:14px}
+.det-txt{margin:4px 0 14px}
+.det-txt>summary::-webkit-details-marker{display:none}
 </style>
 
 <header class="site-header">
   <div class="header-inner">
-    <div class="logo">Monitor<span>AR</span><small>NOV 2026 · corte al 27/11</small></div>
+    <div class="logo">Monitor<span>AR</span><small>16 DIC 2026 · corte al 16/12</small></div>
     <div class="header-tools">
       <nav class="site-nav" aria-label="Monitores del sitio">
         <a class="site-nav-link" href="#caba" id="navCaba"><svg class="nav-lupa" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>CABA</a>
         <a class="site-nav-link" href="./monitor_leg.html"><span class="nl-l">Legis porteña</span><span class="nl-s">Legis</span></a>
-        <a class="site-nav-link" href="./espana_29n.html">29N</a>
+        <a class="site-nav-link" href="./g20.html">G20</a>
 
       </nav>
       <button class="theme-btn" onclick="toggleTheme()" aria-label="Cambiar entre modo claro y oscuro" title="Claro / oscuro">◐</button>
@@ -367,7 +373,7 @@ footer a{color:var(--accent)}
     <button class="tab-btn" data-tab="agenda">Preocupaciones</button>
     <button class="tab-btn" data-tab="semaforo">Señales clave</button>
     <button class="tab-btn" data-tab="gap">Encuestas y redes</button>
-    <button class="tab-btn" data-tab="voto"><em>Intención de voto</em></button>
+    <button class="tab-btn" data-tab="voto">Intención de voto</button>
   </div>
 </nav>
 
@@ -380,21 +386,21 @@ footer a{color:var(--accent)}
   <div class="kpi-grid" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr))">
     <!-- IPC Nacional -->
     <div class="kpi highlight">
-      <div class="kpi-label">IPC Nacional · oct-26</div>
-      <div class="kpi-num">2,2%</div>
-      <div class="kpi-meta"><span class="arrow up">↑</span><span class="kpi-sub">INDEC · mensual · vs 1,9% sep · publicado 12/11</span></div>
+      <div class="kpi-label">IPC Nacional · nov-26</div>
+      <div class="kpi-num">1,5%</div>
+      <div class="kpi-meta"><span class="arrow down">↓</span><span class="kpi-sub">INDEC · mensual · vs 2,2% oct · publicado 15/12</span></div>
       <div class="kpi-subs">
-        <div class="kpi-sub-row"><span class="kpi-sub-lbl">Núcleo</span><span class="kpi-sub-val">1,5%</span></div>
-        <div class="kpi-sub-row"><span class="kpi-sub-lbl">Regulados</span><span class="kpi-sub-val">2,9%</span></div>
-        <div class="kpi-sub-row"><span class="kpi-sub-lbl">Acumulado ene–oct</span><span class="kpi-sub-val">26,3%</span></div>
-        <div class="kpi-sub-row"><span class="kpi-sub-lbl">Interanual</span><span class="kpi-sub-val ia">33,1%</span></div>
+        <div class="kpi-sub-row"><span class="kpi-sub-lbl">Núcleo</span><span class="kpi-sub-val">1,4%</span></div>
+        <div class="kpi-sub-row"><span class="kpi-sub-lbl">Regulados</span><span class="kpi-sub-val">2,6%</span></div>
+        <div class="kpi-sub-row"><span class="kpi-sub-lbl">Acumulado ene–nov</span><span class="kpi-sub-val">28,3%</span></div>
+        <div class="kpi-sub-row"><span class="kpi-sub-lbl">Interanual</span><span class="kpi-sub-val ia">31,9%</span></div>
       </div>
     </div>
     <!-- IPCBA CABA -->
     <div class="kpi">
       <div class="kpi-label">IPCBA CABA · nov-26</div>
       <div class="kpi-num">1,6%</div>
-      <div class="kpi-meta"><span class="arrow down">↓</span><span class="kpi-sub">IDECBA · vs oct 1,9% · publicado 10/12 · IPC Nación nov pendiente</span></div>
+      <div class="kpi-meta"><span class="arrow down">↓</span><span class="kpi-sub">IDECBA · vs oct 1,9% · publicado 10/12</span></div>
       <div class="kpi-subs">
         <div class="kpi-sub-row"><span class="kpi-sub-lbl">Bienes</span><span class="kpi-sub-val">0,5%</span></div>
         <div class="kpi-sub-row"><span class="kpi-sub-lbl">Servicios</span><span class="kpi-sub-val">2,3%</span></div>
@@ -412,11 +418,11 @@ footer a{color:var(--accent)}
     </div>
     <div class="chart-box med"><canvas id="chartInflComp"></canvas></div>
     <div class="legend" id="legendInflComp"></div>
-    <p class="source">IPC INDEC: sep-25→oct-26 (2,2% oct · acum. 26,3% · i.a. 33,1%, publicado 12/11) · IPCBA nov-26: 1,6% (acum. 28,1% · i.a. 31,5%, publicado 10/12) · <a href="https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/12/ir_2026_2077.pdf" target="_blank" rel="noopener">IDECBA/GCBA · IR 2077</a> · brecha oct IPCBA − IPC: −0,3 p.p. · noviembre Nación pendiente · MM3: media móvil 3 meses</p>
+    <p class="source">IPC INDEC nov-26: 1,5% (acum. 28,3% · i.a. 31,9%, publicado 15/12) · IPCBA nov-26: 1,6% (acum. 28,1% · i.a. 31,5%, publicado 10/12) · <a href="https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/12/ir_2026_2077.pdf" target="_blank" rel="noopener">IDECBA/GCBA · IR 2077</a> · brecha nov IPCBA − IPC: +0,1 p.p. · MM3: media móvil 3 meses</p>
   </div>
   <div class="cross-grid" style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
     <div class="chart-wrap" style="margin:0">
-      <div class="chart-head"><div><h3>Inflación país: en el año y en 12 meses</h3><p>INDEC · Ene-26 → Oct-26 · las dos líneas en la misma escala</p></div></div>
+      <div class="chart-head"><div><h3>Inflación país: en el año y en 12 meses</h3><p>INDEC · Ene-26 → Nov-26 · las dos líneas en la misma escala</p></div></div>
       <div class="chart-box tall"><canvas id="chartInflNacAcumIA"></canvas></div>
       <div class="legend" id="legendInflNacAcumIA"></div>
       <p class="source">Acum. ene-oct 2026: 26,3% · Interanual oct-26: 33,1% · INDEC</p>
@@ -676,7 +682,7 @@ footer a{color:var(--accent)}
     </div>
   </div>
   <div id="tablaVar" style="margin-bottom:16px"></div>
-  <p class="source" style="margin:-8px 0 16px">CELAG (octubre 2026), 60,7% en gestión nacional negativa: valoración negativa (incluye regular mal). No es una pregunta de desaprobación binaria.</p>
+  <p class="source" style="margin:-8px 0 16px">CELAG oct: valoración negativa (incluye regular mal). Ver notas metodológicas.</p>
   <p class="source" style="margin-top:-8px;margin-bottom:16px">Tabla por variable desplegable · filas = consultoras · Δ = última medición vs. la anterior de la misma consultora · gestión ≠ imagen personal · preguntas distintas: no comparar niveles entre consultoras · * valor del Radar publicado sin fila en la base (pendiente de cargar)</p>
 
   <!-- ── CO-MOVIMIENTO IMAGEN–GESTIÓN (pares comparables, generado desde PARES) ── -->
@@ -714,7 +720,7 @@ footer a{color:var(--accent)}
     </div>
   </div>
   <div class="legend" id="legendParDes"></div>
-  <p class="source" style="margin:6px 0">CELAG (octubre 2026), 60,7%: valoración negativa (incluye regular mal). No es una pregunta de desaprobación binaria.</p>
+  <p class="source" style="margin:6px 0">CELAG oct: valoración negativa (incluye regular mal).</p>
   <div class="table-wrap" id="parTabDes" style="margin:8px 0 0"></div>
   <div class="source" id="parLecDes" style="margin:8px 0 14px"></div>
   <p class="source" style="margin:-6px 0 12px">Los huecos del gráfico son olas sin medición comparable (la tabla indica qué falta). Un hueco no se completa por diferencia ni por interpolación.</p>
@@ -1090,9 +1096,9 @@ footer a{color:var(--accent)}
 </section>
 
 <section class="panel" id="tab-semaforo">
-  <p class="sec">Semáforo ejecutivo · may–nov 2026 · corte al 27/11</p>
-  <div class="info-box" style="margin-bottom:18px;font-size:11px;line-height:1.6">
-    Estado de cada indicador según la evidencia acumulada may–nov 2026. <strong>Última medición</strong> y <strong>tendencia</strong> son dos lecturas distintas y llevan su propio período: la primera es el corte más reciente con fila en la base, la segunda es el recorrido que sostiene el color. Noviembre es un corte parcial al 17/11.
+  <div class="sec-row"><p class="sec">Semáforo ejecutivo · may–nov 2026 · corte al 27/11</p><button type="button" class="lk-nota" aria-controls="notaSemaforo" aria-expanded="false" onclick="const n=document.getElementById('notaSemaforo');n.hidden=!n.hidden;this.setAttribute('aria-expanded',!n.hidden)">Cómo leerlo</button></div>
+  <div class="info-box" id="notaSemaforo" hidden style="margin-bottom:18px;font-size:11px;line-height:1.6">
+    Estado de cada indicador según la evidencia acumulada may–nov 2026. <strong>Última medición</strong> y <strong>tendencia</strong> son dos lecturas distintas y llevan su propio período: la primera es el corte más reciente con fila en la base, la segunda es el recorrido que sostiene el color. Noviembre es un corte parcial al 27/11.
 <strong>Cobertura, comparabilidad y dirección son tres cosas distintas</strong> y van en columnas separadas: cuántas fuentes miden, si son comparables entre sí, y si se mueven en el mismo sentido. Que nueve consultoras midan un indicador acredita cobertura, no una tendencia. Cuando las series se mueven en sentidos distintos se declara <strong>sin dirección común</strong>, que no es lo mismo que estabilidad.
     El color no se asigna a partir de una medición única: con una sola lectura el estado es ⚪. Las consultoras no se promedian, y los rangos no cruzan composiciones distintas de la misma pregunta.
   </div>
@@ -1301,11 +1307,13 @@ footer a{color:var(--accent)}
   </details>
 </section>
 
+  <details class="nota-metod" id="notaUniversos"><summary>Nota metodológica · universos</summary><table><thead><tr><th>Universo</th><th>Fuente</th></tr></thead><tbody><tr><td>16+ en condiciones o habilitados para votar</td><td>CELAG (universo urbano; alguna edición 18+), Pulso Research, Vozna (con internet)</td></tr><tr><td>16+</td><td>Analogías (24 provincias), Isasi-Burdman, Proyección, Reale Dalla Torre, Zuban Córdoba (según corte), INNOVA (ciudades de Santa Fe y Rosario), OPSA (según edición, 16+ o 18+)</td></tr><tr><td>16+ con internet</td><td>Zentrix</td></tr><tr><td>16 a 75 años</td><td>Management &amp; Fit (cuotas, no probabilística)</td></tr><tr><td>18+</td><td>D’Alessio IROL/Berensztein, Explanans, Synopsis, CB Global Data (por jurisdicción)</td></tr><tr><td>18+ en condiciones de votar</td><td>QMonitor</td></tr><tr><td>18+ con internet</td><td>ESPOP (UdeSA)</td></tr><tr><td>18+ en centros urbanos</td><td>UTDT: ICG (ciudades de más de 10.000 hab.) e ICC (grandes centros urbanos)</td></tr><tr><td>En condiciones de votar</td><td>DC Consultores (país y CABA), Trends</td></tr><tr><td>Población adulta</td><td>AtlasIntel</td></tr><tr><td>Público o población general, sin edad</td><td>Opinaia, Giacobbe (según edición)</td></tr><tr><td>Hogares de CABA</td><td>IDECBA</td></tr><tr><td>No informado en el documento</td><td>Equipo Mide, Tendencias (UNLP) y algunas ediciones de Analogías, DC, ESPOP, Giacobbe, M&amp;F, Synopsis y Zuban</td></tr><tr><td>No es encuesta (menciones o publicaciones)</td><td>Reputación Digital, Ad Hoc, Radar Público, Sustantiva, C-P</td></tr></tbody></table></details>
+  <details class="nota-metod"><summary>Nota metodológica · mediciones</summary><p>CELAG, octubre 2026: 60,7% es valoración negativa (incluye regular mal), no una desaprobación binaria.</p><p>CELAG, octubre 2026: el 38,7% de aprobación incluye regular bien.</p><p>Equipo Mide: octubre 2026 es fuente secundaria (Perfil, Infoplatense); no se identificó edición de noviembre.</p><p>Diciembre es parcial (Equipo Mide y Pulso Research) y no reemplaza la comparación de noviembre. Pulso, imagen: pregunta literal no disponible. Sin serie comparable en los gráficos: Explanans (escala 1 a 10) y QSocial (solo serie interna; universo y campo no informados).</p></details>
   <details class="nota-metod" id="notaSecundaria"><summary>Nota metodológica · uso de fuentes secundarias</summary><div id="notaSecBody"></div></details>
 </main>
 
 <footer>
-  Monitor AR · nov-26 (corte al 27/11) · datos: data/radar_data.json generado desde las bases · uso interno ·
+  Monitor AR · corte al 16/12/2026 · datos: data/radar_data.json generado desde las bases · uso interno ·
   <a href="https://ivannatravaini.netlify.app/metodologia" target="_blank">metodología ↗</a>
 </footer>
 
@@ -1495,7 +1503,7 @@ function parPaneles(cons){
       parChart('chartPar'+K+S,'line',{labels:MI,datasets:mk(k,est)},o);});
     document.getElementById('legendPar'+K).innerHTML=cs.length?cs.map((c,i)=>`<div class="legend-item" onclick="parTog('${K}',${i})"><div class="legend-dot" style="background:${cv(parCol(c))}"></div>${esc(c)}</div>`).join(''):'<span class="source">Sin ola comparable para esta consultora en este panel.</span>';
     const el=document.getElementById('parTab'+K);
-    if(cons===PAR_TODAS){el.innerHTML='<p class="source" style="margin:0">Todas las consultoras con al menos un par comparable, sin promediar. Elegí una consultora para ver el detalle por ola, la brecha y los huecos.</p>';}
+    if(cons===PAR_TODAS){el.innerHTML='<details class="det-txt"><summary>Ver notas</summary><p class="source" style="margin:4px 0">Todas las consultoras con al menos un par comparable, sin promediar. Elegí una consultora para ver el detalle por ola, la brecha y los huecos.</p></details>';}
     else{const au=PARES.auditoria.filter(a=>a.cons===cons&&a.panel===panel).sort((a,b)=>MI.indexOf(a.mes)-MI.indexOf(b.mes)||(a.campo_ini||'').localeCompare(b.campo_ini||''));
       el.innerHTML=au.length?`<table><thead><tr><th>Mes</th><th>Campo</th><th>${ni} %</th><th>${ng} %</th><th>Brecha pp</th><th>Estado</th></tr></thead><tbody>`+au.map(a=>`<tr><td class="num">${esc(a.mes)}</td><td class="num">${esc(a.campo_ini?a.campo_ini.slice(5)+'→'+a.campo_fin.slice(5):'sin fecha de campo')}</td><td class="num">${parN(a.img_valor)}</td><td class="num">${parN(a.ges_valor)}</td><td class="num">${a.gap!=null?parS(a.gap):'—'}</td><td>${a.estado==='incluido'?'<span class="signal conv">par</span>':`<span class="badge-pend">${esc(a.estado)}</span> <span style="color:var(--fg-dim);font-size:11px">${esc(a.motivo)}</span>`}</td></tr>`).join('')+'</tbody></table>':'<p class="source">Esta consultora no tiene mediciones de imagen ni de gestión nacional con estos indicadores en la base.</p>';}
     document.getElementById('parLec'+K).innerHTML=PARES.resumen[panel].lectura.map(t=>`<p style="margin:0 0 4px">${esc(t)}</p>`).join('');
@@ -2340,7 +2348,7 @@ function renderTablaVar(){
       let d='⚪',cl='';if(idx.length>1){const dv=r.v[idx[idx.length-1]]-r.v[idx[idx.length-2]];const good=dv*sg>0;
         d=(dv>0?'+':dv<0?'−':'')+fmt(Math.abs(dv))+(dv===0?'':good?' 🟢':' 🔴');cl=dv===0?'':good?'up':'down';}
       return `<tr><td>${esc(r.c)}</td>${r.v.map((x,i)=>`<td class="num">${f1(x)}${r.st[i]?'*':''}</td>`).join('')}<td class="num ${cl}">${d}</td></tr>`}).join('');
-    const ult=filas.filter(r=>r.v[M.length-2]!=null||r.v[M.length-1]!=null).length;
+    const ult=filas.filter(r=>r.v[M.indexOf('Oct-26')]!=null||r.v[M.indexOf('Nov-26')]!=null).length;
     return `<details class="det-var"${di===0?' open':''}><summary><b>${tit}</b> · ${filas.length} consultoras · ${ult} con dato oct–nov</summary>
       <div class="table-wrap"><table><thead><tr><th>Consultora</th>${M.map(m=>`<th>${m.slice(0,3)}</th>`).join('')}<th>Δ</th></tr></thead><tbody>${body}</tbody></table></div></details>`}).join('');
 }
@@ -2522,4 +2530,20 @@ fetch('./data/radar_data.json',{cache:'no-store'})
 
 </script>
 
+<script>
+// Sección Imagen: los textos al pie de los cuadros se abren desde un enlace.
+(function(){
+  const sec=document.getElementById('tab-imagen'); if(!sec)return;
+  [...sec.querySelectorAll('p.source, div.source, #parCobDes')]
+    .filter(el=>!el.closest('details, .table-wrap, #destacadosImagen') && el.id!=='parSelNota')
+    .forEach(el=>{
+      let d=el.previousElementSibling;
+      if(!d||!d.classList.contains('det-txt')){
+        d=document.createElement('details'); d.className='det-txt';
+        d.innerHTML='<summary>Ver notas</summary>'; el.before(d);
+      }
+      d.appendChild(el);
+    });
+})();
+</script>
 </body></html>

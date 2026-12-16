@@ -99,7 +99,7 @@ def construir():
     D.pop('GAP_STATUS', None)
 
     # 1. ejes nuevos (noviembre, corte parcial)
-    for eje, spec in cfg['extender_ejes'].items():
+    for eje, spec in [*cfg['extender_ejes'].items(), *cfg.get('extender_ejes_diciembre', {}).items()]:
         if spec['mes'] in D[eje]:
             continue
         D[eje].append(spec['mes'])
@@ -279,14 +279,14 @@ def construir():
     def comp_de(grupo, campo, nombre, mes):
         return ((refs_de(grupo, campo, nombre, mes) or {}).get('composicion') or 'estandar')
 
-    def direccion_serie(grupo, campo, nombres):
+    def direccion_serie(grupo, campo, nombres, hasta):
         """Dirección del último movimiento de cada consultora, exigiendo que las dos
         mediciones compartan la composición de la pregunta. Un cambio de composición
         (p. ej. peronismo agregado → peronismo sin kirchnerismo) no es un movimiento."""
         eje, dirs = EJE_DE_GRUPO[grupo], {}
         for n in nombres:
             ser = D[grupo][n].get(campo) or []
-            idx = [i for i, v in enumerate(ser) if v is not None]
+            idx = [i for i, v in enumerate(ser) if v is not None and i <= hasta]
             if len(idx) < 2:
                 dirs[n] = {'estado': 'sin medición anterior', 'detalle': 'serie de un solo punto'}
                 continue
@@ -332,7 +332,9 @@ def construir():
         eje = EJE_DE_GRUPO[grupo]
         for i in range(len(D[eje]) - 1, -1, -1):
             vals = {n: ser[campo][i] for n, ser in D[grupo].items() if ser.get(campo) and ser[campo][i] is not None}
-            if not vals:
+            # Un mes todavía parcial (recién abierto) no reemplaza la lectura comparada.
+            recien = {s['mes'] for s in cfg.get('extender_ejes_diciembre', {}).values()}
+            if not vals or D[eje][i] in recien:
                 continue
             mes = D[eje][i]
             subs = {}
@@ -343,7 +345,7 @@ def construir():
             grupos = []
             for comp, items in sorted(subs.items()):
                 vv = [x['valor'] for x in items.values()]
-                est, dirs = direccion_serie(grupo, campo, list(items))
+                est, dirs = direccion_serie(grupo, campo, list(items), i)
                 grupos.append({'composicion': comp, 'n': len(items),
                                'min': min(vv), 'max': max(vv),
                                'rango_valido': len(items) > 1,

@@ -1,11 +1,12 @@
 {
   "_descripcion": "Especificación de qué fila de las bases alimenta cada celda del Radar. No contiene valores: build_radar_data.py los lee de data/bases/*.tsv (extractos de base_maestra_2026 y nivel2_indicadores). Las filas son números de fila de Google Sheets.",
   "corte": {
-    "fecha": "2026-11-27",
+    "fecha": "2026-12-16",
     "mes_parcial": "Nov-26",
-    "etiqueta": "Noviembre 2026 · corte al 27/11/2026",
+    "etiqueta": "Actualizado al 16 de diciembre de 2026 · corte al 16/12/2026",
     "base_publicada": "b43fcb8 (index.html publicado en ivannavt.github.io/monitor-ar)"
   },
+  "extender_ejes_diciembre": {"MI": {"mes": "Dic-26", "grupos": ["IMG"]}, "MG": {"mes": "Dic-26", "grupos": ["GESTION"]}},
   "extender_ejes": {
     "MINFL": {
       "mes": "Nov-26",
@@ -271,6 +272,104 @@
     }
   },
   "asignaciones": [
+    {
+      "modulo": "Imagen Milei",
+      "ruta": "IMG.Pulso Research.pos",
+      "eje": "MI",
+      "fila": 2541,
+      "nota": "pregunta literal no disponible"
+    },
+    {
+      "modulo": "Imagen Milei",
+      "ruta": "IMG.Pulso Research.neg",
+      "eje": "MI",
+      "fila": 2542,
+      "nota": "pregunta literal no disponible"
+    },
+    {
+      "modulo": "Gestión nacional",
+      "ruta": "GESTION.Pulso Research.aprob",
+      "eje": "MG",
+      "fila": 2539
+    },
+    {
+      "modulo": "Gestión nacional",
+      "ruta": "GESTION.Pulso Research.desaprob",
+      "eje": "MG",
+      "fila": 2540
+    },
+    {
+      "modulo": "IPC Nación",
+      "ruta": "IPC",
+      "eje": "MIPC",
+      "fuente_complementaria": "IPC_NAC_NOV26_MENSUAL"
+    },
+    {
+      "modulo": "IPC Nación",
+      "ruta": "IPC_FULL",
+      "eje": "MINFL",
+      "fuente_complementaria": "IPC_NAC_NOV26_MENSUAL"
+    },
+    {
+      "modulo": "IPC Nación",
+      "ruta": "IPC_IA_9",
+      "eje": "MIPCACUM",
+      "fuente_complementaria": "IPC_NAC_NOV26_IA"
+    },
+    {
+      "modulo": "IPC Nación",
+      "ruta": "IPC_ACUM",
+      "eje": "MIPCACUM",
+      "fuente_complementaria": "IPC_NAC_NOV26_ACUM"
+    },
+    {
+      "modulo": "Imagen Milei",
+      "ruta": "IMG.Equipo Mide.pos",
+      "eje": "MI",
+      "fuente_complementaria": "MIDE_OCT26_POS"
+    },
+    {
+      "modulo": "Imagen Milei",
+      "ruta": "IMG.Equipo Mide.pos",
+      "eje": "MI",
+      "fila": 2536
+    },
+    {
+      "modulo": "Imagen Milei",
+      "ruta": "IMG.Equipo Mide.neg",
+      "eje": "MI",
+      "fuente_complementaria": "MIDE_OCT26_NEG"
+    },
+    {
+      "modulo": "Imagen Milei",
+      "ruta": "IMG.Equipo Mide.neg",
+      "eje": "MI",
+      "fila": 2537
+    },
+    {
+      "modulo": "Gestión nacional",
+      "ruta": "GESTION.Equipo Mide.aprob",
+      "eje": "MG",
+      "fuente_complementaria": "MIDE_OCT26_GPOS"
+    },
+    {
+      "modulo": "Gestión nacional",
+      "ruta": "GESTION.Equipo Mide.aprob",
+      "eje": "MG",
+      "fila": 2534
+    },
+    {
+      "modulo": "Gestión nacional",
+      "ruta": "GESTION.Equipo Mide.desaprob",
+      "eje": "MG",
+      "fuente_complementaria": "MIDE_OCT26_GNEG"
+    },
+    {
+      "modulo": "Gestión nacional",
+      "ruta": "GESTION.Equipo Mide.desaprob",
+      "eje": "MG",
+      "fila": 2535
+    },
     {
       "modulo": "ICG",
       "ruta": "ICG",
@@ -6552,13 +6651,13 @@
   "calendario": [
     {
       "modulo": "IPC Nación",
-      "mes": "Nov-26",
+      "mes": "Dic-26",
       "icono": "📊",
       "nombre": "IPC Nacional",
-      "periodo": "nov-26",
-      "fecha": "15 dic · 16:00",
+      "periodo": "dic-26",
+      "fecha": "14 ene 2027 · 16:00",
       "fuente": "INDEC",
-      "metodo": "calendario oficial INDEC, vía monitorargy.com (MCP, herramienta calendario, consultado 2026-11-11)",
+      "metodo": "calendario de difusión INDEC, según iProUP (consultado 2026-12-16)",
       "clase": "upcoming"
     }
   ],
@@ -6570,7 +6669,7 @@
       "eje": "MIPC",
       "unidad": "%",
       "fuente": "INDEC",
-      "fecha": "12 nov",
+      "fecha": "15 dic",
       "clase_valor": "pos"
     },
     {
