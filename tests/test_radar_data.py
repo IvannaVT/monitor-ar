@@ -86,7 +86,7 @@ class RadarDataTests(unittest.TestCase):
 
     def test_economia_percibida_nota_desplegable(self):
         html = (ROOT / 'index.html').read_text(encoding='utf-8')
-        self.assertIn("['Economía percibida · series por consultora','Expectativas · series por consultora'].includes(g.titulo)", html)
+        self.assertIn("['Economía percibida · series por consultora','Expectativas · series por consultora','Agenda pública · problema principal por consultora'].includes(g.titulo)", html)
         self.assertIn('<summary>Ver fuentes y notas del gráfico</summary>', html)
 
     def test_notas_imagen_horizontales(self):
