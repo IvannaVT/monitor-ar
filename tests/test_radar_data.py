@@ -102,6 +102,12 @@ class RadarDataTests(unittest.TestCase):
         self.assertIn('<summary>Ver fuentes y notas del semáforo</summary>',html)
         self.assertIn('Semáforo generado desde data/radar_data.json:',html)
 
+    def test_nota_qmonitor_balotaje_desplegable(self):
+        html = (ROOT / 'index.html').read_text(encoding='utf-8')
+        self.assertIn("const qmonitorBalotaje=g.titulo==='QMonitor · balotaje Milei–Kicillof'",html)
+        self.assertIn('<summary>Ver notas de evolución de QMonitor</summary>',html)
+        self.assertIn("qmonitorBalotaje?'':",html)
+
 
 class NormalizacionIndicadoresTests(unittest.TestCase):
     """El control que impide fusionar series distintas tiene que seguir fallando.
