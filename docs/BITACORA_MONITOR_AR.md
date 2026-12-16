@@ -68,3 +68,10 @@ Rama `feat/monitor-ar-esencial-20261216`. Sin fusión ni publicación.
 - Diciembre queda parcial y no reemplaza la comparación de noviembre. Explanans y QSocial de diciembre no entran a series.
 - Nota metodológica: el 38,7 de CELAG incluye regular bien. Semáforo: corte unificado al 27/11.
 - Pendiente de autorización: Mide octubre en N2 e IPC noviembre en N1/N2.
+
+### 16/12/2026 · Altas autorizadas en bases maestras
+- N2 filas 2616–2618: IPC noviembre INDEC (1,5 mensual; 31,9 interanual; 28,3 acumulado). N1 fila 435.
+- N2 filas 2619–2622: Mide, campo 28/10–6/11, imagen 39/59 y gestión 31/55 (fuente secundaria, MEDIA), mes 10. N1 fila 477 actualizada (6 indicadores).
+- Las notas anteriores que daban estas cargas como pendientes quedan cerradas.
+- Reservas: la ola conserva el ID EQUIPOMIDE_2026_11_NAC y sus filas previas figuran como noviembre; en el repo se la identifica como EQUIPOMIDE_2026_10_NAC. N1 «IPC noviembre 2026» (file_id de ipc_11) parece duplicado del IPC de octubre. No resueltos.
+- Incidencia corregida: el alta en N1 insertó una fila y una actualización cayó en ESPOP; se restauraron sus valores y la numeración.
