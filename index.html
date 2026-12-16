@@ -343,6 +343,11 @@ footer a{color:var(--accent)}
 .lk-nota{margin-bottom:14px}
 .det-txt{margin:4px 0 14px}
 .det-txt>summary::-webkit-details-marker{display:none}
+#tab-imagen .notas-horizontales{display:flex;flex-wrap:wrap;align-items:flex-start;gap:6px 24px;margin:4px 0 14px}
+#tab-imagen .notas-horizontales>.det-txt{margin:0;min-width:0;max-width:100%;flex:0 1 auto}
+#tab-imagen .notas-horizontales>.det-txt[open]{flex:1 1 280px}
+#tab-imagen .notas-horizontales>.det-txt>summary{max-width:100%;white-space:normal}
+#tab-imagen .notas-horizontales>.det-txt .source{margin:6px 0 0!important}
 </style>
 
 <header class="site-header">
@@ -700,10 +705,10 @@ footer a{color:var(--accent)}
     </div>
   </div>
   <div class="legend" id="legendParDes"></div>
-  <p class="source" style="margin:6px 0">CELAG oct: valoración negativa (incluye regular mal).</p>
   <div class="table-wrap" id="parTabDes" style="margin:8px 0 0"></div>
-  <div class="source" id="parLecDes" style="margin:8px 0 14px"></div>
-  <p class="source" style="margin:-6px 0 12px">Los huecos del gráfico son olas sin medición comparable (la tabla indica qué falta). Un hueco no se completa por diferencia ni por interpolación.</p>
+  <p class="source" data-nota-titulo="Nota CELAG" style="margin:6px 0">CELAG oct: valoración negativa (incluye regular mal).</p>
+  <div class="source" id="parLecDes" data-nota-titulo="Nota de lectura" style="margin:8px 0 14px"></div>
+  <p class="source" data-nota-titulo="Nota sobre huecos" style="margin:-6px 0 12px">Los huecos del gráfico son olas sin medición comparable (la tabla indica qué falta). Un hueco no se completa por diferencia ni por interpolación.</p>
   <div class="mosaic">
     <div class="chart-wrap">
       <div class="chart-head">
@@ -2539,12 +2544,24 @@ fetch('./data/radar_data.json',{cache:'no-store'})
     .filter(el=>!el.closest('details, .table-wrap, #destacadosImagen') && el.id!=='parSelNota')
     .forEach(el=>{
       let d=el.previousElementSibling;
-      if(!d||!d.classList.contains('det-txt')){
+      if(!d||!d.classList.contains('det-txt')||el.dataset.notaTitulo||d.querySelector('[data-nota-titulo]')){
         d=document.createElement('details'); d.className='det-txt';
-        d.innerHTML='<summary>Ver notas</summary>'; el.before(d);
+        const summary=document.createElement('summary');
+        summary.textContent=el.dataset.notaTitulo||'Ver notas';
+        d.appendChild(summary);el.before(d);
       }
       d.appendChild(el);
     });
+  // Agrupar sólo notas contiguas del mismo bloque: no moverlas entre gráficos.
+  [...sec.querySelectorAll('details.det-txt')].forEach(first=>{
+    if(first.closest('.notas-horizontales')||!first.nextElementSibling?.matches('details.det-txt'))return;
+    const group=document.createElement('div');group.className='notas-horizontales';
+    first.before(group);
+    let note=first;
+    while(note?.matches('details.det-txt')){
+      const next=note.nextElementSibling;group.appendChild(note);note=next;
+    }
+  });
 })();
 </script>
 </body></html>

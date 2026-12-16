@@ -89,6 +89,13 @@ class RadarDataTests(unittest.TestCase):
         self.assertIn("['Economía percibida · series por consultora','Expectativas · series por consultora'].includes(g.titulo)", html)
         self.assertIn('<summary>Ver fuentes y notas del gráfico</summary>', html)
 
+    def test_notas_imagen_horizontales(self):
+        html = (ROOT / 'index.html').read_text(encoding='utf-8')
+        self.assertIn('#tab-imagen .notas-horizontales{display:flex;flex-wrap:wrap',html)
+        self.assertIn("group.className='notas-horizontales'",html)
+        for label in ('Nota CELAG','Nota de lectura','Nota sobre huecos'):
+            self.assertIn('data-nota-titulo="'+label+'"',html)
+
 
 class NormalizacionIndicadoresTests(unittest.TestCase):
     """El control que impide fusionar series distintas tiene que seguir fallando.
