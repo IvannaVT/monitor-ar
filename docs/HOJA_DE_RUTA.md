@@ -70,3 +70,7 @@ Synopsis agosto: mes confirmado; N2 470 posible duplicado de 965, conservar sin 
 ## P2.4 — precisión de antecedentes OPSA y AtlasIntel
 
 Corrección de lectura del estrato OPSA 16–20: 8%, no 6%; distribución suma 99% por redondeo declarado. Mantener reserva etaria; no unir Monitor Socio Político nacional con AMBA ni Inseguridad Nº14. AtlasIntel octubre nominal corresponde a campo 5–9/11, 2364 casos y publicación 13/11, verificado en ficha oficial; noviembre nominal 4063 casos, reserva por PDF 23–27/11 (transcripción de Ivanna, PDF no accesible a GPT) vs web oficial 25–29/11. No reasignar meses ni modificar porcentajes. A1 pendiente.
+
+## P2.4 — integración lote A1
+
+22 vínculos N1/N2 de 9 ediciones acreditados en overlay; 20 sin reserva adicional y 2 con reserva de producto (M&F junio, N1 49/N2 340–341). Se preservan porcentajes, series y fuente; Pulso octubre 1557 recibe identidad existente N1 333 y se cierra reserva de campo por ficha propia, sin imputar fechas. No se infiere continuidad. A1 aplicado; A2 requiere clasificación selectiva de reservas; no promover a producción.

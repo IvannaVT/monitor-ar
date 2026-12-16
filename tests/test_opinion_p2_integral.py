@@ -99,6 +99,20 @@ class Integral(unittest.TestCase):
             self.assertIn("25–29/11",rows[f]["evidencia_visual_ivanna"])
         self.assertEqual(rows[1183]["estado_p2"],"candidato_con_reserva")
         self.assertIn("2025",rows[1183]["evidencia_visual_ivanna"])
+    def test_lote_a1(self):
+        rows={x["fila"]:x for x in self.strict["auditoria"]}
+        grupos={20:(116,117),37:(236,237,250,251),94:(258,259,272,273),457:(2255,2256,2257,2258),147:(223,317),49:(340,341),39:(280,281),24:(180,),333:(1557,)}
+        for n1,fs in grupos.items():
+            for f in fs:
+                self.assertEqual(rows[f]["fila_n1"],n1)
+                self.assertTrue(rows[f]["id_ola"])
+                self.assertEqual(rows[f]["estado_p2"],"candidato_con_reserva" if f in (340,341) else "candidato_sin_reserva")
+        self.assertEqual(rows[1557]["id_ola"],rows[1247]["id_ola"])
+        self.assertIn("Campo no acreditado",rows[1557]["reservas_cerradas_por_vinculo"])
+        self.assertEqual(rows[223]["serie"],"Management & Fit (para CEIL-CONICET)")
+        pares=[x for x in self.v["PARES"]["pares"] if (x["cons"]=="RDT" and x["mes"] in ("Jun-26","Jul-26")) or (x["cons"]=="AtlasIntel" and x["mes"]=="May-26")]
+        self.assertEqual(len(pares),6)
+        self.assertEqual({(x["cons"],x["mes"],x["panel"],x["gap"]) for x in pares},{("RDT","Jun-26","fav",-7.3),("RDT","Jun-26","des",2.1),("RDT","Jul-26","fav",-6.7),("RDT","Jul-26","des",1.3),("AtlasIntel","May-26","fav",1.9),("AtlasIntel","May-26","des",-2.7)})
     def test_preview_determinista(self):
         self.assertEqual(self.result,i.adaptar(self.base,self.strict))
         h=i.render(self.result)

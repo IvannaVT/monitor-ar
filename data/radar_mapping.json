@@ -7564,6 +7564,91 @@
         "n1": 214,
         "id_ola": "OPSA_MSP|2026-09|N1:214",
         "evidencia": "N1 214 y N2 693/694/713 comparten file_id 1wfef488gVT2HMbEJr6lm2DZ-PsLliD7_; título y edición septiembre nacional confirmados por capturas metodológicas aportadas por Ivanna. Identidad de ola acreditada; universo permanece bajo reserva."
+      },
+      {
+        "filas": [
+          116,
+          117
+        ],
+        "n1": 20,
+        "id_ola": "RDT|2026-05|N1:20",
+        "evidencia": "Cotejo selectivo N1/N2 lote A1: edición nominal 05/2026 y archivo propio 1FBUHtaiEgKDEUN8uYrpk5LwHkYCTziIc coincidentes. Pregunta, valor y universo registrados en N2; no implica nueva lectura del PDF ni continuidad longitudinal."
+      },
+      {
+        "filas": [
+          236,
+          237,
+          250,
+          251
+        ],
+        "n1": 37,
+        "id_ola": "RDT|2026-06|N1:37",
+        "evidencia": "Cotejo selectivo N1/N2 lote A1: edición nominal 06/2026 y archivo propio 16wRSyvJ1odR1foUIw7POMojiy6ROoVj4 coincidentes. Pregunta, valor y universo registrados en N2; no implica nueva lectura del PDF ni continuidad longitudinal."
+      },
+      {
+        "filas": [
+          258,
+          259,
+          272,
+          273
+        ],
+        "n1": 94,
+        "id_ola": "RDT|2026-07|N1:94",
+        "evidencia": "Cotejo selectivo N1/N2 lote A1: edición nominal 07/2026 y archivo propio 1MV3Nzf9O8_TVlFvdfuRSQHa8u6xSnIYv coincidentes. Pregunta, valor y universo registrados en N2; no implica nueva lectura del PDF ni continuidad longitudinal."
+      },
+      {
+        "filas": [
+          2255,
+          2256,
+          2257,
+          2258
+        ],
+        "n1": 457,
+        "id_ola": "AtlasIntel|2026-05|N1:457",
+        "evidencia": "Cotejo selectivo N1/N2 lote A1: edición nominal 05/2026 y archivo propio 1l3kf-vg3SZaWpV6sBgJeKcmjxJ2dzWEh coincidentes. Pregunta, valor y universo registrados en N2; no implica nueva lectura del PDF ni continuidad longitudinal."
+      },
+      {
+        "filas": [
+          223,
+          317
+        ],
+        "n1": 147,
+        "id_ola": "Management & Fit (para CEIL-CONICET)|2026-05|N1:147",
+        "evidencia": "Cotejo selectivo N1/N2 lote A1: edición nominal 05/2026 y archivo propio 19T-9ISg-Iu_300ZMFAZxO93DE__6Buzn coincidentes. Pregunta, valor y universo registrados en N2; no implica nueva lectura del PDF ni continuidad longitudinal."
+      },
+      {
+        "filas": [
+          340,
+          341
+        ],
+        "n1": 49,
+        "id_ola": "Management & Fit (para CEIL-CONICET)|2026-06|N1:49",
+        "evidencia": "Cotejo selectivo N1/N2 lote A1: edición nominal 06/2026 y archivo propio 1UbJlpbFctHlVGvU1FY43tluOxjBCreu_ coincidentes. Pregunta, valor y universo registrados en N2; no implica nueva lectura del PDF ni continuidad longitudinal."
+      },
+      {
+        "filas": [
+          280,
+          281
+        ],
+        "n1": 39,
+        "id_ola": "Giacobbe|2026-06|N1:39",
+        "evidencia": "Cotejo selectivo N1/N2 lote A1: edición nominal 06/2026 y archivo propio 1F9O-PpZiWOY5VQWn6TPYXvsCQ40dDw3Z coincidentes. Pregunta, valor y universo registrados en N2; no implica nueva lectura del PDF ni continuidad longitudinal."
+      },
+      {
+        "filas": [
+          180
+        ],
+        "n1": 24,
+        "id_ola": "OPINA ARGENTINA|2026-05|N1:24",
+        "evidencia": "Cotejo selectivo N1/N2 lote A1: edición nominal 05/2026 y archivo propio 14XwKBGt7bH4-KZ5jIUKq3Al4WGFaHe-0 coincidentes. Pregunta, valor y universo registrados en N2; no implica nueva lectura del PDF ni continuidad longitudinal."
+      },
+      {
+        "filas": [
+          1557
+        ],
+        "n1": 333,
+        "id_ola": "PULSORESEARCH_2026_10_NAC|N1:333|2026-10-10|2026-10-17",
+        "evidencia": "Cotejo selectivo N1/N2 lote A1: edición nominal 10/2026 y archivo propio 1SYJnQQ_LTJGcLQV4hkx0PjLOwmDmP-aj coincidentes. Pregunta, valor y universo registrados en N2; no implica nueva lectura del PDF ni continuidad longitudinal."
       }
     ],
     "alta": {
@@ -7578,6 +7663,12 @@
       "nota": "N1 456, X=2, Y=2207 y 2615; N2 2615 releída. Informe mayo, 1871 casos."
     },
     "reservas_adicionales": {
+      "340": [
+        "Identidad del informe junio acreditada; N2 rotula Management & Fit para CEIL-CONICET, mientras N1 49 titula Informe Nacional (Junio), sin acreditar explícitamente el producto conjunto. Conservar serie separada y reserva de identidad de producto; no fusionar con M&F general."
+      ],
+      "341": [
+        "Identidad del informe junio acreditada; N2 rotula Management & Fit para CEIL-CONICET, mientras N1 49 titula Informe Nacional (Junio), sin acreditar explícitamente el producto conjunto. Conservar serie separada y reserva de identidad de producto; no fusionar con M&F general."
+      ],
       "470": [
         "Mes nominal agosto confirmado por Ivanna; posible duplicado de N2 965 (mismo archivo, pregunta, valor y ola); no promover segunda observación. AD470 mezcla referencia al promedio de 31 meses."
       ],
@@ -7808,6 +7899,9 @@
       "1546": [
         "Campo no acreditado"
       ],
+      "1557": [
+        "Campo no acreditado"
+      ],
       "1583": [
         "Campo no acreditado"
       ],
@@ -8006,6 +8100,137 @@
           "estado": "edicion_confirmada_web_oficial"
         }
       }
+    },
+    "lote_a1": {
+      "fuente": "Matriz de clasificación de 116 pendientes y relecturas selectivas N1/N2 previas al cotejo visual; ver bitácora. Autorización de continuidad de Ivanna.",
+      "grupos": [
+        {
+          "n1": 20,
+          "serie": "RDT",
+          "mes": "05",
+          "filas": [
+            116,
+            117
+          ],
+          "file_id": "1FBUHtaiEgKDEUN8uYrpk5LwHkYCTziIc"
+        },
+        {
+          "n1": 37,
+          "serie": "RDT",
+          "mes": "06",
+          "filas": [
+            236,
+            237,
+            250,
+            251
+          ],
+          "file_id": "16wRSyvJ1odR1foUIw7POMojiy6ROoVj4"
+        },
+        {
+          "n1": 94,
+          "serie": "RDT",
+          "mes": "07",
+          "filas": [
+            258,
+            259,
+            272,
+            273
+          ],
+          "file_id": "1MV3Nzf9O8_TVlFvdfuRSQHa8u6xSnIYv"
+        },
+        {
+          "n1": 457,
+          "serie": "AtlasIntel",
+          "mes": "05",
+          "filas": [
+            2255,
+            2256,
+            2257,
+            2258
+          ],
+          "file_id": "1l3kf-vg3SZaWpV6sBgJeKcmjxJ2dzWEh"
+        },
+        {
+          "n1": 147,
+          "serie": "Management & Fit (para CEIL-CONICET)",
+          "mes": "05",
+          "filas": [
+            223,
+            317
+          ],
+          "file_id": "19T-9ISg-Iu_300ZMFAZxO93DE__6Buzn"
+        },
+        {
+          "n1": 49,
+          "serie": "Management & Fit (para CEIL-CONICET)",
+          "mes": "06",
+          "filas": [
+            340,
+            341
+          ],
+          "file_id": "1UbJlpbFctHlVGvU1FY43tluOxjBCreu_"
+        },
+        {
+          "n1": 39,
+          "serie": "Giacobbe",
+          "mes": "06",
+          "filas": [
+            280,
+            281
+          ],
+          "file_id": "1F9O-PpZiWOY5VQWn6TPYXvsCQ40dDw3Z"
+        },
+        {
+          "n1": 24,
+          "serie": "OPINA ARGENTINA",
+          "mes": "05",
+          "filas": [
+            180
+          ],
+          "file_id": "14XwKBGt7bH4-KZ5jIUKq3Al4WGFaHe-0"
+        },
+        {
+          "n1": 333,
+          "serie": "Pulso Research",
+          "mes": "10",
+          "filas": [
+            1557
+          ],
+          "file_id": "1SYJnQQ_LTJGcLQV4hkx0PjLOwmDmP-aj"
+        }
+      ],
+      "filas": [
+        116,
+        117,
+        236,
+        237,
+        250,
+        251,
+        258,
+        259,
+        272,
+        273,
+        2255,
+        2256,
+        2257,
+        2258,
+        223,
+        317,
+        340,
+        341,
+        280,
+        281,
+        180,
+        1557
+      ],
+      "reserva_producto": [
+        340,
+        341
+      ],
+      "reserva_campo_cerrada": [
+        1557
+      ],
+      "nota": "En RDT mayo solo imagen. En RDT junio y julio universo nacional común; no inferir continuidad. En M&F mayo mantener producto temático CEIL-CONICET separado. Junio, identidad de archivo acreditada pero producto no inequívoco. Pulso 1557 comparte fuente y edición de 1246/1247; N1 333 tiene ficha de campo y universo, cerrar reserva de campo sin escribir fecha a N2 ni a captura. Giacobbe junio se rige por rótulo de portada pese al campo entre meses."
     }
   }
 }
