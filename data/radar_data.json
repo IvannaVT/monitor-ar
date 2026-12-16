@@ -8850,7 +8850,19 @@
         "secundaria": ""
       }
     ],
-    "proximos": []
+    "proximos": [
+      {
+        "modulo": "IPC Nación",
+        "mes": "Dic-26",
+        "icono": "📊",
+        "nombre": "IPC Nacional",
+        "periodo": "dic-26",
+        "fecha": "14 ene 2027 · 16:00",
+        "fuente": "INDEC",
+        "metodo": "calendario de difusión INDEC, según iProUP (consultado 2026-12-16)",
+        "clase": "upcoming"
+      }
+    ]
   },
   "EVOL": {
     "voto": [

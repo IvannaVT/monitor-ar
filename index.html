@@ -338,6 +338,11 @@ footer a{color:var(--accent)}
 @media(max-width:420px){.site-header{padding:0 10px}.header-inner{gap:6px}.header-tools{gap:2px;min-width:0}.site-nav-link{padding:0 6px;font-size:12px}.logo{font-size:14px}.logo small{font-size:8.5px}.theme-btn{padding:4px 9px;min-height:30px}}
 @media(max-width:380px){.site-nav-link{padding:0 4px;font-size:11.5px}.logo{font-size:13px}.logo small{display:none}.theme-btn{padding:4px 8px}}
 #notaUniversos td{white-space:normal;overflow-wrap:anywhere}
+.sec-row{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.lk-nota,.det-txt>summary{background:none;border:0;padding:0;font:inherit;font-size:11px;color:var(--accent);text-decoration:underline;cursor:pointer;list-style:none;width:max-content}
+.lk-nota{margin-bottom:14px}
+.det-txt{margin:4px 0 14px}
+.det-txt>summary::-webkit-details-marker{display:none}
 </style>
 
 <header class="site-header">
@@ -368,7 +373,7 @@ footer a{color:var(--accent)}
     <button class="tab-btn" data-tab="agenda">Preocupaciones</button>
     <button class="tab-btn" data-tab="semaforo">Señales clave</button>
     <button class="tab-btn" data-tab="gap">Encuestas y redes</button>
-    <button class="tab-btn" data-tab="voto"><em>Intención de voto</em></button>
+    <button class="tab-btn" data-tab="voto">Intención de voto</button>
   </div>
 </nav>
 
@@ -1091,8 +1096,8 @@ footer a{color:var(--accent)}
 </section>
 
 <section class="panel" id="tab-semaforo">
-  <p class="sec">Semáforo ejecutivo · may–nov 2026 · corte al 27/11</p>
-  <div class="info-box" style="margin-bottom:18px;font-size:11px;line-height:1.6">
+  <div class="sec-row"><p class="sec">Semáforo ejecutivo · may–nov 2026 · corte al 27/11</p><button type="button" class="lk-nota" aria-controls="notaSemaforo" aria-expanded="false" onclick="const n=document.getElementById('notaSemaforo');n.hidden=!n.hidden;this.setAttribute('aria-expanded',!n.hidden)">Cómo leerlo</button></div>
+  <div class="info-box" id="notaSemaforo" hidden style="margin-bottom:18px;font-size:11px;line-height:1.6">
     Estado de cada indicador según la evidencia acumulada may–nov 2026. <strong>Última medición</strong> y <strong>tendencia</strong> son dos lecturas distintas y llevan su propio período: la primera es el corte más reciente con fila en la base, la segunda es el recorrido que sostiene el color. Noviembre es un corte parcial al 17/11.
 <strong>Cobertura, comparabilidad y dirección son tres cosas distintas</strong> y van en columnas separadas: cuántas fuentes miden, si son comparables entre sí, y si se mueven en el mismo sentido. Que nueve consultoras midan un indicador acredita cobertura, no una tendencia. Cuando las series se mueven en sentidos distintos se declara <strong>sin dirección común</strong>, que no es lo mismo que estabilidad.
     El color no se asigna a partir de una medición única: con una sola lectura el estado es ⚪. Las consultoras no se promedian, y los rangos no cruzan composiciones distintas de la misma pregunta.
@@ -1498,7 +1503,7 @@ function parPaneles(cons){
       parChart('chartPar'+K+S,'line',{labels:MI,datasets:mk(k,est)},o);});
     document.getElementById('legendPar'+K).innerHTML=cs.length?cs.map((c,i)=>`<div class="legend-item" onclick="parTog('${K}',${i})"><div class="legend-dot" style="background:${cv(parCol(c))}"></div>${esc(c)}</div>`).join(''):'<span class="source">Sin ola comparable para esta consultora en este panel.</span>';
     const el=document.getElementById('parTab'+K);
-    if(cons===PAR_TODAS){el.innerHTML='<p class="source" style="margin:0">Todas las consultoras con al menos un par comparable, sin promediar. Elegí una consultora para ver el detalle por ola, la brecha y los huecos.</p>';}
+    if(cons===PAR_TODAS){el.innerHTML='<details class="det-txt"><summary>Ver notas</summary><p class="source" style="margin:4px 0">Todas las consultoras con al menos un par comparable, sin promediar. Elegí una consultora para ver el detalle por ola, la brecha y los huecos.</p></details>';}
     else{const au=PARES.auditoria.filter(a=>a.cons===cons&&a.panel===panel).sort((a,b)=>MI.indexOf(a.mes)-MI.indexOf(b.mes)||(a.campo_ini||'').localeCompare(b.campo_ini||''));
       el.innerHTML=au.length?`<table><thead><tr><th>Mes</th><th>Campo</th><th>${ni} %</th><th>${ng} %</th><th>Brecha pp</th><th>Estado</th></tr></thead><tbody>`+au.map(a=>`<tr><td class="num">${esc(a.mes)}</td><td class="num">${esc(a.campo_ini?a.campo_ini.slice(5)+'→'+a.campo_fin.slice(5):'sin fecha de campo')}</td><td class="num">${parN(a.img_valor)}</td><td class="num">${parN(a.ges_valor)}</td><td class="num">${a.gap!=null?parS(a.gap):'—'}</td><td>${a.estado==='incluido'?'<span class="signal conv">par</span>':`<span class="badge-pend">${esc(a.estado)}</span> <span style="color:var(--fg-dim);font-size:11px">${esc(a.motivo)}</span>`}</td></tr>`).join('')+'</tbody></table>':'<p class="source">Esta consultora no tiene mediciones de imagen ni de gestión nacional con estos indicadores en la base.</p>';}
     document.getElementById('parLec'+K).innerHTML=PARES.resumen[panel].lectura.map(t=>`<p style="margin:0 0 4px">${esc(t)}</p>`).join('');
@@ -2525,4 +2530,20 @@ fetch('./data/radar_data.json',{cache:'no-store'})
 
 </script>
 
+<script>
+// Sección Imagen: los textos al pie de los cuadros se abren desde un enlace.
+(function(){
+  const sec=document.getElementById('tab-imagen'); if(!sec)return;
+  [...sec.querySelectorAll('p.source, div.source, #parCobDes')]
+    .filter(el=>!el.closest('details, .table-wrap, #destacadosImagen') && el.id!=='parSelNota')
+    .forEach(el=>{
+      let d=el.previousElementSibling;
+      if(!d||!d.classList.contains('det-txt')){
+        d=document.createElement('details'); d.className='det-txt';
+        d.innerHTML='<summary>Ver notas</summary>'; el.before(d);
+      }
+      d.appendChild(el);
+    });
+})();
+</script>
 </body></html>

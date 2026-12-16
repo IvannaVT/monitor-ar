@@ -58,3 +58,7 @@ Rama `feat/monitor-ar-esencial-20261216`. Sin fusión ni publicación.
 - Encabezado y pie: corte al 16/12/2026. IPC Nación nov-26 desde el informe de INDEC del 15/12: 1,5% mensual, 28,3% acumulado, 31,9% interanual; núcleo 1,4%, regulados 2,6%.
 - Botón 29N reemplazado por G20 (g20.html, en preparación). espana_29n.html se conserva publicada, sin botón.
 - Nuevas notas metodológicas: universos por fuente (según N2) y aclaraciones CELAG y Mide; texto visible reducido.
+
+### 16/12/2026 — Lectura y navegación (pedido de Ivanna)
+- Señales clave: la explicación se abre desde «Cómo leerlo», junto al título. Imagen: los textos al pie de los cuadros se abren desde «Ver notas».
+- «Intención de voto» sin itálica. Próxima publicación IPC Nación (dic-26): 14/01/2027 16:00, según calendario INDEC citado por iProUP.
