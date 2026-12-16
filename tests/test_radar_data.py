@@ -84,6 +84,11 @@ class RadarDataTests(unittest.TestCase):
         self.assertIn('id="metodoCp"', html)
         self.assertNotIn('notaCp(', html)
 
+    def test_economia_percibida_nota_desplegable(self):
+        html = (ROOT / 'index.html').read_text(encoding='utf-8')
+        self.assertIn("g.titulo==='Economía percibida · series por consultora'", html)
+        self.assertIn('<summary>Ver fuentes y notas del gráfico</summary>', html)
+
 
 class NormalizacionIndicadoresTests(unittest.TestCase):
     """El control que impide fusionar series distintas tiene que seguir fallando.
