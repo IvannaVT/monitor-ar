@@ -95,3 +95,9 @@ PR #111 fusionado en main (`bd94f0b547bf16af25a33c8ad46043f719f107fd`). Se prese
 - Fuera: Management & Fit may (informe marcado confidencial), julio de M&F y Trends (solo fuente secundaria), Synopsis y Casa Tres (solo prensa), La Sastrería dic (pregunta inversa, sin ficha técnica).
 - Cifras cotejadas contra los originales; check_cifras no las verifica (no hay filas en N2). Pendiente: carga en N1/N2, con autorización.
 - Sin PR, fusión ni despliegue.
+
+## 16/12/2026 — PASO según actores (La Sastrería)
+- Autorizado por Ivanna: 1 fila en N1 (fila 494) y 22 en N2 (filas 2623–2644), releídas después del alta.
+- Intención de voto: mosaico «PASO: qué cambia según cada actor» (paráfrasis de la interpretación de la consultora) y la pregunta «¿Deben existir las PASO?». Sin ficha técnica; no se une a las series ni al cuadro «¿Eliminar las PASO?».
+- La nota «Sin PR, fusión ni despliegue» de la entrada anterior quedó superada: PR #115 fusionado y publicado.
+- Esta entrada: pull request sin fusionar ni publicar.
