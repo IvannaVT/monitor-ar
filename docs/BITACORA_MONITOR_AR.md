@@ -111,3 +111,6 @@ PR #111 fusionado en main (`bd94f0b547bf16af25a33c8ad46043f719f107fd`). Se prese
 - «Gana» y «Arriesga» son síntesis propia y así se rotula. Riesgo país: cifra del informe, no verificada con otra fuente.
 - El bloque pasa al inicio de «Intención de voto», enmarcado en un recuadro.
 - Publicado a pedido de Ivanna («publica»).
+
+## 16/12/2026 — Orden de «Intención de voto»
+- A pedido de Ivanna: primero el mosaico de indicadores (LLA, PJ, consultoras, brecha) y después el bloque de PASO. Sin cambios de datos.
