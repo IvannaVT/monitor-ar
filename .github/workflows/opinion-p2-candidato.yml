@@ -2,7 +2,7 @@ name: P2 - candidato metodológico aislado
 on:
   push:
     branches: ['feat/opinion-diciembre-p2']
-    paths: ['data/bases/opinion_p2_captura_20261215.json','data/radar_mapping.json','scripts/opinion_p2.py','scripts/build_radar_data.py','tests/test_opinion_p2.py','.github/workflows/opinion-p2-candidato.yml']
+    paths: ['data/bases/opinion_p2_captura_20261215.json','data/radar_mapping.json','scripts/opinion_p2.py','scripts/opinion_p2_integral.py','scripts/build_radar_data.py','tests/test_opinion_p2.py','tests/test_opinion_p2_integral.py','.github/workflows/opinion-p2-candidato.yml']
 permissions:
   contents: read
 jobs:
@@ -13,10 +13,12 @@ jobs:
       - uses: actions/checkout@v4
       - name: Pruebas de contrato P2 y generación determinista
         run: |
-          python3 -m unittest discover -s tests -p test_opinion_p2.py
+          python3 -m unittest discover -s tests -p "test_opinion_p2*.py"
           python3 scripts/build_radar_data.py --p2-candidato
+          python3 scripts/opinion_p2_integral.py
           sha256sum artifacts/opinion_p2/* > /tmp/p2.sha
           python3 scripts/build_radar_data.py --p2-candidato
+          python3 scripts/opinion_p2_integral.py
           sha256sum -c /tmp/p2.sha
           git diff --exit-code
       - name: Control de regresión del candidato anterior

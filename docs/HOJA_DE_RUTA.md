@@ -42,3 +42,7 @@ P1 cerrada (PR #108). P2.1 diseño y contrato documentados; P2.2 captura de N1/N
 ## Actualización P2.4 — transferencia 15/12/2026, 21:10 ART
 
 Decisión posterior de Ivanna: mes nominal de portada, no fecha original de publicación. Se conserva la captura previa y se aplica una capa incremental aislada en `data/radar_mapping.json` (opinion_p2_nominal), con N2 2615, duplicados confirmados, identidades acreditadas, reservas y alias sin alterar maestros. Ejes MI/MG candidatos hasta diciembre. No se altera el mapping heredado consumido por el sitio ni se promueve el candidato. EVOL y CROSS siguen pendientes de integración y prueba visual; conservar históricos y resolver diferencias/identidades y reservas antes de P3. No fusionar ni desplegar sin autorización.
+
+## Integración técnica de revisión — 15/12/2026
+
+Se adapta el contrato de los cinco paneles en una capa aditiva `OPINION_P2_REVISION` del JSON integral. No se modifica el histórico ni el HTML publicado. La revisión HTML autónoma permite ver cifras candidatas, auditoría, reservas y antecedentes separados. Se cotejaron identidades de 36 filas con N1/N2 (sin reabrir PDF); reservas y duplicados no autorizados se conservan. P2.4 técnica en revisión; P3 no cerrada: falta validación documental, revisión humana y adaptación definitiva al sitio tras decisiones de impacto. Sin despliegue.

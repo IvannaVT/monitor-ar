@@ -50,9 +50,13 @@ def cargar_captura():
     for g in cfg["identidades_documentales"]:
         for f in g["filas"]:
             o=por_fila[f]
-            if o["fila_n1"]!=g["n1"]: raise ValueError(f"Identidad N1 discrepante: {f}")
+            if o["fila_n1"]!=g["n1"]:
+                if "relink_desde" not in g or o["fila_n1"]!=g["relink_desde"]:
+                    raise ValueError(f"Identidad N1 discrepante: {f}")
+                o["fila_n1_anterior"]=o["fila_n1"]
+                o["fila_n1"]=g["n1"]
             o["id_ola"]=g["id_ola"]
-            o["evidencia_identidad"]="N1/N2 y archivo coincidentes en relectura selectiva 15/12"
+            o["evidencia_identidad"]=g.get("evidencia","N1/N2 y archivo coincidentes en relectura selectiva 15/12")
     for f, reservas in cfg["reservas_adicionales"].items():
         o=por_fila[int(f)]
         o["reserva"]=list(dict.fromkeys(o["reserva"]+reservas))

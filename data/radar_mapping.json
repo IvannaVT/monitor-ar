@@ -7400,6 +7400,114 @@
         ],
         "n1": 133,
         "id_ola": "Proyección|2026-08|N1:133"
+      },
+      {
+        "filas": [
+          2512,
+          2513,
+          2514,
+          2515
+        ],
+        "n1": 305,
+        "id_ola": "ESPOP|2026-05|N1:305",
+        "evidencia": "Relectura selectiva N1/N2: misma consultora, archivo y mes nominal del informe; no es nueva lectura del PDF."
+      },
+      {
+        "filas": [
+          492,
+          496,
+          2511
+        ],
+        "n1": 59,
+        "id_ola": "ESPOP|2026-06|N1:59",
+        "evidencia": "Relectura selectiva N1/N2: misma consultora, archivo y mes nominal del informe; no es nueva lectura del PDF."
+      },
+      {
+        "filas": [
+          493,
+          497,
+          2508
+        ],
+        "n1": 106,
+        "id_ola": "ESPOP|2026-07|N1:106",
+        "evidencia": "Relectura selectiva N1/N2: misma consultora, archivo y mes nominal del informe; no es nueva lectura del PDF."
+      },
+      {
+        "filas": [
+          935,
+          2516,
+          2517,
+          2518
+        ],
+        "n1": 234,
+        "id_ola": "ESPOP|2026-08|N1:234",
+        "evidencia": "Relectura selectiva N1/N2: misma consultora, archivo y mes nominal del informe; no es nueva lectura del PDF."
+      },
+      {
+        "filas": [
+          467,
+          2519,
+          2520,
+          2521
+        ],
+        "n1": 188,
+        "id_ola": "ESPOP|2026-09|N1:188",
+        "evidencia": "Relectura selectiva N1/N2: misma consultora, archivo y mes nominal del informe; no es nueva lectura del PDF."
+      },
+      {
+        "filas": [
+          1182,
+          1183,
+          1217,
+          1218
+        ],
+        "n1": 358,
+        "id_ola": "QMonitor|2026-10|N1:358",
+        "evidencia": "Relectura selectiva N1/N2: misma consultora, archivo y mes nominal del informe; no es nueva lectura del PDF."
+      },
+      {
+        "filas": [
+          1092,
+          1093,
+          1094,
+          1095
+        ],
+        "n1": 316,
+        "id_ola": "Analogías|2026-10|N1:316",
+        "evidencia": "Relectura selectiva N1/N2: misma consultora, archivo y mes nominal del informe; no es nueva lectura del PDF."
+      },
+      {
+        "filas": [
+          1803,
+          1804,
+          1835,
+          1836
+        ],
+        "n1": 404,
+        "id_ola": "Management & Fit|2026-11|N1:404",
+        "relink_desde": null,
+        "evidencia": "Relectura selectiva N1/N2: misma consultora, archivo y mes nominal del informe; no es nueva lectura del PDF."
+      },
+      {
+        "filas": [
+          1948,
+          1949,
+          1950,
+          1951
+        ],
+        "n1": 405,
+        "id_ola": "Pulso Research|2026-11|N1:405",
+        "relink_desde": null,
+        "evidencia": "Relectura selectiva N1/N2: misma consultora, archivo y mes nominal del informe; no es nueva lectura del PDF."
+      },
+      {
+        "filas": [
+          2504,
+          2505
+        ],
+        "n1": 58,
+        "id_ola": "Trends|2026-06|N1:58",
+        "evidencia": "Relectura selectiva N1/N2: misma consultora, archivo y mes nominal del informe; no es nueva lectura del PDF."
       }
     ],
     "alta": {
@@ -7422,6 +7530,27 @@
       ],
       "516": [
         "Zubán septiembre: 36,0 original vs 36,1 retrospectivo, discrepancia abierta"
+      ],
+      "1092": [
+        "N1 universo no especificado; universo N2 no contrastado contra el original"
+      ],
+      "1093": [
+        "N1 universo no especificado; universo N2 no contrastado contra el original"
+      ],
+      "1094": [
+        "N1 universo no especificado; valoración de escala 1–5"
+      ],
+      "1095": [
+        "N1 universo no especificado; valoración de escala 1–5"
+      ],
+      "1183": [
+        "Universo N2 dice mayores de 18; no explicita condición de votar que figura en N1 y gestión; no emparejar sin verificación"
+      ],
+      "1804": [
+        "N2 AD requiere confirmar visualmente 58,1 en p.3 del informe"
+      ],
+      "1949": [
+        "N2 AD componentes 43,1 y 16,4 frente a total registrado 59,6: no corregir ni deducir por suma"
       ],
       "2208": [
         "Proyección junio: 51,6 serie retrospectiva vs 51,5 nota del informe propio; no elegir"
@@ -7483,11 +7612,11 @@
       }
     ],
     "dependencias": {
-      "IMG": "Candidato aislado por mes nominal; no sustituir histórico.",
-      "GESTION": "Separar valoración de aprobación; conservar histórico.",
-      "PARES": "Misma ola y universo; equivalencia específica de medida.",
-      "EVOL": "No promover series del generador anterior; revisión de filas, etiquetas y continuidad en integración.",
-      "CROSS": "Corrección histórica Isasi 42/48 preservada; ratificación pendiente; no regenerar a producción."
+      "IMG": "Contrato candidato con colores, series y eje nominal; histórico separado intacto.",
+      "GESTION": "Separación explícita aprobación/valoración; histórico separado intacto.",
+      "PARES": "Contrato de lectura, auditoría y resúmenes; sin cambios longitudinales no acreditados.",
+      "EVOL": "Tablas de cinco paneles derivadas de celdas admitidas; no calcular deltas sin continuidad.",
+      "CROSS": "Cruce Isasi exclusivamente por pares admitidos; reservas no graficadas."
     },
     "fuera_serie_nacional": {
       "Vozna": [
@@ -7502,6 +7631,19 @@
       2383,
       2384
     ],
-    "id_informe_ambiguo": "QMONITOR_QSOCIAL_2026_08_NAC"
+    "id_informe_ambiguo": "QMONITOR_QSOCIAL_2026_08_NAC",
+    "identidades_revision_2": {
+      "fecha": "2026-12-15",
+      "fuente": "Lectura directa de N1 y N2, no PDFs",
+      "grupos": 10,
+      "filas": 36,
+      "pendientes": [
+        "ESPOP noviembre: nota oficial, PDF primario no leído (N1 488); no se vincula por marcador de archivo ausente",
+        "QMonitor may–sep: series embebidas; conservar pendiente",
+        "Zentrix may–sep: fuente y ola no acreditadas, posibles duplicados",
+        "MYF 2375 y PULSO 2376: sin fuente vinculada; no declarar duplicado sin autorización",
+        "Isasi, Zubán y Proyección junio: reservas sin resolución documental"
+      ]
+    }
   }
 }
