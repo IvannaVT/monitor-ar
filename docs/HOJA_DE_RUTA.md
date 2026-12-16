@@ -62,3 +62,7 @@ Acreditación parcial de Zentrix y QMonitor con evidencia ya registrada por edic
 ## P2.4 — revisión visual de la titular
 
 Registrar las diez incidencias cotejadas, sin repetir auditoría. Se cierran reservas de ratificación de N2 1804 y 1604; AtlasIntel 2453/2454 recuperan pregunta literal pero mantienen reserva de campo. Pulso noviembre mantiene total publicado 59,6 y reserva de comparabilidad. OPSA imagen total confirmado por Ivanna, edad y antecedente de denominador pendientes; Synopsis temporalidad no inequívoca. Equipo Mide y Pulso diciembre: cifras confirmadas, universo/pregunta respectivamente no acreditados. Analogías ficha y fuente correctas verificadas; no inferir elegibilidad ni denominadores. QMonitor octubre valor ratificado, condición de votar no explicitada. Candidato aislado, sin cambios maestros/producción.
+
+## P2.4 — segunda ronda de cotejo visual
+
+Synopsis agosto: mes confirmado; N2 470 posible duplicado de 965, conservar sin nueva celda. OPSA nacional septiembre: identidad de tres observaciones acreditada con N1 214, con reserva por universo declarado 18+ frente a estrato 16–20 y denominador de imagen. AtlasIntel: 4063 casos, publicación 02/12, noviembre nominal; discrepancia de fechas de campo 23–27 transferidas vs 25–29 web oficial, no completar. QMonitor octubre no se acredita con ficha de QSocial 2025. Equipo Mide nacional confirmado, edad no declarada. Candidato sin escrituras maestras ni despliegue; A1 continúa pendiente.

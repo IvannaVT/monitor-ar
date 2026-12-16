@@ -84,6 +84,21 @@ class Integral(unittest.TestCase):
         self.assertEqual(rows[1949]["resultado"],"59.6")
         self.assertEqual(rows[470]["estado_p2"],"pendiente_identidad")
         self.assertFalse(rows[2534]["universo_acreditado"])
+    def test_segunda_revision_visual(self):
+        rows={x["fila"]:x for x in self.strict["auditoria"]}
+        for f in (693,694,713):
+            self.assertEqual(rows[f]["fila_n1"],214)
+            self.assertEqual(rows[f]["id_ola"],"OPSA_MSP|2026-09|N1:214")
+            self.assertEqual(rows[f]["estado_p2"],"candidato_con_reserva")
+            self.assertIn("3031",rows[f]["evidencia_visual_ivanna"])
+        self.assertEqual(rows[470]["estado_p2"],"pendiente_identidad")
+        self.assertIn("965",rows[470]["evidencia_visual_ivanna"])
+        for f in (2453,2454,2459,2460):
+            self.assertEqual(rows[f]["estado_p2"],"candidato_con_reserva")
+            self.assertIsNone(rows[f]["campo_inicio"])
+            self.assertIn("25–29/11",rows[f]["evidencia_visual_ivanna"])
+        self.assertEqual(rows[1183]["estado_p2"],"candidato_con_reserva")
+        self.assertIn("2025",rows[1183]["evidencia_visual_ivanna"])
     def test_preview_determinista(self):
         self.assertEqual(self.result,i.adaptar(self.base,self.strict))
         h=i.render(self.result)

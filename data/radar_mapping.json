@@ -7554,6 +7554,16 @@
         "id_ola": "QMonitor|2026-05|N1:293",
         "relink_desde": 349,
         "evidencia": "N1 293 título QMonitor Resultados Mayo (consultora rotulada QSOCIAL; producto identificado por título), ficha p.8 y resumen 34/32/55; N2 2271/2272 confirma p.46 mayo; 1603/1604 p.13 noviembre, punto etiquetado abril y correspondencia de edición ya documentada N1 349. 1604 sin contraste explícito con valor del ejemplar mayo: reserva. No reclasifica los registros ambiguos de QSocial."
+      },
+      {
+        "filas": [
+          693,
+          694,
+          713
+        ],
+        "n1": 214,
+        "id_ola": "OPSA_MSP|2026-09|N1:214",
+        "evidencia": "N1 214 y N2 693/694/713 comparten file_id 1wfef488gVT2HMbEJr6lm2DZ-PsLliD7_; título y edición septiembre nacional confirmados por capturas metodológicas aportadas por Ivanna. Identidad de ola acreditada; universo permanece bajo reserva."
       }
     ],
     "alta": {
@@ -7568,8 +7578,21 @@
       "nota": "N1 456, X=2, Y=2207 y 2615; N2 2615 releída. Informe mayo, 1871 casos."
     },
     "reservas_adicionales": {
+      "470": [
+        "Mes nominal agosto confirmado por Ivanna; posible duplicado de N2 965 (mismo archivo, pregunta, valor y ola); no promover segunda observación. AD470 mezcla referencia al promedio de 31 meses."
+      ],
       "516": [
         "Cotejo Claude 15/12 21:23: septiembre p.7, 8 y 10 = 36,0; octubre p.12 cita 36,1 y delta −1,2. Sin corrección expresa ni redondeo acreditado; mantener 36,0."
+      ],
+      "693": [
+        "Ficha declara mayores de 18; perfil ponderado incluye estrato 16–20; sin desagregar edades no se puede acreditar concordancia. No equiparar otros estudios OPSA."
+      ],
+      "694": [
+        "Ficha declara mayores de 18; perfil ponderado incluye estrato 16–20; sin desagregar edades no se puede acreditar concordancia. No equiparar otros estudios OPSA."
+      ],
+      "713": [
+        "Ficha declara mayores de 18; perfil ponderado incluye estrato 16–20; sin desagregar edades no se puede acreditar concordancia. No equiparar otros estudios OPSA.",
+        "Captura muestra total 43 positiva; antecedente AD713 base con opinión formada. Conservar discrepancia y no crear imagen negativa por diferencia."
       ],
       "1092": [
         "Ficha visual 24 provincias, 2863 casos, edades observadas 16–74; elegibilidad exacta y denominador por pregunta no expresados. "
@@ -7800,19 +7823,19 @@
       "filas": {
         "470": {
           "valor": "33.4",
-          "nota": "Ivanna confirma 'correcto' en incidencia 1; no explicita si el 33,4 corresponde a agosto o al promedio de 31 meses. Conservar identidad/temporalidad pendiente."
+          "nota": "Ivanna ratifica explícitamente que el 33,4% corresponde a agosto (medición mensual), no al promedio de 31 meses. N2 965/967 del mismo archivo ya representan 33,4/53,3 en candidato. N2 470 es posible duplicado de 965; AD470 conserva una redacción ambigua sobre promedio. No crear otra celda ni excluir el registro sin decisión documental."
         },
         "693": {
           "valor": "43",
-          "nota": "OPSA: el cotejo visual de Ivanna se refiere a imagen 43% de muestra total, no a gestión ni a edades. Mantener universo etario pendiente."
+          "nota": "Ficha técnica capturada del Monitor Socio Político nacional OPSA septiembre 2026: universo declarado población general, mayores de 18 años; N=3031; cobertura nacional; campo 15–23 septiembre; encuesta online geolocalizada; ±2% al 95% según ficha. Perfil ponderado p.24 incluye estrato 16–20 (6%); no acredita presencia de menores de 18 ni permite cambiar el universo a 16+. Los 1181 casos AMBA 4–11/9 y PBA septiembre 2025 citados son estudios distintos. Mantener reserva por discordancia de documentación, sin mezclar estudios."
         },
         "694": {
           "valor": "57",
-          "nota": "OPSA: el cotejo visual de Ivanna se refiere a imagen 43% de muestra total, no a gestión ni a edades. Mantener universo etario pendiente."
+          "nota": "Ficha técnica capturada del Monitor Socio Político nacional OPSA septiembre 2026: universo declarado población general, mayores de 18 años; N=3031; cobertura nacional; campo 15–23 septiembre; encuesta online geolocalizada; ±2% al 95% según ficha. Perfil ponderado p.24 incluye estrato 16–20 (6%); no acredita presencia de menores de 18 ni permite cambiar el universo a 16+. Los 1181 casos AMBA 4–11/9 y PBA septiembre 2025 citados son estudios distintos. Mantener reserva por discordancia de documentación, sin mezclar estudios."
         },
         "713": {
           "valor": "43",
-          "nota": "Ivanna confirma 43% imagen positiva sobre toda la muestra; captura rotulada MUESTRA TOTAL muestra 43 positiva y 57 negativa. AD713 anterior decía base con opinión formada: antecedente en conflicto, no sobrescribir maestro. Universo etario pendiente."
+          "nota": "Ficha técnica capturada del Monitor Socio Político nacional OPSA septiembre 2026: universo declarado población general, mayores de 18 años; N=3031; cobertura nacional; campo 15–23 septiembre; encuesta online geolocalizada; ±2% al 95% según ficha. Perfil ponderado p.24 incluye estrato 16–20 (6%); no acredita presencia de menores de 18 ni permite cambiar el universo a 16+. Los 1181 casos AMBA 4–11/9 y PBA septiembre 2025 citados son estudios distintos. Mantener reserva por discordancia de documentación, sin mezclar estudios. Captura anterior MUESTRA TOTAL 43 positiva/57 negativa; AD713 señala base con opinión formada, no asumir que sea el mismo denominador sin conciliar."
         },
         "1092": {
           "valor": "38.9",
@@ -7832,7 +7855,7 @@
         },
         "1183": {
           "valor": "53",
-          "nota": "Ivanna confirma 53% (incidencia 9); respuesta no transcribe condición de votar. Se conserva reserva específica de universo hasta acreditación inequívoca."
+          "nota": "Valor 53 confirmado por Ivanna. La nueva referencia a una ficha QSocial con campo 1–18 octubre 2025 declara mayores de 18 en condiciones de votar, pero es otra edición/producto; no prueba el universo del QMonitor octubre 2026. Conservar reserva."
         },
         "1604": {
           "valor": "59",
@@ -7848,7 +7871,7 @@
         },
         "2453": {
           "valor": "40.4",
-          "nota": "Captura p.8 Latam Pulse Noviembre 2026 Argentina: 40,4 apruebo, 57,2 desapruebo, 2,4 no sé. Pregunta literal acreditada; no se acredita campo ni ficha en esta captura.",
+          "nota": "Captura p.8 Latam Pulse Noviembre 2026 Argentina: 40,4 apruebo, 57,2 desapruebo, 2,4 no sé. Pregunta literal acreditada; no se acredita campo ni ficha en esta captura. Nueva transferencia: N=4063, ±1%, fecha de publicación 02/12, campo citado por Ivanna 23–27/11. Fuente oficial AtlasIntel consultada directamente (https://atlasintel.org/poll/latam-pulse-argentina-november-2026-2026-12-02) declara 25–29/11, N=4063, ±1%. PDF Perfil y descarga oficial inaccesibles en esta sesión. No completar campo; no confundir la segunda ola con otra de noviembre. Mantener reserva documental de campo.",
           "pregunta": "¿Apruebas o desapruebas el desempeño del presidente Javier Milei?",
           "reservas_cerradas": [
             "Pregunta literal no informada"
@@ -7856,7 +7879,7 @@
         },
         "2454": {
           "valor": "57.2",
-          "nota": "Captura p.8 Latam Pulse Noviembre 2026 Argentina: 40,4 apruebo, 57,2 desapruebo, 2,4 no sé. Pregunta literal acreditada; no se acredita campo ni ficha en esta captura.",
+          "nota": "Captura p.8 Latam Pulse Noviembre 2026 Argentina: 40,4 apruebo, 57,2 desapruebo, 2,4 no sé. Pregunta literal acreditada; no se acredita campo ni ficha en esta captura. Nueva transferencia: N=4063, ±1%, fecha de publicación 02/12, campo citado por Ivanna 23–27/11. Fuente oficial AtlasIntel consultada directamente (https://atlasintel.org/poll/latam-pulse-argentina-november-2026-2026-12-02) declara 25–29/11, N=4063, ±1%. PDF Perfil y descarga oficial inaccesibles en esta sesión. No completar campo; no confundir la segunda ola con otra de noviembre. Mantener reserva documental de campo.",
           "pregunta": "¿Apruebas o desapruebas el desempeño del presidente Javier Milei?",
           "reservas_cerradas": [
             "Pregunta literal no informada"
@@ -7864,27 +7887,27 @@
         },
         "2459": {
           "valor": "37",
-          "nota": "Ivanna confirma p.34 evolución de imagen para mes nominal noviembre: 37 positiva y 61 negativa; no reabre campo discrepante."
+          "nota": "Ivanna confirma p.34 evolución de imagen para mes nominal noviembre: 37 positiva y 61 negativa; no reabre campo discrepante. Nueva transferencia: N=4063, ±1%, fecha de publicación 02/12, campo citado por Ivanna 23–27/11. Fuente oficial AtlasIntel consultada directamente (https://atlasintel.org/poll/latam-pulse-argentina-november-2026-2026-12-02) declara 25–29/11, N=4063, ±1%. PDF Perfil y descarga oficial inaccesibles en esta sesión. No completar campo; no confundir la segunda ola con otra de noviembre. Mantener reserva documental de campo."
         },
         "2460": {
           "valor": "61",
-          "nota": "Ivanna confirma p.34 evolución de imagen para mes nominal noviembre: 37 positiva y 61 negativa; no reabre campo discrepante."
+          "nota": "Ivanna confirma p.34 evolución de imagen para mes nominal noviembre: 37 positiva y 61 negativa; no reabre campo discrepante. Nueva transferencia: N=4063, ±1%, fecha de publicación 02/12, campo citado por Ivanna 23–27/11. Fuente oficial AtlasIntel consultada directamente (https://atlasintel.org/poll/latam-pulse-argentina-november-2026-2026-12-02) declara 25–29/11, N=4063, ±1%. PDF Perfil y descarga oficial inaccesibles en esta sesión. No completar campo; no confundir la segunda ola con otra de noviembre. Mantener reserva documental de campo."
         },
         "2534": {
           "valor": "34",
-          "nota": "Ivanna confirma los cuatro porcentajes de diciembre. Ficha técnica capturada: 2143 casos, ±2,3%, CAWI, ponderación género/región/edad/nivel educativo/socioeconómico/último voto presidencial primera vuelta 2023, campo 2–11 diciembre. No declara universo etario/criterios de inclusión; reserva subsiste."
+          "nota": "Ivanna confirma los cuatro porcentajes de diciembre. Ficha técnica capturada: 2143 casos, ±2,3%, CAWI, ponderación género/región/edad/nivel educativo/socioeconómico/último voto presidencial primera vuelta 2023, campo 2–11 diciembre. No declara universo etario/criterios de inclusión; reserva subsiste. Ivanna confirma cobertura nacional y 2143 personas; no se añade edad de elegibilidad no declarada."
         },
         "2535": {
           "valor": "52",
-          "nota": "Ivanna confirma los cuatro porcentajes de diciembre. Ficha técnica capturada: 2143 casos, ±2,3%, CAWI, ponderación género/región/edad/nivel educativo/socioeconómico/último voto presidencial primera vuelta 2023, campo 2–11 diciembre. No declara universo etario/criterios de inclusión; reserva subsiste."
+          "nota": "Ivanna confirma los cuatro porcentajes de diciembre. Ficha técnica capturada: 2143 casos, ±2,3%, CAWI, ponderación género/región/edad/nivel educativo/socioeconómico/último voto presidencial primera vuelta 2023, campo 2–11 diciembre. No declara universo etario/criterios de inclusión; reserva subsiste. Ivanna confirma cobertura nacional y 2143 personas; no se añade edad de elegibilidad no declarada."
         },
         "2536": {
           "valor": "41",
-          "nota": "Ivanna confirma los cuatro porcentajes de diciembre. Ficha técnica capturada: 2143 casos, ±2,3%, CAWI, ponderación género/región/edad/nivel educativo/socioeconómico/último voto presidencial primera vuelta 2023, campo 2–11 diciembre. No declara universo etario/criterios de inclusión; reserva subsiste."
+          "nota": "Ivanna confirma los cuatro porcentajes de diciembre. Ficha técnica capturada: 2143 casos, ±2,3%, CAWI, ponderación género/región/edad/nivel educativo/socioeconómico/último voto presidencial primera vuelta 2023, campo 2–11 diciembre. No declara universo etario/criterios de inclusión; reserva subsiste. Ivanna confirma cobertura nacional y 2143 personas; no se añade edad de elegibilidad no declarada."
         },
         "2537": {
           "valor": "55",
-          "nota": "Ivanna confirma los cuatro porcentajes de diciembre. Ficha técnica capturada: 2143 casos, ±2,3%, CAWI, ponderación género/región/edad/nivel educativo/socioeconómico/último voto presidencial primera vuelta 2023, campo 2–11 diciembre. No declara universo etario/criterios de inclusión; reserva subsiste."
+          "nota": "Ivanna confirma los cuatro porcentajes de diciembre. Ficha técnica capturada: 2143 casos, ±2,3%, CAWI, ponderación género/región/edad/nivel educativo/socioeconómico/último voto presidencial primera vuelta 2023, campo 2–11 diciembre. No declara universo etario/criterios de inclusión; reserva subsiste. Ivanna confirma cobertura nacional y 2143 personas; no se añade edad de elegibilidad no declarada."
         },
         "2541": {
           "valor": "36.4",
@@ -7895,7 +7918,7 @@
           "nota": "Ivanna confirma imagen diciembre. No aporta redacción literal; reserva de pregunta subsiste."
         }
       },
-      "notas": "El rótulo MUESTRA TOTAL de OPSA no prueba por sí solo ausencia de filtro previo ni universo etario; se conserva antecedente AD713. No usar edad de muestra Analogías como criterio explícito de elegibilidad. No inferir universo Equipo Mide a partir de ponderación. Sin cierre automático de reservas no verificadas.",
+      "notas": "El rótulo MUESTRA TOTAL de OPSA no prueba por sí solo ausencia de filtro previo ni universo etario; se conserva antecedente AD713. No usar edad de muestra Analogías como criterio explícito de elegibilidad. No inferir universo Equipo Mide a partir de ponderación. Sin cierre automático de reservas no verificadas. Segunda ronda: conservar trazabilidad de las verificaciones aportadas; las fechas de campo no desplazan el mes nominal. No trasladar datos de OPSA AMBA/PBA ni QSocial 2025 a las series nacionales auditadas.",
       "reservas_adicionales_sustituidas": {
         "1604": [
           "Valor 59 en p.13 noviembre; edición mayo vinculada por N1 293 y convención documentada; no consta contraste explícito de desaprobación con el ejemplar propio de mayo."
@@ -7906,6 +7929,48 @@
         "1949": [
           "N2 AD componentes 43,1 y 16,4 frente a total registrado 59,6: no corregir ni deducir por suma"
         ]
+      }
+    },
+    "revision_visual_segunda_ronda": {
+      "fuente": "Respuesta de Ivanna y dos capturas OPSA; verificación externa de página oficial AtlasIntel; 15/12/2026 ART",
+      "opsa": {
+        "n1": 214,
+        "n2": [
+          693,
+          694,
+          713
+        ],
+        "universo_literal": "Población general, mayores de 18 años",
+        "muestra": 3031,
+        "perfil_edad": "16–20 (6%)",
+        "cobertura": "Nacional",
+        "campo": "15–23 septiembre de 2026",
+        "estado": "identidad_acreditada_con_reserva"
+      },
+      "synopsis": {
+        "n2": 470,
+        "mes": "Ago-26",
+        "posible_duplicado_de": 965,
+        "representacion_existente": [
+          965,
+          967
+        ]
+      },
+      "atlas": {
+        "n2": [
+          2453,
+          2454,
+          2459,
+          2460
+        ],
+        "mes": "Nov-26",
+        "muestra": 4063,
+        "margen": "±1%",
+        "publicacion": "2026-12-02",
+        "campo_transferido": "23–27/11/2026",
+        "campo_web_oficial": "25–29/11/2026",
+        "fuente": "https://atlasintel.org/poll/latam-pulse-argentina-november-2026-2026-12-02",
+        "estado": "reserva_campo_persiste"
       }
     }
   }
