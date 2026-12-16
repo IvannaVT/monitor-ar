@@ -430,6 +430,7 @@ footer a{color:var(--accent)}
   </div>
   <div class="evolc-box" data-evolc="indicadores"></div>
   <details class="det-fin" data-fin="indicadores"><summary>Fuentes y origen de los datos · <span class="det-fin-n" data-finn="indicadores"></span></summary>
+    <p class="source" id="fuentesCp">C-P Consultora es una consultora económica; informe propio sobre series oficiales de empleo e ingresos · medición única por serie (sin corte anterior comparable) · miles de puestos · no se promedian ni se comparan entre consultoras. La unidad miles de puestos corresponde a las series de empleo que la declaran; las demás mantienen su unidad original. <a href="https://c-pconsultora.com.ar/" target="_blank" rel="noopener">C-P Consultora ↗</a></p>
     <div class="upd-box" data-upd="indicadores"></div>
     <div class="evol-box" data-evol="indicadores"></div>
   </details>
@@ -1286,8 +1287,8 @@ footer a{color:var(--accent)}
   </details>
 </section>
 
-  <details class="nota-metod" id="notaUniversos"><summary>Nota metodológica · universos</summary><table><thead><tr><th>Universo</th><th>Fuente</th></tr></thead><tbody><tr><td>16+ en condiciones o habilitados para votar</td><td>CELAG (universo urbano; alguna edición 18+), Pulso Research, Vozna (con internet)</td></tr><tr><td>16+</td><td>Analogías (24 provincias), Isasi-Burdman, Proyección, Reale Dalla Torre, Zuban Córdoba (según corte), INNOVA (ciudades de Santa Fe y Rosario), OPSA (según edición, 16+ o 18+)</td></tr><tr><td>16+ con internet</td><td>Zentrix</td></tr><tr><td>16 a 75 años</td><td>Management &amp; Fit (cuotas, no probabilística)</td></tr><tr><td>18+</td><td>D’Alessio IROL/Berensztein, Explanans, Synopsis, CB Global Data (por jurisdicción)</td></tr><tr><td>18+ en condiciones de votar</td><td>QMonitor</td></tr><tr><td>18+ con internet</td><td>ESPOP (UdeSA)</td></tr><tr><td>18+ en centros urbanos</td><td>UTDT: ICG (ciudades de más de 10.000 hab.) e ICC (grandes centros urbanos)</td></tr><tr><td>En condiciones de votar</td><td>DC Consultores (país y CABA), Trends</td></tr><tr><td>Población adulta</td><td>AtlasIntel</td></tr><tr><td>Público o población general, sin edad</td><td>Opinaia, Giacobbe (según edición)</td></tr><tr><td>Hogares de CABA</td><td>IDECBA</td></tr><tr><td>No informado en el documento</td><td>Equipo Mide, Tendencias (UNLP) y algunas ediciones de Analogías, DC, ESPOP, Giacobbe, M&amp;F, Synopsis y Zuban</td></tr><tr><td>No es encuesta (menciones o publicaciones)</td><td>Reputación Digital, Ad Hoc, Radar Público, Sustantiva, C-P</td></tr></tbody></table></details>
-  <details class="nota-metod"><summary>Nota metodológica · mediciones</summary><p>CELAG, octubre 2026: 60,7% es valoración negativa (incluye regular mal), no una desaprobación binaria.</p><p>CELAG, octubre 2026: el 38,7% de aprobación incluye regular bien.</p><p>Equipo Mide: octubre 2026 es fuente secundaria (Perfil, Infoplatense); no se identificó edición de noviembre.</p><p>Diciembre es parcial (Equipo Mide y Pulso Research) y no reemplaza la comparación de noviembre. Pulso, imagen: pregunta literal no disponible. Sin serie comparable en los gráficos: Explanans (escala 1 a 10) y QSocial (solo serie interna; universo y campo no informados).</p></details>
+  <details class="nota-metod" id="notaUniversos"><summary>Nota metodológica · universos</summary><table><thead><tr><th>Universo</th><th>Fuente</th></tr></thead><tbody><tr><td>16+ en condiciones o habilitados para votar</td><td>CELAG (universo urbano; alguna edición 18+), Pulso Research, Vozna (con internet)</td></tr><tr><td>16+</td><td>Analogías (24 provincias), Isasi-Burdman, Proyección, Reale Dalla Torre, Zuban Córdoba (según corte), INNOVA (ciudades de Santa Fe y Rosario), OPSA (según edición, 16+ o 18+)</td></tr><tr><td>16+ con internet</td><td>Zentrix</td></tr><tr><td>16 a 75 años</td><td>Management &amp; Fit (cuotas, no probabilística)</td></tr><tr><td>18+</td><td>D’Alessio IROL/Berensztein, Explanans, Synopsis, CB Global Data (por jurisdicción)</td></tr><tr><td>18+ en condiciones de votar</td><td>QMonitor</td></tr><tr><td>18+ con internet</td><td>ESPOP (UdeSA)</td></tr><tr><td>18+ en centros urbanos</td><td>UTDT: ICG (ciudades de más de 10.000 hab.) e ICC (grandes centros urbanos)</td></tr><tr><td>En condiciones de votar</td><td>DC Consultores (país y CABA), Trends</td></tr><tr><td>Población adulta</td><td>AtlasIntel</td></tr><tr><td>Público o población general, sin edad</td><td>Opinaia, Giacobbe (según edición)</td></tr><tr><td>Hogares de CABA</td><td>IDECBA</td></tr><tr><td>No informado en el documento</td><td>Equipo Mide, Tendencias (UNLP) y algunas ediciones de Analogías, DC, ESPOP, Giacobbe, M&amp;F, Synopsis y Zuban</td></tr><tr><td>No es encuesta (menciones o publicaciones)</td><td>Reputación Digital, Ad Hoc, Radar Público, Sustantiva</td></tr><tr><td>No es encuesta (series económicas oficiales)</td><td>C-P Consultora</td></tr></tbody></table></details>
+  <details class="nota-metod"><summary>Nota metodológica · mediciones</summary><p id="metodoCp">C-P Consultora es una consultora económica; informe propio sobre series oficiales de empleo e ingresos · medición única por serie (sin corte anterior comparable) · miles de puestos · no se promedian ni se comparan entre consultoras. En los demás indicadores se conserva la unidad original.</p><p>CELAG, octubre 2026: 60,7% es valoración negativa (incluye regular mal), no una desaprobación binaria.</p><p>CELAG, octubre 2026: el 38,7% de aprobación incluye regular bien.</p><p>Equipo Mide: octubre 2026 es fuente secundaria (Perfil, Infoplatense); no se identificó edición de noviembre.</p><p>Diciembre es parcial (Equipo Mide y Pulso Research) y no reemplaza la comparación de noviembre. Pulso, imagen: pregunta literal no disponible. Sin serie comparable en los gráficos: Explanans (escala 1 a 10) y QSocial (solo serie interna; universo y campo no informados).</p></details>
   <details class="nota-metod" id="notaSecundaria"><summary>Nota metodológica · uso de fuentes secundarias</summary><div id="notaSecBody"></div></details>
 </main>
 
@@ -2062,7 +2063,7 @@ function renderEspecificas(){
   const cont=document.getElementById('preguntasEspecificas');if(!cont)return;
   if(!PREGUNTAS_ESPECIFICAS.length){cont.innerHTML='';return;}
   cont.innerHTML=`<details class="det-tab" style="margin-top:14px"><summary><b>Preguntas específicas fuera de los diez ejes</b> · ${PREGUNTAS_ESPECIFICAS.reduce((a,x)=>a+x.filas.length,0)} series</summary>
-    <div class="info-box" style="margin:10px 0;font-size:11px;line-height:1.55">Preguntas propias de una consultora que no equivalen a ninguno de los ejes y que no se fuerzan dentro de ellos: se conservan con su formulación y se leen por separado.${PREGUNTAS_ESPECIFICAS.some(x=>x.filas.some(f=>f.consultora==='C-P Consultora'))?'<br>'+esc(notaCp('% y puestos')):''}</div>
+    <div class="info-box" style="margin:10px 0;font-size:11px;line-height:1.55">Preguntas propias de una consultora que no equivalen a ninguno de los ejes y que no se fuerzan dentro de ellos: se conservan con su formulación y se leen por separado.</div>
     <div class="table-wrap"><table>
     <thead><tr><th>Bloque</th><th>Serie</th><th>Consultora</th><th>Filas</th></tr></thead>
     <tbody>${PREGUNTAS_ESPECIFICAS.map(x=>x.filas.map((f,i)=>
@@ -2392,8 +2393,6 @@ function renderDirigentesMosaico(box, meses, series) {
   box.insertAdjacentHTML('beforeend', `<div class="chart-wrap evolc-full"><div class="chart-head"><div>
     <h3>Imagen de otros dirigentes · evolución</h3><p>Mediciones por mes</p></div></div>${html}</div>`);
 }
-// Nota metodológica que acompaña toda mención de C-P Consultora (texto pedido el 14/12)
-function notaCp(unidad){return `C-P Consultora es una consultora económica; informe propio sobre series oficiales de empleo e ingresos · medición única por serie (sin corte anterior comparable) · ${unidad||'%'} · no se promedian ni se comparan entre consultoras`;}
 function renderEvolCharts(tab){
   const box=document.querySelector(`[data-evolc="${tab}"]`);if(!box)return;
   const pal=['var(--c1)','var(--c2)','var(--c3)','var(--c4)','var(--c5)','var(--c6)','var(--c7)','var(--c8)','var(--c9)'];
@@ -2421,7 +2420,7 @@ function renderEvolCharts(tab){
       const comun=parts[0].slice(0,pre).concat(parts[0].slice(parts[0].length-suf)).join(' · ');
       const etiq=parts.map(x=>x.slice(pre,x.length-suf).join(' · ').replace('Provincia de Buenos Aires','PBA').replace(' Capital)',' Cap.)'));
       const id=`evolc_${tab}_${gi}`;
-      box.insertAdjacentHTML('beforeend',`<div class="chart-wrap"><div class="chart-head"><div><h3>${esc(g.titulo.includes(' · C-P Consultora · ')?'C-P Consultora · '+g.titulo.split(' · C-P Consultora · ')[1]:(comun||g.titulo.split(' · ')[0])+' · '+mes.toLowerCase())}</h3><p>${g.glosa?esc(g.glosa)+' · ':''}medición única por serie (sin corte anterior comparable) · ${esc(uni||'valor')} · no se promedian ni se comparan entre consultoras</p></div></div>
+      box.insertAdjacentHTML('beforeend',`<div class="chart-wrap"><div class="chart-head"><div><h3>${esc(g.titulo.includes(' · C-P Consultora · ')?'C-P Consultora · '+g.titulo.split(' · C-P Consultora · ')[1]:(comun||g.titulo.split(' · ')[0])+' · '+mes.toLowerCase())}</h3>${cp?'':`<p>${g.glosa?esc(g.glosa)+' · ':''}medición única por serie (sin corte anterior comparable) · ${esc(uni||'valor')} · no se promedian ni se comparan entre consultoras</p>`}</div></div>
         <div class="chart-box" style="height:${Math.max(180,fs.length*30+40)}px"><canvas id="${id}"></canvas></div></div>`);
       chartRegistry[id]=new Chart(document.getElementById(id),{type:'bar',
         data:{labels:etiq,datasets:[{label:mes,data:fs.map(f=>f.celdas[mes].v),backgroundColor:fs.map((_,i)=>cv(pal[i%pal.length])+'99'),borderColor:fs.map((_,i)=>cv(pal[i%pal.length])),borderWidth:1,borderRadius:3}]},
@@ -2455,7 +2454,7 @@ function renderEvolCharts(tab){
     const tarjetas=cpResto.map(({f,c,tema})=>`<article class="dirigentes-tarjeta"><strong>${esc(f.etiqueta.split(' · ').slice(1).join(' · ')||f.etiqueta)}</strong>
       <div class="dirigentes-valor" title="${esc('N2 fila '+c.fila)}">${fmt(c.v,c.unidad)}${c.file_id?`<a class="evol-pdf" href="https://drive.google.com/file/d/${esc(c.file_id)}/view" target="_blank" rel="noopener" aria-label="Informe de C-P Consultora">↗</a>`:''}</div>
       <div class="evol-nota">${esc(tema)}${c.unidad&&c.unidad!=='%'&&!tema.includes(c.unidad)&&!f.etiqueta.includes(c.unidad)?' · '+esc(c.unidad):''}</div></article>`).join('');
-    box.insertAdjacentHTML('beforeend',`<div class="chart-wrap evolc-full"><div class="chart-head"><div><h3>C-P Consultora · otros indicadores de empleo e ingresos</h3><p>${esc(notaCp([...new Set(cpResto.map(x=>x.c.unidad||'%'))].join(' y ')))} · no es encuesta · <a href="https://c-pconsultora.com.ar/" target="_blank" rel="noopener">c-pconsultora.com.ar ↗</a></p></div></div><div class="dirigentes-mosaico">${tarjetas}</div></div>`);
+    box.insertAdjacentHTML('beforeend',`<div class="chart-wrap evolc-full"><div class="chart-head"><div><h3>C-P Consultora · otros indicadores de empleo e ingresos</h3></div></div><div class="dirigentes-mosaico">${tarjetas}</div></div>`);
   }
   cerrarMosaico(box);
 }
@@ -2486,8 +2485,7 @@ function renderEvol(){
           return `<td class="num" title="${esc(tip)}">${fmt(c.v)}${c.url_fuente?.startsWith('https://')?` <a class="evol-pdf" href="${esc(c.url_fuente)}" target="_blank" rel="noopener">↗</a>`:c.file_id&&!c.file_id.startsWith('No aplica')?` <a class="evol-pdf" href="https://drive.google.com/file/d/${esc(c.file_id)}/view" target="_blank" rel="noopener">↗</a>`:''}</td>`}).join('');
         const d=f.delta==null?'—':(f.delta>0?'+':'')+fmt(f.delta);
         return `<tr><td><strong>${esc(f.etiqueta)}</strong>${f.nota?`<div class="evol-nota">${esc(f.nota)}</div>`:''}</td>${tds}<td class="num">${d}</td><td><span class="evol-ev ev-${f.evidencia}">${f.evidencia}</span></td></tr>`}).join('');
-      const cp=g.titulo.includes('C-P Consultora')?`<p class="source">${esc(notaCp([...new Set(g.filas.flatMap(f=>Object.values(f.celdas).map(c=>c.unidad||'%')))].join(' y ')))}</p>`:'';
-      return `<div class="evol"><p class="sec">${esc(g.titulo)}</p>${cp}${g.nota?`<p class="source">${esc(g.nota)}</p>`:''}
+      return `<div class="evol"><p class="sec">${esc(g.titulo)}</p>${g.nota?`<p class="source">${esc(g.nota)}</p>`:''}
         <div class="table-wrap"><table><thead><tr><th>Serie</th>${head}<th class="num">Δ últ.</th><th>Evidencia</th></tr></thead><tbody>${rows}</tbody></table></div>
         <p class="source">Cada celda sale de la fila indicada de la base (pasar el mouse) · ↗ informe original · series intra-consultora: no se promedian · evidencia: ALTA ≥3 mediciones comparables, MEDIA 2, BAJA 1 o comparabilidad limitada.</p></div>`}).join('');
   });

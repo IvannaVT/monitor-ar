@@ -77,6 +77,13 @@ class RadarDataTests(unittest.TestCase):
                 i=self.D[t['eje']].index(next(m for m in self.D[t['eje']] if m.lower()==t['periodo']))
                 self.assertEqual(t['valor'],self.D[t['serie']][i])
 
+    def test_cp_nota_en_fuentes_y_metodologia(self):
+        html = (ROOT / 'index.html').read_text(encoding='utf-8')
+        self.assertEqual(html.count('C-P Consultora es una consultora económica; informe propio sobre series oficiales de empleo e ingresos'), 2)
+        self.assertIn('id="fuentesCp"', html)
+        self.assertIn('id="metodoCp"', html)
+        self.assertNotIn('notaCp(', html)
+
 
 class NormalizacionIndicadoresTests(unittest.TestCase):
     """El control que impide fusionar series distintas tiene que seguir fallando.
