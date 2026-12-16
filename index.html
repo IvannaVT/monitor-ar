@@ -414,7 +414,7 @@ footer a{color:var(--accent)}
     </div>
   </div>
   <div class="chart-wrap">
-    <div class="chart-head"><div><h3>Confianza del consumidor y en el Gobierno · Univ. Di Tella</h3><p>Sep-25 → Nov-26 · ICC nacional y regional hasta noviembre · ICG nacional hasta noviembre</p></div></div>
+    <div class="chart-head"><div><h3>Confianza del consumidor y en el Gobierno · Univ. Di Tella</h3><p><span id="rangoConfianza"></span> · ICC nacional y regional · ICG nacional</p></div></div>
     <p class="source" style="margin:8px 0 4px">Confianza del consumidor (ICC) · escala 0–100</p>
     <div class="chart-box med"><canvas id="chartICCICG"></canvas></div>
     <div class="legend" id="legendICCICG"></div>
@@ -1579,13 +1579,13 @@ function renderStaticTables(){
     const estCls=TIPCBA_ESTAC[i]>5?'up':TIPCBA_ESTAC[i]<0?'down':'';
     tb.innerHTML+=`<tr>
       <td class="num">${mes}</td>
-      <td class="num">${TIPCBA_VAR[i].toFixed(1)}</td>
-      <td class="num">${TIPCBA_IA[i].toFixed(1)}</td>
-      <td class="num">${TIPCBA_ACUM[i].toFixed(1)}</td>
-      <td class="num">${TIPCBA_BIENES[i].toFixed(1)}</td>
-      <td class="num">${TIPCBA_SERV[i].toFixed(1)}</td>
-      <td class="num ${estCls}">${TIPCBA_ESTAC[i].toFixed(1)}</td>
-      <td class="num">${TIPCBA_REG[i].toFixed(1)}</td>
+      <td class="num">${(TIPCBA_VAR[i]==null?'s/d':TIPCBA_VAR[i].toFixed(1))}</td>
+      <td class="num">${(TIPCBA_IA[i]==null?'s/d':TIPCBA_IA[i].toFixed(1))}</td>
+      <td class="num">${(TIPCBA_ACUM[i]==null?'s/d':TIPCBA_ACUM[i].toFixed(1))}</td>
+      <td class="num">${(TIPCBA_BIENES[i]==null?'s/d':TIPCBA_BIENES[i].toFixed(1))}</td>
+      <td class="num">${(TIPCBA_SERV[i]==null?'s/d':TIPCBA_SERV[i].toFixed(1))}</td>
+      <td class="num ${estCls}">${(TIPCBA_ESTAC[i]==null?'s/d':TIPCBA_ESTAC[i].toFixed(1))}</td>
+      <td class="num">${(TIPCBA_REG[i]==null?'s/d':TIPCBA_REG[i].toFixed(1))}</td>
     </tr>`;
   });
 })();
@@ -1931,7 +1931,7 @@ function renderOficiales(){
   const last=(axis,values)=>{for(let i=axis.length-1;i>=0;i--)if(values[i]!=null)return {mes:axis[i],valor:values[i],anterior:i>0?values[i-1]??null:null,mesAnterior:axis[i-1]};return {mes:'',valor:null,anterior:null};};
   const pct=v=>v==null?'s/d':fmt(v,'%');
   const row=(label,v,extra='')=>'<div class="kpi-sub-row"><span class="kpi-sub-lbl">'+esc(label)+'</span><span class="kpi-sub-val '+extra+'">'+esc(pct(v))+'</span></div>';
-  const publication=(serie,mes)=>{const x=ENCABEZADO.publicados.find(t=>t.serie===serie&&t.periodo===mes.toLowerCase());return x&&x.fecha?' · publicado '+x.fecha:'';};
+  const publication=(serie,mes)=>{const x=ENCABEZADO.publicados.find(t=>t.serie===serie&&t.periodo===mes.toLowerCase());return x&&x.fecha?' · '+x.fecha:'';};
   const nac=last(MIPC,IPC),caba=last(MINFL,IPCBA_FULL);
   const na=at(MIPCACUM,IPC_ACUM,nac.mes),ni=at(MIPCACUM,IPC_IA_9,nac.mes);
   const ca=at(MIPCACUM,IPCBA_ACUM_FULL,caba.mes),ci=at(MIPCACUM,IPCBA_IA_9,caba.mes);
@@ -1940,6 +1940,7 @@ function renderOficiales(){
   // no se reutiliza una cifra del mes anterior para completar el siguiente.
   render('kpiIPC','IPC Nacional','INDEC','IPC',nac,row('Núcleo',at(MIPC,window.__ipcNucleo||[],nac.mes))+row('Regulados',at(MIPC,window.__ipcRegulados||[],nac.mes))+row('Acumulado',na)+row('Interanual',ni,'ia'));
   render('kpiIPCBA','IPCBA CABA','IDECBA','IPCBA_FULL',caba,row('Bienes',at(TIPCBA_MES,TIPCBA_BIENES,caba.mes))+row('Servicios',at(TIPCBA_MES,TIPCBA_SERV,caba.mes))+row('Acumulado',ca)+row('Interanual',ci,'ia'));
+  set('rangoConfianza',MESI[0]+' → '+MESI[MESI.length-1]);
   const corte=META.corte.fecha, partes=corte.split('-');set('corteGeneral',partes[2]+'/'+partes[1]+'/'+partes[0]+' · corte general');set('cortePie','corte al '+partes.reverse().join('/'));
   set('rangoIPC',MINFL[0]+' → '+MINFL[MINFL.length-1]);set('rangoIPCacum',MIPCACUM[0]+' → '+MIPCACUM[MIPCACUM.length-1]);set('rangoIPCBAacum',MIPCACUM[0]+' → '+MIPCACUM[MIPCACUM.length-1]);
   const brecha=nac.mes===caba.mes&&nac.valor!=null&&caba.valor!=null?' · brecha IPCBA − IPC: '+fmt(Math.round((caba.valor-nac.valor)*10)/10)+' p.p.':' · períodos distintos; sin brecha';
@@ -1950,7 +1951,7 @@ function renderOficiales(){
 function renderKPIs(){
   const k=KPI.ICC,g=KPI.ICG,el=document.getElementById('kpiICC'),eg=document.getElementById('kpiICG');
   const iICC=MESI.indexOf(k.mes),mesAnterior=MESI[iICC-1];
-  const dC=k.var_oficial?k.var_oficial.valor:(k.valor!=null&&ICC[iICC-1]!=null?((k.valor/ICC[iICC-1]-1)*100):null);
+  const dC=k.var_oficial?k.var_oficial.valor:null;
   if(el)el.innerHTML=`<div class="kpi-label">ICC · ${esc(k.mes.toLowerCase())}</div><div class="kpi-num">${fmt(k.valor)}</div>
     <div class="kpi-meta"><span class="kpi-sub">UTDT CIF</span></div>
     <div class="kpi-subs"><div class="kpi-sub-row"><span class="kpi-sub-lbl">CABA</span><span class="kpi-sub-val">${fmt(ICC_CABA_13[iICC])}</span></div>
@@ -1964,7 +1965,7 @@ function renderKPIs(){
     <div class="kpi-sub-row"><span class="kpi-sub-lbl">Máx 12m</span><span class="kpi-sub-val">${fmt(g.max12)}</span></div>
     <div class="kpi-sub-row"><span class="kpi-sub-lbl">Mín 12m</span><span class="kpi-sub-val">${fmt(g.min12)}</span></div></div>`;}
   const src=document.getElementById('srcICCICG');
-  if(src)src.innerHTML=`ICC ${esc(k.mes)}: ${fmt(k.valor)} · campo 3–17 nov · <a href="https://www.utdt.edu/ver_nota_prensa.php?id_item_menu=6&id_nota_prensa=23683" target="_blank" rel="noopener">CIF/UTDT · cifras reproducidas de Perfil</a> · ICG ${esc(g.mes)}: ${fmt(g.valor)} (N2 fila 1788) · ICG may–oct desde N2 filas 1030–1034 y 1086 · UTDT / Poliarquía`;
+  if(src)src.textContent='ICC '+k.mes+': '+fmt(k.valor)+' · UTDT CIF · ICG '+g.mes+': '+fmt(g.valor)+' · UTDT Escuela de Gobierno';
   document.querySelectorAll('[data-bind="ICC_OCT_TL"]').forEach(e=>e.textContent=k.oct_pendiente?'s/d':fmt(ICC[MESI.indexOf('Oct-26')]));
 }
 /* ── GAP CONV–SL y SEMÁFORO: se dibujan desde radar_data.json ───── */
