@@ -50,3 +50,7 @@ Se adapta el contrato de los cinco paneles en una capa aditiva `OPINION_P2_REVIS
 ## Cierre documental transferido — 15/12/2026 21:23 ART
 
 Se incorpora al candidato la verificación de Claude: Isasi agosto 42/48, aprobación explícita, reserva de ratificación cerrada; Zubán septiembre 36,0 y Proyección junio 51,6 se mantienen con reserva. N2 2208 vinculado solo en candidato a N1 57 por evidencia visual p.13; AE y J del maestro siguen pendientes de autorización. Sin escrituras maestras ni promoción a producción.
+
+## Control de escrituras documentales — transferencia 21:34 ART
+
+Claude ejecutó cinco escrituras autorizadas de metadatos N2 (AD516, AD482, AD2208, J2208, AE2208); GPT las releyó y acreditó en el candidato. No cambia ningún porcentaje. Se mantienen las dos discrepancias de 0,1 pp; no se aprueba su publicación sin reserva. Se conserva el resultado anterior de CI 49684794668 (17 pruebas específicas y 9 regresiones) y se verifica nuevamente el candidato. Las identidades pendientes de Zentrix/QMonitor requieren acreditación por ola; se localizaron fichas y antecedentes sin promover series retrospectivas. Sin modificación de maestros por GPT ni despliegue.

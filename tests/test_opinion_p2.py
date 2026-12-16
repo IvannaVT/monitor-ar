@@ -101,6 +101,8 @@ class P2(unittest.TestCase):
         self.assertEqual(rows[2208]["fila_n1"],57)
         self.assertEqual(rows[2208]["fila_n1_anterior"],453)
         self.assertEqual(rows[2208]["resultado"],"51.6")
+        self.assertEqual(rows[2208]["metadatos_maestro_verificados"]["archivo_fuente_file_id"],"1OAbyxG5nvAWTKEnQhhZuqk5B2KuFfSjW")
+        self.assertEqual(rows[2208]["metadatos_maestro_verificados"]["muestra"],"1.236 casos efectivos; ±2,79%; 95%")
         self.assertEqual(rows[516]["resultado"],"36")
         self.assertEqual(rows[482]["resultado"],"39.8")
         self.assertTrue(all(rows[f].get("evidencia_cierre_documental") for f in (6,7,516,482,2208)))

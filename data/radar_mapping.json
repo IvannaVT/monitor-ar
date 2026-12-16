@@ -7392,7 +7392,7 @@
         "n1": 57,
         "id_ola": "Proyección|2026-06|N1:57",
         "relink_desde": 453,
-        "evidencia": "N1 57 y N2 482: informe junio; Claude 21:23 confirma N2 2208 en informe de junio p.13. Vínculo candidato; AE2208 sigue señalando julio y J2208 pendiente. No modifica maestros."
+        "evidencia": "N1 57 y N2 482/2208: informe propio junio; Claude 21:23 confirma p.13 y 21:34 acredita escrituras. GPT relee AE2208/J2208 y AD de las tres filas. Se conserva el vínculo anterior como antecedente de captura."
       },
       {
         "filas": [
@@ -7550,7 +7550,7 @@
         "N2 AD componentes 43,1 y 16,4 frente a total registrado 59,6: no corregir ni deducir por suma"
       ],
       "2208": [
-        "Cotejo Claude 15/12 21:23: junio p.13 gráfico principal 51,6 (12,9 + 38,7); barra mensual misma página 51,5, causa no acreditada. Mantener 51,6. N2 AE todavía referencia julio y J no informa muestra; propuestas de escritura pendientes."
+        "Cotejo Claude 15/12 21:23: junio p.13 gráfico principal 51,6 (12,9 + 38,7); barra mensual misma página 51,5, causa no acreditada. Mantener 51,6. AE y J corregidas con autorización de Ivanna, verificadas por GPT tras transferencia 21:34."
       ]
     },
     "alias_indicador": {
@@ -7657,7 +7657,7 @@
         },
         "482": {
           "valor": "39.8",
-          "evidencia": "Proyección junio p.13: positiva 39,8 (12,2 + 27,6); N=1236 según Claude. No se cambia N2."
+          "evidencia": "Proyección junio p.13: positiva 39,8 (12,2 + 27,6); N=1236 según Claude. AD482 aclarada con autorización y releída."
         },
         "516": {
           "valor": "36",
@@ -7665,7 +7665,12 @@
         },
         "2208": {
           "valor": "51.6",
-          "evidencia": "Proyección junio p.13: negativa 51,6 (12,9 + 38,7), barra 51,5. N=1236 según Claude. Vínculo técnico a N1 57; conservar reserva de discrepancia y correcciones N2 pendientes."
+          "evidencia": "Proyección junio p.13: negativa 51,6 (12,9 + 38,7), barra 51,5. N=1236 según Claude. N2 fuente junio y muestra corregidas y releídas; reserva numérica subsiste.",
+          "metadatos_maestro_verificados": {
+            "archivo_fuente_file_id": "1OAbyxG5nvAWTKEnQhhZuqk5B2KuFfSjW",
+            "muestra": "1.236 casos efectivos; ±2,79%; 95%",
+            "evidencia": "N2 J2208 y AE2208 releídas después de la transferencia de las 21:34"
+          }
         }
       },
       "reservas_cerradas": {
@@ -7676,13 +7681,35 @@
           "Ratificación visual Isasi agosto p.3 pendiente (42/48)"
         ]
       },
-      "escrituras_maestras_pendientes": [
+      "escrituras_maestras_pendientes": [],
+      "escrituras_maestras_verificadas_2134": [
         "AD516",
         "AD482",
         "AD2208",
         "J2208",
         "AE2208"
       ]
+    },
+    "revision_selectiva_retro": {
+      "estado": "pendiente_acreditacion_por_ola",
+      "Zentrix": {
+        "n1_fuente_serie": 331,
+        "n1_ediciones_localizadas": [
+          285,
+          46,
+          96
+        ],
+        "nota": "N1 confirma p.21 octubre y valores negativos 1545–1547 contrastados antes contra informes propios; gestión mayo 2281–2282 coincide con informe mayo. Positivas 1583–1587 provienen de evolución octubre; cinco posibles duplicados 1559–1563 conservados. No trasladar universo ni adjudicar edición por valor. No se localizó ficha nacional propia de agosto/septiembre en esta búsqueda N1."
+      },
+      "QMonitor": {
+        "n1_fuente_serie": 349,
+        "n1_ediciones_localizadas": [
+          293,
+          101,
+          169
+        ],
+        "nota": "N1 349 documenta convención de edición mes siguiente a rótulo de relevamiento; no asignar por fecha de campo. N2 2271/2272 cita contraste con informe mayo p.46. N1 julio y septiembre localizados; no acreditan por sí mismos todos los valores ni la identidad de producto en registros ambiguos."
+      }
     }
   }
 }

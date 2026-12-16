@@ -68,6 +68,8 @@ def cargar_captura():
         if numeric(o["resultado"])!=numeric(info["valor"]):
             raise ValueError(f"Cierre documental discrepa de captura: {f}")
         o["evidencia_cierre_documental"]=info["evidencia"]
+        if info.get("metadatos_maestro_verificados"):
+            o["metadatos_maestro_verificados"]=info["metadatos_maestro_verificados"]
         if "medida" in info:
             o["medida_anterior"]=o["medida"]
             o["medida"]=info["medida"]
