@@ -347,7 +347,7 @@ footer a{color:var(--accent)}
 
 <header class="site-header">
   <div class="header-inner">
-    <div class="logo">Monitor<span>AR</span><small>16 DIC 2026 · corte al 16/12</small></div>
+    <div class="logo">Monitor<span>AR</span><small id="corteGeneral">Cargando fecha de corte…</small></div>
     <div class="header-tools">
       <nav class="site-nav" aria-label="Monitores del sitio">
         <a class="site-nav-link" href="#caba" id="navCaba"><svg class="nav-lupa" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>CABA</a>
@@ -384,58 +384,37 @@ footer a{color:var(--accent)}
 <section class="panel active" id="tab-indicadores">
   <p class="sec">Panorama económico · Argentina</p>
   <div class="kpi-grid" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr))">
-    <!-- IPC Nacional -->
-    <div class="kpi highlight">
-      <div class="kpi-label">IPC Nacional · nov-26</div>
-      <div class="kpi-num">1,5%</div>
-      <div class="kpi-meta"><span class="arrow down">↓</span><span class="kpi-sub">INDEC · mensual · vs 2,2% oct · publicado 15/12</span></div>
-      <div class="kpi-subs">
-        <div class="kpi-sub-row"><span class="kpi-sub-lbl">Núcleo</span><span class="kpi-sub-val">1,4%</span></div>
-        <div class="kpi-sub-row"><span class="kpi-sub-lbl">Regulados</span><span class="kpi-sub-val">2,6%</span></div>
-        <div class="kpi-sub-row"><span class="kpi-sub-lbl">Acumulado ene–nov</span><span class="kpi-sub-val">28,3%</span></div>
-        <div class="kpi-sub-row"><span class="kpi-sub-lbl">Interanual</span><span class="kpi-sub-val ia">31,9%</span></div>
-      </div>
-    </div>
-    <!-- IPCBA CABA -->
-    <div class="kpi">
-      <div class="kpi-label">IPCBA CABA · nov-26</div>
-      <div class="kpi-num">1,6%</div>
-      <div class="kpi-meta"><span class="arrow down">↓</span><span class="kpi-sub">IDECBA · vs oct 1,9% · publicado 10/12</span></div>
-      <div class="kpi-subs">
-        <div class="kpi-sub-row"><span class="kpi-sub-lbl">Bienes</span><span class="kpi-sub-val">0,5%</span></div>
-        <div class="kpi-sub-row"><span class="kpi-sub-lbl">Servicios</span><span class="kpi-sub-val">2,3%</span></div>
-        <div class="kpi-sub-row"><span class="kpi-sub-lbl">Acumulado</span><span class="kpi-sub-val">28,1%</span></div>
-        <div class="kpi-sub-row"><span class="kpi-sub-lbl">Interanual</span><span class="kpi-sub-val ia">31,5%</span></div>
-      </div>
-    </div>
+    <!-- Indicadores oficiales: una sola fuente de valores, radar_data.json -->
+    <div class="kpi highlight" id="kpiIPC"><div class="kpi-label">IPC Nacional</div><div class="kpi-num">Cargando…</div></div>
+    <div class="kpi" id="kpiIPCBA"><div class="kpi-label">IPCBA CABA</div><div class="kpi-num">Cargando…</div></div>
     <!-- ICC e ICG: generados desde data/radar_data.json (KPI) -->
     <div class="kpi" id="kpiICC"></div>
     <div class="kpi" id="kpiICG"></div>
   </div>
   <div class="chart-wrap">
     <div class="chart-head">
-      <div><h3>Inflación mensual: país y Ciudad de Buenos Aires</h3><p>INDEC e IDECBA · Sep-25 → Nov-26 · líneas mensuales + media móvil 3 meses (punteada) · clic en leyenda para filtrar</p></div>
+      <div><h3>Inflación mensual: país y Ciudad de Buenos Aires</h3><p>INDEC e IDECBA · <span id="rangoIPC"></span> · líneas mensuales + media móvil 3 meses (punteada) · clic en leyenda para filtrar</p></div>
     </div>
     <div class="chart-box med"><canvas id="chartInflComp"></canvas></div>
     <div class="legend" id="legendInflComp"></div>
-    <p class="source">IPC INDEC nov-26: 1,5% (acum. 28,3% · i.a. 31,9%, publicado 15/12) · IPCBA nov-26: 1,6% (acum. 28,1% · i.a. 31,5%, publicado 10/12) · <a href="https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/12/ir_2026_2077.pdf" target="_blank" rel="noopener">IDECBA/GCBA · IR 2077</a> · brecha nov IPCBA − IPC: +0,1 p.p. · MM3: media móvil 3 meses</p>
+    <p class="source" id="fuenteIPC"></p>
   </div>
   <div class="cross-grid" style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
     <div class="chart-wrap" style="margin:0">
-      <div class="chart-head"><div><h3>Inflación país: en el año y en 12 meses</h3><p>INDEC · Ene-26 → Nov-26 · las dos líneas en la misma escala</p></div></div>
+      <div class="chart-head"><div><h3>Inflación país: en el año y en 12 meses</h3><p>INDEC · <span id="rangoIPCacum"></span> · las dos líneas en la misma escala</p></div></div>
       <div class="chart-box tall"><canvas id="chartInflNacAcumIA"></canvas></div>
       <div class="legend" id="legendInflNacAcumIA"></div>
-      <p class="source">Acum. ene-oct 2026: 26,3% · Interanual oct-26: 33,1% · INDEC</p>
+      <p class="source" id="fuenteIPCacum"></p>
     </div>
     <div class="chart-wrap" style="margin:0">
-      <div class="chart-head"><div><h3>Inflación en la Ciudad: en el año y en 12 meses</h3><p>IDECBA · Ene-26 → Nov-26 · las dos líneas en la misma escala</p></div></div>
+      <div class="chart-head"><div><h3>Inflación en la Ciudad: en el año y en 12 meses</h3><p>IDECBA · <span id="rangoIPCBAacum"></span> · las dos líneas en la misma escala</p></div></div>
       <div class="chart-box tall"><canvas id="chartInflCabaAcumIA"></canvas></div>
       <div class="legend" id="legendInflCabaAcumIA"></div>
-      <p class="source">Acum. ene-nov 2026: 28,1% · Interanual nov-26: 31,5% · IDECBA · Interanual disponible desde may-26</p>
+      <p class="source" id="fuenteIPCBAacum"></p>
     </div>
   </div>
   <div class="chart-wrap">
-    <div class="chart-head"><div><h3>Confianza del consumidor y en el Gobierno · Univ. Di Tella</h3><p>Sep-25 → Nov-26 · ICC nacional y regional hasta noviembre · ICG nacional hasta noviembre</p></div></div>
+    <div class="chart-head"><div><h3>Confianza del consumidor y en el Gobierno · Univ. Di Tella</h3><p><span id="rangoConfianza"></span> · ICC nacional y regional · ICG nacional</p></div></div>
     <p class="source" style="margin:8px 0 4px">Confianza del consumidor (ICC) · escala 0–100</p>
     <div class="chart-box med"><canvas id="chartICCICG"></canvas></div>
     <div class="legend" id="legendICCICG"></div>
@@ -1313,7 +1292,7 @@ footer a{color:var(--accent)}
 </main>
 
 <footer>
-  Monitor AR · corte al 16/12/2026 · datos: data/radar_data.json generado desde las bases · uso interno ·
+  Monitor AR · <span id="cortePie">corte pendiente de carga</span> · datos: data/radar_data.json generado desde las bases · uso interno ·
   <a href="https://ivannatravaini.netlify.app/metodologia" target="_blank">metodología ↗</a>
 </footer>
 
@@ -1600,13 +1579,13 @@ function renderStaticTables(){
     const estCls=TIPCBA_ESTAC[i]>5?'up':TIPCBA_ESTAC[i]<0?'down':'';
     tb.innerHTML+=`<tr>
       <td class="num">${mes}</td>
-      <td class="num">${TIPCBA_VAR[i].toFixed(1)}</td>
-      <td class="num">${TIPCBA_IA[i].toFixed(1)}</td>
-      <td class="num">${TIPCBA_ACUM[i].toFixed(1)}</td>
-      <td class="num">${TIPCBA_BIENES[i].toFixed(1)}</td>
-      <td class="num">${TIPCBA_SERV[i].toFixed(1)}</td>
-      <td class="num ${estCls}">${TIPCBA_ESTAC[i].toFixed(1)}</td>
-      <td class="num">${TIPCBA_REG[i].toFixed(1)}</td>
+      <td class="num">${(TIPCBA_VAR[i]==null?'s/d':TIPCBA_VAR[i].toFixed(1))}</td>
+      <td class="num">${(TIPCBA_IA[i]==null?'s/d':TIPCBA_IA[i].toFixed(1))}</td>
+      <td class="num">${(TIPCBA_ACUM[i]==null?'s/d':TIPCBA_ACUM[i].toFixed(1))}</td>
+      <td class="num">${(TIPCBA_BIENES[i]==null?'s/d':TIPCBA_BIENES[i].toFixed(1))}</td>
+      <td class="num">${(TIPCBA_SERV[i]==null?'s/d':TIPCBA_SERV[i].toFixed(1))}</td>
+      <td class="num ${estCls}">${(TIPCBA_ESTAC[i]==null?'s/d':TIPCBA_ESTAC[i].toFixed(1))}</td>
+      <td class="num">${(TIPCBA_REG[i]==null?'s/d':TIPCBA_REG[i].toFixed(1))}</td>
     </tr>`;
   });
 })();
@@ -1946,10 +1925,33 @@ const fmt=(v,u)=>v==null?'s/d':(typeof v==='number'?v.toLocaleString('es-AR',{ma
 const esc=t=>String(t??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const driveLink=id=>id?` · <a href="https://drive.google.com/file/d/${esc(id)}/view" target="_blank" rel="noopener">PDF ↗</a>`:'';
 let MES_SEL='Nov-26';
+function renderOficiales(){
+  const set=(id,text)=>{const el=document.getElementById(id);if(el)el.textContent=text;};
+  const at=(axis,values,mes)=>{const i=axis.indexOf(mes);return i<0?null:values[i]??null;};
+  const last=(axis,values)=>{for(let i=axis.length-1;i>=0;i--)if(values[i]!=null)return {mes:axis[i],valor:values[i],anterior:i>0?values[i-1]??null:null,mesAnterior:axis[i-1]};return {mes:'',valor:null,anterior:null};};
+  const pct=v=>v==null?'s/d':fmt(v,'%');
+  const row=(label,v,extra='')=>'<div class="kpi-sub-row"><span class="kpi-sub-lbl">'+esc(label)+'</span><span class="kpi-sub-val '+extra+'">'+esc(pct(v))+'</span></div>';
+  const publication=(serie,mes)=>{const x=ENCABEZADO.publicados.find(t=>t.serie===serie&&t.periodo===mes.toLowerCase());return x&&x.fecha?' · '+x.fecha:'';};
+  const nac=last(MIPC,IPC),caba=last(MINFL,IPCBA_FULL);
+  const na=at(MIPCACUM,IPC_ACUM,nac.mes),ni=at(MIPCACUM,IPC_IA_9,nac.mes);
+  const ca=at(MIPCACUM,IPCBA_ACUM_FULL,caba.mes),ci=at(MIPCACUM,IPCBA_IA_9,caba.mes);
+  const render=(id,label,source,serie,x,rows)=>{const el=document.getElementById(id);if(!el)return;const dir=x.anterior==null||x.valor==null||x.valor===x.anterior?'':x.valor<x.anterior?'down':'up';el.innerHTML='<div class="kpi-label">'+esc(label+' · '+x.mes.toLowerCase())+'</div><div class="kpi-num">'+esc(pct(x.valor))+'</div><div class="kpi-meta">'+(dir?'<span class="arrow '+dir+'">'+(dir==='down'?'↓':'↑')+'</span>':'')+'<span class="kpi-sub">'+esc(source+' · mensual'+(x.anterior==null?'':' · vs '+pct(x.anterior)+' '+x.mesAnterior.toLowerCase())+publication(serie,x.mes))+'</span></div><div class="kpi-subs">'+rows+'</div>';};
+  // Núcleo y regulados nacionales no tienen serie acreditada en el JSON actual:
+  // no se reutiliza una cifra del mes anterior para completar el siguiente.
+  render('kpiIPC','IPC Nacional','INDEC','IPC',nac,row('Núcleo',at(MIPC,window.__ipcNucleo||[],nac.mes))+row('Regulados',at(MIPC,window.__ipcRegulados||[],nac.mes))+row('Acumulado',na)+row('Interanual',ni,'ia'));
+  render('kpiIPCBA','IPCBA CABA','IDECBA','IPCBA_FULL',caba,row('Bienes',at(TIPCBA_MES,TIPCBA_BIENES,caba.mes))+row('Servicios',at(TIPCBA_MES,TIPCBA_SERV,caba.mes))+row('Acumulado',ca)+row('Interanual',ci,'ia'));
+  set('rangoConfianza',MESI[0]+' → '+MESI[MESI.length-1]);
+  const corte=META.corte.fecha, partes=corte.split('-');set('corteGeneral',partes[2]+'/'+partes[1]+'/'+partes[0]+' · corte general');set('cortePie','corte al '+partes.reverse().join('/'));
+  set('rangoIPC',MINFL[0]+' → '+MINFL[MINFL.length-1]);set('rangoIPCacum',MIPCACUM[0]+' → '+MIPCACUM[MIPCACUM.length-1]);set('rangoIPCBAacum',MIPCACUM[0]+' → '+MIPCACUM[MIPCACUM.length-1]);
+  const brecha=nac.mes===caba.mes&&nac.valor!=null&&caba.valor!=null?' · brecha IPCBA − IPC: '+fmt(Math.round((caba.valor-nac.valor)*10)/10)+' p.p.':' · períodos distintos; sin brecha';
+  set('fuenteIPC','IPC INDEC '+nac.mes+': '+pct(nac.valor)+' (acum. '+pct(na)+' · i.a. '+pct(ni)+publication('IPC',nac.mes)+') · IPCBA '+caba.mes+': '+pct(caba.valor)+' (acum. '+pct(ca)+' · i.a. '+pct(ci)+publication('IPCBA_FULL',caba.mes)+')'+brecha+' · MM3: media móvil 3 meses');
+  set('fuenteIPCacum','Acumulado '+nac.mes+': '+pct(na)+' · Interanual: '+pct(ni)+' · INDEC');
+  set('fuenteIPCBAacum','Acumulado '+caba.mes+': '+pct(ca)+' · Interanual: '+pct(ci)+' · IDECBA');
+}
 function renderKPIs(){
   const k=KPI.ICC,g=KPI.ICG,el=document.getElementById('kpiICC'),eg=document.getElementById('kpiICG');
   const iICC=MESI.indexOf(k.mes),mesAnterior=MESI[iICC-1];
-  const dC=k.var_oficial?k.var_oficial.valor:(k.valor!=null&&ICC[iICC-1]!=null?((k.valor/ICC[iICC-1]-1)*100):null);
+  const dC=k.var_oficial?k.var_oficial.valor:null;
   if(el)el.innerHTML=`<div class="kpi-label">ICC · ${esc(k.mes.toLowerCase())}</div><div class="kpi-num">${fmt(k.valor)}</div>
     <div class="kpi-meta"><span class="kpi-sub">UTDT CIF</span></div>
     <div class="kpi-subs"><div class="kpi-sub-row"><span class="kpi-sub-lbl">CABA</span><span class="kpi-sub-val">${fmt(ICC_CABA_13[iICC])}</span></div>
@@ -1958,12 +1960,12 @@ function renderKPIs(){
     <div class="kpi-sub-row"><span class="kpi-sub-lbl">${k.var_oficial?'Var. m/m oficial':'Var. m/m'} vs ${esc((mesAnterior||'').toLowerCase())}</span><span class="kpi-sub-val kpi-delta ${dC>0?'up':'down'}">${dC==null?'s/d':(dC>0?'+':'')+dC.toFixed(2).replace('.',',')+'%'}</span></div></div>`;
   if(eg){const vo=g.var_oficial,d=vo?vo.valor:null;
     eg.innerHTML=`<div class="kpi-label">ICG · ${esc(g.mes.toLowerCase())}</div><div class="kpi-num">${fmt(g.valor)}</div>
-    <div class="kpi-meta"><span class="kpi-delta ${d>0?'up':'down'}">${d==null?'':(d>0?'+':'')+d.toFixed(1).replace('.',',')+'%'}</span><span class="kpi-sub">m/m oficial · vs ${fmt(g.anterior)} oct-26 · UTDT Escuela de Gobierno</span></div>
+    <div class="kpi-meta"><span class="kpi-delta ${d>0?'up':'down'}">${d==null?'':(d>0?'+':'')+d.toFixed(1).replace('.',',')+'%'}</span><span class="kpi-sub">m/m oficial · vs ${fmt(g.anterior)} ${esc(MESI[MESI.indexOf(g.mes)-1]||'')} · UTDT Escuela de Gobierno</span></div>
     <div class="kpi-subs"><div class="kpi-sub-row"><span class="kpi-sub-lbl">Escala</span><span class="kpi-sub-val">0–5</span></div>
     <div class="kpi-sub-row"><span class="kpi-sub-lbl">Máx 12m</span><span class="kpi-sub-val">${fmt(g.max12)}</span></div>
     <div class="kpi-sub-row"><span class="kpi-sub-lbl">Mín 12m</span><span class="kpi-sub-val">${fmt(g.min12)}</span></div></div>`;}
   const src=document.getElementById('srcICCICG');
-  if(src)src.innerHTML=`ICC ${esc(k.mes)}: ${fmt(k.valor)} · campo 3–17 nov · <a href="https://www.utdt.edu/ver_nota_prensa.php?id_item_menu=6&id_nota_prensa=23683" target="_blank" rel="noopener">CIF/UTDT · cifras reproducidas de Perfil</a> · ICG ${esc(g.mes)}: ${fmt(g.valor)} (N2 fila 1788) · ICG may–oct desde N2 filas 1030–1034 y 1086 · UTDT / Poliarquía`;
+  if(src)src.textContent='ICC '+k.mes+': '+fmt(k.valor)+' · UTDT CIF · ICG '+g.mes+': '+fmt(g.valor)+' · UTDT Escuela de Gobierno';
   document.querySelectorAll('[data-bind="ICC_OCT_TL"]').forEach(e=>e.textContent=k.oct_pendiente?'s/d':fmt(ICC[MESI.indexOf('Oct-26')]));
 }
 /* ── GAP CONV–SL y SEMÁFORO: se dibujan desde radar_data.json ───── */
@@ -2175,8 +2177,9 @@ function renderEncabezado(){
       <div class="tl-dot"></div><div class="tl-date">${esc(t.fecha)}</div><div class="tl-icon">${t.icono}</div>
       <div class="tl-name">${esc(t.nombre)}</div><div class="tl-val ${t.clase_valor}">${t.valor==null?'s/d':fmt(t.valor)+(t.unidad||'')}</div>
       <div class="tl-period">${esc(t.periodo)}</div><div class="tl-src">${esc(t.fuente)}</div></div>`).join('');
+  const hoy=new Intl.DateTimeFormat('sv-SE',{timeZone:'America/Argentina/Buenos_Aires',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
   const prox=ENCABEZADO.proximos.map(c=>`<div class="tl-item ${c.clase}" title="${esc(c.metodo)}">
-      <div class="tl-dot"></div><div class="tl-upcoming-lbl">próximo</div><div class="tl-icon">${c.icono}</div>
+      <div class="tl-dot"></div><div class="tl-upcoming-lbl">${c.date_iso&&c.date_iso<hoy?'pendiente de dato':'próximo'}</div><div class="tl-icon">${c.icono}</div>
       <div class="tl-name">${esc(c.nombre)}</div><div class="tl-val neu">${esc(c.periodo)}</div>
       <div class="tl-period">${esc(c.fecha)}</div><div class="tl-src">${esc(c.fuente)}</div></div>`).join('');
   el.innerHTML=pub+'<div class="tl-divider"></div>'+prox;
@@ -2524,7 +2527,7 @@ document.querySelectorAll('.mes-btn').forEach(b=>b.addEventListener('click',()=>
 }));
 fetch('./data/radar_data.json',{cache:'no-store'})
   .then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json();})
-  .then(D=>{applyData(D);renderStaticTables();renderKPIs();renderEncabezado();renderRangos();renderTablaVar();renderSLEstudios();renderEvol();renderUpd();renderSec();renderNotaSec();renderCobertura();renderDestacados();renderCifras();renderOfiOpo();initTab('indicadores');applyHash();})
+  .then(D=>{applyData(D);window.__ipcNucleo=D.IPC_NUCLEO||[];window.__ipcRegulados=D.IPC_REGULADOS||[];renderOficiales();renderStaticTables();renderKPIs();renderEncabezado();renderRangos();renderTablaVar();renderSLEstudios();renderEvol();renderUpd();renderSec();renderNotaSec();renderCobertura();renderDestacados();renderCifras();renderOfiOpo();initTab('indicadores');applyHash();})
   .catch(err=>{console.error('Error cargando radar_data.json:',err);
     document.querySelector('.main-content').insertAdjacentHTML('afterbegin',`<p class="notice" style="color:var(--neg)">No se pudieron cargar los datos (data/radar_data.json): ${esc(err.message)}. Abrir el sitio desde un servidor (no como archivo local).</p>`);});
 

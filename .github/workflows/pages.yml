@@ -16,6 +16,13 @@ jobs:
       - uses: actions/checkout@v6
       - name: Comprobar contenido y preparar sitio público
         run: bash scripts/build_site.sh
+      - name: Conservar vista previa revisable (sin publicar)
+        if: github.event_name == 'pull_request'
+        uses: actions/upload-artifact@v4
+        with:
+          name: monitor-ar-preview
+          path: _site/
+          retention-days: 14
       - uses: actions/upload-pages-artifact@v4
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         with:

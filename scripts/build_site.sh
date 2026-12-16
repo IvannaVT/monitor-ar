@@ -21,11 +21,14 @@ python3 scripts/check_cifras.py
 python3 scripts/check_indicadores.py
 python3 scripts/check_sintaxis.py
 python3 -m unittest discover -s tests -p 'test_radar_data.py'
+python3 -m unittest discover -s tests -p 'test_indicadores_incrementales.py'
 
 echo "── Sitio público ──"
 rm -rf _site
 mkdir -p _site/data
 cp index.html monitor_ar.html monitor_leg.html radar_eeuu_2026.html espana_29n.html g20.html 404.html _site/
 cp data/indicadores.json data/radar_data.json data/caba_data.json data/espana_29n.json _site/data/
+
+python3 scripts/actualizar_indicadores.py --output _site/data/radar_data.json
 
 echo "_site/ generado con $(find _site -type f | wc -l) archivos"

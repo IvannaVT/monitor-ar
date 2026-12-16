@@ -1,0 +1,60 @@
+{
+  "rows": [
+    {
+      "metric": "IPC_NUCLEO",
+      "period": "2026-11",
+      "value": 1.4,
+      "source_url": "https://www.indec.gob.ar/uploads/informesdeprensa/ipc_12_26B18011914A.pdf",
+      "quality": "ALTA",
+      "producer": "INDEC",
+      "observed": "2026-12-16"
+    },
+    {
+      "metric": "IPC_REGULADOS",
+      "period": "2026-11",
+      "value": 2.6,
+      "source_url": "https://www.indec.gob.ar/uploads/informesdeprensa/ipc_12_26B18011914A.pdf",
+      "quality": "ALTA",
+      "producer": "INDEC",
+      "observed": "2026-12-16"
+    }
+  ],
+  "calendar": [
+    {
+      "modulo": "ICC",
+      "mes": "Dic-26",
+      "icono": "🎯",
+      "nombre": "ICC UTDT",
+      "periodo": "dic-26",
+      "fecha": "22 dic · estimado",
+      "fuente": "UTDT CIF",
+      "metodo": "Fecha estimada; no es confirmación de publicación",
+      "clase": "upcoming",
+      "date_iso": "2026-12-22"
+    },
+    {
+      "modulo": "ICG",
+      "mes": "Dic-26",
+      "icono": "🏛️",
+      "nombre": "ICG UTDT",
+      "periodo": "dic-26",
+      "fecha": "23 dic · estimado",
+      "fuente": "UTDT",
+      "metodo": "Fecha estimada; no es confirmación de publicación",
+      "clase": "upcoming",
+      "date_iso": "2026-12-23"
+    },
+    {
+      "modulo": "IPC Nación",
+      "mes": "Dic-26",
+      "icono": "📊",
+      "nombre": "IPC Nacional",
+      "periodo": "dic-26",
+      "fecha": "14 ene 2027 · 16:00",
+      "date_iso": "2027-01-14",
+      "fuente": "INDEC",
+      "metodo": "Calendario oficial de difusión INDEC",
+      "clase": "upcoming"
+    }
+  ]
+}

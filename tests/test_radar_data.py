@@ -57,13 +57,25 @@ class RadarDataTests(unittest.TestCase):
         fecha = date.fromisoformat(corte['fecha'])
         self.assertIn(f'corte al {fecha:%d/%m/%Y}', corte['etiqueta'])
         html = (ROOT / 'index.html').read_text(encoding='utf-8')
-        self.assertIn(f'corte al {fecha:%d/%m}</small>', html)
+        self.assertIn('id="corteGeneral"', html)
+        self.assertIn('META.corte.fecha', html)
 
     def test_html_no_trae_valores_embebidos(self):
         html = (ROOT / 'index.html').read_text(encoding='utf-8')
         self.assertIn("fetch('./data/radar_data.json'", html)
         self.assertNotIn('const IMG=', html)
         self.assertNotIn('const GESTION=', html)
+
+    def test_tarjetas_oficiales_dinamicas(self):
+        html = (ROOT / 'index.html').read_text(encoding='utf-8')
+        for node in ('kpiIPC','kpiIPCBA','fuenteIPC','fuenteIPCacum','fuenteIPCBAacum','corteGeneral','cortePie'):
+            self.assertIn('id="'+node+'"', html)
+        self.assertIn('renderOficiales();', html)
+        self.assertNotIn('Acum. ene-oct 2026: 26,3%', html)
+        for t in self.D['ENCABEZADO']['publicados']:
+            if t.get('serie') in ('IPC','IPCBA_FULL','ICC','ICG'):
+                i=self.D[t['eje']].index(next(m for m in self.D[t['eje']] if m.lower()==t['periodo']))
+                self.assertEqual(t['valor'],self.D[t['serie']][i])
 
 
 class NormalizacionIndicadoresTests(unittest.TestCase):
