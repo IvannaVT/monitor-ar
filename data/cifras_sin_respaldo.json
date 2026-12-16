@@ -42,6 +42,36 @@
       "seccion": "semáforo",
       "motivo": "No es un dato del tablero: es la cita de la cifra retirada el 18/11, dentro de la nota que explica por qué se retiró. Debe seguir visible para dejar rastro.",
       "pendiente": "ninguno"
+    },
+    {
+      "valor": "25,5",
+      "seccion": "voto · PASO",
+      "motivo": "La Sastrería, «¿PASO sí o PASO no?» (dic-26), lámina 2, verificada en el PDF. Sin ficha técnica y sin fila en Nivel 2.",
+      "pendiente": "cargar filas N2 La Sastrería PASO"
+    },
+    {
+      "valor": "13,7",
+      "seccion": "voto · PASO",
+      "motivo": "La Sastrería, «¿PASO sí o PASO no?» (dic-26), lámina 2, verificada en el PDF. Sin ficha técnica y sin fila en Nivel 2.",
+      "pendiente": "cargar filas N2 La Sastrería PASO"
+    },
+    {
+      "valor": "13,6",
+      "seccion": "voto · PASO",
+      "motivo": "La Sastrería, «¿PASO sí o PASO no?» (dic-26), lámina 2, verificada en el PDF. Sin ficha técnica y sin fila en Nivel 2.",
+      "pendiente": "cargar filas N2 La Sastrería PASO"
+    },
+    {
+      "valor": "31,9",
+      "seccion": "voto · PASO",
+      "motivo": "La Sastrería, «¿PASO sí o PASO no?» (dic-26), lámina 2, verificada en el PDF. Sin ficha técnica y sin fila en Nivel 2.",
+      "pendiente": "cargar filas N2 La Sastrería PASO"
+    },
+    {
+      "valor": "15,3",
+      "seccion": "voto · PASO",
+      "motivo": "La Sastrería, «¿PASO sí o PASO no?» (dic-26), lámina 2, verificada en el PDF. Sin ficha técnica y sin fila en Nivel 2.",
+      "pendiente": "cargar filas N2 La Sastrería PASO"
     }
   ]
 }
