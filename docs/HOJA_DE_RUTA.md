@@ -58,3 +58,7 @@ Claude ejecutó cinco escrituras autorizadas de metadatos N2 (AD516, AD482, AD22
 ## P2.4 — vinculaciones retrospectivas selectivas
 
 Acreditación parcial de Zentrix y QMonitor con evidencia ya registrada por edición: 11 observaciones vinculadas a N1 propio, 2 con reserva de valor/contraste, sin imputar fechas de campo. Se mantienen cinco posibles duplicados Zentrix y las olas sin evidencia directa suficiente. N1 293 presenta recuento histórico de 125 y alerta de 11 filas existentes de otros módulos; fuera de alcance de escritura. La revisión sigue abierta; no promover candidato ni sustituir histórico.
+
+## P2.4 — revisión visual de la titular
+
+Registrar las diez incidencias cotejadas, sin repetir auditoría. Se cierran reservas de ratificación de N2 1804 y 1604; AtlasIntel 2453/2454 recuperan pregunta literal pero mantienen reserva de campo. Pulso noviembre mantiene total publicado 59,6 y reserva de comparabilidad. OPSA imagen total confirmado por Ivanna, edad y antecedente de denominador pendientes; Synopsis temporalidad no inequívoca. Equipo Mide y Pulso diciembre: cifras confirmadas, universo/pregunta respectivamente no acreditados. Analogías ficha y fuente correctas verificadas; no inferir elegibilidad ni denominadores. QMonitor octubre valor ratificado, condición de votar no explicitada. Candidato aislado, sin cambios maestros/producción.

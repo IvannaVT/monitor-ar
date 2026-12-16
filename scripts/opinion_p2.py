@@ -81,6 +81,22 @@ def cargar_captura():
         if "medida" in info:
             o["medida_anterior"]=o["medida"]
             o["medida"]=info["medida"]
+    # Cotejo de la titular: mantener valor original y guardar evidencia de
+    # cada incidencia; solo transcribir pregunta cuando está en captura.
+    for f,info in cfg.get("verificaciones_visuales_ivanna",{}).get("filas",{}).items():
+        o=por_fila[int(f)]
+        if numeric(o["resultado"])!=numeric(info["valor"]):
+            raise ValueError(f"Cotejo visual discrepa de captura: {f}")
+        o["evidencia_visual_ivanna"]=info["nota"]
+        if "pregunta" in info:
+            o["pregunta_anterior"]=o["pregunta"]
+            o["pregunta"]=info["pregunta"]
+        cerradas=info.get("reservas_cerradas",[])
+        if not set(cerradas).issubset(o["reserva"]):
+            raise ValueError(f"Reserva visual no registrada: {f}")
+        if cerradas:
+            o["reservas_cerradas_visual"]=cerradas
+            o["reserva"]=[x for x in o["reserva"] if x not in cerradas]
     # Alias técnicos: los IDs originales se preservan; producto y medida siguen separados.
     for o in obs:
         aliases=cfg["alias_indicador"].get(o["serie"],{})

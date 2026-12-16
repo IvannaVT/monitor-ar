@@ -39,7 +39,7 @@ class Integral(unittest.TestCase):
         rows={x["fila"]:x for x in self.strict["auditoria"]}
         for f in (2512,2514,492,497,2516,2519,1182,1217,1803,1948,1950):
             self.assertTrue(rows[f]["id_ola"])
-        for f in (516,1804,1949,1183,2504,2505,1092):
+        for f in (516,1949,1183,2504,2505,1092):
             self.assertTrue(rows[f]["reserva"])
             self.assertNotEqual(rows[f]["estado_p2"],"candidato_sin_reserva")
         self.assertTrue(rows[2208]["reserva"])
@@ -59,7 +59,7 @@ class Integral(unittest.TestCase):
                 self.assertEqual(rows[f]["fila_n1"],n1)
                 self.assertEqual(rows[f]["fila_n1_anterior"],orig)
                 self.assertIn(rows[f]["estado_p2"],("candidato_sin_reserva","candidato_con_reserva"))
-        for f in (1546,1604):
+        for f in (1546,):
             self.assertEqual(rows[f]["estado_p2"],"candidato_con_reserva")
         self.assertEqual(rows[1546]["resultado"],"56.1")
         for f in (1545,1546,1583,2281,2282):
@@ -69,7 +69,21 @@ class Integral(unittest.TestCase):
         for f in (*range(1559,1564),1584,1548,1549,1586,1587,*range(1605,1613),*range(2273,2281),*range(2283,2291)):
             self.assertEqual(rows[f]["estado_p2"],"pendiente_identidad")
         pares=[x for x in self.v["PARES"]["pares"] if x["cons"] in ("Zentrix","QMonitor") and x["mes"]=="May-26"]
-        self.assertEqual({(x["cons"],x["panel"]) for x in pares},{("Zentrix","fav"),("Zentrix","des"),("QMonitor","fav")})
+        self.assertEqual({(x["cons"],x["panel"]) for x in pares},{("Zentrix","fav"),("Zentrix","des"),("QMonitor","fav"),("QMonitor","des")})
+    def test_revision_visual_ivanna(self):
+        rows={x["fila"]:x for x in self.strict["auditoria"]}
+        for f in (1804,1604):
+            self.assertEqual(rows[f]["estado_p2"],"candidato_sin_reserva")
+            self.assertTrue(rows[f]["evidencia_visual_ivanna"])
+        for f in (1949,1183,1092,1093,1094,1095,2534,2535,2536,2537,2541,2542,2453,2454,2459,2460):
+            self.assertEqual(rows[f]["estado_p2"],"candidato_con_reserva")
+        for f in (2453,2454):
+            self.assertEqual(rows[f]["pregunta"],"¿Apruebas o desapruebas el desempeño del presidente Javier Milei?")
+            self.assertNotIn("Pregunta literal no informada",rows[f]["reserva"])
+            self.assertIsNone(rows[f]["campo_inicio"])
+        self.assertEqual(rows[1949]["resultado"],"59.6")
+        self.assertEqual(rows[470]["estado_p2"],"pendiente_identidad")
+        self.assertFalse(rows[2534]["universo_acreditado"])
     def test_preview_determinista(self):
         self.assertEqual(self.result,i.adaptar(self.base,self.strict))
         h=i.render(self.result)

@@ -7572,16 +7572,16 @@
         "Cotejo Claude 15/12 21:23: septiembre p.7, 8 y 10 = 36,0; octubre p.12 cita 36,1 y delta −1,2. Sin corrección expresa ni redondeo acreditado; mantener 36,0."
       ],
       "1092": [
-        "N1 universo no especificado; universo N2 no contrastado contra el original"
+        "Ficha visual 24 provincias, 2863 casos, edades observadas 16–74; elegibilidad exacta y denominador por pregunta no expresados. "
       ],
       "1093": [
-        "N1 universo no especificado; universo N2 no contrastado contra el original"
+        "Ficha visual 24 provincias, 2863 casos, edades observadas 16–74; elegibilidad exacta y denominador por pregunta no expresados. "
       ],
       "1094": [
-        "N1 universo no especificado; valoración de escala 1–5"
+        "Ficha visual 24 provincias, 2863 casos, edades observadas 16–74; elegibilidad exacta y denominador por pregunta no expresados. Medida de valoración escala 1–5, separada de aprobación."
       ],
       "1095": [
-        "N1 universo no especificado; valoración de escala 1–5"
+        "Ficha visual 24 provincias, 2863 casos, edades observadas 16–74; elegibilidad exacta y denominador por pregunta no expresados. Medida de valoración escala 1–5, separada de aprobación."
       ],
       "1183": [
         "Universo N2 dice mayores de 18; no explicita condición de votar que figura en N1 y gestión; no emparejar sin verificación"
@@ -7589,14 +7589,8 @@
       "1546": [
         "Informe propio junio 56,1, autorizado 14/12; retrospectiva octubre 56,2. Valor original prevalece; diferencia 0,1 conservada para revisión de comparabilidad."
       ],
-      "1604": [
-        "Valor 59 en p.13 noviembre; edición mayo vinculada por N1 293 y convención documentada; no consta contraste explícito de desaprobación con el ejemplar propio de mayo."
-      ],
-      "1804": [
-        "N2 AD requiere confirmar visualmente 58,1 en p.3 del informe"
-      ],
       "1949": [
-        "N2 AD componentes 43,1 y 16,4 frente a total registrado 59,6: no corregir ni deducir por suma"
+        "Total negativo impreso 59,6 ratificado por captura. Componentes 43,1 + 16,4 = 59,5; diferencia de 0,1 sin explicación expresa. No sustituir total por suma. Comparabilidad BAJA N2 subsiste."
       ],
       "2208": [
         "Cotejo Claude 15/12 21:23: junio p.13 gráfico principal 51,6 (12,9 + 38,7); barra mensual misma página 51,5, causa no acreditada. Mantener 51,6. AE y J corregidas con autorización de Ivanna, verificadas por GPT tras transferencia 21:34."
@@ -7800,6 +7794,119 @@
       "2282": [
         "Campo no acreditado"
       ]
+    },
+    "verificaciones_visuales_ivanna": {
+      "fuente": "Revisión visual de Ivanna, respuesta a incidencias P2.4 del 15/12/2026; cinco capturas y confirmaciones textuales. No se modifican maestros ni se afirma relectura de los PDF completos.",
+      "filas": {
+        "470": {
+          "valor": "33.4",
+          "nota": "Ivanna confirma 'correcto' en incidencia 1; no explicita si el 33,4 corresponde a agosto o al promedio de 31 meses. Conservar identidad/temporalidad pendiente."
+        },
+        "693": {
+          "valor": "43",
+          "nota": "OPSA: el cotejo visual de Ivanna se refiere a imagen 43% de muestra total, no a gestión ni a edades. Mantener universo etario pendiente."
+        },
+        "694": {
+          "valor": "57",
+          "nota": "OPSA: el cotejo visual de Ivanna se refiere a imagen 43% de muestra total, no a gestión ni a edades. Mantener universo etario pendiente."
+        },
+        "713": {
+          "valor": "43",
+          "nota": "Ivanna confirma 43% imagen positiva sobre toda la muestra; captura rotulada MUESTRA TOTAL muestra 43 positiva y 57 negativa. AD713 anterior decía base con opinión formada: antecedente en conflicto, no sobrescribir maestro. Universo etario pendiente."
+        },
+        "1092": {
+          "valor": "38.9",
+          "nota": "Ficha técnica capturada: 2863 casos efectivos, IVR móvil y fijo, 24 provincias, campo 10–14 octubre, ±2,2% al 95%; grupos etarios observados 16–29,30–44,45–59,60–74. No expresa límite de elegibilidad ni denominadores por pregunta. Texto aportado confirma 38,9 positiva imagen, 31,5 positiva y 59,5 negativa valoración; no cita 56,7 negativa imagen. Fuente correcta 17cFXTzTZ--jC7cpCObgWJ86n7mUumsIb verificada por metadatos Drive."
+        },
+        "1093": {
+          "valor": "56.7",
+          "nota": "Ficha técnica capturada: 2863 casos efectivos, IVR móvil y fijo, 24 provincias, campo 10–14 octubre, ±2,2% al 95%; grupos etarios observados 16–29,30–44,45–59,60–74. No expresa límite de elegibilidad ni denominadores por pregunta. Texto aportado confirma 38,9 positiva imagen, 31,5 positiva y 59,5 negativa valoración; no cita 56,7 negativa imagen. Fuente correcta 17cFXTzTZ--jC7cpCObgWJ86n7mUumsIb verificada por metadatos Drive."
+        },
+        "1094": {
+          "valor": "31.5",
+          "nota": "Ficha técnica capturada: 2863 casos efectivos, IVR móvil y fijo, 24 provincias, campo 10–14 octubre, ±2,2% al 95%; grupos etarios observados 16–29,30–44,45–59,60–74. No expresa límite de elegibilidad ni denominadores por pregunta. Texto aportado confirma 38,9 positiva imagen, 31,5 positiva y 59,5 negativa valoración; no cita 56,7 negativa imagen. Fuente correcta 17cFXTzTZ--jC7cpCObgWJ86n7mUumsIb verificada por metadatos Drive."
+        },
+        "1095": {
+          "valor": "59.5",
+          "nota": "Ficha técnica capturada: 2863 casos efectivos, IVR móvil y fijo, 24 provincias, campo 10–14 octubre, ±2,2% al 95%; grupos etarios observados 16–29,30–44,45–59,60–74. No expresa límite de elegibilidad ni denominadores por pregunta. Texto aportado confirma 38,9 positiva imagen, 31,5 positiva y 59,5 negativa valoración; no cita 56,7 negativa imagen. Fuente correcta 17cFXTzTZ--jC7cpCObgWJ86n7mUumsIb verificada por metadatos Drive."
+        },
+        "1183": {
+          "valor": "53",
+          "nota": "Ivanna confirma 53% (incidencia 9); respuesta no transcribe condición de votar. Se conserva reserva específica de universo hasta acreditación inequívoca."
+        },
+        "1604": {
+          "valor": "59",
+          "nota": "Ivanna confirma 59% en ejemplar propio de mayo, incidencia 8; se cierra reserva de cotejo original."
+        },
+        "1804": {
+          "valor": "58.1",
+          "nota": "Ivanna confirma cotejo visual de p.3, desaprobación 58,1. Se cierra reserva de ratificación."
+        },
+        "1949": {
+          "valor": "59.6",
+          "nota": "Captura Brújula Social noviembre: total negativo impreso 59,6; mal 16,4, muy mal 43,1; positivo 34,0 (14,4 muy bien, 19,6 bien); NsNc 6,4. Suma de rótulos negativos 59,5, diferencia sin explicación expresa. Prevalece total impreso, no recalcular. Se conserva comparabilidad BAJA de N2."
+        },
+        "2453": {
+          "valor": "40.4",
+          "nota": "Captura p.8 Latam Pulse Noviembre 2026 Argentina: 40,4 apruebo, 57,2 desapruebo, 2,4 no sé. Pregunta literal acreditada; no se acredita campo ni ficha en esta captura.",
+          "pregunta": "¿Apruebas o desapruebas el desempeño del presidente Javier Milei?",
+          "reservas_cerradas": [
+            "Pregunta literal no informada"
+          ]
+        },
+        "2454": {
+          "valor": "57.2",
+          "nota": "Captura p.8 Latam Pulse Noviembre 2026 Argentina: 40,4 apruebo, 57,2 desapruebo, 2,4 no sé. Pregunta literal acreditada; no se acredita campo ni ficha en esta captura.",
+          "pregunta": "¿Apruebas o desapruebas el desempeño del presidente Javier Milei?",
+          "reservas_cerradas": [
+            "Pregunta literal no informada"
+          ]
+        },
+        "2459": {
+          "valor": "37",
+          "nota": "Ivanna confirma p.34 evolución de imagen para mes nominal noviembre: 37 positiva y 61 negativa; no reabre campo discrepante."
+        },
+        "2460": {
+          "valor": "61",
+          "nota": "Ivanna confirma p.34 evolución de imagen para mes nominal noviembre: 37 positiva y 61 negativa; no reabre campo discrepante."
+        },
+        "2534": {
+          "valor": "34",
+          "nota": "Ivanna confirma los cuatro porcentajes de diciembre. Ficha técnica capturada: 2143 casos, ±2,3%, CAWI, ponderación género/región/edad/nivel educativo/socioeconómico/último voto presidencial primera vuelta 2023, campo 2–11 diciembre. No declara universo etario/criterios de inclusión; reserva subsiste."
+        },
+        "2535": {
+          "valor": "52",
+          "nota": "Ivanna confirma los cuatro porcentajes de diciembre. Ficha técnica capturada: 2143 casos, ±2,3%, CAWI, ponderación género/región/edad/nivel educativo/socioeconómico/último voto presidencial primera vuelta 2023, campo 2–11 diciembre. No declara universo etario/criterios de inclusión; reserva subsiste."
+        },
+        "2536": {
+          "valor": "41",
+          "nota": "Ivanna confirma los cuatro porcentajes de diciembre. Ficha técnica capturada: 2143 casos, ±2,3%, CAWI, ponderación género/región/edad/nivel educativo/socioeconómico/último voto presidencial primera vuelta 2023, campo 2–11 diciembre. No declara universo etario/criterios de inclusión; reserva subsiste."
+        },
+        "2537": {
+          "valor": "55",
+          "nota": "Ivanna confirma los cuatro porcentajes de diciembre. Ficha técnica capturada: 2143 casos, ±2,3%, CAWI, ponderación género/región/edad/nivel educativo/socioeconómico/último voto presidencial primera vuelta 2023, campo 2–11 diciembre. No declara universo etario/criterios de inclusión; reserva subsiste."
+        },
+        "2541": {
+          "valor": "36.4",
+          "nota": "Ivanna confirma imagen diciembre. No aporta redacción literal; reserva de pregunta subsiste."
+        },
+        "2542": {
+          "valor": "61",
+          "nota": "Ivanna confirma imagen diciembre. No aporta redacción literal; reserva de pregunta subsiste."
+        }
+      },
+      "notas": "El rótulo MUESTRA TOTAL de OPSA no prueba por sí solo ausencia de filtro previo ni universo etario; se conserva antecedente AD713. No usar edad de muestra Analogías como criterio explícito de elegibilidad. No inferir universo Equipo Mide a partir de ponderación. Sin cierre automático de reservas no verificadas.",
+      "reservas_adicionales_sustituidas": {
+        "1604": [
+          "Valor 59 en p.13 noviembre; edición mayo vinculada por N1 293 y convención documentada; no consta contraste explícito de desaprobación con el ejemplar propio de mayo."
+        ],
+        "1804": [
+          "N2 AD requiere confirmar visualmente 58,1 en p.3 del informe"
+        ],
+        "1949": [
+          "N2 AD componentes 43,1 y 16,4 frente a total registrado 59,6: no corregir ni deducir por suma"
+        ]
+      }
     }
   }
 }
