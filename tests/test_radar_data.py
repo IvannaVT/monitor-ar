@@ -96,6 +96,12 @@ class RadarDataTests(unittest.TestCase):
         for label in ('Nota CELAG','Nota de lectura','Nota sobre huecos'):
             self.assertIn('data-nota-titulo="'+label+'"',html)
 
+    def test_nota_origen_semaforo_desplegable(self):
+        html = (ROOT / 'index.html').read_text(encoding='utf-8')
+        self.assertIn('id="notaOrigenSemaforo"',html)
+        self.assertIn('<summary>Ver fuentes y notas del semáforo</summary>',html)
+        self.assertIn('Semáforo generado desde data/radar_data.json:',html)
+
 
 class NormalizacionIndicadoresTests(unittest.TestCase):
     """El control que impide fusionar series distintas tiene que seguir fallando.
