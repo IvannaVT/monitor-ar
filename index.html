@@ -337,16 +337,17 @@ footer a{color:var(--accent)}
 }
 @media(max-width:420px){.site-header{padding:0 10px}.header-inner{gap:6px}.header-tools{gap:2px;min-width:0}.site-nav-link{padding:0 6px;font-size:12px}.logo{font-size:14px}.logo small{font-size:8.5px}.theme-btn{padding:4px 9px;min-height:30px}}
 @media(max-width:380px){.site-nav-link{padding:0 4px;font-size:11.5px}.logo{font-size:13px}.logo small{display:none}.theme-btn{padding:4px 8px}}
+#notaUniversos td{white-space:normal;overflow-wrap:anywhere}
 </style>
 
 <header class="site-header">
   <div class="header-inner">
-    <div class="logo">Monitor<span>AR</span><small>NOV 2026 · corte al 27/11</small></div>
+    <div class="logo">Monitor<span>AR</span><small>16 DIC 2026 · corte al 16/12</small></div>
     <div class="header-tools">
       <nav class="site-nav" aria-label="Monitores del sitio">
         <a class="site-nav-link" href="#caba" id="navCaba"><svg class="nav-lupa" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>CABA</a>
         <a class="site-nav-link" href="./monitor_leg.html"><span class="nl-l">Legis porteña</span><span class="nl-s">Legis</span></a>
-        <a class="site-nav-link" href="./espana_29n.html">29N</a>
+        <a class="site-nav-link" href="./g20.html">G20</a>
 
       </nav>
       <button class="theme-btn" onclick="toggleTheme()" aria-label="Cambiar entre modo claro y oscuro" title="Claro / oscuro">◐</button>
@@ -380,21 +381,21 @@ footer a{color:var(--accent)}
   <div class="kpi-grid" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr))">
     <!-- IPC Nacional -->
     <div class="kpi highlight">
-      <div class="kpi-label">IPC Nacional · oct-26</div>
-      <div class="kpi-num">2,2%</div>
-      <div class="kpi-meta"><span class="arrow up">↑</span><span class="kpi-sub">INDEC · mensual · vs 1,9% sep · publicado 12/11</span></div>
+      <div class="kpi-label">IPC Nacional · nov-26</div>
+      <div class="kpi-num">1,5%</div>
+      <div class="kpi-meta"><span class="arrow down">↓</span><span class="kpi-sub">INDEC · mensual · vs 2,2% oct · publicado 15/12</span></div>
       <div class="kpi-subs">
-        <div class="kpi-sub-row"><span class="kpi-sub-lbl">Núcleo</span><span class="kpi-sub-val">1,5%</span></div>
-        <div class="kpi-sub-row"><span class="kpi-sub-lbl">Regulados</span><span class="kpi-sub-val">2,9%</span></div>
-        <div class="kpi-sub-row"><span class="kpi-sub-lbl">Acumulado ene–oct</span><span class="kpi-sub-val">26,3%</span></div>
-        <div class="kpi-sub-row"><span class="kpi-sub-lbl">Interanual</span><span class="kpi-sub-val ia">33,1%</span></div>
+        <div class="kpi-sub-row"><span class="kpi-sub-lbl">Núcleo</span><span class="kpi-sub-val">1,4%</span></div>
+        <div class="kpi-sub-row"><span class="kpi-sub-lbl">Regulados</span><span class="kpi-sub-val">2,6%</span></div>
+        <div class="kpi-sub-row"><span class="kpi-sub-lbl">Acumulado ene–nov</span><span class="kpi-sub-val">28,3%</span></div>
+        <div class="kpi-sub-row"><span class="kpi-sub-lbl">Interanual</span><span class="kpi-sub-val ia">31,9%</span></div>
       </div>
     </div>
     <!-- IPCBA CABA -->
     <div class="kpi">
       <div class="kpi-label">IPCBA CABA · nov-26</div>
       <div class="kpi-num">1,6%</div>
-      <div class="kpi-meta"><span class="arrow down">↓</span><span class="kpi-sub">IDECBA · vs oct 1,9% · publicado 10/12 · IPC Nación nov pendiente</span></div>
+      <div class="kpi-meta"><span class="arrow down">↓</span><span class="kpi-sub">IDECBA · vs oct 1,9% · publicado 10/12</span></div>
       <div class="kpi-subs">
         <div class="kpi-sub-row"><span class="kpi-sub-lbl">Bienes</span><span class="kpi-sub-val">0,5%</span></div>
         <div class="kpi-sub-row"><span class="kpi-sub-lbl">Servicios</span><span class="kpi-sub-val">2,3%</span></div>
@@ -412,11 +413,11 @@ footer a{color:var(--accent)}
     </div>
     <div class="chart-box med"><canvas id="chartInflComp"></canvas></div>
     <div class="legend" id="legendInflComp"></div>
-    <p class="source">IPC INDEC: sep-25→oct-26 (2,2% oct · acum. 26,3% · i.a. 33,1%, publicado 12/11) · IPCBA nov-26: 1,6% (acum. 28,1% · i.a. 31,5%, publicado 10/12) · <a href="https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/12/ir_2026_2077.pdf" target="_blank" rel="noopener">IDECBA/GCBA · IR 2077</a> · brecha oct IPCBA − IPC: −0,3 p.p. · noviembre Nación pendiente · MM3: media móvil 3 meses</p>
+    <p class="source">IPC INDEC nov-26: 1,5% (acum. 28,3% · i.a. 31,9%, publicado 15/12) · IPCBA nov-26: 1,6% (acum. 28,1% · i.a. 31,5%, publicado 10/12) · <a href="https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/12/ir_2026_2077.pdf" target="_blank" rel="noopener">IDECBA/GCBA · IR 2077</a> · brecha nov IPCBA − IPC: +0,1 p.p. · MM3: media móvil 3 meses</p>
   </div>
   <div class="cross-grid" style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
     <div class="chart-wrap" style="margin:0">
-      <div class="chart-head"><div><h3>Inflación país: en el año y en 12 meses</h3><p>INDEC · Ene-26 → Oct-26 · las dos líneas en la misma escala</p></div></div>
+      <div class="chart-head"><div><h3>Inflación país: en el año y en 12 meses</h3><p>INDEC · Ene-26 → Nov-26 · las dos líneas en la misma escala</p></div></div>
       <div class="chart-box tall"><canvas id="chartInflNacAcumIA"></canvas></div>
       <div class="legend" id="legendInflNacAcumIA"></div>
       <p class="source">Acum. ene-oct 2026: 26,3% · Interanual oct-26: 33,1% · INDEC</p>
@@ -676,7 +677,7 @@ footer a{color:var(--accent)}
     </div>
   </div>
   <div id="tablaVar" style="margin-bottom:16px"></div>
-  <p class="source" style="margin:-8px 0 16px">Equipo Mide: octubre de 2026 es fuente secundaria; diciembre es el primer dato del mes y no hay edición de noviembre. CELAG (octubre 2026), 60,7% en gestión nacional negativa: valoración negativa (incluye regular mal). No es una pregunta de desaprobación binaria.</p>
+  <p class="source" style="margin:-8px 0 16px">CELAG oct: valoración negativa (incluye regular mal). Ver notas metodológicas.</p>
   <p class="source" style="margin-top:-8px;margin-bottom:16px">Tabla por variable desplegable · filas = consultoras · Δ = última medición vs. la anterior de la misma consultora · gestión ≠ imagen personal · preguntas distintas: no comparar niveles entre consultoras · * valor del Radar publicado sin fila en la base (pendiente de cargar)</p>
 
   <!-- ── CO-MOVIMIENTO IMAGEN–GESTIÓN (pares comparables, generado desde PARES) ── -->
@@ -714,7 +715,7 @@ footer a{color:var(--accent)}
     </div>
   </div>
   <div class="legend" id="legendParDes"></div>
-  <p class="source" style="margin:6px 0">CELAG (octubre 2026), 60,7%: valoración negativa (incluye regular mal). No es una pregunta de desaprobación binaria.</p>
+  <p class="source" style="margin:6px 0">CELAG oct: valoración negativa (incluye regular mal).</p>
   <div class="table-wrap" id="parTabDes" style="margin:8px 0 0"></div>
   <div class="source" id="parLecDes" style="margin:8px 0 14px"></div>
   <p class="source" style="margin:-6px 0 12px">Los huecos del gráfico son olas sin medición comparable (la tabla indica qué falta). Un hueco no se completa por diferencia ni por interpolación.</p>
@@ -1301,11 +1302,13 @@ footer a{color:var(--accent)}
   </details>
 </section>
 
+  <details class="nota-metod" id="notaUniversos"><summary>Nota metodológica · universos</summary><table><thead><tr><th>Universo</th><th>Fuente</th></tr></thead><tbody><tr><td>16+ en condiciones o habilitados para votar</td><td>CELAG (universo urbano; alguna edición 18+), Pulso Research, Vozna (con internet)</td></tr><tr><td>16+</td><td>Analogías (24 provincias), Isasi-Burdman, Proyección, Reale Dalla Torre, Zuban Córdoba (según corte), INNOVA (ciudades de Santa Fe y Rosario), OPSA (según edición, 16+ o 18+)</td></tr><tr><td>16+ con internet</td><td>Zentrix</td></tr><tr><td>16 a 75 años</td><td>Management &amp; Fit (cuotas, no probabilística)</td></tr><tr><td>18+</td><td>D’Alessio IROL/Berensztein, Explanans, Synopsis, CB Global Data (por jurisdicción)</td></tr><tr><td>18+ en condiciones de votar</td><td>QMonitor</td></tr><tr><td>18+ con internet</td><td>ESPOP (UdeSA)</td></tr><tr><td>18+ en centros urbanos</td><td>UTDT: ICG (ciudades de más de 10.000 hab.) e ICC (grandes centros urbanos)</td></tr><tr><td>En condiciones de votar</td><td>DC Consultores (país y CABA), Trends</td></tr><tr><td>Población adulta</td><td>AtlasIntel</td></tr><tr><td>Público o población general, sin edad</td><td>Opinaia, Giacobbe (según edición)</td></tr><tr><td>Hogares de CABA</td><td>IDECBA</td></tr><tr><td>No informado en el documento</td><td>Equipo Mide, Tendencias (UNLP) y algunas ediciones de Analogías, DC, ESPOP, Giacobbe, M&amp;F, Synopsis y Zuban</td></tr><tr><td>No es encuesta (menciones o publicaciones)</td><td>Reputación Digital, Ad Hoc, Radar Público, Sustantiva, C-P</td></tr></tbody></table></details>
+  <details class="nota-metod"><summary>Nota metodológica · mediciones</summary><p>CELAG, octubre 2026: 60,7% es valoración negativa (incluye regular mal), no una desaprobación binaria.</p><p>Equipo Mide: octubre 2026 es fuente secundaria (Perfil, Infoplatense); no se identificó edición de noviembre.</p></details>
   <details class="nota-metod" id="notaSecundaria"><summary>Nota metodológica · uso de fuentes secundarias</summary><div id="notaSecBody"></div></details>
 </main>
 
 <footer>
-  Monitor AR · nov-26 (corte al 27/11) · datos: data/radar_data.json generado desde las bases · uso interno ·
+  Monitor AR · corte al 16/12/2026 · datos: data/radar_data.json generado desde las bases · uso interno ·
   <a href="https://ivannatravaini.netlify.app/metodologia" target="_blank">metodología ↗</a>
 </footer>
 

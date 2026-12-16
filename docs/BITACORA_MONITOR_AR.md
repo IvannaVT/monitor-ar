@@ -53,3 +53,8 @@ Rama `feat/monitor-ar-esencial-20261216`. Sin fusión ni publicación.
 - Mide octubre (secundaria: Perfil 17/11 e Infoplatense 10/11; campo 28/10–6/11, n=1911): imagen 39/59; gestión 31/55 (regular 14 aparte). encuestas-argentinas lista el estudio solo con voto.
 - Mide diciembre (N2 2534–2537, informe propio): imagen 41/55; gestión 34/52. El informe no declara universo.
 - Sin edición de Mide de noviembre identificada. N1 y N2 sin cambios.
+
+### 16/12/2026 — Encabezado, G20 y notas (pedido de Ivanna)
+- Encabezado y pie: corte al 16/12/2026. IPC Nación nov-26 desde el informe de INDEC del 15/12: 1,5% mensual, 28,3% acumulado, 31,9% interanual; núcleo 1,4%, regulados 2,6%.
+- Botón 29N reemplazado por G20 (g20.html, en preparación). espana_29n.html se conserva publicada, sin botón.
+- Nuevas notas metodológicas: universos por fuente (según N2) y aclaraciones CELAG y Mide; texto visible reducido.
