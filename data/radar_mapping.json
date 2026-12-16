@@ -7511,6 +7511,49 @@
         "n1": 58,
         "id_ola": "Trends|2026-06|N1:58",
         "evidencia": "Relectura selectiva N1/N2: misma consultora, archivo y mes nominal del informe; no es nueva lectura del PDF."
+      },
+      {
+        "filas": [
+          1545,
+          1583,
+          2281,
+          2282
+        ],
+        "n1": 285,
+        "id_ola": "Zentrix|2026-05|N1:285",
+        "relink_desde": 331,
+        "evidencia": "N1 285 edición nacional mayo, ficha universo y resumen 35,6/59,7 y 32,2; N2 1545 confirma p.28 de mayo; N2 2281/2282 confirma p.13 del mismo informe (32,2/61,2). N1 331 acredita lectura p.21 octubre. Se preserva fuente retrospectiva y vínculo de edición."
+      },
+      {
+        "filas": [
+          1546
+        ],
+        "n1": 46,
+        "id_ola": "Zentrix|2026-06|N1:46",
+        "relink_desde": 331,
+        "evidencia": "N1 46 edición junio y ficha técnica; N2 AD1546 registra corrección autorizada 14/12 a 56,1 del informe propio frente a 56,2 de octubre. No se reabre el valor ni se cambia maestro."
+      },
+      {
+        "filas": [
+          1547,
+          1585
+        ],
+        "n1": 96,
+        "id_ola": "Zentrix|2026-07|N1:96",
+        "relink_desde": 331,
+        "evidencia": "N1 96 edición julio, resumen de imagen 30,9/58,5, ficha propia; N2 AD1547 p.27 confirma 58,5; N2 1585 y N1 331 acreditan lectura de serie p.21 octubre y metadatos julio."
+      },
+      {
+        "filas": [
+          1603,
+          1604,
+          2271,
+          2272
+        ],
+        "n1": 293,
+        "id_ola": "QMonitor|2026-05|N1:293",
+        "relink_desde": 349,
+        "evidencia": "N1 293 título QMonitor Resultados Mayo (consultora rotulada QSOCIAL; producto identificado por título), ficha p.8 y resumen 34/32/55; N2 2271/2272 confirma p.46 mayo; 1603/1604 p.13 noviembre, punto etiquetado abril y correspondencia de edición ya documentada N1 349. 1604 sin contraste explícito con valor del ejemplar mayo: reserva. No reclasifica los registros ambiguos de QSocial."
       }
     ],
     "alta": {
@@ -7542,6 +7585,12 @@
       ],
       "1183": [
         "Universo N2 dice mayores de 18; no explicita condición de votar que figura en N1 y gestión; no emparejar sin verificación"
+      ],
+      "1546": [
+        "Informe propio junio 56,1, autorizado 14/12; retrospectiva octubre 56,2. Valor original prevalece; diferencia 0,1 conservada para revisión de comparabilidad."
+      ],
+      "1604": [
+        "Valor 59 en p.13 noviembre; edición mayo vinculada por N1 293 y convención documentada; no consta contraste explícito de desaprobación con el ejemplar propio de mayo."
       ],
       "1804": [
         "N2 AD requiere confirmar visualmente 58,1 en p.3 del informe"
@@ -7691,7 +7740,7 @@
       ]
     },
     "revision_selectiva_retro": {
-      "estado": "pendiente_acreditacion_por_ola",
+      "estado": "acreditacion_parcial",
       "Zentrix": {
         "n1_fuente_serie": 331,
         "n1_ediciones_localizadas": [
@@ -7709,7 +7758,48 @@
           169
         ],
         "nota": "N1 349 documenta convención de edición mes siguiente a rótulo de relevamiento; no asignar por fecha de campo. N2 2271/2272 cita contraste con informe mayo p.46. N1 julio y septiembre localizados; no acreditan por sí mismos todos los valores ni la identidad de producto en registros ambiguos."
+      },
+      "lote_3": {
+        "fuente": "Relectura N1 285,46,96,293,101,169 y AD N2 1545–1549,1583–1587,1603–1612,2271–2290; sin nuevo cotejo visual",
+        "filas": [
+          1545,
+          1583,
+          2281,
+          2282,
+          1546,
+          1547,
+          1585,
+          1603,
+          1604,
+          2271,
+          2272
+        ],
+        "reserva_campo_cerrada": [
+          1545,
+          1546,
+          1583,
+          2281,
+          2282
+        ],
+        "nota": "Se retira exclusivamente la reserva de campo no acreditado en filas con ficha propia de ola acreditada. No se rellenan fechas de campo. Se mantiene fuente N1 anterior, el vínculo directo es a la edición original, no sustitución de archivo maestro. N1 101 julio QMonitor: gráficos no extraíbles y encabezado residual marzo; N1 169 septiembre sin universo/muestra; no promover 8 filas. N1 293 declara 125 pero registra advertencia 14/12 de solo 11 filas existentes de otros módulos; no corregir conteos ni recrear registros. Zentrix junio positiva/gestión y julio gestión sin confirmación directa; agosto y septiembre no se localizó ficha nacional en N1. Posibles duplicados 1559–1563 conservados."
       }
+    },
+    "reservas_cerradas_por_vinculo": {
+      "1545": [
+        "Campo no acreditado"
+      ],
+      "1546": [
+        "Campo no acreditado"
+      ],
+      "1583": [
+        "Campo no acreditado"
+      ],
+      "2281": [
+        "Campo no acreditado"
+      ],
+      "2282": [
+        "Campo no acreditado"
+      ]
     }
   }
 }

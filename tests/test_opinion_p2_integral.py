@@ -52,6 +52,24 @@ class Integral(unittest.TestCase):
         self.assertEqual(rows[1803]["fila_n1"],404)
         self.assertEqual(rows[1950]["fila_n1"],405)
         for f in (2612,2613,2614):self.assertEqual(rows[f]["estado_p2"],"retrospectiva_con_reserva")
+    def test_vinculos_retrospectivos_acotados(self):
+        rows={x["fila"]:x for x in self.strict["auditoria"]}
+        for n1,orig,fs in ((285,331,(1545,1583,2281,2282)),(46,331,(1546,)),(96,331,(1547,1585)),(293,349,(1603,1604,2271,2272))):
+            for f in fs:
+                self.assertEqual(rows[f]["fila_n1"],n1)
+                self.assertEqual(rows[f]["fila_n1_anterior"],orig)
+                self.assertIn(rows[f]["estado_p2"],("candidato_sin_reserva","candidato_con_reserva"))
+        for f in (1546,1604):
+            self.assertEqual(rows[f]["estado_p2"],"candidato_con_reserva")
+        self.assertEqual(rows[1546]["resultado"],"56.1")
+        for f in (1545,1546,1583,2281,2282):
+            self.assertIsNone(rows[f]["campo_inicio"])
+            self.assertNotIn("Campo no acreditado",rows[f]["reserva"])
+            self.assertEqual(rows[f]["reservas_cerradas_por_vinculo"],["Campo no acreditado"])
+        for f in (*range(1559,1564),1584,1548,1549,1586,1587,*range(1605,1613),*range(2273,2281),*range(2283,2291)):
+            self.assertEqual(rows[f]["estado_p2"],"pendiente_identidad")
+        pares=[x for x in self.v["PARES"]["pares"] if x["cons"] in ("Zentrix","QMonitor") and x["mes"]=="May-26"]
+        self.assertEqual({(x["cons"],x["panel"]) for x in pares},{("Zentrix","fav"),("Zentrix","des"),("QMonitor","fav")})
     def test_preview_determinista(self):
         self.assertEqual(self.result,i.adaptar(self.base,self.strict))
         h=i.render(self.result)

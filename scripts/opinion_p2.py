@@ -57,6 +57,14 @@ def cargar_captura():
                 o["fila_n1"]=g["n1"]
             o["id_ola"]=g["id_ola"]
             o["evidencia_identidad"]=g.get("evidencia","N1/N2 y archivo coincidentes en relectura selectiva 15/12")
+    # Cerrar solo reservas expresamente resueltas por ficha de edición propia.
+    # No rellenar campos históricos ni extrapolar universo/fecha de otra ola.
+    for f, cerradas in cfg.get("reservas_cerradas_por_vinculo",{}).items():
+        o=por_fila[int(f)]
+        if not o.get("id_ola") or not set(cerradas).issubset(o["reserva"]):
+            raise ValueError(f"Cierre de reserva sin evidencia o antecedente: {f}")
+        o["reservas_cerradas_por_vinculo"]=cerradas
+        o["reserva"]=[x for x in o["reserva"] if x not in cerradas]
     for f, reservas in cfg["reservas_adicionales"].items():
         o=por_fila[int(f)]
         o["reserva"]=list(dict.fromkeys(o["reserva"]+reservas))

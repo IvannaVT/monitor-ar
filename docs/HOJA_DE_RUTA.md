@@ -54,3 +54,7 @@ Se incorpora al candidato la verificación de Claude: Isasi agosto 42/48, aproba
 ## Control de escrituras documentales — transferencia 21:34 ART
 
 Claude ejecutó cinco escrituras autorizadas de metadatos N2 (AD516, AD482, AD2208, J2208, AE2208); GPT las releyó y acreditó en el candidato. No cambia ningún porcentaje. Se mantienen las dos discrepancias de 0,1 pp; no se aprueba su publicación sin reserva. Se conserva el resultado anterior de CI 49684794668 (17 pruebas específicas y 9 regresiones) y se verifica nuevamente el candidato. Las identidades pendientes de Zentrix/QMonitor requieren acreditación por ola; se localizaron fichas y antecedentes sin promover series retrospectivas. Sin modificación de maestros por GPT ni despliegue.
+
+## P2.4 — vinculaciones retrospectivas selectivas
+
+Acreditación parcial de Zentrix y QMonitor con evidencia ya registrada por edición: 11 observaciones vinculadas a N1 propio, 2 con reserva de valor/contraste, sin imputar fechas de campo. Se mantienen cinco posibles duplicados Zentrix y las olas sin evidencia directa suficiente. N1 293 presenta recuento histórico de 125 y alerta de 11 filas existentes de otros módulos; fuera de alcance de escritura. La revisión sigue abierta; no promover candidato ni sustituir histórico.
