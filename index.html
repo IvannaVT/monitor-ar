@@ -2177,8 +2177,9 @@ function renderEncabezado(){
       <div class="tl-dot"></div><div class="tl-date">${esc(t.fecha)}</div><div class="tl-icon">${t.icono}</div>
       <div class="tl-name">${esc(t.nombre)}</div><div class="tl-val ${t.clase_valor}">${t.valor==null?'s/d':fmt(t.valor)+(t.unidad||'')}</div>
       <div class="tl-period">${esc(t.periodo)}</div><div class="tl-src">${esc(t.fuente)}</div></div>`).join('');
+  const hoy=new Intl.DateTimeFormat('sv-SE',{timeZone:'America/Argentina/Buenos_Aires',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
   const prox=ENCABEZADO.proximos.map(c=>`<div class="tl-item ${c.clase}" title="${esc(c.metodo)}">
-      <div class="tl-dot"></div><div class="tl-upcoming-lbl">próximo</div><div class="tl-icon">${c.icono}</div>
+      <div class="tl-dot"></div><div class="tl-upcoming-lbl">${c.date_iso&&c.date_iso<hoy?'pendiente de dato':'próximo'}</div><div class="tl-icon">${c.icono}</div>
       <div class="tl-name">${esc(c.nombre)}</div><div class="tl-val neu">${esc(c.periodo)}</div>
       <div class="tl-period">${esc(c.fecha)}</div><div class="tl-src">${esc(c.fuente)}</div></div>`).join('');
   el.innerHTML=pub+'<div class="tl-divider"></div>'+prox;

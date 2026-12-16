@@ -43,3 +43,11 @@ class Automaticos(unittest.TestCase):
         for p in ('2027-01','2027-03'):
             with self.assertRaises(ValueError):
                 a.merge_snapshot(self.d,self.s,[{'metric':'ICC','period':p,'value':42}],'2026-12-16')
+
+    def test_metadata(self):
+        raw='<p>Próximo dato</p><p>22 de diciembre de 2026 (estimado)</p><p>Actualizado</p><p>19 de noviembre de 2026</p>'.encode()
+        self.assertEqual(a.metadata(raw),{'source_updated':'2026-11-19','next_date':'2026-12-22'})
+    def test_ipc_ia_uses_full_axis(self):
+        incoming=[{'metric':'IPC_IA','period':'2026-12','value':30}]
+        snap=a.merge_snapshot(self.d,self.s,incoming,'2027-01-14')
+        self.assertEqual(a.overlay(self.d,snap)['IPC_IA_9'][-1],30)

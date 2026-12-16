@@ -4,6 +4,8 @@ from datetime import date, datetime, timezone
 from pathlib import Path
 from urllib.request import Request, urlopen
 from urllib.parse import urlparse
+from html.parser import HTMLParser
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
 BASE = ROOT / 'data/radar_data.json'
@@ -78,16 +80,47 @@ def parse_csv(raw):
     if not out: raise ValueError('CSV vacío')
     return out
 
+class Text(HTMLParser):
+    def __init__(self):
+        super().__init__();self.parts=[];self.hidden=0
+    def handle_starttag(self,tag,attrs):
+        if tag in ('script','style'):self.hidden+=1
+    def handle_endtag(self,tag):
+        if tag in ('script','style'):self.hidden=max(0,self.hidden-1)
+    def handle_data(self,data):
+        if not self.hidden:self.parts.append(data)
+    def text(self):return ' '.join(' '.join(self.parts).split())
+
+def metadata(raw):
+    parser=Text();parser.feed(raw.decode('utf-8'));text=parser.text()
+    pattern=r'(\d{1,2}) de ('+'|'.join(SPANISH)+r') de (\d{4})'
+    # La fecha de actualización de la fuente no se interpreta como fecha oficial.
+    def read(field):
+        m=re.search(field+r'\s*'+pattern,text,re.I)
+        if not m:return None
+        return date(int(m[3]),SPANISH.index(m[2].lower())+1,int(m[1])).isoformat()
+    return {'source_updated':read('Actualizado'), 'next_date':read('Próximo dato')}
+
 def confidence():
-    result=[]
+    result=[];calendar=[]
     for k,slug in SLUGS.items():
         url='https://monitorargy.com/data/csv/'+slug+'.csv'
         raw=fetch(url)
-        for p,v in parse_csv(raw).items():
+        values=parse_csv(raw)
+        meta=metadata(fetch('https://monitorargy.com/serie/'+slug)) if k in ('ICC','ICG') else {}
+        latest=max(values)
+        for p,v in values.items():
             if p>='2026-01':
                 result.append({'metric':k,'period':p,'value':valid_value(k,v),'source_url':url,
-                               'sha256':hashlib.sha256(raw).hexdigest(),'quality':'MEDIA','producer':SOURCE[k[:3]]})
-    return result
+                               'sha256':hashlib.sha256(raw).hexdigest(),'quality':'MEDIA','producer':SOURCE[k[:3]],
+                               'source_updated':meta.get('source_updated') if p==latest else None})
+        if meta.get('next_date'):
+            p=next_month(latest);dt=meta['next_date']
+            calendar.append({'modulo':k,'mes':label(p),'icono':'🎯' if k=='ICC' else '🏛️',
+                             'nombre':k+' UTDT','periodo':label(p).lower(),'fecha':dt+' · estimado',
+                             'date_iso':dt,'fuente':SOURCE[k],'metodo':'Fecha estimada, no confirmada',
+                             'clase':'upcoming'})
+    return result,calendar
 
 def inflation(path):
     doc=json.loads(Path(path).read_text(encoding='utf-8'))
@@ -139,11 +172,11 @@ def merge_snapshot(base,old,incoming,observed):
         if k in ('ICC_VAR','ICG_VAR'):
             latest=max(iso(m) for m,vv in zip(merged['MESI'],merged[main]) if vv is not None)
         else:
-            ax,s=ROUTES[k][0]
-            latest=max((iso(m) for m,vv in zip(merged[ax],merged.get(s,[])) if vv is not None),default='2026-10')
+            latest=max((iso(m) for ax,s in ROUTES[k] for m,vv in zip(merged[ax],merged.get(s,[])) if vv is not None),default='2026-10')
         if current(merged,k,p) is not None or p<latest:continue
         if p>next_month(latest):raise ValueError('Hueco en '+k+' '+p)
         rows[k,p]={**r,'observed':observed}
+        merged=overlay(base,{'rows':list(rows.values()),'calendar':[]})
     return {'rows':sorted(rows.values(),key=lambda r:(r['period'],r['metric'])),'calendar':old.get('calendar',[])}
 
 def overlay(base,snapshot):
@@ -186,12 +219,12 @@ def overlay(base,snapshot):
         i=max(i for i,v in enumerate(d[s]) if v is not None);m=d[ax][i];v=d[s][i]
         if m.lower()!=t['periodo']:
             r=by[k,iso(m)]
-            t.update(valor=v,periodo=m.lower(),fecha=r.get('publication_date') or '',
+            t.update(valor=v,periodo=m.lower(),fecha=r.get('publication_date') or ('Actualizado '+r['source_updated'] if r.get('source_updated') else ''),
                      secundaria='',nota='Fuente original: '+SOURCE[k]+'; fecha exacta de publicación no acreditada' if not r.get('publication_date') else '')
         elif s=='ICG' and t.get('fecha','').startswith('campo'):
             t['fecha']=''
     # Fechas estimadas explícitas, nunca inventadas para meses posteriores.
-    cal=d['ENCABEZADO']['proximos']+snapshot.get('calendar',[])
+    cal=snapshot.get('calendar',[])+d['ENCABEZADO']['proximos']
     seen=set();proximos=[]
     for c in cal:
         key=(c['modulo'],c['mes'])
@@ -228,8 +261,14 @@ def main():
     ap.add_argument('--output')
     a=ap.parse_args();base=load(BASE);snap=load(SNAP)
     if a.refresh:
-        rows=(inflation(a.inflation) if a.inflation else [])+(confidence() if a.confidence else [])
-        snap=merge_snapshot(base,snap,rows,datetime.now(timezone.utc).date().isoformat())
+        rows=inflation(a.inflation) if a.inflation else []
+        cal=[]
+        if a.confidence:
+            incoming,cal=confidence();rows+=incoming
+        snap=merge_snapshot(base,snap,rows,datetime.now(ZoneInfo('America/Argentina/Buenos_Aires')).date().isoformat())
+        if cal:
+            # Conservar sólo la próxima fecha vigente por indicador.
+            snap['calendar']=[c for c in snap['calendar'] if c['modulo'] not in {x['modulo'] for x in cal}]+cal
         save(SNAP,snap)
     if a.output:save(a.output,overlay(base,snap))
 

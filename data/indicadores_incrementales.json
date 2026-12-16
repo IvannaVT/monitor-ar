@@ -29,7 +29,8 @@
       "fecha": "22 dic · estimado",
       "fuente": "UTDT CIF",
       "metodo": "Fecha estimada; no es confirmación de publicación",
-      "clase": "upcoming"
+      "clase": "upcoming",
+      "date_iso": "2026-12-22"
     },
     {
       "modulo": "ICG",
@@ -40,6 +41,19 @@
       "fecha": "23 dic · estimado",
       "fuente": "UTDT",
       "metodo": "Fecha estimada; no es confirmación de publicación",
+      "clase": "upcoming",
+      "date_iso": "2026-12-23"
+    },
+    {
+      "modulo": "IPC Nación",
+      "mes": "Dic-26",
+      "icono": "📊",
+      "nombre": "IPC Nacional",
+      "periodo": "dic-26",
+      "fecha": "14 ene 2027 · 16:00",
+      "date_iso": "2027-01-14",
+      "fuente": "INDEC",
+      "metodo": "Calendario oficial de difusión INDEC",
       "clase": "upcoming"
     }
   ]
