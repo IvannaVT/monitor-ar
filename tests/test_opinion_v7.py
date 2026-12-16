@@ -31,4 +31,13 @@ class V7(unittest.TestCase):
     def test_backwards_month(self): self.assertEqual(self.admitted([obs(1,mes_nominal=3),obs(2,mes_nominal=2),obs(3,mes_nominal=1)]),[])
     def test_one(self): self.assertEqual(self.admitted([obs(1)]),[])
 
+class Normalization(unittest.TestCase):
+    def test_no_inference(self):
+        from normalizar_opinion_v7 import normalize
+        x={"fila":1,"resultado":"40","mes_nominal":"1","anio":"2026"}
+        self.assertEqual(normalize({"observaciones":[x]},{}),[x])
+    def test_no_value_override(self):
+        from normalizar_opinion_v7 import normalize
+        with self.assertRaises(ValueError): normalize({"observaciones":[{"fila":1}]},{"1":{"resultado":"99"}})
+
 if __name__=="__main__": unittest.main()
