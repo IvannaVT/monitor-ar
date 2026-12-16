@@ -60,6 +60,17 @@ def cargar_captura():
     for f, reservas in cfg["reservas_adicionales"].items():
         o=por_fila[int(f)]
         o["reserva"]=list(dict.fromkeys(o["reserva"]+reservas))
+    # Evidencia transferida por Claude: verificar el valor original antes de
+    # ajustar solo la clasificación analítica del candidato, no la fuente N2.
+    cierre=cfg.get("cierre_documental_2123",{})
+    for f,info in cierre.get("filas",{}).items():
+        o=por_fila[int(f)]
+        if numeric(o["resultado"])!=numeric(info["valor"]):
+            raise ValueError(f"Cierre documental discrepa de captura: {f}")
+        o["evidencia_cierre_documental"]=info["evidencia"]
+        if "medida" in info:
+            o["medida_anterior"]=o["medida"]
+            o["medida"]=info["medida"]
     # Alias técnicos: los IDs originales se preservan; producto y medida siguen separados.
     for o in obs:
         aliases=cfg["alias_indicador"].get(o["serie"],{})

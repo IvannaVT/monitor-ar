@@ -91,9 +91,19 @@ class P2(unittest.TestCase):
         self.assertEqual(rows[471]["id_indicador"],"IMG_MILEI_POSITIVA_SYNOPSIS")
         for f in (998,1000,1002,1003,1008,1010,1012,1013,972,1567):
             self.assertEqual(rows[f]["estado_p2"],"excluido_duplicado")
-        for f in (6,7,516):
+        for f in (6,7):
+            self.assertEqual(rows[f]["estado_p2"],"candidato_sin_reserva")
+            self.assertEqual(rows[f]["medida"],"aprobacion_gestion")
+            self.assertEqual(rows[f]["medida_anterior"],"valoracion_gestion")
+        for f in (516,2208):
             self.assertEqual(rows[f]["estado_p2"],"candidato_con_reserva")
-        self.assertTrue(rows[2208]["reserva"])
+            self.assertTrue(rows[f]["reserva"])
+        self.assertEqual(rows[2208]["fila_n1"],57)
+        self.assertEqual(rows[2208]["fila_n1_anterior"],453)
+        self.assertEqual(rows[2208]["resultado"],"51.6")
+        self.assertEqual(rows[516]["resultado"],"36")
+        self.assertEqual(rows[482]["resultado"],"39.8")
+        self.assertTrue(all(rows[f].get("evidencia_cierre_documental") for f in (6,7,516,482,2208)))
         self.assertEqual(rows[2457]["mes_referencia"],"Oct-26")
         self.assertEqual(rows[2459]["mes_referencia"],"Nov-26")
         self.assertEqual(d["MI"][-1],"Dic-26")

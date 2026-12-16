@@ -39,10 +39,15 @@ class Integral(unittest.TestCase):
         rows={x["fila"]:x for x in self.strict["auditoria"]}
         for f in (2512,2514,492,497,2516,2519,1182,1217,1803,1948,1950):
             self.assertTrue(rows[f]["id_ola"])
-        for f in (6,7,516,1804,1949,1183,2504,2505,1092):
+        for f in (516,1804,1949,1183,2504,2505,1092):
             self.assertTrue(rows[f]["reserva"])
             self.assertNotEqual(rows[f]["estado_p2"],"candidato_sin_reserva")
         self.assertTrue(rows[2208]["reserva"])
+        self.assertEqual(rows[2208]["estado_p2"],"candidato_con_reserva")
+        self.assertEqual(self.v["GESTION"]["Isasi"]["aprob"][self.v["MG"].index("Ago-26")],42)
+        self.assertEqual(self.v["GESTION"]["Isasi"]["desaprob"][self.v["MG"].index("Ago-26")],48)
+        pares=[x for x in self.v["PARES"]["pares"] if x["cons"]=="Isasi" and x["mes"]=="Ago-26"]
+        self.assertEqual({(x["panel"],x["imagen"],x["gestion"],x["gap"]) for x in pares},{("fav",38,42,4),("des",46,48,2)})
         for f in (2375,2376,2526,2527,2528,2529):self.assertEqual(rows[f]["estado_p2"],"pendiente_identidad")
         self.assertEqual(rows[1803]["fila_n1"],404)
         self.assertEqual(rows[1950]["fila_n1"],405)

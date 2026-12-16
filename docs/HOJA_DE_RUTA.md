@@ -46,3 +46,7 @@ Decisión posterior de Ivanna: mes nominal de portada, no fecha original de publ
 ## Integración técnica de revisión — 15/12/2026
 
 Se adapta el contrato de los cinco paneles en una capa aditiva `OPINION_P2_REVISION` del JSON integral. No se modifica el histórico ni el HTML publicado. La revisión HTML autónoma permite ver cifras candidatas, auditoría, reservas y antecedentes separados. Se cotejaron identidades de 36 filas con N1/N2 (sin reabrir PDF); reservas y duplicados no autorizados se conservan. P2.4 técnica en revisión; P3 no cerrada: falta validación documental, revisión humana y adaptación definitiva al sitio tras decisiones de impacto. Sin despliegue.
+
+## Cierre documental transferido — 15/12/2026 21:23 ART
+
+Se incorpora al candidato la verificación de Claude: Isasi agosto 42/48, aprobación explícita, reserva de ratificación cerrada; Zubán septiembre 36,0 y Proyección junio 51,6 se mantienen con reserva. N2 2208 vinculado solo en candidato a N1 57 por evidencia visual p.13; AE y J del maestro siguen pendientes de autorización. Sin escrituras maestras ni promoción a producción.

@@ -7386,10 +7386,13 @@
       },
       {
         "filas": [
-          482
+          482,
+          2208
         ],
         "n1": 57,
-        "id_ola": "Proyección|2026-06|N1:57"
+        "id_ola": "Proyección|2026-06|N1:57",
+        "relink_desde": 453,
+        "evidencia": "N1 57 y N2 482: informe junio; Claude 21:23 confirma N2 2208 en informe de junio p.13. Vínculo candidato; AE2208 sigue señalando julio y J2208 pendiente. No modifica maestros."
       },
       {
         "filas": [
@@ -7522,14 +7525,8 @@
       "nota": "N1 456, X=2, Y=2207 y 2615; N2 2615 releída. Informe mayo, 1871 casos."
     },
     "reservas_adicionales": {
-      "6": [
-        "Ratificación visual Isasi agosto p.3 pendiente (42/48)"
-      ],
-      "7": [
-        "Ratificación visual Isasi agosto p.3 pendiente (42/48)"
-      ],
       "516": [
-        "Zubán septiembre: 36,0 original vs 36,1 retrospectivo, discrepancia abierta"
+        "Cotejo Claude 15/12 21:23: septiembre p.7, 8 y 10 = 36,0; octubre p.12 cita 36,1 y delta −1,2. Sin corrección expresa ni redondeo acreditado; mantener 36,0."
       ],
       "1092": [
         "N1 universo no especificado; universo N2 no contrastado contra el original"
@@ -7553,7 +7550,7 @@
         "N2 AD componentes 43,1 y 16,4 frente a total registrado 59,6: no corregir ni deducir por suma"
       ],
       "2208": [
-        "Proyección junio: 51,6 serie retrospectiva vs 51,5 nota del informe propio; no elegir"
+        "Cotejo Claude 15/12 21:23: junio p.13 gráfico principal 51,6 (12,9 + 38,7); barra mensual misma página 51,5, causa no acreditada. Mantener 51,6. N2 AE todavía referencia julio y J no informa muestra; propuestas de escritura pendientes."
       ]
     },
     "alias_indicador": {
@@ -7643,6 +7640,48 @@
         "Zentrix may–sep: fuente y ola no acreditadas, posibles duplicados",
         "MYF 2375 y PULSO 2376: sin fuente vinculada; no declarar duplicado sin autorización",
         "Isasi, Zubán y Proyección junio: reservas sin resolución documental"
+      ]
+    },
+    "cierre_documental_2123": {
+      "fuente": "Transferencia Claude aportada por Ivanna, 15/12/2026 21:23 ART; no se releyeron PDFs en GPT",
+      "filas": {
+        "6": {
+          "valor": "42",
+          "medida": "aprobacion_gestion",
+          "evidencia": "Isasi agosto p.3: 42 aprueba, 48 desaprueba, 10 no sabe. Cotejo visual Claude; se cierra reserva de ratificación."
+        },
+        "7": {
+          "valor": "48",
+          "medida": "aprobacion_gestion",
+          "evidencia": "Isasi agosto p.3: 42 aprueba, 48 desaprueba, 10 no sabe. Cotejo visual Claude; se cierra reserva de ratificación."
+        },
+        "482": {
+          "valor": "39.8",
+          "evidencia": "Proyección junio p.13: positiva 39,8 (12,2 + 27,6); N=1236 según Claude. No se cambia N2."
+        },
+        "516": {
+          "valor": "36",
+          "evidencia": "Septiembre p.7, 8 y 10: 36,0; octubre p.12: 36,1 y variación −1,2. Reserva subsiste; no reemplazar ni calcular variación."
+        },
+        "2208": {
+          "valor": "51.6",
+          "evidencia": "Proyección junio p.13: negativa 51,6 (12,9 + 38,7), barra 51,5. N=1236 según Claude. Vínculo técnico a N1 57; conservar reserva de discrepancia y correcciones N2 pendientes."
+        }
+      },
+      "reservas_cerradas": {
+        "6": [
+          "Ratificación visual Isasi agosto p.3 pendiente (42/48)"
+        ],
+        "7": [
+          "Ratificación visual Isasi agosto p.3 pendiente (42/48)"
+        ]
+      },
+      "escrituras_maestras_pendientes": [
+        "AD516",
+        "AD482",
+        "AD2208",
+        "J2208",
+        "AE2208"
       ]
     }
   }
