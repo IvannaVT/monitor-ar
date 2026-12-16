@@ -104,4 +104,4 @@ PR #111 fusionado en main (`bd94f0b547bf16af25a33c8ad46043f719f107fd`). Se prese
 
 ## 16/12/2026 — Leyenda del mosaico de PASO
 - PR #116 fusionado (a612ac3) y publicado; queda superada la nota «sin fusionar ni publicar».
-- Pedido de Ivanna: se quitó «Es interpretación de la consultora, no encuesta.»; la leyenda queda como «Análisis de escenarios de La Sastrería».
+- Pedido de Ivanna: se quitó «Es interpretación de la consultora, no encuesta.»; la leyenda queda como «Análisis de escenarios de La Sastrería». También se quitó «resumido».
