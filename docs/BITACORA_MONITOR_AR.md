@@ -131,3 +131,22 @@ Autorización de continuidad de Ivanna. Aplicados 22 vínculos de 9 ediciones me
 ### P2.4 — reanudación 16/12/2026, lote A2
 
 Se relee la matriz de 116 pendientes, grupo A2 (12), y N1 21/93/173/98, N2 142/143/383/1556/1578/1579/2498/2499. Coinciden archivos y ediciones nominales; no se reextraen PDF. Se vinculan 8 registros: Giacobbe mayo 142/143→21 (34,2/55), julio 1578/1556→93 (33,9/57,2), agosto 1579/383→173 (36,1/55,7); los seis conservan universo no acreditado. Rubikon julio 2498/2499→98 (43,1/55,6), se conserva comparabilidad BAJA y reserva por denominador entre quienes conocen al dirigente, no total (N1 98), y sumas ya registradas en N2 p.5. OPSA 693/694/713 ya vinculados con reserva: no repetir ni sumar al avance. Synopsis 470 mes mensual ratificado; posible duplicado de 965, ya representado por 965/967. Sigue pendiente, sin excluir definitivamente ni generar otra celda. Se espera pasar de 91 a 83 identidades pendientes y de 47 a 55 celdas con reserva; 159 sin reserva y 45 pares deberían permanecer. CI a verificar. Sin escrituras N1/N2, main, JSON/HTML público ni Netlify.
+
+**Validación A2:** commit `7cee32f2b1ad72dfc6b87293b9a3f0bc6cd9f255`, CI 49818866372 y precontrol 49818866398 exitosos. 22 pruebas P2, 9 regresiones, 5 archivos reproducibles; artefacto 17007859060. 323 observaciones: 159 sin reserva, 55 con reserva, 83 pendientes de identidad, 4 de mes nominal, 18 duplicados excluidos, 1 valor pendiente, 3 retrospectivas; 45 pares de 130 evaluados, 136 diferencias históricas, 0 colisiones. Histórico SHA-256 intacto. Main idéntico. A2 procesado (8 nuevos, 3 ya vinculados, 1 posible duplicado pendiente). Sin escrituras maestras ni despliegue.
+
+### Clasificación operativa de las 55 reservas — 16/12/2026
+
+Clasificación exhaustiva sobre auditoría del artefacto 17007859060, sin modificar estados ni levantar reservas. Cada registro aparece una sola vez (55/55). Propuestas sujetas a autorización de la titular:
+
+| Grupo | Causa | N | Filas N2 | Tratamiento propuesto |
+|---|---|---:|---|---|
+| R1 | Universo no informado | 26 | 142,143,383,1556,1578,1579,2152,2154,2291–2302,2504,2505,2534–2537 | No admitir estrictamente sin universo acreditado. |
+| R2 | Universo/denominador no homologado | 10 | 693,694,713,1092–1095,1183,2498,2499 | No homologar bases ni formar pares; Rubikon requiere evaluación de serie diferenciada. |
+| R3 | Identidad de producto | 2 | 340,341 | Confirmar CEIL-CONICET frente a M&F general; no fusionar. |
+| R4 | Comparabilidad longitudinal baja, causa registrada | 5 | 471,1337,1364,1835,1836 | Evaluar publicación individual con nota, sin afirmar continuidad ni autorizar pares automáticamente. |
+| R5 | Comparabilidad baja, causa sin especificar | 2 | 1229,1231 | Aclarar causa, medida y denominador; mantener reserva. |
+| R6 | Total publicado ratificado, comparabilidad baja | 1 | 1949 | Mantener 59,6; eventual publicación individual con nota, previa aprobación. |
+| R7 | Redacción literal no acreditada | 2 | 2541,2542 | Eventual presentación puntual con nota de pregunta no disponible; sin inventar redacción ni homologar. |
+| R8 | Discrepancia documental de valor/campo | 7 | 516,1546,2208,2453,2454,2459,2460 | Evaluar nota metodológica individual; prevalece valor acreditado y mes nominal. No completar campo. |
+
+Balance: 38 reservas estructurales (R1–R3), 2 por aclarar (R5), 15 susceptibles de decisión individual con nota (R4/R6/R7/R8). Ninguna autorización de publicación concedida por esta clasificación. No introducir datos con reserva en gráficos estrictos ni sumar pares/cambios longitudinales. Las 83 identidades pendientes, 4 meses, 1 valor y 3 retrospectivas constituyen asuntos distintos. Siguiente: decisión expresa sobre las 15 reservas puntuales y clasificación de las 136 diferencias históricas antes de preparar Deploy Preview; revisar impacto de cobertura y preservar antecedentes. No se requiere nueva revisión visual general.
