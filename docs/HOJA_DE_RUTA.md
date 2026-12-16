@@ -66,3 +66,7 @@ Registrar las diez incidencias cotejadas, sin repetir auditoría. Se cierran res
 ## P2.4 — segunda ronda de cotejo visual
 
 Synopsis agosto: mes confirmado; N2 470 posible duplicado de 965, conservar sin nueva celda. OPSA nacional septiembre: identidad de tres observaciones acreditada con N1 214, con reserva por universo declarado 18+ frente a estrato 16–20 y denominador de imagen. AtlasIntel: 4063 casos, publicación 02/12, noviembre nominal; discrepancia de fechas de campo 23–27 transferidas vs 25–29 web oficial, no completar. QMonitor octubre no se acredita con ficha de QSocial 2025. Equipo Mide nacional confirmado, edad no declarada. Candidato sin escrituras maestras ni despliegue; A1 continúa pendiente.
+
+## P2.4 — precisión de antecedentes OPSA y AtlasIntel
+
+Corrección de lectura del estrato OPSA 16–20: 8%, no 6%; distribución suma 99% por redondeo declarado. Mantener reserva etaria; no unir Monitor Socio Político nacional con AMBA ni Inseguridad Nº14. AtlasIntel octubre nominal corresponde a campo 5–9/11, 2364 casos y publicación 13/11, verificado en ficha oficial; noviembre nominal 4063 casos, reserva por PDF 23–27/11 (transcripción de Ivanna, PDF no accesible a GPT) vs web oficial 25–29/11. No reasignar meses ni modificar porcentajes. A1 pendiente.
