@@ -142,3 +142,4 @@ PR #111 fusionado en main (`bd94f0b547bf16af25a33c8ad46043f719f107fd`). Se prese
 - 17/12, ajustes (pedido de Ivanna): México sin «solo saludo»; PortMiami visible en todas las fechas; 10 ene precisa la cena con Xi en Miami. La tarjeta de US$ 24.900M queda sin cambios, pendiente de su decisión.
 - 17/12: Ivanna definió el texto de la tarjeta de US$ 24.900M (programa financiero, con rango de otras estimaciones). Pendiente cerrado.
 - 17/12: texto final de la tarjeta de US$ 24.900M, elegido por Ivanna (reemplaza al del rango).
+- 17/12: fuentes del pie de corrida (pedido de Ivanna).
