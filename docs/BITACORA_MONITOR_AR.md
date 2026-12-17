@@ -133,3 +133,9 @@ PR #111 fusionado en main (`bd94f0b547bf16af25a33c8ad46043f719f107fd`). Se prese
 
 ## 16/12/2026 — G20: sin menciones «para Hacienda» (pedido de Ivanna)
 - Se quitaron de la página G20. Publicado a pedido de Ivanna («Si»).
+
+## 17/12/2026 — G20: pasada de precisión (pedido de Ivanna)
+- Contador fijo 19/21, encuadres, ceros, FMI aprobado frente a swap contingente, EXIM, escenarios rotulados y fuentes enlazadas.
+- Reservas: US$ 24.900M figura como estimación privada por indicación de Ivanna; La Nación e Infobae lo atribuyen al programa financiero oficial. El 17/12 China informó que trabaja en prorrogar la tregua; el texto de 10 ene no lo recoge.
+- Sin abrir: AP (bloqueado) y Cancillería de Brasil (pide captcha).
+- Actualización 17/12: Ivanna aprobó corregir ambas reservas (programa financiero oficial con fuente Infobae; declaración china del 17/12 sumada). Publicado a su pedido.
