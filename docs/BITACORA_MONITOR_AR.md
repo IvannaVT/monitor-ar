@@ -121,3 +121,6 @@ PR #111 fusionado en main (`bd94f0b547bf16af25a33c8ad46043f719f107fd`). Se prese
 - Vencimientos 2027 (US$ 24.900M): estimación privada citada en prensa. Sin verificar: bilaterales de Lula, omisión de agenda urbana.
 - Incluye el reorden de «Intención de voto». Título «Qué se derrumbó en el G20», estética del sitio.
 - Publicado a pedido de Ivanna («subelo a la pagina»).
+
+## 16/12/2026 — G20: fuentes en el pie (pedido de Ivanna)
+- Pie «Fuentes» con 18 enlaces; se quitó «Las lecturas para Hacienda son análisis propio». Estado: sin publicar.
