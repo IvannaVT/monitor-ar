@@ -119,4 +119,5 @@ PR #111 fusionado en main (`bd94f0b547bf16af25a33c8ad46043f719f107fd`). Se prese
 - Reemplaza la página «En preparación» por la app de 3 módulos (React + Tailwind, archivo único).
 - La cobertura no suma lo «en carpeta» (YPF/EXIM, centro de cómputo): no paga vencimientos del Tesoro.
 - Vencimientos 2027 (US$ 24.900M): estimación privada citada en prensa. Sin verificar: bilaterales de Lula, omisión de agenda urbana.
-- Incluye el reorden de «Intención de voto». Estado: sin publicar.
+- Incluye el reorden de «Intención de voto». Título «Qué se derrumbó en el G20», estética del sitio.
+- Publicado a pedido de Ivanna («subelo a la pagina»).
