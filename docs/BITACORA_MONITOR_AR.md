@@ -126,4 +126,4 @@ PR #111 fusionado en main (`bd94f0b547bf16af25a33c8ad46043f719f107fd`). Se prese
 - Pie «Fuentes» en una oración, con el texto indicado por Ivanna; se quitó «Las lecturas para Hacienda son análisis propio». Publicado a pedido de Ivanna («si»).
 
 ## 16/12/2026 — G20: lugar junto a la fecha (pedido de Ivanna)
-- «14 y 15 de diciembre de 2026 · Doral, Miami». Estado: sin publicar.
+- «14 y 15 de diciembre de 2026 · Doral, Miami». Publicado a pedido de Ivanna («fusionar y publicar»).
