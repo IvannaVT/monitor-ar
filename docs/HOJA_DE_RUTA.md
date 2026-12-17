@@ -1,6 +1,6 @@
 # Monitor AR — hoja de ruta de imagen y gestión
 
-**Corte:** 16/12/2026. **Estado:** V7 autorizado; sincronización documental en PR separado. PR #108 incorporó la consolidación inicial; PR #109 incorporó una actualización parcial a main. El candidato P2 estricto permanece aislado y no es el código público. No se ha completado la implementación integral de las reglas V7. El estado de producción no se certifica en esta revisión.
+**Corte documental:** 17/12/2026. **Estado:** V7 autorizado con adenda permanente de acreditación por fuentes periodísticas del 17/12; sincronización documental en PR separado. PR #108 incorporó la consolidación inicial; PR #109 incorporó una actualización parcial a main. El candidato P2 estricto permanece aislado y no es el código público. No se ha completado la implementación integral de las reglas V7. El estado de producción no se certifica en esta revisión.
 
 Consultar [reglas metodológicas](REGLAS_METODOLOGICAS.md), [circuito de datos](MONITOR_AR_DATOS.md) y [bitácora](BITACORA_MONITOR_AR.md). No repetir la auditoría documental general.
 
@@ -29,7 +29,7 @@ Consultar [reglas metodológicas](REGLAS_METODOLOGICAS.md), [circuito de datos](
 
 Solo imagen presidencial, gestión y pares. No modificar bases maestras, diseño visual, economía, intención de voto, escucha social, inflación, Monitor LEG ni otros módulos; si una dependencia compartida requiere cambio fuera del alcance, elevarlo antes. Verificar que los paneles y tablas afectados se refieran a las mismas olas y fechas, y que los no afectados conserven sus datos.
 
-La futura implementación deberá impedir imputaciones sin mes nominal acreditado, emparejamientos sin universo o identidad suficiente y duplicados confirmados; conservar datos excluidos en auditoría. No resolver colisiones ni reservas por selección arbitraria. Comparar cobertura anterior y candidata y elevar las decisiones de publicación con reserva. Mantener los controles existentes, adaptando los que presuponen ejes hasta noviembre exclusivamente en el ámbito autorizado.
+La futura implementación deberá impedir imputaciones sin mes nominal acreditado, emparejamientos sin universo o identidad suficiente y duplicados confirmados; conservar datos excluidos en auditoría. Debe admitir tanto fuente primaria como secundaria periodística acreditada (máximo MEDIA), sin exigir PDF como condición única de elegibilidad. Verificar explícitamente la identificación del mes nominal por el medio (no fecha de campo/difusión), procedencia, suficiencia de evidencia, contradicciones, continuidad y pares. Los controles técnicos deberán distinguir falta de original de falta de evidencia. No habilitar ningún registro en bloque por esta adenda; documentar resultado del control individual. No resolver colisiones ni reservas por selección arbitraria. Comparar cobertura anterior y candidata y elevar las decisiones de publicación con reserva. Mantener los controles existentes, adaptando los que presuponen ejes hasta noviembre exclusivamente en el ámbito autorizado.
 
 ## Reanudación y mantenimiento
 
@@ -46,6 +46,7 @@ Retomar desde el primer paso pendiente, consultando la versión vigente y las re
 | 1 | Filtro único y pruebas de exclusión de duplicados en todos los generadores; Pulso 2377 → principal 1950. | GPT |
 | 1 | Excluir datos con inconsistencia temporal no resuelta (142,143,1206,1337,1364,1573,2152,2154); controlar mes nominal y colisiones sin promediar. | GPT |
 | 1 | Implementar umbral de tres olas consecutivas equivalentes, separar elegibilidad de reservas y admisión; unificar gestión positiva/negativa sin alterar instrumentos. | GPT |
+| 1 | Adecuar contrato de evidencia, filtros y pruebas para fuentes periodísticas (adenda 17/12): admitir sin PDF si cumplen requisitos, MEDIA como máximo, mes nominal explícito, procedencia trazable, sin contradicciones y controles de serie/pares. Evaluar impacto y candidatos sin alta duplicada; no cambiar generadores ni producción por esta sincronización documental. | GPT; Claude para conciliación de registros autorizada |
 | 1 | Sincronizar altas de diciembre ya registradas (Mide, Pulso, QSocial retrospectivo separado), sin dar altas repetidas; no sumar Pulso 2611 y componentes; validar elegibilidad antes de mostrar. Los tres IPC nacionales de noviembre, ya informados en N2, requieren integración en su propio módulo autorizado. | GPT |
 | 2 | Zentrix: cuatro pares desfavorables y tres cambios requieren acreditar identidad y continuidad; evitar preferencia automática por menor fila en pares positivos. | GPT, consulta selectiva a Claude solo si falta evidencia |
 | 2 | AtlasIntel septiembre: vincular 1203/1204 y 2455/2456 a ola acreditada (N1 304/382), distinguir ficha primaria de fuente retrospectiva, muestra y margen de error; no reauditar ni modificar porcentajes. | GPT |

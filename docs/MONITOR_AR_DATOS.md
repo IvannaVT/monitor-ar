@@ -38,7 +38,7 @@ Procesar solo archivos nuevos/modificados.Reutilizar extracciones.No enviar base
 
 ## Gobernanza y publicación de imagen–gestión · 14/12/2026 (antecedente actualizado por V7)
 
-Antecedente: el 14/12 se utilizaba publicación original acreditada como criterio. La decisión del 15/12 y los protocolos V7 del 16/12 lo sustituyen por el mes nominal acreditado de portada, sin exigir día exacto de publicación. Ver [reglas metodológicas](REGLAS_METODOLOGICAS.md). La implementación integral de elegibilidad, identidad de ola, reservas y exclusión transversal sigue pendiente; no confundir reglas aprobadas con controles efectivamente implementados.
+Antecedente: el 14/12 se utilizaba publicación original acreditada como criterio. La decisión del 15/12 y los protocolos V7 del 16/12 lo sustituyen por el mes nominal acreditado del informe, sin exigir día exacto de publicación. La adenda V7 del 17/12 admite acreditar la misma edición/ola por una fuente periodística que identifique expresamente el mes nominal, aun sin PDF original. Ver [reglas metodológicas](REGLAS_METODOLOGICAS.md). La implementación integral de elegibilidad, identidad de ola, reservas y exclusión transversal sigue pendiente; no confundir reglas aprobadas con controles efectivamente implementados.
 
 Circuito vigente a nivel técnico (ver también [actualización del 11/11](ACTUALIZACION-2026-11-11.md)):
 
@@ -62,12 +62,12 @@ Estos comandos son los controles versionados de referencia, no una constancia de
 
 ## Circuito operativo V7 — 16/12/2026
 
-**Autoridades y fuentes:** Drive (originales y maestros vigentes N1/N2), GitHub (reglas, código, hoja de ruta, bitácora), Netlify (validación y publicación del candidato autorizado). Las copias de contexto no sustituyen los maestros. La nomenclatura N1 = base_maestra_2026; N2 = nivel2_indicadores. Consultar encabezados vigentes y conciliar recuentos e IDs asociados antes y después de cada escritura. No publicar identificadores internos adicionales ni documentos restringidos en el repositorio público.
+**Autoridades y fuentes:** Drive (originales disponibles y maestros vigentes N1/N2), medios periodísticos identificables (vía secundaria permanente de acreditación desde el 17/12), GitHub (reglas, código, hoja de ruta, bitácora), Netlify (validación y publicación del candidato autorizado). Las copias de contexto no sustituyen los maestros. La nomenclatura N1 = base_maestra_2026; N2 = nivel2_indicadores. Consultar encabezados vigentes y conciliar recuentos e IDs asociados antes y después de cada escritura. No publicar identificadores internos adicionales ni documentos restringidos en el repositorio público.
 
 | Etapa | Responsable | Entregable/permiso |
 | --- | --- | --- |
 | Relevamiento secundario | GPT | Candidatos cotejados con N1/N2 en solo lectura. |
-| Detección de originales, lunes 08:37 ART | Claude | Propuesta incremental sin escritura automática; incorpora las propuestas de GPT recibidas. |
+| Detección de originales, lunes 08:37 ART | Claude | Propuesta incremental sin escritura automática; incorpora las propuestas de GPT recibidas, incluidas fuentes periodísticas acreditadas aunque no haya PDF disponible. |
 | Aprobación del lote | Ivanna | Altas, correcciones y mejoras de acreditación individualizadas. |
 | Escritura y verificación | Claude | Solo celdas autorizadas; relectura, conciliación N1–N2, registro de diferencias. |
 | Integración técnica | GPT | Extractos, mapping, generadores, JSON reproducible; rama y PR. |
@@ -77,6 +77,8 @@ Estos comandos son los controles versionados de referencia, no una constancia de
 El horario de GPT se define en su tarea; esta sincronización no crea ni modifica automatizaciones. Claude puede intervenir técnicamente o GPT escribir en maestros solo por delegación expresa, sin superposición. Si no hay novedades, informar el corte, sin generar despliegues. Las auditorías documentales se concentran en Claude; las técnicas y metodológicas en GPT. Controles incrementales por lote y revisión selectiva trimestral (enero, abril, julio, octubre, trimestre previo), sin reprocesar todo el archivo.
 
 ### Fuentes secundarias acordadas (GPT)
+
+**Actualización permanente V7 — 17/12/2026:** los medios periodísticos identificables que difundan resultados atribuidos explícitamente a una consultora son una vía admisible de acreditación y publicación, no solo una pista para buscar originales. Máximo MEDIA. Registrar URL, medio, fecha de difusión, consultora/producto, identidad de ola, mes nominal explícito con año, indicador, categoría, valor y unidad, junto con evidencia metodológica suficiente (pregunta, universo, denominador y método según requisitos aplicables). No confundir campo ni difusión con mes nominal. Ausencia de PDF sin otra reserva no bloquea por sí sola; contradicciones no resueltas o evidencia insuficiente sí bloquean. No exime continuidad, equivalencia, condiciones de pares ni autorización de publicación. La lista siguiente es de fuentes secundarias de monitoreo acordadas, no una lista cerrada de diarios autorizados.
 
 - encuestas-argentinas.com
 - radar.electolab.com
@@ -88,11 +90,11 @@ El horario de GPT se define en su tarea; esta sincronización no crea ni modific
 - mapadeladeuda.ar/brecha
 - empresas.fund.ar
 
-Evaluar la naturaleza de cada indicador; completar series existentes solo cuando proceda. Registrar acceso, fecha de consulta, enlace, fuente original identificada, mes nominal o pendiente, valor, pregunta/categoría, denominador y reserva cuando consten. Evidencia secundaria máxima MEDIA. No presentar como consultada una fuente inaccesible. Derivar originales localizados a Claude. No crear otra observación al recibir el original de una ola ya registrada.
+Evaluar la naturaleza de cada indicador; completar series existentes solo cuando proceda. Registrar acceso, fecha de consulta, enlace, fuente original identificada, mes nominal o pendiente, valor, pregunta/categoría, denominador y reserva cuando consten. Evidencia secundaria máxima MEDIA. No presentar como consultada una fuente inaccesible. Derivar originales localizados a Claude cuando estén disponibles. Si Claude no puede abrir el PDF, puede utilizar la evidencia periodística y la verificación documental realizada por GPT, registrando el acceso de cada responsable; no se exige doble inspección. No crear otra observación al recibir el original de una ola ya registrada.
 
 ### Contratos de transferencia (en chat/Project, no datos restringidos en GitHub)
 
-**GPT → Claude:** corte; fuente/URL y fecha de consulta; consultora, producto y ola; mes nominal acreditado o pendiente; indicador, categoría, valor, unidad y evidencia; cotejo N1/N2 (rango y filas existentes); propuesta de alta/corrección/mejora de acreditación; duplicados, reservas y pendientes. No escribir automáticamente.
+**GPT → Claude:** corte; fuente/URL y fecha de consulta; consultora, producto y ola; mes nominal acreditado o pendiente; indicador, categoría, valor, unidad y evidencia; tipo de fuente (primaria o secundaria periodística), comparabilidad máxima MEDIA en secundaria, autor de la verificación y acceso directo o acreditación transferida; cotejo N1/N2 (rango y filas existentes); propuesta de alta/corrección/mejora de acreditación; duplicados, reservas y pendientes. No escribir automáticamente.
 
 **Claude → GPT:** corte; última fila N1/N2; altas y correcciones verificadas con fila/ID/valor/fuente; para cada corrección, celda, antes/después y justificación; vínculo N1–N2 e identidad de ola/documentos fuente; duplicado y fila principal acreditada; reservas/exclusiones; series con continuidad acreditada, impacto esperado y decisiones pendientes. Distinguir verificaciones anteriores de nuevas lecturas. No afirmar escritura no ejecutada o no releída. GPT verifica el estado de maestros y reutiliza el cierre, sin repetir PDFs ya verificados.
 
