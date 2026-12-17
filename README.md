@@ -76,6 +76,8 @@ Consultar antes de intervenir:
 - [Hoja de ruta](docs/HOJA_DE_RUTA.md): estado y alcance de la implementación.
 - [Bitácora](docs/BITACORA_MONITOR_AR.md): decisiones, resultados y reservas.
 
+Monitor AR admite informes originales y resultados atribuidos a consultoras por medios periodísticos identificables, aun sin PDF original (adenda V7, 17/12/2026; comparabilidad secundaria MEDIA como máximo y controles de elegibilidad vigentes). Consultar las reglas antes de incorporarlos; esta decisión no habilita escrituras ni despliegues automáticos.
+
 Monitor AR y Monitor LEG conservan circuitos y alcances separados. Las bases maestras y documentación original se consultan en su ubicación autorizada; no se crean copias maestras alternativas en el repositorio.
 
 ## Documentación
