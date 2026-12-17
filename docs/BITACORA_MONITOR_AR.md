@@ -130,3 +130,6 @@ PR #111 fusionado en main (`bd94f0b547bf16af25a33c8ad46043f719f107fd`). Se prese
 
 ## 16/12/2026 — G20: el logo vuelve al Monitor (pedido de Ivanna)
 - «MonitorAR» es enlace al inicio, sin cambio de aspecto. Publicado a pedido de Ivanna («si a todo»).
+
+## 16/12/2026 — G20: sin menciones «para Hacienda» (pedido de Ivanna)
+- Se quitaron de la página G20. Publicado a pedido de Ivanna («Si»).
