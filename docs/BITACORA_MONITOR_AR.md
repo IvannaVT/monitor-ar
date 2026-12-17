@@ -139,3 +139,4 @@ PR #111 fusionado en main (`bd94f0b547bf16af25a33c8ad46043f719f107fd`). Se prese
 - Reservas: US$ 24.900M figura como estimación privada por indicación de Ivanna; La Nación e Infobae lo atribuyen al programa financiero oficial. El 17/12 China informó que trabaja en prorrogar la tregua; el texto de 10 ene no lo recoge.
 - Sin abrir: AP (bloqueado) y Cancillería de Brasil (pide captcha).
 - Actualización 17/12: Ivanna aprobó corregir ambas reservas (programa financiero oficial con fuente Infobae; declaración china del 17/12 sumada). Publicado a su pedido.
+- 17/12, ajustes (pedido de Ivanna): México sin «solo saludo»; PortMiami visible en todas las fechas; 10 ene precisa la cena con Xi en Miami. La tarjeta de US$ 24.900M queda sin cambios, pendiente de su decisión.
