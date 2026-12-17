@@ -939,7 +939,7 @@
         39.3,
         41.9,
         38.9,
-        null
+        37.8
       ],
       "neg": [
         null,
@@ -949,7 +949,7 @@
         57.1,
         55.2,
         56.1,
-        null
+        57.5
       ]
     },
     "CELAG": {
@@ -1120,20 +1120,20 @@
         33,
         33,
         null,
-        null,
+        33,
         34,
-        null,
-        null
+        31,
+        34
       ],
       "neg": [
         null,
         null,
         null,
         null,
-        null,
+        61,
         60,
-        null,
-        null
+        62,
+        60
       ]
     },
     "AtlasIntel": {
@@ -1202,9 +1202,9 @@
         39.4,
         39.7,
         42,
-        42.0,
+        42,
         35.6,
-        null
+        37.4
       ],
       "desaprob": [
         58.5,
@@ -1214,7 +1214,7 @@
         52.6,
         52.4,
         55.9,
-        null
+        57.2
       ]
     },
     "Isasi": {
@@ -1224,7 +1224,7 @@
         45,
         46,
         42,
-        null,
+        43,
         null,
         null,
         null
@@ -1234,7 +1234,7 @@
         48,
         47,
         48,
-        null,
+        49,
         null,
         null,
         null
@@ -1525,18 +1525,18 @@
         35,
         35,
         36,
-        null,
-        null
+        34,
+        35
       ],
       "desaprob": [
         null,
         null,
         null,
         null,
-        null,
+        61,
         60,
-        null,
-        null
+        62,
+        61
       ]
     },
     "Equipo Mide": {
@@ -2090,13 +2090,13 @@
         "tipo": "rango",
         "mes": "Nov-26",
         "unidad": "%",
-        "n": 6,
+        "n": 7,
         "grupos": [
           {
             "composicion": "estandar",
-            "n": 6,
+            "n": 7,
             "min": 54.1,
-            "max": 61,
+            "max": 62,
             "rango_valido": true,
             "direccion": "sin dirección común entre consultoras",
             "direcciones": {
@@ -2124,6 +2124,11 @@
                 "estado": "sin medición anterior",
                 "detalle": "serie de un solo punto"
               },
+              "ESPOP": {
+                "estado": "sube",
+                "detalle": "Oct-26 → Nov-26",
+                "delta": 2
+              },
               "AtlasIntel": {
                 "estado": "baja",
                 "detalle": "Oct-26 → Nov-26",
@@ -2131,6 +2136,18 @@
               }
             },
             "consultoras": {
+              "ESPOP": {
+                "valor": 62,
+                "ref": {
+                  "fila": 2527,
+                  "base": "nivel2_indicadores",
+                  "file_id": "No aplica (informe primario no disponible en Drive)",
+                  "campo": "2026-11-04→2026-11-12",
+                  "categoria": "Negativa",
+                  "composicion": "estandar",
+                  "secundaria": "FUENTE SECUNDARIA · Nota oficial UdeSA · https://www.udesa.edu.ar/noticias/espop-la-falta-de-trabajo-desplazo-la-corrupcion-como-mayor-preocupacion-y-cayo-la-imagen-de-milei · difusión 2026-11-17 · consultado 2026-12-14 (registro de Claude, N1 488) · fuente original: ESPOP (UdeSA) · Continuidad de ESPOP noviembre autorizada por Ivanna el 17/12/2026 con su ficha aportada (18+ conectados a internet, estratificación/ponderación); la nota oficial acredita cifras, pero la ficha no fue contrastada con el PDF. Evidencia máxima MEDIA en noviembre. Excepción de continuidad, no habilita pares de noviembre."
+                }
+              },
               "AtlasIntel": {
                 "valor": 61,
                 "ref": {
@@ -2212,6 +2229,7 @@
           "QMonitor": 57,
           "Pulso Research": 58.7,
           "Management & Fit": 54.1,
+          "ESPOP": 62,
           "AtlasIntel": 61
         },
         "una_composicion": true
@@ -2239,12 +2257,12 @@
         "tipo": "rango",
         "mes": "Nov-26",
         "unidad": "%",
-        "n": 6,
+        "n": 7,
         "grupos": [
           {
             "composicion": "estandar",
-            "n": 6,
-            "min": 32,
+            "n": 7,
+            "min": 31,
             "max": 39.2,
             "rango_valido": true,
             "direccion": "sin dirección común entre consultoras",
@@ -2272,6 +2290,11 @@
               "Management & Fit": {
                 "estado": "sin medición anterior",
                 "detalle": "serie de un solo punto"
+              },
+              "ESPOP": {
+                "estado": "baja",
+                "detalle": "Oct-26 → Nov-26",
+                "delta": -3
               },
               "AtlasIntel": {
                 "estado": "sube",
@@ -2351,6 +2374,18 @@
                   "composicion": "estandar",
                   "secundaria": ""
                 }
+              },
+              "ESPOP": {
+                "valor": 31,
+                "ref": {
+                  "fila": 2526,
+                  "base": "nivel2_indicadores",
+                  "file_id": "No aplica (informe primario no disponible en Drive)",
+                  "campo": "2026-11-04→2026-11-12",
+                  "categoria": "Positiva",
+                  "composicion": "estandar",
+                  "secundaria": "FUENTE SECUNDARIA · Nota oficial UdeSA · https://www.udesa.edu.ar/noticias/espop-la-falta-de-trabajo-desplazo-la-corrupcion-como-mayor-preocupacion-y-cayo-la-imagen-de-milei · difusión 2026-11-17 · consultado 2026-12-14 (registro de Claude, N1 488) · fuente original: ESPOP (UdeSA) · Continuidad de ESPOP noviembre autorizada por Ivanna el 17/12/2026 con su ficha aportada (18+ conectados a internet, estratificación/ponderación); la nota oficial acredita cifras, pero la ficha no fue contrastada con el PDF. Evidencia máxima MEDIA en noviembre. Excepción de continuidad, no habilita pares de noviembre."
+                }
               }
             }
           }
@@ -2361,6 +2396,7 @@
           "QMonitor": 32,
           "Pulso Research": 38.6,
           "Management & Fit": 34,
+          "ESPOP": 31,
           "AtlasIntel": 37
         },
         "una_composicion": true
@@ -2388,11 +2424,11 @@
         "tipo": "rango",
         "mes": "Nov-26",
         "unidad": "%",
-        "n": 6,
+        "n": 7,
         "grupos": [
           {
             "composicion": "estandar",
-            "n": 6,
+            "n": 7,
             "min": 30.3,
             "max": 40.4,
             "rango_valido": true,
@@ -2427,6 +2463,11 @@
                 "estado": "sube",
                 "detalle": "Oct-26 → Nov-26",
                 "delta": 5.1
+              },
+              "ESPOP": {
+                "estado": "baja",
+                "detalle": "Oct-26 → Nov-26",
+                "delta": -2
               }
             },
             "consultoras": {
@@ -2490,6 +2531,18 @@
                   "secundaria": ""
                 }
               },
+              "ESPOP": {
+                "valor": 34,
+                "ref": {
+                  "fila": 2528,
+                  "base": "nivel2_indicadores",
+                  "file_id": "No aplica (informe primario no disponible en Drive)",
+                  "campo": "2026-11-04→2026-11-12",
+                  "categoria": "Aprueba",
+                  "composicion": "estandar",
+                  "secundaria": "FUENTE SECUNDARIA · Nota oficial UdeSA · https://www.udesa.edu.ar/noticias/espop-la-falta-de-trabajo-desplazo-la-corrupcion-como-mayor-preocupacion-y-cayo-la-imagen-de-milei · difusión 2026-11-17 · consultado 2026-12-14 (registro de Claude, N1 488) · fuente original: ESPOP (UdeSA) · Continuidad de ESPOP noviembre autorizada por Ivanna el 17/12/2026 con su ficha aportada (18+ conectados a internet, estratificación/ponderación); la nota oficial acredita cifras, pero la ficha no fue contrastada con el PDF. Evidencia máxima MEDIA en noviembre. Excepción de continuidad, no habilita pares de noviembre."
+                }
+              },
               "Analogías": {
                 "valor": 30.3,
                 "ref": {
@@ -2511,7 +2564,8 @@
           "QMonitor": 36,
           "AtlasIntel": 40.4,
           "M&F": 37.6,
-          "Pulso Research": 34
+          "Pulso Research": 34,
+          "ESPOP": 34
         },
         "una_composicion": true
       },
@@ -2628,11 +2682,11 @@
         "tipo": "rango",
         "mes": "Nov-26",
         "unidad": "%",
-        "n": 6,
+        "n": 7,
         "grupos": [
           {
             "composicion": "estandar",
-            "n": 6,
+            "n": 7,
             "min": 30.3,
             "max": 40.4,
             "rango_valido": true,
@@ -2667,6 +2721,11 @@
                 "estado": "sube",
                 "detalle": "Oct-26 → Nov-26",
                 "delta": 5.1
+              },
+              "ESPOP": {
+                "estado": "baja",
+                "detalle": "Oct-26 → Nov-26",
+                "delta": -2
               }
             },
             "consultoras": {
@@ -2730,6 +2789,18 @@
                   "secundaria": ""
                 }
               },
+              "ESPOP": {
+                "valor": 34,
+                "ref": {
+                  "fila": 2528,
+                  "base": "nivel2_indicadores",
+                  "file_id": "No aplica (informe primario no disponible en Drive)",
+                  "campo": "2026-11-04→2026-11-12",
+                  "categoria": "Aprueba",
+                  "composicion": "estandar",
+                  "secundaria": "FUENTE SECUNDARIA · Nota oficial UdeSA · https://www.udesa.edu.ar/noticias/espop-la-falta-de-trabajo-desplazo-la-corrupcion-como-mayor-preocupacion-y-cayo-la-imagen-de-milei · difusión 2026-11-17 · consultado 2026-12-14 (registro de Claude, N1 488) · fuente original: ESPOP (UdeSA) · Continuidad de ESPOP noviembre autorizada por Ivanna el 17/12/2026 con su ficha aportada (18+ conectados a internet, estratificación/ponderación); la nota oficial acredita cifras, pero la ficha no fue contrastada con el PDF. Evidencia máxima MEDIA en noviembre. Excepción de continuidad, no habilita pares de noviembre."
+                }
+              },
               "Analogías": {
                 "valor": 30.3,
                 "ref": {
@@ -2751,14 +2822,15 @@
           "QMonitor": 36,
           "AtlasIntel": 40.4,
           "M&F": 37.6,
-          "Pulso Research": 34
+          "Pulso Research": 34,
+          "ESPOP": 34
         },
         "una_composicion": true
       },
       "tendencia": "may–nov 2026",
-      "cobertura": "12 consultoras en oct-26 (mes completo) · 6 en nov-26 (corte al 27/11)",
+      "cobertura": "12 consultoras en oct-26 (mes completo) · 7 en nov-26 (corte al 27/11)",
       "comparabilidad": "MEDIA — misma pregunta de aprobación, pero universo, técnica y escala difieren entre consultoras",
-      "direccion": "sin dirección común entre consultoras: Proyección baja (Oct-26 → Nov-26) · Analogías baja (Oct-26 → Nov-26) · QMonitor sube (Oct-26 → Nov-26) · AtlasIntel sube (Oct-26 → Nov-26) · M&F sube (Oct-26 → Nov-26) · Pulso Research sube (Oct-26 → Nov-26)",
+      "direccion": "sin dirección común entre consultoras: Proyección baja (Oct-26 → Nov-26) · Analogías baja (Oct-26 → Nov-26) · QMonitor sube (Oct-26 → Nov-26) · AtlasIntel sube (Oct-26 → Nov-26) · M&F sube (Oct-26 → Nov-26) · Pulso Research sube (Oct-26 → Nov-26) · ESPOP baja (Oct-26 → Nov-26)",
       "nota": "Rango de oct-26: 28,9–42%; no se promedian. Intra-consultora: Proyección 42% en sep → 35,6% en nov; QMonitor 35% → 36%. La cantidad de consultoras acredita cobertura, no dirección."
     },
     {
@@ -2769,12 +2841,12 @@
         "tipo": "rango",
         "mes": "Nov-26",
         "unidad": "%",
-        "n": 6,
+        "n": 7,
         "grupos": [
           {
             "composicion": "estandar",
-            "n": 6,
-            "min": 32,
+            "n": 7,
+            "min": 31,
             "max": 39.2,
             "rango_valido": true,
             "direccion": "sin dirección común entre consultoras",
@@ -2802,6 +2874,11 @@
               "Management & Fit": {
                 "estado": "sin medición anterior",
                 "detalle": "serie de un solo punto"
+              },
+              "ESPOP": {
+                "estado": "baja",
+                "detalle": "Oct-26 → Nov-26",
+                "delta": -3
               },
               "AtlasIntel": {
                 "estado": "sube",
@@ -2881,6 +2958,18 @@
                   "composicion": "estandar",
                   "secundaria": ""
                 }
+              },
+              "ESPOP": {
+                "valor": 31,
+                "ref": {
+                  "fila": 2526,
+                  "base": "nivel2_indicadores",
+                  "file_id": "No aplica (informe primario no disponible en Drive)",
+                  "campo": "2026-11-04→2026-11-12",
+                  "categoria": "Positiva",
+                  "composicion": "estandar",
+                  "secundaria": "FUENTE SECUNDARIA · Nota oficial UdeSA · https://www.udesa.edu.ar/noticias/espop-la-falta-de-trabajo-desplazo-la-corrupcion-como-mayor-preocupacion-y-cayo-la-imagen-de-milei · difusión 2026-11-17 · consultado 2026-12-14 (registro de Claude, N1 488) · fuente original: ESPOP (UdeSA) · Continuidad de ESPOP noviembre autorizada por Ivanna el 17/12/2026 con su ficha aportada (18+ conectados a internet, estratificación/ponderación); la nota oficial acredita cifras, pero la ficha no fue contrastada con el PDF. Evidencia máxima MEDIA en noviembre. Excepción de continuidad, no habilita pares de noviembre."
+                }
               }
             }
           }
@@ -2891,14 +2980,15 @@
           "QMonitor": 32,
           "Pulso Research": 38.6,
           "Management & Fit": 34,
+          "ESPOP": 31,
           "AtlasIntel": 37
         },
         "una_composicion": true
       },
       "tendencia": "may–nov 2026",
-      "cobertura": "12 consultoras en oct-26 · 6 en nov-26 (corte al 27/11)",
+      "cobertura": "12 consultoras en oct-26 · 7 en nov-26 (corte al 27/11)",
       "comparabilidad": "MEDIA — misma pregunta de imagen personal; las escalas difieren (algunas consultoras suman buena + muy buena)",
-      "direccion": "sin dirección común entre consultoras: Analogías estable (Oct-26 → Nov-26) · Proyección baja (Oct-26 → Nov-26) · QMonitor sube (Oct-26 → Nov-26) · Pulso Research sube (Oct-26 → Nov-26) · AtlasIntel sube (Oct-26 → Nov-26) · sin par comparable: Management & Fit",
+      "direccion": "sin dirección común entre consultoras: Analogías estable (Oct-26 → Nov-26) · Proyección baja (Oct-26 → Nov-26) · QMonitor sube (Oct-26 → Nov-26) · Pulso Research sube (Oct-26 → Nov-26) · ESPOP baja (Oct-26 → Nov-26) · AtlasIntel sube (Oct-26 → Nov-26) · sin par comparable: Management & Fit",
       "nota": "Rango de oct-26: 31–43,8%. La dispersión entre consultoras supera la variación mensual de cada serie. Imagen personal ≠ aprobación de gestión."
     },
     {
@@ -2909,13 +2999,13 @@
         "tipo": "rango",
         "mes": "Nov-26",
         "unidad": "%",
-        "n": 6,
+        "n": 7,
         "grupos": [
           {
             "composicion": "estandar",
-            "n": 6,
+            "n": 7,
             "min": 54.1,
-            "max": 61,
+            "max": 62,
             "rango_valido": true,
             "direccion": "sin dirección común entre consultoras",
             "direcciones": {
@@ -2943,6 +3033,11 @@
                 "estado": "sin medición anterior",
                 "detalle": "serie de un solo punto"
               },
+              "ESPOP": {
+                "estado": "sube",
+                "detalle": "Oct-26 → Nov-26",
+                "delta": 2
+              },
               "AtlasIntel": {
                 "estado": "baja",
                 "detalle": "Oct-26 → Nov-26",
@@ -2950,6 +3045,18 @@
               }
             },
             "consultoras": {
+              "ESPOP": {
+                "valor": 62,
+                "ref": {
+                  "fila": 2527,
+                  "base": "nivel2_indicadores",
+                  "file_id": "No aplica (informe primario no disponible en Drive)",
+                  "campo": "2026-11-04→2026-11-12",
+                  "categoria": "Negativa",
+                  "composicion": "estandar",
+                  "secundaria": "FUENTE SECUNDARIA · Nota oficial UdeSA · https://www.udesa.edu.ar/noticias/espop-la-falta-de-trabajo-desplazo-la-corrupcion-como-mayor-preocupacion-y-cayo-la-imagen-de-milei · difusión 2026-11-17 · consultado 2026-12-14 (registro de Claude, N1 488) · fuente original: ESPOP (UdeSA) · Continuidad de ESPOP noviembre autorizada por Ivanna el 17/12/2026 con su ficha aportada (18+ conectados a internet, estratificación/ponderación); la nota oficial acredita cifras, pero la ficha no fue contrastada con el PDF. Evidencia máxima MEDIA en noviembre. Excepción de continuidad, no habilita pares de noviembre."
+                }
+              },
               "AtlasIntel": {
                 "valor": 61,
                 "ref": {
@@ -3031,14 +3138,15 @@
           "QMonitor": 57,
           "Pulso Research": 58.7,
           "Management & Fit": 54.1,
+          "ESPOP": 62,
           "AtlasIntel": 61
         },
         "una_composicion": true
       },
       "tendencia": "may–nov 2026",
-      "cobertura": "12 consultoras en oct-26 · 6 en nov-26 (corte al 27/11)",
+      "cobertura": "12 consultoras en oct-26 · 7 en nov-26 (corte al 27/11)",
       "comparabilidad": "MEDIA — misma pregunta; Zentrix agrega mala + muy mala y Giacobbe separa «regular» y «no lo conozco»",
-      "direccion": "sin dirección común entre consultoras: Analogías estable (Oct-26 → Nov-26) · Proyección estable (Oct-26 → Nov-26) · QMonitor sube (Oct-26 → Nov-26) · Pulso Research baja (Oct-26 → Nov-26) · AtlasIntel baja (Oct-26 → Nov-26) · sin par comparable: Management & Fit",
+      "direccion": "sin dirección común entre consultoras: Analogías estable (Oct-26 → Nov-26) · Proyección estable (Oct-26 → Nov-26) · QMonitor sube (Oct-26 → Nov-26) · Pulso Research baja (Oct-26 → Nov-26) · ESPOP sube (Oct-26 → Nov-26) · AtlasIntel baja (Oct-26 → Nov-26) · sin par comparable: Management & Fit",
       "nota": "Rango de oct-26: 53–64,6%. Giacobbe oct-26 corregida a 56,8% con el PDF primario (campo 28/10–2/11)."
     },
     {
@@ -3750,8 +3858,8 @@
           "campo": "pos",
           "mes": "Nov-26",
           "composicion": "estandar",
-          "n": 6,
-          "min": 32,
+          "n": 7,
+          "min": 31,
           "max": 39.2,
           "rango_valido": true,
           "direccion": "sin dirección común entre consultoras",
@@ -3779,6 +3887,11 @@
             "Management & Fit": {
               "estado": "sin medición anterior",
               "detalle": "serie de un solo punto"
+            },
+            "ESPOP": {
+              "estado": "baja",
+              "detalle": "Oct-26 → Nov-26",
+              "delta": -3
             },
             "AtlasIntel": {
               "estado": "sube",
@@ -3858,6 +3971,18 @@
                 "composicion": "estandar",
                 "secundaria": ""
               }
+            },
+            "ESPOP": {
+              "valor": 31,
+              "ref": {
+                "fila": 2526,
+                "base": "nivel2_indicadores",
+                "file_id": "No aplica (informe primario no disponible en Drive)",
+                "campo": "2026-11-04→2026-11-12",
+                "categoria": "Positiva",
+                "composicion": "estandar",
+                "secundaria": "FUENTE SECUNDARIA · Nota oficial UdeSA · https://www.udesa.edu.ar/noticias/espop-la-falta-de-trabajo-desplazo-la-corrupcion-como-mayor-preocupacion-y-cayo-la-imagen-de-milei · difusión 2026-11-17 · consultado 2026-12-14 (registro de Claude, N1 488) · fuente original: ESPOP (UdeSA) · Continuidad de ESPOP noviembre autorizada por Ivanna el 17/12/2026 con su ficha aportada (18+ conectados a internet, estratificación/ponderación); la nota oficial acredita cifras, pero la ficha no fue contrastada con el PDF. Evidencia máxima MEDIA en noviembre. Excepción de continuidad, no habilita pares de noviembre."
+              }
             }
           }
         },
@@ -3865,9 +3990,9 @@
           "campo": "neg",
           "mes": "Nov-26",
           "composicion": "estandar",
-          "n": 6,
+          "n": 7,
           "min": 54.1,
-          "max": 61,
+          "max": 62,
           "rango_valido": true,
           "direccion": "sin dirección común entre consultoras",
           "direcciones": {
@@ -3895,6 +4020,11 @@
               "estado": "sin medición anterior",
               "detalle": "serie de un solo punto"
             },
+            "ESPOP": {
+              "estado": "sube",
+              "detalle": "Oct-26 → Nov-26",
+              "delta": 2
+            },
             "AtlasIntel": {
               "estado": "baja",
               "detalle": "Oct-26 → Nov-26",
@@ -3902,6 +4032,18 @@
             }
           },
           "consultoras": {
+            "ESPOP": {
+              "valor": 62,
+              "ref": {
+                "fila": 2527,
+                "base": "nivel2_indicadores",
+                "file_id": "No aplica (informe primario no disponible en Drive)",
+                "campo": "2026-11-04→2026-11-12",
+                "categoria": "Negativa",
+                "composicion": "estandar",
+                "secundaria": "FUENTE SECUNDARIA · Nota oficial UdeSA · https://www.udesa.edu.ar/noticias/espop-la-falta-de-trabajo-desplazo-la-corrupcion-como-mayor-preocupacion-y-cayo-la-imagen-de-milei · difusión 2026-11-17 · consultado 2026-12-14 (registro de Claude, N1 488) · fuente original: ESPOP (UdeSA) · Continuidad de ESPOP noviembre autorizada por Ivanna el 17/12/2026 con su ficha aportada (18+ conectados a internet, estratificación/ponderación); la nota oficial acredita cifras, pero la ficha no fue contrastada con el PDF. Evidencia máxima MEDIA en noviembre. Excepción de continuidad, no habilita pares de noviembre."
+              }
+            },
             "AtlasIntel": {
               "valor": 61,
               "ref": {
@@ -4315,7 +4457,7 @@
           "max": null,
           "titulo": "DC Consultores · informe de noviembre · imagen",
           "evidencia": "",
-          "nota": "Campo 28/10–2/11, casi superpuesto con el informe de octubre (27/10–1/11): no se calcula variación. Muestreo no probabilístico.",
+          "nota": "Campo 28/10–2/11, casi superpuesto con el informe de octubre (27/10–1/11): no se calcula variación. Muestreo no probabilístico. Noviembre: escala Positiva/Negativa/No lo conozco distinta de Buena/Regular/Mala previa; corte descriptivo aislado, no encadenar ni calcular variación. Campo casi superpuesto con octubre.",
           "filas": [
             2421
           ],
@@ -4333,7 +4475,7 @@
           "max": null,
           "titulo": "DC Consultores · informe de noviembre · imagen",
           "evidencia": "",
-          "nota": "Campo 28/10–2/11, casi superpuesto con el informe de octubre (27/10–1/11): no se calcula variación. Muestreo no probabilístico.",
+          "nota": "Campo 28/10–2/11, casi superpuesto con el informe de octubre (27/10–1/11): no se calcula variación. Muestreo no probabilístico. Noviembre: escala Positiva/Negativa/No lo conozco distinta de Buena/Regular/Mala previa; corte descriptivo aislado, no encadenar ni calcular variación. Campo casi superpuesto con octubre.",
           "filas": [
             2422
           ],
@@ -4351,7 +4493,7 @@
           "max": null,
           "titulo": "DC Consultores · informe de noviembre · imagen",
           "evidencia": "",
-          "nota": "Campo 28/10–2/11, casi superpuesto con el informe de octubre (27/10–1/11): no se calcula variación. Muestreo no probabilístico.",
+          "nota": "Campo 28/10–2/11, casi superpuesto con el informe de octubre (27/10–1/11): no se calcula variación. Muestreo no probabilístico. Noviembre: escala Positiva/Negativa/No lo conozco distinta de Buena/Regular/Mala previa; corte descriptivo aislado, no encadenar ni calcular variación. Campo casi superpuesto con octubre.",
           "filas": [
             2427
           ],
@@ -4362,6 +4504,7 @@
         "Analogías",
         "AtlasIntel",
         "DC Consultores",
+        "ESPOP",
         "Management & Fit",
         "Proyección",
         "Pulso Research",
@@ -4378,7 +4521,7 @@
           "campo": "aprob",
           "mes": "Nov-26",
           "composicion": "estandar",
-          "n": 6,
+          "n": 7,
           "min": 30.3,
           "max": 40.4,
           "rango_valido": true,
@@ -4413,6 +4556,11 @@
               "estado": "sube",
               "detalle": "Oct-26 → Nov-26",
               "delta": 5.1
+            },
+            "ESPOP": {
+              "estado": "baja",
+              "detalle": "Oct-26 → Nov-26",
+              "delta": -2
             }
           },
           "consultoras": {
@@ -4476,6 +4624,18 @@
                 "secundaria": ""
               }
             },
+            "ESPOP": {
+              "valor": 34,
+              "ref": {
+                "fila": 2528,
+                "base": "nivel2_indicadores",
+                "file_id": "No aplica (informe primario no disponible en Drive)",
+                "campo": "2026-11-04→2026-11-12",
+                "categoria": "Aprueba",
+                "composicion": "estandar",
+                "secundaria": "FUENTE SECUNDARIA · Nota oficial UdeSA · https://www.udesa.edu.ar/noticias/espop-la-falta-de-trabajo-desplazo-la-corrupcion-como-mayor-preocupacion-y-cayo-la-imagen-de-milei · difusión 2026-11-17 · consultado 2026-12-14 (registro de Claude, N1 488) · fuente original: ESPOP (UdeSA) · Continuidad de ESPOP noviembre autorizada por Ivanna el 17/12/2026 con su ficha aportada (18+ conectados a internet, estratificación/ponderación); la nota oficial acredita cifras, pero la ficha no fue contrastada con el PDF. Evidencia máxima MEDIA en noviembre. Excepción de continuidad, no habilita pares de noviembre."
+              }
+            },
             "Analogías": {
               "valor": 30.3,
               "ref": {
@@ -4494,7 +4654,7 @@
           "campo": "desaprob",
           "mes": "Nov-26",
           "composicion": "estandar",
-          "n": 6,
+          "n": 7,
           "min": 55.9,
           "max": 62,
           "rango_valido": true,
@@ -4528,6 +4688,11 @@
             "Pulso Research": {
               "estado": "sin medición anterior",
               "detalle": "serie de un solo punto"
+            },
+            "ESPOP": {
+              "estado": "sube",
+              "detalle": "Oct-26 → Nov-26",
+              "delta": 2
             }
           },
           "consultoras": {
@@ -4541,6 +4706,18 @@
                 "categoria": "Desaprueba",
                 "composicion": "estandar",
                 "secundaria": ""
+              }
+            },
+            "ESPOP": {
+              "valor": 62,
+              "ref": {
+                "fila": 2529,
+                "base": "nivel2_indicadores",
+                "file_id": "No aplica (informe primario no disponible en Drive)",
+                "campo": "2026-11-04→2026-11-12",
+                "categoria": "Desaprueba",
+                "composicion": "estandar",
+                "secundaria": "FUENTE SECUNDARIA · Nota oficial UdeSA · https://www.udesa.edu.ar/noticias/espop-la-falta-de-trabajo-desplazo-la-corrupcion-como-mayor-preocupacion-y-cayo-la-imagen-de-milei · difusión 2026-11-17 · consultado 2026-12-14 (registro de Claude, N1 488) · fuente original: ESPOP (UdeSA) · Continuidad de ESPOP noviembre autorizada por Ivanna el 17/12/2026 con su ficha aportada (18+ conectados a internet, estratificación/ponderación); la nota oficial acredita cifras, pero la ficha no fue contrastada con el PDF. Evidencia máxima MEDIA en noviembre. Excepción de continuidad, no habilita pares de noviembre."
               }
             },
             "Analogías": {
@@ -4627,6 +4804,7 @@
       "fuentes": [
         "Analogías",
         "AtlasIntel",
+        "ESPOP",
         "M&F",
         "Proyección",
         "Pulso Research",
@@ -8495,11 +8673,11 @@
     "GESTION_OCT": {
       "n": 12,
       "min": 28.9,
-      "max": 42.0,
+      "max": 42,
       "rango": 13.1,
       "semaforo": "🟡",
       "por_consultora": {
-        "Proyección": 42.0,
+        "Proyección": 42,
         "Zuban": 34.1,
         "Analogías": 31.5,
         "CELAG": 38.7,
@@ -8793,6 +8971,96 @@
       "rotulo": "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (ficha del 04/09/2026, registro sin URL propia en el listado) · consultado 2026-12-14 · fuente original: RDT Consultores",
       "modulo": "Imagen Milei",
       "fuente_original": "Realle Dalla Torre"
+    },
+    {
+      "ruta": "IMG.Proyección.pos",
+      "mes": "Dic-26",
+      "valor": 37.8,
+      "fila": 2661,
+      "rotulo": "FUENTE SECUNDARIA · Diario Junio · https://www.diariojunio.com.ar/166953_encuesta-como-cambio-la-imagen-de-milei-y-kicillof-entre-noviembre-y-diciembre-de-cara-a-las-elecciones-2027/ · difundido 2026-12-16 · consultado 2026-12-17 · fuente original: Proyección Consultores",
+      "modulo": "Imagen Milei",
+      "fuente_original": "Proyección"
+    },
+    {
+      "ruta": "IMG.Proyección.neg",
+      "mes": "Dic-26",
+      "valor": 57.5,
+      "fila": 2662,
+      "rotulo": "FUENTE SECUNDARIA · Diario Junio · https://www.diariojunio.com.ar/166953_encuesta-como-cambio-la-imagen-de-milei-y-kicillof-entre-noviembre-y-diciembre-de-cara-a-las-elecciones-2027/ · difundido 2026-12-16 · consultado 2026-12-17 · fuente original: Proyección Consultores",
+      "modulo": "Imagen Milei",
+      "fuente_original": "Proyección"
+    },
+    {
+      "ruta": "GESTION.Proyección.aprob",
+      "mes": "Dic-26",
+      "valor": 37.4,
+      "fila": 2657,
+      "rotulo": "FUENTE SECUNDARIA · Diario Junio · https://www.diariojunio.com.ar/166953_encuesta-como-cambio-la-imagen-de-milei-y-kicillof-entre-noviembre-y-diciembre-de-cara-a-las-elecciones-2027/ · difundido 2026-12-16 · consultado 2026-12-17 · fuente original: Proyección Consultores",
+      "modulo": "Gestión nacional",
+      "fuente_original": "Proyección"
+    },
+    {
+      "ruta": "GESTION.Proyección.desaprob",
+      "mes": "Dic-26",
+      "valor": 57.2,
+      "fila": 2658,
+      "rotulo": "FUENTE SECUNDARIA · Diario Junio · https://www.diariojunio.com.ar/166953_encuesta-como-cambio-la-imagen-de-milei-y-kicillof-entre-noviembre-y-diciembre-de-cara-a-las-elecciones-2027/ · difundido 2026-12-16 · consultado 2026-12-17 · fuente original: Proyección Consultores",
+      "modulo": "Gestión nacional",
+      "fuente_original": "Proyección"
+    },
+    {
+      "ruta": "IMG.ESPOP.pos",
+      "mes": "Nov-26",
+      "valor": 31,
+      "fila": 2526,
+      "rotulo": "FUENTE SECUNDARIA · Nota oficial UdeSA · https://www.udesa.edu.ar/noticias/espop-la-falta-de-trabajo-desplazo-la-corrupcion-como-mayor-preocupacion-y-cayo-la-imagen-de-milei · difusión 2026-11-17 · consultado 2026-12-14 (registro de Claude, N1 488) · fuente original: ESPOP (UdeSA) · Continuidad de ESPOP noviembre autorizada por Ivanna el 17/12/2026 con su ficha aportada (18+ conectados a internet, estratificación/ponderación); la nota oficial acredita cifras, pero la ficha no fue contrastada con el PDF. Evidencia máxima MEDIA en noviembre. Excepción de continuidad, no habilita pares de noviembre.",
+      "modulo": "Imagen Milei",
+      "fuente_original": "ESPOP (UdeSA)"
+    },
+    {
+      "ruta": "IMG.ESPOP.neg",
+      "mes": "Nov-26",
+      "valor": 62,
+      "fila": 2527,
+      "rotulo": "FUENTE SECUNDARIA · Nota oficial UdeSA · https://www.udesa.edu.ar/noticias/espop-la-falta-de-trabajo-desplazo-la-corrupcion-como-mayor-preocupacion-y-cayo-la-imagen-de-milei · difusión 2026-11-17 · consultado 2026-12-14 (registro de Claude, N1 488) · fuente original: ESPOP (UdeSA) · Continuidad de ESPOP noviembre autorizada por Ivanna el 17/12/2026 con su ficha aportada (18+ conectados a internet, estratificación/ponderación); la nota oficial acredita cifras, pero la ficha no fue contrastada con el PDF. Evidencia máxima MEDIA en noviembre. Excepción de continuidad, no habilita pares de noviembre.",
+      "modulo": "Imagen Milei",
+      "fuente_original": "ESPOP (UdeSA)"
+    },
+    {
+      "ruta": "GESTION.ESPOP.aprob",
+      "mes": "Nov-26",
+      "valor": 34,
+      "fila": 2528,
+      "rotulo": "FUENTE SECUNDARIA · Nota oficial UdeSA · https://www.udesa.edu.ar/noticias/espop-la-falta-de-trabajo-desplazo-la-corrupcion-como-mayor-preocupacion-y-cayo-la-imagen-de-milei · difusión 2026-11-17 · consultado 2026-12-14 (registro de Claude, N1 488) · fuente original: ESPOP (UdeSA) · Continuidad de ESPOP noviembre autorizada por Ivanna el 17/12/2026 con su ficha aportada (18+ conectados a internet, estratificación/ponderación); la nota oficial acredita cifras, pero la ficha no fue contrastada con el PDF. Evidencia máxima MEDIA en noviembre. Excepción de continuidad, no habilita pares de noviembre.",
+      "modulo": "Gestión nacional",
+      "fuente_original": "ESPOP (UdeSA)"
+    },
+    {
+      "ruta": "GESTION.ESPOP.desaprob",
+      "mes": "Nov-26",
+      "valor": 62,
+      "fila": 2529,
+      "rotulo": "FUENTE SECUNDARIA · Nota oficial UdeSA · https://www.udesa.edu.ar/noticias/espop-la-falta-de-trabajo-desplazo-la-corrupcion-como-mayor-preocupacion-y-cayo-la-imagen-de-milei · difusión 2026-11-17 · consultado 2026-12-14 (registro de Claude, N1 488) · fuente original: ESPOP (UdeSA) · Continuidad de ESPOP noviembre autorizada por Ivanna el 17/12/2026 con su ficha aportada (18+ conectados a internet, estratificación/ponderación); la nota oficial acredita cifras, pero la ficha no fue contrastada con el PDF. Evidencia máxima MEDIA en noviembre. Excepción de continuidad, no habilita pares de noviembre.",
+      "modulo": "Gestión nacional",
+      "fuente_original": "ESPOP (UdeSA)"
+    },
+    {
+      "ruta": "GESTION.Isasi.aprob",
+      "mes": "Sep-26",
+      "valor": 43,
+      "fila": 2653,
+      "rotulo": "FUENTE SECUNDARIA · El Bernabé / Qué Pasa Ciudad · https://elbernabe.com/economia-y-negocios/encuesta-bajos-salarios-y-morosidad-lideran-las-preocupaciones-en-argentina · consultado 2026-12-17 · fuente original: Isasi Burdman · Universo por edad no informado en la fuente periodística de septiembre. Continuidad de gestión autorizada expresamente por Ivanna el 17/12/2026; no habilita pares.",
+      "modulo": "Gestión nacional",
+      "fuente_original": "Isasi-Burdman"
+    },
+    {
+      "ruta": "GESTION.Isasi.desaprob",
+      "mes": "Sep-26",
+      "valor": 49,
+      "fila": 2659,
+      "rotulo": "FUENTE SECUNDARIA · El Bernabé / Qué Pasa Ciudad · https://elbernabe.com/economia-y-negocios/encuesta-bajos-salarios-y-morosidad-lideran-las-preocupaciones-en-argentina · consultado 2026-12-17 · fuente original: Isasi Burdman · Universo por edad no informado en la fuente periodística de septiembre. Continuidad de gestión autorizada expresamente por Ivanna el 17/12/2026; no habilita pares.",
+      "modulo": "Gestión nacional",
+      "fuente_original": "Isasi-Burdman"
     }
   ],
   "ENCABEZADO": {
@@ -13220,7 +13488,7 @@
       {
         "titulo": "DC Consultores · informe de noviembre · imagen",
         "modulo": "Imagen otros dirigentes",
-        "nota": "",
+        "nota": "Noviembre: escala Positiva/Negativa/No lo conozco distinta de Buena/Regular/Mala previa; corte descriptivo aislado, no encadenar ni calcular variación. Campo casi superpuesto con octubre.",
         "glosa": "",
         "meses": [
           "Nov-26"
@@ -13245,7 +13513,7 @@
             "n": 1,
             "delta": null,
             "evidencia": "BAJA",
-            "nota": "Campo 28/10–2/11, casi superpuesto con el informe de octubre (27/10–1/11): no se calcula variación. Muestreo no probabilístico."
+            "nota": "Campo 28/10–2/11, casi superpuesto con el informe de octubre (27/10–1/11): no se calcula variación. Muestreo no probabilístico. Noviembre: escala Positiva/Negativa/No lo conozco distinta de Buena/Regular/Mala previa; corte descriptivo aislado, no encadenar ni calcular variación. Campo casi superpuesto con octubre."
           },
           {
             "etiqueta": "DC Consultores (inf. nov) · Milei negativa",
@@ -13266,7 +13534,7 @@
             "n": 1,
             "delta": null,
             "evidencia": "BAJA",
-            "nota": "Campo 28/10–2/11, casi superpuesto con el informe de octubre (27/10–1/11): no se calcula variación. Muestreo no probabilístico."
+            "nota": "Campo 28/10–2/11, casi superpuesto con el informe de octubre (27/10–1/11): no se calcula variación. Muestreo no probabilístico. Noviembre: escala Positiva/Negativa/No lo conozco distinta de Buena/Regular/Mala previa; corte descriptivo aislado, no encadenar ni calcular variación. Campo casi superpuesto con octubre."
           },
           {
             "etiqueta": "DC Consultores (inf. nov) · Bullrich positiva",
@@ -13287,7 +13555,7 @@
             "n": 1,
             "delta": null,
             "evidencia": "BAJA",
-            "nota": "Campo 28/10–2/11, casi superpuesto con el informe de octubre (27/10–1/11): no se calcula variación. Muestreo no probabilístico."
+            "nota": "Campo 28/10–2/11, casi superpuesto con el informe de octubre (27/10–1/11): no se calcula variación. Muestreo no probabilístico. Noviembre: escala Positiva/Negativa/No lo conozco distinta de Buena/Regular/Mala previa; corte descriptivo aislado, no encadenar ni calcular variación. Campo casi superpuesto con octubre."
           }
         ]
       },
@@ -14568,7 +14836,7 @@
       {
         "titulo": "Imagen positiva · DC Consultores",
         "modulo": "Ranking de imagen",
-        "nota": "",
+        "nota": "Noviembre: escala Positiva/Negativa/No lo conozco distinta de Buena/Regular/Mala previa; corte descriptivo aislado, no encadenar ni calcular variación. Campo casi superpuesto con octubre.",
         "glosa": "imagen positiva de cada dirigente (%), no es aprobación de gestión · muestreo no probabilístico",
         "meses": [
           "Nov-26"
@@ -14593,7 +14861,7 @@
             "n": 1,
             "delta": null,
             "evidencia": "BAJA",
-            "nota": ""
+            "nota": "Noviembre: escala Positiva/Negativa/No lo conozco distinta de Buena/Regular/Mala previa; corte descriptivo aislado, no encadenar ni calcular variación. Campo casi superpuesto con octubre."
           },
           {
             "etiqueta": "Imagen positiva · DC Consultores · Diego Santilli",
@@ -14614,7 +14882,7 @@
             "n": 1,
             "delta": null,
             "evidencia": "BAJA",
-            "nota": ""
+            "nota": "Noviembre: escala Positiva/Negativa/No lo conozco distinta de Buena/Regular/Mala previa; corte descriptivo aislado, no encadenar ni calcular variación. Campo casi superpuesto con octubre."
           },
           {
             "etiqueta": "Imagen positiva · DC Consultores · Mauricio Macri",
@@ -14635,7 +14903,7 @@
             "n": 1,
             "delta": null,
             "evidencia": "BAJA",
-            "nota": ""
+            "nota": "Noviembre: escala Positiva/Negativa/No lo conozco distinta de Buena/Regular/Mala previa; corte descriptivo aislado, no encadenar ni calcular variación. Campo casi superpuesto con octubre."
           },
           {
             "etiqueta": "Imagen positiva · DC Consultores · Axel Kicillof",
@@ -14656,7 +14924,7 @@
             "n": 1,
             "delta": null,
             "evidencia": "BAJA",
-            "nota": ""
+            "nota": "Noviembre: escala Positiva/Negativa/No lo conozco distinta de Buena/Regular/Mala previa; corte descriptivo aislado, no encadenar ni calcular variación. Campo casi superpuesto con octubre."
           },
           {
             "etiqueta": "Imagen positiva · DC Consultores · Cristina Fernández",
@@ -14677,7 +14945,7 @@
             "n": 1,
             "delta": null,
             "evidencia": "BAJA",
-            "nota": ""
+            "nota": "Noviembre: escala Positiva/Negativa/No lo conozco distinta de Buena/Regular/Mala previa; corte descriptivo aislado, no encadenar ni calcular variación. Campo casi superpuesto con octubre."
           },
           {
             "etiqueta": "Imagen positiva · DC Consultores · Myriam Bregman",
@@ -14698,7 +14966,7 @@
             "n": 1,
             "delta": null,
             "evidencia": "BAJA",
-            "nota": ""
+            "nota": "Noviembre: escala Positiva/Negativa/No lo conozco distinta de Buena/Regular/Mala previa; corte descriptivo aislado, no encadenar ni calcular variación. Campo casi superpuesto con octubre."
           },
           {
             "etiqueta": "Imagen positiva · DC Consultores · Sergio Massa",
@@ -14719,7 +14987,7 @@
             "n": 1,
             "delta": null,
             "evidencia": "BAJA",
-            "nota": ""
+            "nota": "Noviembre: escala Positiva/Negativa/No lo conozco distinta de Buena/Regular/Mala previa; corte descriptivo aislado, no encadenar ni calcular variación. Campo casi superpuesto con octubre."
           }
         ]
       }
@@ -17379,6 +17647,76 @@
       "rotulo": "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (ficha del 04/09/2026, registro sin URL propia en el listado) · consultado 2026-12-14 · fuente original: RDT Consultores"
     },
     {
+      "indicador": "IMG.Proyección.pos",
+      "mes": "Dic-26",
+      "valor": 37.8,
+      "fila": 2661,
+      "rotulo": "FUENTE SECUNDARIA · Diario Junio · https://www.diariojunio.com.ar/166953_encuesta-como-cambio-la-imagen-de-milei-y-kicillof-entre-noviembre-y-diciembre-de-cara-a-las-elecciones-2027/ · difundido 2026-12-16 · consultado 2026-12-17 · fuente original: Proyección Consultores"
+    },
+    {
+      "indicador": "IMG.Proyección.neg",
+      "mes": "Dic-26",
+      "valor": 57.5,
+      "fila": 2662,
+      "rotulo": "FUENTE SECUNDARIA · Diario Junio · https://www.diariojunio.com.ar/166953_encuesta-como-cambio-la-imagen-de-milei-y-kicillof-entre-noviembre-y-diciembre-de-cara-a-las-elecciones-2027/ · difundido 2026-12-16 · consultado 2026-12-17 · fuente original: Proyección Consultores"
+    },
+    {
+      "indicador": "GESTION.Proyección.aprob",
+      "mes": "Dic-26",
+      "valor": 37.4,
+      "fila": 2657,
+      "rotulo": "FUENTE SECUNDARIA · Diario Junio · https://www.diariojunio.com.ar/166953_encuesta-como-cambio-la-imagen-de-milei-y-kicillof-entre-noviembre-y-diciembre-de-cara-a-las-elecciones-2027/ · difundido 2026-12-16 · consultado 2026-12-17 · fuente original: Proyección Consultores"
+    },
+    {
+      "indicador": "GESTION.Proyección.desaprob",
+      "mes": "Dic-26",
+      "valor": 57.2,
+      "fila": 2658,
+      "rotulo": "FUENTE SECUNDARIA · Diario Junio · https://www.diariojunio.com.ar/166953_encuesta-como-cambio-la-imagen-de-milei-y-kicillof-entre-noviembre-y-diciembre-de-cara-a-las-elecciones-2027/ · difundido 2026-12-16 · consultado 2026-12-17 · fuente original: Proyección Consultores"
+    },
+    {
+      "indicador": "IMG.ESPOP.pos",
+      "mes": "Nov-26",
+      "valor": 31,
+      "fila": 2526,
+      "rotulo": "FUENTE SECUNDARIA · Nota oficial UdeSA · https://www.udesa.edu.ar/noticias/espop-la-falta-de-trabajo-desplazo-la-corrupcion-como-mayor-preocupacion-y-cayo-la-imagen-de-milei · difusión 2026-11-17 · consultado 2026-12-14 (registro de Claude, N1 488) · fuente original: ESPOP (UdeSA) · Continuidad de ESPOP noviembre autorizada por Ivanna el 17/12/2026 con su ficha aportada (18+ conectados a internet, estratificación/ponderación); la nota oficial acredita cifras, pero la ficha no fue contrastada con el PDF. Evidencia máxima MEDIA en noviembre. Excepción de continuidad, no habilita pares de noviembre."
+    },
+    {
+      "indicador": "IMG.ESPOP.neg",
+      "mes": "Nov-26",
+      "valor": 62,
+      "fila": 2527,
+      "rotulo": "FUENTE SECUNDARIA · Nota oficial UdeSA · https://www.udesa.edu.ar/noticias/espop-la-falta-de-trabajo-desplazo-la-corrupcion-como-mayor-preocupacion-y-cayo-la-imagen-de-milei · difusión 2026-11-17 · consultado 2026-12-14 (registro de Claude, N1 488) · fuente original: ESPOP (UdeSA) · Continuidad de ESPOP noviembre autorizada por Ivanna el 17/12/2026 con su ficha aportada (18+ conectados a internet, estratificación/ponderación); la nota oficial acredita cifras, pero la ficha no fue contrastada con el PDF. Evidencia máxima MEDIA en noviembre. Excepción de continuidad, no habilita pares de noviembre."
+    },
+    {
+      "indicador": "GESTION.ESPOP.aprob",
+      "mes": "Nov-26",
+      "valor": 34,
+      "fila": 2528,
+      "rotulo": "FUENTE SECUNDARIA · Nota oficial UdeSA · https://www.udesa.edu.ar/noticias/espop-la-falta-de-trabajo-desplazo-la-corrupcion-como-mayor-preocupacion-y-cayo-la-imagen-de-milei · difusión 2026-11-17 · consultado 2026-12-14 (registro de Claude, N1 488) · fuente original: ESPOP (UdeSA) · Continuidad de ESPOP noviembre autorizada por Ivanna el 17/12/2026 con su ficha aportada (18+ conectados a internet, estratificación/ponderación); la nota oficial acredita cifras, pero la ficha no fue contrastada con el PDF. Evidencia máxima MEDIA en noviembre. Excepción de continuidad, no habilita pares de noviembre."
+    },
+    {
+      "indicador": "GESTION.ESPOP.desaprob",
+      "mes": "Nov-26",
+      "valor": 62,
+      "fila": 2529,
+      "rotulo": "FUENTE SECUNDARIA · Nota oficial UdeSA · https://www.udesa.edu.ar/noticias/espop-la-falta-de-trabajo-desplazo-la-corrupcion-como-mayor-preocupacion-y-cayo-la-imagen-de-milei · difusión 2026-11-17 · consultado 2026-12-14 (registro de Claude, N1 488) · fuente original: ESPOP (UdeSA) · Continuidad de ESPOP noviembre autorizada por Ivanna el 17/12/2026 con su ficha aportada (18+ conectados a internet, estratificación/ponderación); la nota oficial acredita cifras, pero la ficha no fue contrastada con el PDF. Evidencia máxima MEDIA en noviembre. Excepción de continuidad, no habilita pares de noviembre."
+    },
+    {
+      "indicador": "GESTION.Isasi.aprob",
+      "mes": "Sep-26",
+      "valor": 43,
+      "fila": 2653,
+      "rotulo": "FUENTE SECUNDARIA · El Bernabé / Qué Pasa Ciudad · https://elbernabe.com/economia-y-negocios/encuesta-bajos-salarios-y-morosidad-lideran-las-preocupaciones-en-argentina · consultado 2026-12-17 · fuente original: Isasi Burdman · Universo por edad no informado en la fuente periodística de septiembre. Continuidad de gestión autorizada expresamente por Ivanna el 17/12/2026; no habilita pares."
+    },
+    {
+      "indicador": "GESTION.Isasi.desaprob",
+      "mes": "Sep-26",
+      "valor": 49,
+      "fila": 2659,
+      "rotulo": "FUENTE SECUNDARIA · El Bernabé / Qué Pasa Ciudad · https://elbernabe.com/economia-y-negocios/encuesta-bajos-salarios-y-morosidad-lideran-las-preocupaciones-en-argentina · consultado 2026-12-17 · fuente original: Isasi Burdman · Universo por edad no informado en la fuente periodística de septiembre. Continuidad de gestión autorizada expresamente por Ivanna el 17/12/2026; no habilita pares."
+    },
+    {
       "indicador": "Evaluación economía del país · positiva",
       "mes": "Sep-25",
       "valor": 25,
@@ -17629,6 +17967,148 @@
           "nota": "",
           "secundaria": "",
           "categoria": "Negativa (mala+muy mala)"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "Imagen Milei",
+          "etiqueta": "IMG · Proyección · pos",
+          "valor": 37.8,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "Proyección",
+          "fila": 2661,
+          "base": "nivel2_indicadores",
+          "file_id": "No aplica (fuente secundaria)",
+          "campo": "2026-12-01→2026-12-09",
+          "unidad": "%",
+          "nota": "Medición nacional de diciembre identificada expresamente por Diario Junio (16/12); evidencia MEDIA. Misma serie y categorías de evaluación (muy bueno + bueno / malo + muy malo); literal de gestión no informado. No completar NS por diferencia.",
+          "secundaria": "FUENTE SECUNDARIA · Diario Junio · https://www.diariojunio.com.ar/166953_encuesta-como-cambio-la-imagen-de-milei-y-kicillof-entre-noviembre-y-diciembre-de-cara-a-las-elecciones-2027/ · difundido 2026-12-16 · consultado 2026-12-17 · fuente original: Proyección Consultores",
+          "categoria": "Positiva (muy buena + buena)"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "Imagen Milei",
+          "etiqueta": "IMG · Proyección · neg",
+          "valor": 57.5,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "Proyección",
+          "fila": 2662,
+          "base": "nivel2_indicadores",
+          "file_id": "No aplica (fuente secundaria)",
+          "campo": "2026-12-01→2026-12-09",
+          "unidad": "%",
+          "nota": "Medición nacional de diciembre identificada expresamente por Diario Junio (16/12); evidencia MEDIA. Misma serie y categorías de evaluación (muy bueno + bueno / malo + muy malo); literal de gestión no informado. No completar NS por diferencia.",
+          "secundaria": "FUENTE SECUNDARIA · Diario Junio · https://www.diariojunio.com.ar/166953_encuesta-como-cambio-la-imagen-de-milei-y-kicillof-entre-noviembre-y-diciembre-de-cara-a-las-elecciones-2027/ · difundido 2026-12-16 · consultado 2026-12-17 · fuente original: Proyección Consultores",
+          "categoria": "Negativa (mala + muy mala)"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "Gestión nacional",
+          "etiqueta": "GESTION · Proyección · aprob",
+          "valor": 37.4,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "Proyección",
+          "fila": 2657,
+          "base": "nivel2_indicadores",
+          "file_id": "No aplica (fuente secundaria)",
+          "campo": "2026-12-01→2026-12-09",
+          "unidad": "%",
+          "nota": "Medición nacional de diciembre identificada expresamente por Diario Junio (16/12); evidencia MEDIA. Misma serie y categorías de evaluación (muy bueno + bueno / malo + muy malo); literal de gestión no informado. No completar NS por diferencia.",
+          "secundaria": "FUENTE SECUNDARIA · Diario Junio · https://www.diariojunio.com.ar/166953_encuesta-como-cambio-la-imagen-de-milei-y-kicillof-entre-noviembre-y-diciembre-de-cara-a-las-elecciones-2027/ · difundido 2026-12-16 · consultado 2026-12-17 · fuente original: Proyección Consultores",
+          "categoria": "Muy bueno + Bueno"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "Gestión nacional",
+          "etiqueta": "GESTION · Proyección · desaprob",
+          "valor": 57.2,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "Proyección",
+          "fila": 2658,
+          "base": "nivel2_indicadores",
+          "file_id": "No aplica (fuente secundaria)",
+          "campo": "2026-12-01→2026-12-09",
+          "unidad": "%",
+          "nota": "Medición nacional de diciembre identificada expresamente por Diario Junio (16/12); evidencia MEDIA. Misma serie y categorías de evaluación (muy bueno + bueno / malo + muy malo); literal de gestión no informado. No completar NS por diferencia.",
+          "secundaria": "FUENTE SECUNDARIA · Diario Junio · https://www.diariojunio.com.ar/166953_encuesta-como-cambio-la-imagen-de-milei-y-kicillof-entre-noviembre-y-diciembre-de-cara-a-las-elecciones-2027/ · difundido 2026-12-16 · consultado 2026-12-17 · fuente original: Proyección Consultores",
+          "categoria": "Malo + Muy malo"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "Imagen Milei",
+          "etiqueta": "IMG · ESPOP · pos",
+          "valor": 34,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "ESPOP (UdeSA)",
+          "fila": 2663,
+          "base": "nivel2_indicadores",
+          "file_id": "11238TWDJxb93544LgspwfbPdrjUSNaZd",
+          "campo": "2026-12-03→2026-12-10",
+          "unidad": "%",
+          "nota": "ESPOP nacional, población 18+ conectada a internet; mismo estudio.",
+          "secundaria": "",
+          "categoria": "Positiva"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "Imagen Milei",
+          "etiqueta": "IMG · ESPOP · neg",
+          "valor": 60,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "ESPOP (UdeSA)",
+          "fila": 2664,
+          "base": "nivel2_indicadores",
+          "file_id": "11238TWDJxb93544LgspwfbPdrjUSNaZd",
+          "campo": "2026-12-03→2026-12-10",
+          "unidad": "%",
+          "nota": "ESPOP nacional, población 18+ conectada a internet; mismo estudio.",
+          "secundaria": "",
+          "categoria": "Negativa"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "Gestión nacional",
+          "etiqueta": "GESTION · ESPOP · aprob",
+          "valor": 35,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "ESPOP (UdeSA)",
+          "fila": 2665,
+          "base": "nivel2_indicadores",
+          "file_id": "11238TWDJxb93544LgspwfbPdrjUSNaZd",
+          "campo": "2026-12-03→2026-12-10",
+          "unidad": "%",
+          "nota": "ESPOP nacional, población 18+ conectada a internet; mismo estudio.",
+          "secundaria": "",
+          "categoria": "Aprueba"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "Gestión nacional",
+          "etiqueta": "GESTION · ESPOP · desaprob",
+          "valor": 61,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "ESPOP (UdeSA)",
+          "fila": 2666,
+          "base": "nivel2_indicadores",
+          "file_id": "11238TWDJxb93544LgspwfbPdrjUSNaZd",
+          "campo": "2026-12-03→2026-12-10",
+          "unidad": "%",
+          "nota": "ESPOP nacional, población 18+ conectada a internet; mismo estudio.",
+          "secundaria": "",
+          "categoria": "Desaprueba"
+        },
+        {
+          "tipo": "pendiente",
+          "modulo": "Gestión nacional",
+          "etiqueta": "Zuban diciembre: discrepancia de portada y gráfico longitudinal.",
+          "necesita": "Aclaración documental."
         }
       ],
       "Oct-26": [
@@ -18401,24 +18881,18 @@
           "tipo": "serie",
           "modulo": "Gestión nacional",
           "etiqueta": "GESTION · Proyección · aprob",
-          "valor": 42.0,
+          "valor": 42,
           "anterior": null,
           "estado": "nuevo",
           "consultora": "Proyección",
-          "fila": 2478,
+          "fila": 2525,
           "base": "nivel2_indicadores",
-          "file_id": "1P_43U922vyw_gFYdje1io2SPO-AH_JT1",
-          "campo": "",
+          "file_id": "1uIfhBnDL_bPLmziw4yTPefaYkySxN_A3",
+          "campo": "2026-10-01→2026-10-13",
           "unidad": "%",
-          "nota": "Lectura visual del informe original.",
+          "nota": "Fila primaria de la ola de octubre (p.12). N2 2478 duplicado confirmado, excluido. Mes nominal acreditado: octubre.",
           "secundaria": "",
           "categoria": "Muy bueno + Bueno"
-        },
-        {
-          "tipo": "pendiente",
-          "modulo": "Gestión nacional",
-          "etiqueta": "Proyección octubre: solo la valoración negativa (52,4%) está en N2.",
-          "necesita": "cargar la positiva del ICP de octubre"
         },
         {
           "tipo": "pendiente",
@@ -18639,7 +19113,7 @@
           "valor": 53.8,
           "anterior": null,
           "estado": "nuevo",
-          "consultora": "Proyección Consultores",
+          "consultora": "Proyección",
           "fila": 2209,
           "base": "nivel2_indicadores",
           "file_id": "1FNbjV7Ru5gL5DriFMYTlZSmQJvNhc0qa",
@@ -18656,7 +19130,7 @@
           "valor": 40.5,
           "anterior": null,
           "estado": "nuevo",
-          "consultora": "Proyección Consultores",
+          "consultora": "Proyección",
           "fila": 2212,
           "base": "nivel2_indicadores",
           "file_id": "1FNbjV7Ru5gL5DriFMYTlZSmQJvNhc0qa",
@@ -18673,7 +19147,7 @@
           "valor": 55.4,
           "anterior": null,
           "estado": "nuevo",
-          "consultora": "Proyección Consultores",
+          "consultora": "Proyección",
           "fila": 2213,
           "base": "nivel2_indicadores",
           "file_id": "1FNbjV7Ru5gL5DriFMYTlZSmQJvNhc0qa",
@@ -18758,7 +19232,7 @@
           "valor": 34,
           "anterior": null,
           "estado": "nuevo",
-          "consultora": "UDESA ESPOP (Laboratorio de Observacion de la Opinion Publica, LOOP, Universidad de San Andres)",
+          "consultora": "ESPOP (UdeSA)",
           "fila": 493,
           "base": "nivel2_indicadores",
           "file_id": "1M4T33zKGO8sGRGpGpf9i83Lr0qsrJJet",
@@ -18775,7 +19249,7 @@
           "valor": 33,
           "anterior": null,
           "estado": "nuevo",
-          "consultora": "UDESA ESPOP (Laboratorio de Observacion de la Opinion Publica, LOOP, Universidad de San Andres)",
+          "consultora": "ESPOP (UdeSA)",
           "fila": 497,
           "base": "nivel2_indicadores",
           "file_id": "1M4T33zKGO8sGRGpGpf9i83Lr0qsrJJet",
@@ -19202,7 +19676,7 @@
           "valor": 52.6,
           "anterior": null,
           "estado": "nuevo",
-          "consultora": "Proyección Consultores",
+          "consultora": "Proyección",
           "fila": 2211,
           "base": "nivel2_indicadores",
           "file_id": "1G2Om8KkIMnngn5tK3XZlJCesBhy2vCLE",
@@ -19219,7 +19693,7 @@
           "valor": 35,
           "anterior": null,
           "estado": "nuevo",
-          "consultora": "UDESA ESPOP (Laboratorio de Observacion de la Opinion Publica, LOOP, Universidad de San Andres)",
+          "consultora": "ESPOP (UdeSA)",
           "fila": 467,
           "base": "nivel2_indicadores",
           "file_id": "1pNrVH70a-gbULzu7gsghjFQuQbUMZB-K",
@@ -19398,6 +19872,97 @@
           "nota": "Lectura visual del informe original.",
           "secundaria": "",
           "categoria": "Negativa"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "Imagen Milei",
+          "etiqueta": "IMG · ESPOP · pos",
+          "valor": 33,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "ESPOP (UdeSA)",
+          "fila": 2519,
+          "base": "nivel2_indicadores",
+          "file_id": "1pNrVH70a-gbULzu7gsghjFQuQbUMZB-K",
+          "campo": "2026-09-03→2026-09-09",
+          "unidad": "%",
+          "nota": "ESPOP nacional, población 18+ conectada a internet; mismo estudio.",
+          "secundaria": "",
+          "categoria": "Positiva"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "Imagen Milei",
+          "etiqueta": "IMG · ESPOP · neg",
+          "valor": 61,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "ESPOP (UdeSA)",
+          "fila": 2520,
+          "base": "nivel2_indicadores",
+          "file_id": "1pNrVH70a-gbULzu7gsghjFQuQbUMZB-K",
+          "campo": "2026-09-03→2026-09-09",
+          "unidad": "%",
+          "nota": "ESPOP nacional, población 18+ conectada a internet; mismo estudio.",
+          "secundaria": "",
+          "categoria": "Negativa"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "Gestión nacional",
+          "etiqueta": "GESTION · ESPOP · desaprob",
+          "valor": 61,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "ESPOP (UdeSA)",
+          "fila": 2521,
+          "base": "nivel2_indicadores",
+          "file_id": "1pNrVH70a-gbULzu7gsghjFQuQbUMZB-K",
+          "campo": "2026-09-03→2026-09-09",
+          "unidad": "%",
+          "nota": "ESPOP nacional, población 18+ conectada a internet; mismo estudio.",
+          "secundaria": "",
+          "categoria": "Desaprueba"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "Gestión nacional",
+          "etiqueta": "GESTION · Isasi · aprob",
+          "valor": 43,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "Isasi-Burdman",
+          "fila": 2653,
+          "base": "nivel2_indicadores",
+          "file_id": "No aplica (fuente secundaria)",
+          "campo": "2026-09-24→2026-09-30",
+          "unidad": "%",
+          "nota": "Universo por edad no informado en la fuente periodística de septiembre. Continuidad de gestión autorizada expresamente por Ivanna el 17/12/2026; no habilita pares.",
+          "secundaria": "FUENTE SECUNDARIA · El Bernabé / Qué Pasa Ciudad · https://elbernabe.com/economia-y-negocios/encuesta-bajos-salarios-y-morosidad-lideran-las-preocupaciones-en-argentina · consultado 2026-12-17 · fuente original: Isasi Burdman · Universo por edad no informado en la fuente periodística de septiembre. Continuidad de gestión autorizada expresamente por Ivanna el 17/12/2026; no habilita pares.",
+          "categoria": "Aprueba"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "Gestión nacional",
+          "etiqueta": "GESTION · Isasi · desaprob",
+          "valor": 49,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "Isasi-Burdman",
+          "fila": 2659,
+          "base": "nivel2_indicadores",
+          "file_id": "No aplica (fuente secundaria)",
+          "campo": "2026-09-24→2026-09-30",
+          "unidad": "%",
+          "nota": "Universo por edad no informado en la fuente periodística de septiembre. Continuidad de gestión autorizada expresamente por Ivanna el 17/12/2026; no habilita pares.",
+          "secundaria": "FUENTE SECUNDARIA · El Bernabé / Qué Pasa Ciudad · https://elbernabe.com/economia-y-negocios/encuesta-bajos-salarios-y-morosidad-lideran-las-preocupaciones-en-argentina · consultado 2026-12-17 · fuente original: Isasi Burdman · Universo por edad no informado en la fuente periodística de septiembre. Continuidad de gestión autorizada expresamente por Ivanna el 17/12/2026; no habilita pares.",
+          "categoria": "Desaprueba"
+        },
+        {
+          "tipo": "pendiente",
+          "modulo": "Imagen Milei",
+          "etiqueta": "Isasi imagen septiembre: coincidencia de cifras con agosto; identidad de ola sin acreditar.",
+          "necesita": "Confirmar identidad de ola."
         }
       ],
       "May-26": [
@@ -19561,7 +20126,7 @@
           "valor": 58.5,
           "anterior": null,
           "estado": "nuevo",
-          "consultora": "Proyección Consultores",
+          "consultora": "Proyección",
           "fila": 2207,
           "base": "nivel2_indicadores",
           "file_id": "1WAy-IMavm3Hlhj5zv7-jkgwj1mOJ4OrM",
@@ -20039,7 +20604,7 @@
           "valor": 53.3,
           "anterior": null,
           "estado": "nuevo",
-          "consultora": "Proyección Consultores",
+          "consultora": "Proyección",
           "fila": 2210,
           "base": "nivel2_indicadores",
           "file_id": "1-5iOlPRLcG8NvygQWp0UrzB9b3UPL6Jc",
@@ -20056,7 +20621,7 @@
           "valor": 40.6,
           "anterior": null,
           "estado": "nuevo",
-          "consultora": "Proyección Consultores",
+          "consultora": "Proyección",
           "fila": 2214,
           "base": "nivel2_indicadores",
           "file_id": "1-5iOlPRLcG8NvygQWp0UrzB9b3UPL6Jc",
@@ -20073,7 +20638,7 @@
           "valor": 54.1,
           "anterior": null,
           "estado": "nuevo",
-          "consultora": "Proyección Consultores",
+          "consultora": "Proyección",
           "fila": 2215,
           "base": "nivel2_indicadores",
           "file_id": "1-5iOlPRLcG8NvygQWp0UrzB9b3UPL6Jc",
@@ -20158,7 +20723,7 @@
           "valor": 35,
           "anterior": null,
           "estado": "nuevo",
-          "consultora": "UDESA ESPOP (Laboratorio de Observacion de la Opinion Publica, LOOP, Universidad de San Andres)",
+          "consultora": "ESPOP (UdeSA)",
           "fila": 935,
           "base": "nivel2_indicadores",
           "file_id": "10JolqVQDHCeDZkFZGoE75e4dAsNvtECO",
@@ -20414,14 +20979,14 @@
           "anterior": 48,
           "estado": "corregido",
           "consultora": "Isasi-Burdman",
-          "fila": "",
-          "base": "corrección documentada",
+          "fila": 6,
+          "base": "nivel2_indicadores",
           "file_id": "1Phw7mb5Dy9q7of8G-5wbfxUqy2lwxKgT",
-          "campo": "",
-          "unidad": "",
-          "nota": "El index.html publicado mostraba 48/42 invertido respecto de la corrección del 26/10 (42 aprueba / 48 desaprueba / 10 NS). Fuente: data/indicadores.json · _trazabilidad_correcciones ISASI_GESTION_2026_08 (Drive 1Phw7mb5Dy9q7of8G-5wbfxUqy2lwxKgT, p. 3)",
+          "campo": "2026-08-12→2026-08-21",
+          "unidad": "%",
+          "nota": "Fuente primaria N2. La corrección del 26/10 de agosto se conserva trazada por la fila principal.",
           "secundaria": "",
-          "categoria": ""
+          "categoria": "Aprueba"
         },
         {
           "tipo": "serie",
@@ -20431,14 +20996,14 @@
           "anterior": 42,
           "estado": "corregido",
           "consultora": "Isasi-Burdman",
-          "fila": "",
-          "base": "corrección documentada",
+          "fila": 7,
+          "base": "nivel2_indicadores",
           "file_id": "1Phw7mb5Dy9q7of8G-5wbfxUqy2lwxKgT",
-          "campo": "",
-          "unidad": "",
-          "nota": "ídem Fuente: ídem",
+          "campo": "2026-08-12→2026-08-21",
+          "unidad": "%",
+          "nota": "Fuente primaria N2. La corrección del 26/10 de agosto se conserva trazada por la fila principal.",
           "secundaria": "",
-          "categoria": ""
+          "categoria": "Desaprueba"
         },
         {
           "tipo": "serie",
@@ -20885,6 +21450,74 @@
           "categoria": "Negativa"
         },
         {
+          "tipo": "serie",
+          "modulo": "Imagen Milei",
+          "etiqueta": "IMG · ESPOP · pos",
+          "valor": 31,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "ESPOP (UdeSA)",
+          "fila": 2526,
+          "base": "nivel2_indicadores",
+          "file_id": "No aplica (informe primario no disponible en Drive)",
+          "campo": "2026-11-04→2026-11-12",
+          "unidad": "%",
+          "nota": "Continuidad de ESPOP noviembre autorizada por Ivanna el 17/12/2026 con su ficha aportada (18+ conectados a internet, estratificación/ponderación); la nota oficial acredita cifras, pero la ficha no fue contrastada con el PDF. Evidencia máxima MEDIA en noviembre. Excepción de continuidad, no habilita pares de noviembre.",
+          "secundaria": "FUENTE SECUNDARIA · Nota oficial UdeSA · https://www.udesa.edu.ar/noticias/espop-la-falta-de-trabajo-desplazo-la-corrupcion-como-mayor-preocupacion-y-cayo-la-imagen-de-milei · difusión 2026-11-17 · consultado 2026-12-14 (registro de Claude, N1 488) · fuente original: ESPOP (UdeSA) · Continuidad de ESPOP noviembre autorizada por Ivanna el 17/12/2026 con su ficha aportada (18+ conectados a internet, estratificación/ponderación); la nota oficial acredita cifras, pero la ficha no fue contrastada con el PDF. Evidencia máxima MEDIA en noviembre. Excepción de continuidad, no habilita pares de noviembre.",
+          "categoria": "Positiva"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "Imagen Milei",
+          "etiqueta": "IMG · ESPOP · neg",
+          "valor": 62,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "ESPOP (UdeSA)",
+          "fila": 2527,
+          "base": "nivel2_indicadores",
+          "file_id": "No aplica (informe primario no disponible en Drive)",
+          "campo": "2026-11-04→2026-11-12",
+          "unidad": "%",
+          "nota": "Continuidad de ESPOP noviembre autorizada por Ivanna el 17/12/2026 con su ficha aportada (18+ conectados a internet, estratificación/ponderación); la nota oficial acredita cifras, pero la ficha no fue contrastada con el PDF. Evidencia máxima MEDIA en noviembre. Excepción de continuidad, no habilita pares de noviembre.",
+          "secundaria": "FUENTE SECUNDARIA · Nota oficial UdeSA · https://www.udesa.edu.ar/noticias/espop-la-falta-de-trabajo-desplazo-la-corrupcion-como-mayor-preocupacion-y-cayo-la-imagen-de-milei · difusión 2026-11-17 · consultado 2026-12-14 (registro de Claude, N1 488) · fuente original: ESPOP (UdeSA) · Continuidad de ESPOP noviembre autorizada por Ivanna el 17/12/2026 con su ficha aportada (18+ conectados a internet, estratificación/ponderación); la nota oficial acredita cifras, pero la ficha no fue contrastada con el PDF. Evidencia máxima MEDIA en noviembre. Excepción de continuidad, no habilita pares de noviembre.",
+          "categoria": "Negativa"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "Gestión nacional",
+          "etiqueta": "GESTION · ESPOP · aprob",
+          "valor": 34,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "ESPOP (UdeSA)",
+          "fila": 2528,
+          "base": "nivel2_indicadores",
+          "file_id": "No aplica (informe primario no disponible en Drive)",
+          "campo": "2026-11-04→2026-11-12",
+          "unidad": "%",
+          "nota": "Continuidad de ESPOP noviembre autorizada por Ivanna el 17/12/2026 con su ficha aportada (18+ conectados a internet, estratificación/ponderación); la nota oficial acredita cifras, pero la ficha no fue contrastada con el PDF. Evidencia máxima MEDIA en noviembre. Excepción de continuidad, no habilita pares de noviembre.",
+          "secundaria": "FUENTE SECUNDARIA · Nota oficial UdeSA · https://www.udesa.edu.ar/noticias/espop-la-falta-de-trabajo-desplazo-la-corrupcion-como-mayor-preocupacion-y-cayo-la-imagen-de-milei · difusión 2026-11-17 · consultado 2026-12-14 (registro de Claude, N1 488) · fuente original: ESPOP (UdeSA) · Continuidad de ESPOP noviembre autorizada por Ivanna el 17/12/2026 con su ficha aportada (18+ conectados a internet, estratificación/ponderación); la nota oficial acredita cifras, pero la ficha no fue contrastada con el PDF. Evidencia máxima MEDIA en noviembre. Excepción de continuidad, no habilita pares de noviembre.",
+          "categoria": "Aprueba"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "Gestión nacional",
+          "etiqueta": "GESTION · ESPOP · desaprob",
+          "valor": 62,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "ESPOP (UdeSA)",
+          "fila": 2529,
+          "base": "nivel2_indicadores",
+          "file_id": "No aplica (informe primario no disponible en Drive)",
+          "campo": "2026-11-04→2026-11-12",
+          "unidad": "%",
+          "nota": "Continuidad de ESPOP noviembre autorizada por Ivanna el 17/12/2026 con su ficha aportada (18+ conectados a internet, estratificación/ponderación); la nota oficial acredita cifras, pero la ficha no fue contrastada con el PDF. Evidencia máxima MEDIA en noviembre. Excepción de continuidad, no habilita pares de noviembre.",
+          "secundaria": "FUENTE SECUNDARIA · Nota oficial UdeSA · https://www.udesa.edu.ar/noticias/espop-la-falta-de-trabajo-desplazo-la-corrupcion-como-mayor-preocupacion-y-cayo-la-imagen-de-milei · difusión 2026-11-17 · consultado 2026-12-14 (registro de Claude, N1 488) · fuente original: ESPOP (UdeSA) · Continuidad de ESPOP noviembre autorizada por Ivanna el 17/12/2026 con su ficha aportada (18+ conectados a internet, estratificación/ponderación); la nota oficial acredita cifras, pero la ficha no fue contrastada con el PDF. Evidencia máxima MEDIA en noviembre. Excepción de continuidad, no habilita pares de noviembre.",
+          "categoria": "Desaprueba"
+        },
+        {
           "tipo": "pendiente",
           "modulo": "Imagen Milei",
           "etiqueta": "Vozna: imagen positiva (may 36,3 · jul 32,1 · sep 31,3), negativa (sep 63,5) y aprobación (jul 36,3 · sep 32,6) seguían escritas dentro del código de index.html, fuera de las bases. Retiradas de los gráficos.",
@@ -20913,6 +21546,18 @@
           "modulo": "Imagen Milei",
           "etiqueta": "Vozna nacional nov-26 (campo 5–11/11, n=2.195): aprobación 36% (N2 fila 1943). Sin serie comparable: septiembre fue muestra de PBA. Los cuatro segmentos del electorado son perfiles estadísticos, no una pregunta, y no entran a series.",
           "necesita": "—"
+        },
+        {
+          "tipo": "pendiente",
+          "modulo": "Imagen Milei",
+          "etiqueta": "Giacobbe noviembre: cifras y ficha primaria acreditadas; universo específico no informado.",
+          "necesita": "Decisión metodológica sobre universo; no se inventa ni se habilitan pares."
+        },
+        {
+          "tipo": "pendiente",
+          "modulo": "Gestión nacional",
+          "etiqueta": "Haime noviembre: falta la ola de octubre; no hay variación mensual.",
+          "necesita": "Acreditar ola de octubre."
         }
       ],
       "Jun-26": [
@@ -21042,7 +21687,7 @@
           "valor": 44,
           "anterior": null,
           "estado": "nuevo",
-          "consultora": "Isasi",
+          "consultora": "Isasi-Burdman",
           "fila": 297,
           "base": "nivel2_indicadores",
           "file_id": "13SpEgyOeV4bf2WqDQ6IMmcTjRIMvCTtc",
@@ -21076,7 +21721,7 @@
           "valor": 51.6,
           "anterior": null,
           "estado": "nuevo",
-          "consultora": "Proyección Consultores",
+          "consultora": "Proyección",
           "fila": 2208,
           "base": "nivel2_indicadores",
           "file_id": "1FNbjV7Ru5gL5DriFMYTlZSmQJvNhc0qa",
@@ -21195,7 +21840,7 @@
           "valor": 35,
           "anterior": null,
           "estado": "nuevo",
-          "consultora": "UDESA ESPOP (Laboratorio de Observacion de la Opinion Publica, LOOP, Universidad de San Andres)",
+          "consultora": "ESPOP (UdeSA)",
           "fila": 492,
           "base": "nivel2_indicadores",
           "file_id": "1hjSuesE94RV_pmWa1lwfblzxLW-DUBEQ",
@@ -21212,7 +21857,7 @@
           "valor": 33,
           "anterior": null,
           "estado": "nuevo",
-          "consultora": "UDESA ESPOP (Laboratorio de Observacion de la Opinion Publica, LOOP, Universidad de San Andres)",
+          "consultora": "ESPOP (UdeSA)",
           "fila": 496,
           "base": "nivel2_indicadores",
           "file_id": "1hjSuesE94RV_pmWa1lwfblzxLW-DUBEQ",
@@ -23981,7 +24626,7 @@
     {
       "seccion": "Gestión nacional",
       "Oct-26": {
-        "estado": "parcial",
+        "estado": "con datos",
         "n_fuentes": 12,
         "fuentes": [
           "Analogías",
@@ -24017,18 +24662,17 @@
           "NI:1722",
           "NI:1723",
           "NI:2303",
-          "NI:2478"
+          "NI:2525"
         ],
-        "pendiente": [
-          "Proyección octubre: solo la valoración negativa (52,4%) está en N2. Necesita: cargar la positiva del ICP de octubre"
-        ]
+        "pendiente": []
       },
       "Nov-26": {
         "estado": "parcial",
-        "n_fuentes": 6,
+        "n_fuentes": 7,
         "fuentes": [
           "Analogías Investigación & Estrategia",
           "AtlasIntel",
+          "ESPOP (UdeSA)",
           "Management & Fit",
           "Proyección",
           "Pulso Research",
@@ -24046,11 +24690,40 @@
           "NI:1948",
           "NI:1949",
           "NI:2453",
-          "NI:2454"
+          "NI:2454",
+          "NI:2528",
+          "NI:2529"
         ],
         "pendiente": [
           "Management & Fit sep-26: el registro de encuestar no informa el universo. La pregunta textual y la técnica quedaron acreditadas el 17/11 («Más allá de tu voto a presidente, ¿aprobás o desaprobás la gestión de Javier Milei en el gobierno nacional?»; presencial + online + CATI). Necesita: informe original de Management & Fit con el universo",
-          "Pulso Research nov-26 trae saltos grandes frente a octubre (aprobación 28,9 → 34,0; imagen positiva de Milei 32,4 → 38,6). La base los marca «verificar»: no se confirmó que pregunta y escala de octubre sean idénticas. Necesita: contrastar el cuestionario de Brújula Social de octubre y noviembre"
+          "Pulso Research nov-26 trae saltos grandes frente a octubre (aprobación 28,9 → 34,0; imagen positiva de Milei 32,4 → 38,6). La base los marca «verificar»: no se confirmó que pregunta y escala de octubre sean idénticas. Necesita: contrastar el cuestionario de Brújula Social de octubre y noviembre",
+          "Haime noviembre: falta la ola de octubre; no hay variación mensual. Necesita: Acreditar ola de octubre."
+        ]
+      },
+      "Dic-26": {
+        "estado": "parcial",
+        "n_fuentes": 5,
+        "fuentes": [
+          "ESPOP (UdeSA)",
+          "Equipo Mide",
+          "Explanans",
+          "Proyección",
+          "Pulso Research"
+        ],
+        "filas": [
+          "NI:2385",
+          "NI:2386",
+          "NI:2534",
+          "NI:2535",
+          "NI:2539",
+          "NI:2540",
+          "NI:2657",
+          "NI:2658",
+          "NI:2665",
+          "NI:2666"
+        ],
+        "pendiente": [
+          "Zuban diciembre: discrepancia de portada y gráfico longitudinal. Necesita: Aclaración documental."
         ]
       },
       "bases": [
@@ -24107,10 +24780,11 @@
       },
       "Nov-26": {
         "estado": "parcial",
-        "n_fuentes": 6,
+        "n_fuentes": 7,
         "fuentes": [
           "Analogías Investigación & Estrategia",
           "AtlasIntel",
+          "ESPOP (UdeSA)",
           "Management & Fit",
           "Proyección",
           "Pulso Research",
@@ -24128,13 +24802,37 @@
           "NI:1950",
           "NI:1951",
           "NI:2459",
-          "NI:2460"
+          "NI:2460",
+          "NI:2526",
+          "NI:2527"
         ],
         "pendiente": [
           "Vozna: imagen positiva (may 36,3 · jul 32,1 · sep 31,3), negativa (sep 63,5) y aprobación (jul 36,3 · sep 32,6) seguían escritas dentro del código de index.html, fuera de las bases. Retiradas de los gráficos. Necesita: informes de Vozna de mayo, julio y septiembre de 2026 para cargarlos en Nivel 1 y Nivel 2",
           "Imagen positiva de Milei: sin huecos. Los 11 meses que tenían negativa sin su contracara se cerraron el 18/11: Giacobbe jul y ago, Proyección sep, D'Alessio jun y jul, Zentrix may–sep desde informes primarios de Drive, y Zuban jul por fuente secundaria, único caso sin informe primario.",
-          "Vozna nacional nov-26 (campo 5–11/11, n=2.195): aprobación 36% (N2 fila 1943). Sin serie comparable: septiembre fue muestra de PBA. Los cuatro segmentos del electorado son perfiles estadísticos, no una pregunta, y no entran a series."
+          "Vozna nacional nov-26 (campo 5–11/11, n=2.195): aprobación 36% (N2 fila 1943). Sin serie comparable: septiembre fue muestra de PBA. Los cuatro segmentos del electorado son perfiles estadísticos, no una pregunta, y no entran a series.",
+          "Giacobbe noviembre: cifras y ficha primaria acreditadas; universo específico no informado. Necesita: Decisión metodológica sobre universo; no se inventa ni se habilitan pares."
         ]
+      },
+      "Dic-26": {
+        "estado": "con datos",
+        "n_fuentes": 4,
+        "fuentes": [
+          "ESPOP (UdeSA)",
+          "Equipo Mide",
+          "Proyección",
+          "Pulso Research"
+        ],
+        "filas": [
+          "NI:2536",
+          "NI:2537",
+          "NI:2541",
+          "NI:2542",
+          "NI:2661",
+          "NI:2662",
+          "NI:2663",
+          "NI:2664"
+        ],
+        "pendiente": []
       },
       "bases": [
         "nivel2_indicadores",
@@ -24725,9 +25423,9 @@
   ],
   "META": {
     "corte": {
-      "fecha": "2026-12-16",
+      "fecha": "2026-12-17",
       "mes_parcial": "Nov-26",
-      "etiqueta": "Actualizado al 16 de diciembre de 2026 · corte al 16/12/2026",
+      "etiqueta": "Actualizado al 17 de diciembre de 2026 · corte al 17/12/2026",
       "base_publicada": "b43fcb8 (index.html publicado en ivannavt.github.io/monitor-ar)"
     },
     "generado_por": "scripts/build_radar_data.py",
@@ -24737,16 +25435,21 @@
       "data/bases/base_maestra_extracto_oct_nov.tsv",
       "data/bases/base_maestra_resultados_clave.tsv",
       "data/bases/radar_fuentes_complementarias.tsv",
-      "data/radar_mapping.json"
+      "data/radar_mapping.json",
+      "data/bases/lote_opinion_2026-12-17.tsv",
+      "data/bases/base_maestra_lote_2026-12-17.tsv"
     ],
-    "valores_trazados": 798,
-    "nuevos": 341,
+    "valores_trazados": 817,
+    "nuevos": 358,
     "corregidos": 15,
     "retirados": 0,
     "puntuales": 0,
     "en_series_de_evolucion": 396,
     "fuente_secundaria": [
+      "FUENTE SECUNDARIA · Diario Junio · https://www.diariojunio.com.ar/166953_encuesta-como-cambio-la-imagen-de-milei-y-kicillof-entre-noviembre-y-diciembre-de-cara-a-las-elecciones-2027/ · difundido 2026-12-16 · consultado 2026-12-17 · fuente original: Proyección Consultores",
+      "FUENTE SECUNDARIA · El Bernabé / Qué Pasa Ciudad · https://elbernabe.com/economia-y-negocios/encuesta-bajos-salarios-y-morosidad-lideran-las-preocupaciones-en-argentina · consultado 2026-12-17 · fuente original: Isasi Burdman · Universo por edad no informado en la fuente periodística de septiembre. Continuidad de gestión autorizada expresamente por Ivanna el 17/12/2026; no habilita pares.",
       "FUENTE SECUNDARIA · Equipo Mide, estudio de octubre 2026, publicado por Perfil e Infoplatense; comparabilidad máxima MEDIA",
+      "FUENTE SECUNDARIA · Nota oficial UdeSA · https://www.udesa.edu.ar/noticias/espop-la-falta-de-trabajo-desplazo-la-corrupcion-como-mayor-preocupacion-y-cayo-la-imagen-de-milei · difusión 2026-11-17 · consultado 2026-12-14 (registro de Claude, N1 488) · fuente original: ESPOP (UdeSA) · Continuidad de ESPOP noviembre autorizada por Ivanna el 17/12/2026 con su ficha aportada (18+ conectados a internet, estratificación/ponderación); la nota oficial acredita cifras, pero la ficha no fue contrastada con el PDF. Evidencia máxima MEDIA en noviembre. Excepción de continuidad, no habilita pares de noviembre.",
       "FUENTE SECUNDARIA · Perfil (reproduce la nota de prensa de UTDT, publicada 19/11/2026) · https://www.utdt.edu/ver_nota_prensa.php?id_item_menu=6&id_nota_prensa=23683 · consultado 2026-11-27 · fuente original: UTDT, Índice de Confianza del Consumidor (campo 3–17/11, Poliarquía)",
       "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (ficha del 03/10/2026; hilo X: https://x.com/_EncuestAR_/status/2106382609651577156) · consultado 2026-11-27 · fuente original: DC Consultores",
       "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (ficha del 04/08/2026, registro sin URL propia en el listado) · consultado 2026-11-18 · fuente original: Zuban Córdoba",
@@ -24771,7 +25474,6 @@
       "CELAG",
       "D'Alessio",
       "ESPOP (UdeSA)",
-      "Equipo Mide",
       "Isasi-Burdman",
       "Management & Fit",
       "OPSA (UBA)",
@@ -24810,34 +25512,6 @@
         "fila_img": 1093,
         "fila_ges": 1095,
         "link": "https://drive.google.com/file/d/17cFXTzTZ--jC7cpCObgWJ86n7mUumsIb/view",
-        "nota": ""
-      },
-      {
-        "cons": "Analogías",
-        "panel": "fav",
-        "mes": "Nov-26",
-        "campo_ini": "2026-11-15",
-        "campo_fin": "2026-11-18",
-        "imagen": 39.2,
-        "gestion": 30.3,
-        "gap": -8.9,
-        "fila_img": 1789,
-        "fila_ges": 1791,
-        "link": "https://drive.google.com/file/d/1hqm_RbINFpsNIMA-W7ZaNjZ_r762KpVN/view",
-        "nota": ""
-      },
-      {
-        "cons": "Analogías",
-        "panel": "des",
-        "mes": "Nov-26",
-        "campo_ini": "2026-11-15",
-        "campo_fin": "2026-11-18",
-        "imagen": 56.7,
-        "gestion": 59.7,
-        "gap": 3.0,
-        "fila_img": 1790,
-        "fila_ges": 1792,
-        "link": "https://drive.google.com/file/d/1hqm_RbINFpsNIMA-W7ZaNjZ_r762KpVN/view",
         "nota": ""
       },
       {
@@ -25109,6 +25783,34 @@
       {
         "cons": "ESPOP (UdeSA)",
         "panel": "fav",
+        "mes": "Sep-26",
+        "campo_ini": "2026-09-03",
+        "campo_fin": "2026-09-09",
+        "imagen": 33.0,
+        "gestion": 35.0,
+        "gap": 2.0,
+        "fila_img": 2519,
+        "fila_ges": 467,
+        "link": "https://drive.google.com/file/d/1pNrVH70a-gbULzu7gsghjFQuQbUMZB-K/view",
+        "nota": ""
+      },
+      {
+        "cons": "ESPOP (UdeSA)",
+        "panel": "des",
+        "mes": "Sep-26",
+        "campo_ini": "2026-09-03",
+        "campo_fin": "2026-09-09",
+        "imagen": 61.0,
+        "gestion": 61.0,
+        "gap": 0.0,
+        "fila_img": 2520,
+        "fila_ges": 2521,
+        "link": "https://drive.google.com/file/d/1pNrVH70a-gbULzu7gsghjFQuQbUMZB-K/view",
+        "nota": ""
+      },
+      {
+        "cons": "ESPOP (UdeSA)",
+        "panel": "fav",
         "mes": "Oct-26",
         "campo_ini": "2026-10-05",
         "campo_fin": "2026-10-13",
@@ -25135,115 +25837,31 @@
         "nota": ""
       },
       {
-        "cons": "Equipo Mide",
+        "cons": "ESPOP (UdeSA)",
         "panel": "fav",
-        "mes": "May-26",
-        "campo_ini": "2026-05-06",
-        "campo_fin": "2026-05-15",
-        "imagen": 37.0,
-        "gestion": 31.0,
-        "gap": -6.0,
-        "fila_img": 2293,
-        "fila_ges": 2291,
-        "link": "https://drive.google.com/file/d/1kLfMh7td3kOVmGUVa3yYymnW-4_5iAsI/view",
+        "mes": "Dic-26",
+        "campo_ini": "2026-12-03",
+        "campo_fin": "2026-12-10",
+        "imagen": 34.0,
+        "gestion": 35.0,
+        "gap": 1.0,
+        "fila_img": 2663,
+        "fila_ges": 2665,
+        "link": "https://drive.google.com/file/d/11238TWDJxb93544LgspwfbPdrjUSNaZd/view",
         "nota": ""
       },
       {
-        "cons": "Equipo Mide",
+        "cons": "ESPOP (UdeSA)",
         "panel": "des",
-        "mes": "May-26",
-        "campo_ini": "2026-05-06",
-        "campo_fin": "2026-05-15",
+        "mes": "Dic-26",
+        "campo_ini": "2026-12-03",
+        "campo_fin": "2026-12-10",
         "imagen": 60.0,
-        "gestion": 57.0,
-        "gap": -3.0,
-        "fila_img": 2294,
-        "fila_ges": 2292,
-        "link": "https://drive.google.com/file/d/1kLfMh7td3kOVmGUVa3yYymnW-4_5iAsI/view",
-        "nota": ""
-      },
-      {
-        "cons": "Equipo Mide",
-        "panel": "fav",
-        "mes": "Jun-26",
-        "campo_ini": "2026-06-20",
-        "campo_fin": "2026-06-26",
-        "imagen": 40.0,
-        "gestion": 38.0,
-        "gap": -2.0,
-        "fila_img": 2297,
-        "fila_ges": 2295,
-        "link": "https://drive.google.com/file/d/1Vd998os0gNmqK1OrJn92sYsNHqXMna68/view",
-        "nota": ""
-      },
-      {
-        "cons": "Equipo Mide",
-        "panel": "des",
-        "mes": "Jun-26",
-        "campo_ini": "2026-06-20",
-        "campo_fin": "2026-06-26",
-        "imagen": 58.0,
-        "gestion": 58.0,
-        "gap": 0.0,
-        "fila_img": 2298,
-        "fila_ges": 2296,
-        "link": "https://drive.google.com/file/d/1Vd998os0gNmqK1OrJn92sYsNHqXMna68/view",
-        "nota": ""
-      },
-      {
-        "cons": "Equipo Mide",
-        "panel": "fav",
-        "mes": "Ago-26",
-        "campo_ini": "2026-08-11",
-        "campo_fin": "2026-08-20",
-        "imagen": 38.0,
-        "gestion": 38.0,
-        "gap": 0.0,
-        "fila_img": 2301,
-        "fila_ges": 2299,
-        "link": "https://drive.google.com/file/d/1Ao2OMUf78sL_D7j1YZtJqO8XqJf_4KBH/view",
-        "nota": ""
-      },
-      {
-        "cons": "Equipo Mide",
-        "panel": "des",
-        "mes": "Ago-26",
-        "campo_ini": "2026-08-11",
-        "campo_fin": "2026-08-20",
-        "imagen": 59.0,
-        "gestion": 58.0,
-        "gap": -1.0,
-        "fila_img": 2302,
-        "fila_ges": 2300,
-        "link": "https://drive.google.com/file/d/1Ao2OMUf78sL_D7j1YZtJqO8XqJf_4KBH/view",
-        "nota": ""
-      },
-      {
-        "cons": "Equipo Mide",
-        "panel": "fav",
-        "mes": "Sep-26",
-        "campo_ini": "2026-09-18",
-        "campo_fin": "2026-09-25",
-        "imagen": 39.0,
-        "gestion": 38.0,
-        "gap": -1.0,
-        "fila_img": 838,
-        "fila_ges": 836,
-        "link": "https://drive.google.com/file/d/148N9Me0EYMRSh6J3cBM7pwOM4bYPzTjO/view?usp=drive_link",
-        "nota": ""
-      },
-      {
-        "cons": "Equipo Mide",
-        "panel": "des",
-        "mes": "Sep-26",
-        "campo_ini": "2026-09-18",
-        "campo_fin": "2026-09-25",
-        "imagen": 57.0,
-        "gestion": 59.0,
-        "gap": 2.0,
-        "fila_img": 839,
-        "fila_ges": 837,
-        "link": "https://drive.google.com/file/d/148N9Me0EYMRSh6J3cBM7pwOM4bYPzTjO/view?usp=drive_link",
+        "gestion": 61.0,
+        "gap": 1.0,
+        "fila_img": 2664,
+        "fila_ges": 2666,
+        "link": "https://drive.google.com/file/d/11238TWDJxb93544LgspwfbPdrjUSNaZd/view",
         "nota": ""
       },
       {
@@ -25444,6 +26062,20 @@
       },
       {
         "cons": "Proyección",
+        "panel": "fav",
+        "mes": "Oct-26",
+        "campo_ini": "2026-10-01",
+        "campo_fin": "2026-10-13",
+        "imagen": 41.9,
+        "gestion": 42.0,
+        "gap": 0.1,
+        "fila_img": 1138,
+        "fila_ges": 2525,
+        "link": "https://drive.google.com/file/d/1uIfhBnDL_bPLmziw4yTPefaYkySxN_A3/view",
+        "nota": ""
+      },
+      {
+        "cons": "Proyección",
         "panel": "des",
         "mes": "Oct-26",
         "campo_ini": "2026-10-01",
@@ -25483,6 +26115,34 @@
         "fila_ges": 1461,
         "link": "https://drive.google.com/file/d/1P_43U922vyw_gFYdje1io2SPO-AH_JT1/view?usp=drivesdk",
         "nota": ""
+      },
+      {
+        "cons": "Proyección",
+        "panel": "fav",
+        "mes": "Dic-26",
+        "campo_ini": "2026-12-01",
+        "campo_fin": "2026-12-09",
+        "imagen": 37.8,
+        "gestion": 37.4,
+        "gap": -0.4,
+        "fila_img": 2661,
+        "fila_ges": 2657,
+        "link": "https://www.diariojunio.com.ar/166953_encuesta-como-cambio-la-imagen-de-milei-y-kicillof-entre-noviembre-y-diciembre-de-cara-a-las-elecciones-2027/",
+        "nota": "incluye una cifra de fuente secundaria (evidencia máx. MEDIA)"
+      },
+      {
+        "cons": "Proyección",
+        "panel": "des",
+        "mes": "Dic-26",
+        "campo_ini": "2026-12-01",
+        "campo_fin": "2026-12-09",
+        "imagen": 57.5,
+        "gestion": 57.2,
+        "gap": -0.3,
+        "fila_img": 2662,
+        "fila_ges": 2658,
+        "link": "https://www.diariojunio.com.ar/166953_encuesta-como-cambio-la-imagen-de-milei-y-kicillof-entre-noviembre-y-diciembre-de-cara-a-las-elecciones-2027/",
+        "nota": "incluye una cifra de fuente secundaria (evidencia máx. MEDIA)"
       },
       {
         "cons": "Pulso Research",
@@ -25809,60 +26469,6 @@
     ],
     "cambios": [
       {
-        "cons": "Analogías",
-        "panel": "fav",
-        "desde": "Oct-26",
-        "hasta": "Nov-26",
-        "mes0": 10,
-        "mes1": 11,
-        "ci0": "2026-10-10",
-        "cf0": "2026-10-14",
-        "ci1": "2026-11-15",
-        "cf1": "2026-11-18",
-        "dias": 36,
-        "meses": 1,
-        "img0": 38.9,
-        "img1": 39.2,
-        "ges0": 31.5,
-        "ges1": 30.3,
-        "d_img": 0.3,
-        "d_ges": -1.2,
-        "tipo": "opuesta",
-        "fila_img0": 1092,
-        "fila_img1": 1789,
-        "fila_ges0": 1094,
-        "fila_ges1": 1791,
-        "link0": "https://drive.google.com/file/d/17cFXTzTZ--jC7cpCObgWJ86n7mUumsIb/view",
-        "link1": "https://drive.google.com/file/d/1hqm_RbINFpsNIMA-W7ZaNjZ_r762KpVN/view"
-      },
-      {
-        "cons": "Analogías",
-        "panel": "des",
-        "desde": "Oct-26",
-        "hasta": "Nov-26",
-        "mes0": 10,
-        "mes1": 11,
-        "ci0": "2026-10-10",
-        "cf0": "2026-10-14",
-        "ci1": "2026-11-15",
-        "cf1": "2026-11-18",
-        "dias": 36,
-        "meses": 1,
-        "img0": 56.7,
-        "img1": 56.7,
-        "ges0": 59.5,
-        "ges1": 59.7,
-        "d_img": 0.0,
-        "d_ges": 0.2,
-        "tipo": "estable",
-        "fila_img0": 1093,
-        "fila_img1": 1790,
-        "fila_ges0": 1095,
-        "fila_ges1": 1792,
-        "link0": "https://drive.google.com/file/d/17cFXTzTZ--jC7cpCObgWJ86n7mUumsIb/view",
-        "link1": "https://drive.google.com/file/d/1hqm_RbINFpsNIMA-W7ZaNjZ_r762KpVN/view"
-      },
-      {
         "cons": "AtlasIntel",
         "panel": "fav",
         "desde": "May-26",
@@ -26160,166 +26766,58 @@
         "link1": "https://drive.google.com/file/d/1M4T33zKGO8sGRGpGpf9i83Lr0qsrJJet/view"
       },
       {
-        "cons": "Equipo Mide",
+        "cons": "ESPOP (UdeSA)",
         "panel": "fav",
-        "desde": "May-26",
-        "hasta": "Jun-26",
-        "mes0": 5,
-        "mes1": 6,
-        "ci0": "2026-05-06",
-        "cf0": "2026-05-15",
-        "ci1": "2026-06-20",
-        "cf1": "2026-06-26",
-        "dias": 45,
+        "desde": "Sep-26",
+        "hasta": "Oct-26",
+        "mes0": 9,
+        "mes1": 10,
+        "ci0": "2026-09-03",
+        "cf0": "2026-09-09",
+        "ci1": "2026-10-05",
+        "cf1": "2026-10-13",
+        "dias": 32,
         "meses": 1,
-        "img0": 37.0,
-        "img1": 40.0,
-        "ges0": 31.0,
-        "ges1": 38.0,
-        "d_img": 3.0,
-        "d_ges": 7.0,
+        "img0": 33.0,
+        "img1": 34.0,
+        "ges0": 35.0,
+        "ges1": 36.0,
+        "d_img": 1.0,
+        "d_ges": 1.0,
         "tipo": "misma_direccion",
-        "fila_img0": 2293,
-        "fila_img1": 2297,
-        "fila_ges0": 2291,
-        "fila_ges1": 2295,
-        "link0": "https://drive.google.com/file/d/1kLfMh7td3kOVmGUVa3yYymnW-4_5iAsI/view",
-        "link1": "https://drive.google.com/file/d/1Vd998os0gNmqK1OrJn92sYsNHqXMna68/view"
+        "fila_img0": 2519,
+        "fila_img1": 1728,
+        "fila_ges0": 467,
+        "fila_ges1": 1722,
+        "link0": "https://drive.google.com/file/d/1pNrVH70a-gbULzu7gsghjFQuQbUMZB-K/view",
+        "link1": "https://drive.google.com/file/d/1sqyEKazoQMuF5nDAeIDl1Crp0dO43qbY/view?usp=drivesdk"
       },
       {
-        "cons": "Equipo Mide",
-        "panel": "fav",
-        "desde": "Jun-26",
-        "hasta": "Ago-26",
-        "mes0": 6,
-        "mes1": 8,
-        "ci0": "2026-06-20",
-        "cf0": "2026-06-26",
-        "ci1": "2026-08-11",
-        "cf1": "2026-08-20",
-        "dias": 52,
-        "meses": 2,
-        "img0": 40.0,
-        "img1": 38.0,
-        "ges0": 38.0,
-        "ges1": 38.0,
-        "d_img": -2.0,
-        "d_ges": 0.0,
-        "tipo": "estable",
-        "fila_img0": 2297,
-        "fila_img1": 2301,
-        "fila_ges0": 2295,
-        "fila_ges1": 2299,
-        "link0": "https://drive.google.com/file/d/1Vd998os0gNmqK1OrJn92sYsNHqXMna68/view",
-        "link1": "https://drive.google.com/file/d/1Ao2OMUf78sL_D7j1YZtJqO8XqJf_4KBH/view"
-      },
-      {
-        "cons": "Equipo Mide",
-        "panel": "fav",
-        "desde": "Ago-26",
-        "hasta": "Sep-26",
-        "mes0": 8,
-        "mes1": 9,
-        "ci0": "2026-08-11",
-        "cf0": "2026-08-20",
-        "ci1": "2026-09-18",
-        "cf1": "2026-09-25",
-        "dias": 38,
-        "meses": 1,
-        "img0": 38.0,
-        "img1": 39.0,
-        "ges0": 38.0,
-        "ges1": 38.0,
-        "d_img": 1.0,
-        "d_ges": 0.0,
-        "tipo": "estable",
-        "fila_img0": 2301,
-        "fila_img1": 838,
-        "fila_ges0": 2299,
-        "fila_ges1": 836,
-        "link0": "https://drive.google.com/file/d/1Ao2OMUf78sL_D7j1YZtJqO8XqJf_4KBH/view",
-        "link1": "https://drive.google.com/file/d/148N9Me0EYMRSh6J3cBM7pwOM4bYPzTjO/view?usp=drive_link"
-      },
-      {
-        "cons": "Equipo Mide",
+        "cons": "ESPOP (UdeSA)",
         "panel": "des",
-        "desde": "May-26",
-        "hasta": "Jun-26",
-        "mes0": 5,
-        "mes1": 6,
-        "ci0": "2026-05-06",
-        "cf0": "2026-05-15",
-        "ci1": "2026-06-20",
-        "cf1": "2026-06-26",
-        "dias": 45,
+        "desde": "Sep-26",
+        "hasta": "Oct-26",
+        "mes0": 9,
+        "mes1": 10,
+        "ci0": "2026-09-03",
+        "cf0": "2026-09-09",
+        "ci1": "2026-10-05",
+        "cf1": "2026-10-13",
+        "dias": 32,
         "meses": 1,
-        "img0": 60.0,
-        "img1": 58.0,
-        "ges0": 57.0,
-        "ges1": 58.0,
-        "d_img": -2.0,
-        "d_ges": 1.0,
-        "tipo": "opuesta",
-        "fila_img0": 2294,
-        "fila_img1": 2298,
-        "fila_ges0": 2292,
-        "fila_ges1": 2296,
-        "link0": "https://drive.google.com/file/d/1kLfMh7td3kOVmGUVa3yYymnW-4_5iAsI/view",
-        "link1": "https://drive.google.com/file/d/1Vd998os0gNmqK1OrJn92sYsNHqXMna68/view"
-      },
-      {
-        "cons": "Equipo Mide",
-        "panel": "des",
-        "desde": "Jun-26",
-        "hasta": "Ago-26",
-        "mes0": 6,
-        "mes1": 8,
-        "ci0": "2026-06-20",
-        "cf0": "2026-06-26",
-        "ci1": "2026-08-11",
-        "cf1": "2026-08-20",
-        "dias": 52,
-        "meses": 2,
-        "img0": 58.0,
-        "img1": 59.0,
-        "ges0": 58.0,
-        "ges1": 58.0,
-        "d_img": 1.0,
-        "d_ges": 0.0,
-        "tipo": "estable",
-        "fila_img0": 2298,
-        "fila_img1": 2302,
-        "fila_ges0": 2296,
-        "fila_ges1": 2300,
-        "link0": "https://drive.google.com/file/d/1Vd998os0gNmqK1OrJn92sYsNHqXMna68/view",
-        "link1": "https://drive.google.com/file/d/1Ao2OMUf78sL_D7j1YZtJqO8XqJf_4KBH/view"
-      },
-      {
-        "cons": "Equipo Mide",
-        "panel": "des",
-        "desde": "Ago-26",
-        "hasta": "Sep-26",
-        "mes0": 8,
-        "mes1": 9,
-        "ci0": "2026-08-11",
-        "cf0": "2026-08-20",
-        "ci1": "2026-09-18",
-        "cf1": "2026-09-25",
-        "dias": 38,
-        "meses": 1,
-        "img0": 59.0,
-        "img1": 57.0,
-        "ges0": 58.0,
-        "ges1": 59.0,
-        "d_img": -2.0,
-        "d_ges": 1.0,
-        "tipo": "opuesta",
-        "fila_img0": 2302,
-        "fila_img1": 839,
-        "fila_ges0": 2300,
-        "fila_ges1": 837,
-        "link0": "https://drive.google.com/file/d/1Ao2OMUf78sL_D7j1YZtJqO8XqJf_4KBH/view",
-        "link1": "https://drive.google.com/file/d/148N9Me0EYMRSh6J3cBM7pwOM4bYPzTjO/view?usp=drive_link"
+        "img0": 61.0,
+        "img1": 60.0,
+        "ges0": 61.0,
+        "ges1": 60.0,
+        "d_img": -1.0,
+        "d_ges": -1.0,
+        "tipo": "misma_direccion",
+        "fila_img0": 2520,
+        "fila_img1": 1729,
+        "fila_ges0": 2521,
+        "fila_ges1": 1723,
+        "link0": "https://drive.google.com/file/d/1pNrVH70a-gbULzu7gsghjFQuQbUMZB-K/view",
+        "link1": "https://drive.google.com/file/d/1sqyEKazoQMuF5nDAeIDl1Crp0dO43qbY/view?usp=drivesdk"
       },
       {
         "cons": "Isasi-Burdman",
@@ -26458,6 +26956,87 @@
       },
       {
         "cons": "Proyección",
+        "panel": "fav",
+        "desde": "Sep-26",
+        "hasta": "Oct-26",
+        "mes0": 9,
+        "mes1": 10,
+        "ci0": "2026-09-01",
+        "cf0": "2026-09-10",
+        "ci1": "2026-10-01",
+        "cf1": "2026-10-13",
+        "dias": 30,
+        "meses": 1,
+        "img0": 39.3,
+        "img1": 41.9,
+        "ges0": 42.0,
+        "ges1": 42.0,
+        "d_img": 2.6,
+        "d_ges": 0.0,
+        "tipo": "estable",
+        "fila_img0": 1580,
+        "fila_img1": 1138,
+        "fila_ges0": 454,
+        "fila_ges1": 2525,
+        "link0": "https://drive.google.com/file/d/1G2Om8KkIMnngn5tK3XZlJCesBhy2vCLE/view",
+        "link1": "https://drive.google.com/file/d/1uIfhBnDL_bPLmziw4yTPefaYkySxN_A3/view"
+      },
+      {
+        "cons": "Proyección",
+        "panel": "fav",
+        "desde": "Oct-26",
+        "hasta": "Nov-26",
+        "mes0": 10,
+        "mes1": 11,
+        "ci0": "2026-10-01",
+        "cf0": "2026-10-13",
+        "ci1": "2026-11-01",
+        "cf1": "2026-11-09",
+        "dias": 31,
+        "meses": 1,
+        "img0": 41.9,
+        "img1": 38.9,
+        "ges0": 42.0,
+        "ges1": 35.6,
+        "d_img": -3.0,
+        "d_ges": -6.4,
+        "tipo": "misma_direccion",
+        "fila_img0": 1138,
+        "fila_img1": 1473,
+        "fila_ges0": 2525,
+        "fila_ges1": 1460,
+        "link0": "https://drive.google.com/file/d/1uIfhBnDL_bPLmziw4yTPefaYkySxN_A3/view",
+        "link1": "https://drive.google.com/file/d/1P_43U922vyw_gFYdje1io2SPO-AH_JT1/view?usp=drivesdk"
+      },
+      {
+        "cons": "Proyección",
+        "panel": "fav",
+        "desde": "Nov-26",
+        "hasta": "Dic-26",
+        "mes0": 11,
+        "mes1": 12,
+        "ci0": "2026-11-01",
+        "cf0": "2026-11-09",
+        "ci1": "2026-12-01",
+        "cf1": "2026-12-09",
+        "dias": 30,
+        "meses": 1,
+        "img0": 38.9,
+        "img1": 37.8,
+        "ges0": 35.6,
+        "ges1": 37.4,
+        "d_img": -1.1,
+        "d_ges": 1.8,
+        "tipo": "opuesta",
+        "fila_img0": 1473,
+        "fila_img1": 2661,
+        "fila_ges0": 1460,
+        "fila_ges1": 2657,
+        "link0": "https://drive.google.com/file/d/1P_43U922vyw_gFYdje1io2SPO-AH_JT1/view?usp=drivesdk",
+        "link1": "https://www.diariojunio.com.ar/166953_encuesta-como-cambio-la-imagen-de-milei-y-kicillof-entre-noviembre-y-diciembre-de-cara-a-las-elecciones-2027/"
+      },
+      {
+        "cons": "Proyección",
         "panel": "des",
         "desde": "Jul-26",
         "hasta": "Ago-26",
@@ -26563,6 +27142,33 @@
         "fila_ges1": 1461,
         "link0": "https://drive.google.com/file/d/1uIfhBnDL_bPLmziw4yTPefaYkySxN_A3/view",
         "link1": "https://drive.google.com/file/d/1P_43U922vyw_gFYdje1io2SPO-AH_JT1/view?usp=drivesdk"
+      },
+      {
+        "cons": "Proyección",
+        "panel": "des",
+        "desde": "Nov-26",
+        "hasta": "Dic-26",
+        "mes0": 11,
+        "mes1": 12,
+        "ci0": "2026-11-01",
+        "cf0": "2026-11-09",
+        "ci1": "2026-12-01",
+        "cf1": "2026-12-09",
+        "dias": 30,
+        "meses": 1,
+        "img0": 56.1,
+        "img1": 57.5,
+        "ges0": 55.9,
+        "ges1": 57.2,
+        "d_img": 1.4,
+        "d_ges": 1.3,
+        "tipo": "misma_direccion",
+        "fila_img0": 1474,
+        "fila_img1": 2662,
+        "fila_ges0": 1461,
+        "fila_ges1": 2658,
+        "link0": "https://drive.google.com/file/d/1P_43U922vyw_gFYdje1io2SPO-AH_JT1/view?usp=drivesdk",
+        "link1": "https://www.diariojunio.com.ar/166953_encuesta-como-cambio-la-imagen-de-milei-y-kicillof-entre-noviembre-y-diciembre-de-cara-a-las-elecciones-2027/"
       },
       {
         "cons": "Pulso Research",
@@ -26671,60 +27277,6 @@
         "fila_ges1": 273,
         "link0": "https://drive.google.com/file/d/16wRSyvJ1odR1foUIw7POMojiy6ROoVj4/view",
         "link1": "https://drive.google.com/file/d/1MV3Nzf9O8_TVlFvdfuRSQHa8u6xSnIYv/view"
-      },
-      {
-        "cons": "Synopsis",
-        "panel": "fav",
-        "desde": "May-26",
-        "hasta": "Ago-26",
-        "mes0": 5,
-        "mes1": 8,
-        "ci0": "2026-05-12",
-        "cf0": "2026-05-15",
-        "ci1": "2026-08-10",
-        "cf1": "2026-08-18",
-        "dias": 90,
-        "meses": 3,
-        "img0": 29.2,
-        "img1": 33.9,
-        "ges0": 31.3,
-        "ges1": 33.4,
-        "d_img": 4.7,
-        "d_ges": 2.1,
-        "tipo": "misma_direccion",
-        "fila_img0": 946,
-        "fila_img1": 471,
-        "fila_ges0": 939,
-        "fila_ges1": 470,
-        "link0": "https://drive.google.com/file/d/1lKxAXa2Z_HDMz9B5h60WVbPAoUcT5Lyn/view",
-        "link1": "https://drive.google.com/file/d/1gXeLj77CWNyV8BIw1oKXr0CqLX9ENOYh/view"
-      },
-      {
-        "cons": "Synopsis",
-        "panel": "des",
-        "desde": "May-26",
-        "hasta": "Ago-26",
-        "mes0": 5,
-        "mes1": 8,
-        "ci0": "2026-05-12",
-        "cf0": "2026-05-15",
-        "ci1": "2026-08-10",
-        "cf1": "2026-08-18",
-        "dias": 90,
-        "meses": 3,
-        "img0": 58.1,
-        "img1": 55.3,
-        "ges0": 54.5,
-        "ges1": 53.3,
-        "d_img": -2.8,
-        "d_ges": -1.2,
-        "tipo": "misma_direccion",
-        "fila_img0": 947,
-        "fila_img1": 1043,
-        "fila_ges0": 941,
-        "fila_ges1": 967,
-        "link0": "https://drive.google.com/file/d/1lKxAXa2Z_HDMz9B5h60WVbPAoUcT5Lyn/view",
-        "link1": "https://drive.google.com/file/d/1gXeLj77CWNyV8BIw1oKXr0CqLX9ENOYh/view"
       },
       {
         "cons": "Zentrix",
@@ -26874,15 +27426,36 @@
         "cons": "ESPOP (UdeSA)",
         "panel": "fav",
         "desde": "Jul-26",
-        "hasta": "Oct-26",
+        "hasta": "Sep-26",
         "motivo": "saltea una ola intermedia con alguna medida sin par comparable"
       },
       {
-        "cons": "Proyección",
+        "cons": "ESPOP (UdeSA)",
         "panel": "fav",
-        "desde": "Sep-26",
-        "hasta": "Nov-26",
+        "desde": "Oct-26",
+        "hasta": "Dic-26",
         "motivo": "saltea una ola intermedia con alguna medida sin par comparable"
+      },
+      {
+        "cons": "ESPOP (UdeSA)",
+        "panel": "des",
+        "desde": "Oct-26",
+        "hasta": "Dic-26",
+        "motivo": "saltea una ola intermedia con alguna medida sin par comparable"
+      },
+      {
+        "cons": "Synopsis",
+        "panel": "fav",
+        "desde": "May-26",
+        "hasta": "Ago-26",
+        "motivo": "meses no consecutivos"
+      },
+      {
+        "cons": "Synopsis",
+        "panel": "des",
+        "desde": "May-26",
+        "hasta": "Ago-26",
+        "motivo": "meses no consecutivos"
       }
     ],
     "replicas": [
@@ -26963,8 +27536,8 @@
         "panel": "fav",
         "campo_ini": "2026-11-15",
         "campo_fin": "2026-11-18",
-        "estado": "incluido",
-        "motivo": "",
+        "estado": "excluido",
+        "motivo": "universo no acreditado en una o ambas medidas; no se equiparan universos vacíos",
         "img_valor": 39.2,
         "img_fila": 1789,
         "img_cat": "Positiva (muy buena + buena)",
@@ -26984,8 +27557,7 @@
         "ges_id_informe": "ANALOGIAS_2026_11_NAC",
         "ges_link": "https://drive.google.com/file/d/1hqm_RbINFpsNIMA-W7ZaNjZ_r762KpVN/view",
         "ges_dup": [],
-        "ges_secundaria": false,
-        "gap": -8.9
+        "ges_secundaria": false
       },
       {
         "cons": "Analogías",
@@ -26993,8 +27565,8 @@
         "panel": "des",
         "campo_ini": "2026-11-15",
         "campo_fin": "2026-11-18",
-        "estado": "incluido",
-        "motivo": "",
+        "estado": "excluido",
+        "motivo": "universo no acreditado en una o ambas medidas; no se equiparan universos vacíos",
         "img_valor": 56.7,
         "img_fila": 1790,
         "img_cat": "Negativa (mala + muy mala)",
@@ -27014,8 +27586,7 @@
         "ges_id_informe": "ANALOGIAS_2026_11_NAC",
         "ges_link": "https://drive.google.com/file/d/1hqm_RbINFpsNIMA-W7ZaNjZ_r762KpVN/view",
         "ges_dup": [],
-        "ges_secundaria": false,
-        "gap": 3.0
+        "ges_secundaria": false
       },
       {
         "cons": "AtlasIntel",
@@ -27806,8 +28377,18 @@
         "panel": "fav",
         "campo_ini": "2026-09-03",
         "campo_fin": "2026-09-09",
-        "estado": "incompleto",
-        "motivo": "falta imagen positiva publicada en la ola; solo está aprobación",
+        "estado": "incluido",
+        "motivo": "",
+        "img_valor": 33.0,
+        "img_fila": 2519,
+        "img_cat": "Positiva",
+        "img_pregunta": "Imagen de Javier Milei",
+        "img_universo": "Adultos de 18 anios en adelante, conectados a internet, en Argentina",
+        "img_informe": "Encuesta de Satisfacción Política y Opinión Pública - Septiembre 2026",
+        "img_id_informe": "UDESAESPOP_2026_09_NAC",
+        "img_link": "https://drive.google.com/file/d/1pNrVH70a-gbULzu7gsghjFQuQbUMZB-K/view",
+        "img_dup": [],
+        "img_secundaria": false,
         "ges_valor": 35.0,
         "ges_fila": 467,
         "ges_cat": "Aprueba",
@@ -27817,7 +28398,38 @@
         "ges_id_informe": "UDESAESPOP_2026_09_NAC",
         "ges_link": "https://drive.google.com/file/d/1pNrVH70a-gbULzu7gsghjFQuQbUMZB-K/view",
         "ges_dup": [],
-        "ges_secundaria": false
+        "ges_secundaria": false,
+        "gap": 2.0
+      },
+      {
+        "cons": "ESPOP (UdeSA)",
+        "mes": "Sep-26",
+        "panel": "des",
+        "campo_ini": "2026-09-03",
+        "campo_fin": "2026-09-09",
+        "estado": "incluido",
+        "motivo": "",
+        "img_valor": 61.0,
+        "img_fila": 2520,
+        "img_cat": "Negativa",
+        "img_pregunta": "Imagen de Javier Milei",
+        "img_universo": "Adultos de 18 anios en adelante, conectados a internet, en Argentina",
+        "img_informe": "Encuesta de Satisfacción Política y Opinión Pública - Septiembre 2026",
+        "img_id_informe": "UDESAESPOP_2026_09_NAC",
+        "img_link": "https://drive.google.com/file/d/1pNrVH70a-gbULzu7gsghjFQuQbUMZB-K/view",
+        "img_dup": [],
+        "img_secundaria": false,
+        "ges_valor": 61.0,
+        "ges_fila": 2521,
+        "ges_cat": "Desaprueba",
+        "ges_pregunta": "¿Aprueba o desaprueba la forma en que el gobierno de Javier Milei conduce el país?",
+        "ges_universo": "Adultos de 18 anios en adelante, conectados a internet, en Argentina",
+        "ges_informe": "Encuesta de Satisfacción Política y Opinión Pública - Septiembre 2026",
+        "ges_id_informe": "UDESAESPOP_2026_09_NAC",
+        "ges_link": "https://drive.google.com/file/d/1pNrVH70a-gbULzu7gsghjFQuQbUMZB-K/view",
+        "ges_dup": [],
+        "ges_secundaria": false,
+        "gap": 0.0
       },
       {
         "cons": "ESPOP (UdeSA)",
@@ -27833,7 +28445,7 @@
         "img_pregunta": "¿Qué opinión tenés de los siguientes dirigentes políticos y sociales?",
         "img_universo": "adultos de 18 años en adelante, conectados a internet, en Argentina",
         "img_informe": "Encuesta de Satisfacción Política y Opinión Pública — Octubre 2026",
-        "img_id_informe": "ESPOP_2026_10_NAC",
+        "img_id_informe": "UDESAESPOP_2026_10_NAC",
         "img_link": "https://drive.google.com/file/d/1sqyEKazoQMuF5nDAeIDl1Crp0dO43qbY/view?usp=drivesdk",
         "img_dup": [],
         "img_secundaria": false,
@@ -27843,7 +28455,7 @@
         "ges_pregunta": "En general, ¿aprobás o desaprobás el gobierno del presidente Javier Milei?",
         "ges_universo": "adultos de 18 años en adelante, conectados a internet, en Argentina",
         "ges_informe": "Encuesta de Satisfacción Política y Opinión Pública — Octubre 2026",
-        "ges_id_informe": "ESPOP_2026_10_NAC",
+        "ges_id_informe": "UDESAESPOP_2026_10_NAC",
         "ges_link": "https://drive.google.com/file/d/1sqyEKazoQMuF5nDAeIDl1Crp0dO43qbY/view?usp=drivesdk",
         "ges_dup": [],
         "ges_secundaria": false,
@@ -27863,7 +28475,7 @@
         "img_pregunta": "¿Qué opinión tenés de los siguientes dirigentes políticos y sociales?",
         "img_universo": "adultos de 18 años en adelante, conectados a internet, en Argentina",
         "img_informe": "Encuesta de Satisfacción Política y Opinión Pública — Octubre 2026",
-        "img_id_informe": "ESPOP_2026_10_NAC",
+        "img_id_informe": "UDESAESPOP_2026_10_NAC",
         "img_link": "https://drive.google.com/file/d/1sqyEKazoQMuF5nDAeIDl1Crp0dO43qbY/view?usp=drivesdk",
         "img_dup": [],
         "img_secundaria": false,
@@ -27873,11 +28485,129 @@
         "ges_pregunta": "En general, ¿aprobás o desaprobás el gobierno del presidente Javier Milei?",
         "ges_universo": "adultos de 18 años en adelante, conectados a internet, en Argentina",
         "ges_informe": "Encuesta de Satisfacción Política y Opinión Pública — Octubre 2026",
-        "ges_id_informe": "ESPOP_2026_10_NAC",
+        "ges_id_informe": "UDESAESPOP_2026_10_NAC",
         "ges_link": "https://drive.google.com/file/d/1sqyEKazoQMuF5nDAeIDl1Crp0dO43qbY/view?usp=drivesdk",
         "ges_dup": [],
         "ges_secundaria": false,
         "gap": 0.0
+      },
+      {
+        "cons": "ESPOP (UdeSA)",
+        "mes": "Nov-26",
+        "panel": "fav",
+        "campo_ini": "2026-11-04",
+        "campo_fin": "2026-11-12",
+        "estado": "excluido",
+        "motivo": "Continuidad de ESPOP noviembre autorizada por Ivanna el 17/12/2026 con su ficha aportada (18+ conectados a internet, estratificación/ponderación); la nota oficial acredita cifras, pero la ficha no fue contrastada con el PDF. Evidencia máxima MEDIA en noviembre. Excepción de continuidad, no habilita pares de noviembre.",
+        "img_valor": 31.0,
+        "img_fila": 2526,
+        "img_cat": "Positiva",
+        "img_pregunta": "Imagen de Javier Milei",
+        "img_universo": "Pendiente de contraste",
+        "img_informe": "Encuesta de Satisfacción Política y Opinión Pública - Noviembre 2026",
+        "img_id_informe": "UDESAESPOP_2026_11_NAC",
+        "img_link": "https://www.udesa.edu.ar/noticias/espop-la-falta-de-trabajo-desplazo-la-corrupcion-como-mayor-preocupacion-y-cayo-la-imagen-de-milei",
+        "img_dup": [],
+        "img_secundaria": true,
+        "ges_valor": 34.0,
+        "ges_fila": 2528,
+        "ges_cat": "Aprueba",
+        "ges_pregunta": "¿Aprueba o desaprueba la forma en que el gobierno de Javier Milei conduce el país?",
+        "ges_universo": "Pendiente de contraste",
+        "ges_informe": "Encuesta de Satisfacción Política y Opinión Pública - Noviembre 2026",
+        "ges_id_informe": "UDESAESPOP_2026_11_NAC",
+        "ges_link": "https://www.udesa.edu.ar/noticias/espop-la-falta-de-trabajo-desplazo-la-corrupcion-como-mayor-preocupacion-y-cayo-la-imagen-de-milei",
+        "ges_dup": [],
+        "ges_secundaria": true
+      },
+      {
+        "cons": "ESPOP (UdeSA)",
+        "mes": "Nov-26",
+        "panel": "des",
+        "campo_ini": "2026-11-04",
+        "campo_fin": "2026-11-12",
+        "estado": "excluido",
+        "motivo": "Continuidad de ESPOP noviembre autorizada por Ivanna el 17/12/2026 con su ficha aportada (18+ conectados a internet, estratificación/ponderación); la nota oficial acredita cifras, pero la ficha no fue contrastada con el PDF. Evidencia máxima MEDIA en noviembre. Excepción de continuidad, no habilita pares de noviembre.",
+        "img_valor": 62.0,
+        "img_fila": 2527,
+        "img_cat": "Negativa",
+        "img_pregunta": "Imagen de Javier Milei",
+        "img_universo": "Pendiente de contraste",
+        "img_informe": "Encuesta de Satisfacción Política y Opinión Pública - Noviembre 2026",
+        "img_id_informe": "UDESAESPOP_2026_11_NAC",
+        "img_link": "https://www.udesa.edu.ar/noticias/espop-la-falta-de-trabajo-desplazo-la-corrupcion-como-mayor-preocupacion-y-cayo-la-imagen-de-milei",
+        "img_dup": [],
+        "img_secundaria": true,
+        "ges_valor": 62.0,
+        "ges_fila": 2529,
+        "ges_cat": "Desaprueba",
+        "ges_pregunta": "¿Aprueba o desaprueba la forma en que el gobierno de Javier Milei conduce el país?",
+        "ges_universo": "Pendiente de contraste",
+        "ges_informe": "Encuesta de Satisfacción Política y Opinión Pública - Noviembre 2026",
+        "ges_id_informe": "UDESAESPOP_2026_11_NAC",
+        "ges_link": "https://www.udesa.edu.ar/noticias/espop-la-falta-de-trabajo-desplazo-la-corrupcion-como-mayor-preocupacion-y-cayo-la-imagen-de-milei",
+        "ges_dup": [],
+        "ges_secundaria": true
+      },
+      {
+        "cons": "ESPOP (UdeSA)",
+        "mes": "Dic-26",
+        "panel": "fav",
+        "campo_ini": "2026-12-03",
+        "campo_fin": "2026-12-10",
+        "estado": "incluido",
+        "motivo": "",
+        "img_valor": 34.0,
+        "img_fila": 2663,
+        "img_cat": "Positiva",
+        "img_pregunta": "¿Qué opinión tenés de los siguientes dirigentes políticos y sociales?",
+        "img_universo": "Adultos de 18 años en adelante, conectados a internet, en Argentina",
+        "img_informe": "Encuesta de Satisfacción Política y Opinión Pública - Diciembre 2026",
+        "img_id_informe": "UDESAESPOP_2026_12_NAC",
+        "img_link": "https://drive.google.com/file/d/11238TWDJxb93544LgspwfbPdrjUSNaZd/view",
+        "img_dup": [],
+        "img_secundaria": false,
+        "ges_valor": 35.0,
+        "ges_fila": 2665,
+        "ges_cat": "Aprueba",
+        "ges_pregunta": "En general, ¿aprobás o desaprobás al gobierno del presidente Javier Milei?",
+        "ges_universo": "Adultos de 18 años en adelante, conectados a internet, en Argentina",
+        "ges_informe": "Encuesta de Satisfacción Política y Opinión Pública - Diciembre 2026",
+        "ges_id_informe": "UDESAESPOP_2026_12_NAC",
+        "ges_link": "https://drive.google.com/file/d/11238TWDJxb93544LgspwfbPdrjUSNaZd/view",
+        "ges_dup": [],
+        "ges_secundaria": false,
+        "gap": 1.0
+      },
+      {
+        "cons": "ESPOP (UdeSA)",
+        "mes": "Dic-26",
+        "panel": "des",
+        "campo_ini": "2026-12-03",
+        "campo_fin": "2026-12-10",
+        "estado": "incluido",
+        "motivo": "",
+        "img_valor": 60.0,
+        "img_fila": 2664,
+        "img_cat": "Negativa",
+        "img_pregunta": "¿Qué opinión tenés de los siguientes dirigentes políticos y sociales?",
+        "img_universo": "Adultos de 18 años en adelante, conectados a internet, en Argentina",
+        "img_informe": "Encuesta de Satisfacción Política y Opinión Pública - Diciembre 2026",
+        "img_id_informe": "UDESAESPOP_2026_12_NAC",
+        "img_link": "https://drive.google.com/file/d/11238TWDJxb93544LgspwfbPdrjUSNaZd/view",
+        "img_dup": [],
+        "img_secundaria": false,
+        "ges_valor": 61.0,
+        "ges_fila": 2666,
+        "ges_cat": "Desaprueba",
+        "ges_pregunta": "En general, ¿aprobás o desaprobás al gobierno del presidente Javier Milei?",
+        "ges_universo": "Adultos de 18 años en adelante, conectados a internet, en Argentina",
+        "ges_informe": "Encuesta de Satisfacción Política y Opinión Pública - Diciembre 2026",
+        "ges_id_informe": "UDESAESPOP_2026_12_NAC",
+        "ges_link": "https://drive.google.com/file/d/11238TWDJxb93544LgspwfbPdrjUSNaZd/view",
+        "ges_dup": [],
+        "ges_secundaria": false,
+        "gap": 1.0
       },
       {
         "cons": "Equipo Mide",
@@ -27885,8 +28615,8 @@
         "panel": "fav",
         "campo_ini": "2026-05-06",
         "campo_fin": "2026-05-15",
-        "estado": "incluido",
-        "motivo": "",
+        "estado": "excluido",
+        "motivo": "universo no acreditado en una o ambas medidas; no se equiparan universos vacíos",
         "img_valor": 37.0,
         "img_fila": 2293,
         "img_cat": "Positiva",
@@ -27906,8 +28636,7 @@
         "ges_id_informe": "EQUIPOMIDE_2026_05_NAC",
         "ges_link": "https://drive.google.com/file/d/1kLfMh7td3kOVmGUVa3yYymnW-4_5iAsI/view",
         "ges_dup": [],
-        "ges_secundaria": false,
-        "gap": -6.0
+        "ges_secundaria": false
       },
       {
         "cons": "Equipo Mide",
@@ -27915,8 +28644,8 @@
         "panel": "des",
         "campo_ini": "2026-05-06",
         "campo_fin": "2026-05-15",
-        "estado": "incluido",
-        "motivo": "",
+        "estado": "excluido",
+        "motivo": "universo no acreditado en una o ambas medidas; no se equiparan universos vacíos",
         "img_valor": 60.0,
         "img_fila": 2294,
         "img_cat": "Negativa",
@@ -27936,8 +28665,7 @@
         "ges_id_informe": "EQUIPOMIDE_2026_05_NAC",
         "ges_link": "https://drive.google.com/file/d/1kLfMh7td3kOVmGUVa3yYymnW-4_5iAsI/view",
         "ges_dup": [],
-        "ges_secundaria": false,
-        "gap": -3.0
+        "ges_secundaria": false
       },
       {
         "cons": "Equipo Mide",
@@ -27945,8 +28673,8 @@
         "panel": "fav",
         "campo_ini": "2026-06-20",
         "campo_fin": "2026-06-26",
-        "estado": "incluido",
-        "motivo": "",
+        "estado": "excluido",
+        "motivo": "universo no acreditado en una o ambas medidas; no se equiparan universos vacíos",
         "img_valor": 40.0,
         "img_fila": 2297,
         "img_cat": "Positiva",
@@ -27966,8 +28694,7 @@
         "ges_id_informe": "EQUIPOMIDE_2026_06_NAC",
         "ges_link": "https://drive.google.com/file/d/1Vd998os0gNmqK1OrJn92sYsNHqXMna68/view",
         "ges_dup": [],
-        "ges_secundaria": false,
-        "gap": -2.0
+        "ges_secundaria": false
       },
       {
         "cons": "Equipo Mide",
@@ -27975,8 +28702,8 @@
         "panel": "des",
         "campo_ini": "2026-06-20",
         "campo_fin": "2026-06-26",
-        "estado": "incluido",
-        "motivo": "",
+        "estado": "excluido",
+        "motivo": "universo no acreditado en una o ambas medidas; no se equiparan universos vacíos",
         "img_valor": 58.0,
         "img_fila": 2298,
         "img_cat": "Negativa",
@@ -27996,8 +28723,7 @@
         "ges_id_informe": "EQUIPOMIDE_2026_06_NAC",
         "ges_link": "https://drive.google.com/file/d/1Vd998os0gNmqK1OrJn92sYsNHqXMna68/view",
         "ges_dup": [],
-        "ges_secundaria": false,
-        "gap": 0.0
+        "ges_secundaria": false
       },
       {
         "cons": "Equipo Mide",
@@ -28005,8 +28731,8 @@
         "panel": "fav",
         "campo_ini": "2026-08-11",
         "campo_fin": "2026-08-20",
-        "estado": "incluido",
-        "motivo": "",
+        "estado": "excluido",
+        "motivo": "universo no acreditado en una o ambas medidas; no se equiparan universos vacíos",
         "img_valor": 38.0,
         "img_fila": 2301,
         "img_cat": "Positiva",
@@ -28026,8 +28752,7 @@
         "ges_id_informe": "EQUIPOMIDE_2026_08_NAC",
         "ges_link": "https://drive.google.com/file/d/1Ao2OMUf78sL_D7j1YZtJqO8XqJf_4KBH/view",
         "ges_dup": [],
-        "ges_secundaria": false,
-        "gap": 0.0
+        "ges_secundaria": false
       },
       {
         "cons": "Equipo Mide",
@@ -28035,8 +28760,8 @@
         "panel": "des",
         "campo_ini": "2026-08-11",
         "campo_fin": "2026-08-20",
-        "estado": "incluido",
-        "motivo": "",
+        "estado": "excluido",
+        "motivo": "universo no acreditado en una o ambas medidas; no se equiparan universos vacíos",
         "img_valor": 59.0,
         "img_fila": 2302,
         "img_cat": "Negativa",
@@ -28056,8 +28781,7 @@
         "ges_id_informe": "EQUIPOMIDE_2026_08_NAC",
         "ges_link": "https://drive.google.com/file/d/1Ao2OMUf78sL_D7j1YZtJqO8XqJf_4KBH/view",
         "ges_dup": [],
-        "ges_secundaria": false,
-        "gap": -1.0
+        "ges_secundaria": false
       },
       {
         "cons": "Equipo Mide",
@@ -28065,8 +28789,8 @@
         "panel": "fav",
         "campo_ini": "2026-09-18",
         "campo_fin": "2026-09-25",
-        "estado": "incluido",
-        "motivo": "",
+        "estado": "excluido",
+        "motivo": "universo no acreditado en una o ambas medidas; no se equiparan universos vacíos",
         "img_valor": 39.0,
         "img_fila": 838,
         "img_cat": "Positiva",
@@ -28086,8 +28810,7 @@
         "ges_id_informe": "EQUIPOMIDE_2026_09_NAC",
         "ges_link": "https://drive.google.com/file/d/148N9Me0EYMRSh6J3cBM7pwOM4bYPzTjO/view?usp=drive_link",
         "ges_dup": [],
-        "ges_secundaria": false,
-        "gap": -1.0
+        "ges_secundaria": false
       },
       {
         "cons": "Equipo Mide",
@@ -28095,8 +28818,8 @@
         "panel": "des",
         "campo_ini": "2026-09-18",
         "campo_fin": "2026-09-25",
-        "estado": "incluido",
-        "motivo": "",
+        "estado": "excluido",
+        "motivo": "universo no acreditado en una o ambas medidas; no se equiparan universos vacíos",
         "img_valor": 57.0,
         "img_fila": 839,
         "img_cat": "Negativa",
@@ -28116,8 +28839,7 @@
         "ges_id_informe": "EQUIPOMIDE_2026_09_NAC",
         "ges_link": "https://drive.google.com/file/d/148N9Me0EYMRSh6J3cBM7pwOM4bYPzTjO/view?usp=drive_link",
         "ges_dup": [],
-        "ges_secundaria": false,
-        "gap": 2.0
+        "ges_secundaria": false
       },
       {
         "cons": "Giacobbe",
@@ -28529,7 +29251,7 @@
         "ges_pregunta": "Evaluacion de la gestion de Javier Milei",
         "ges_universo": "Personas mayores de 16 anios, muestra estratificada por region",
         "ges_informe": "Adelanto Encuesta Nacional (Agosto)",
-        "ges_id_informe": "ISASI_BURDMAN_2026_08_NAC",
+        "ges_id_informe": "ISASIBURDMAN_2026_08_NAC",
         "ges_link": "https://drive.google.com/file/d/1Phw7mb5Dy9q7of8G-5wbfxUqy2lwxKgT/view",
         "ges_dup": [],
         "ges_secundaria": false,
@@ -28559,11 +29281,49 @@
         "ges_pregunta": "Evaluacion de la gestion de Javier Milei",
         "ges_universo": "Personas mayores de 16 anios, muestra estratificada por region",
         "ges_informe": "Adelanto Encuesta Nacional (Agosto)",
-        "ges_id_informe": "ISASI_BURDMAN_2026_08_NAC",
+        "ges_id_informe": "ISASIBURDMAN_2026_08_NAC",
         "ges_link": "https://drive.google.com/file/d/1Phw7mb5Dy9q7of8G-5wbfxUqy2lwxKgT/view",
         "ges_dup": [],
         "ges_secundaria": false,
         "gap": 2.0
+      },
+      {
+        "cons": "Isasi-Burdman",
+        "mes": "Sep-26",
+        "panel": "fav",
+        "campo_ini": "2026-09-24",
+        "campo_fin": "2026-09-30",
+        "estado": "incompleto",
+        "motivo": "falta imagen positiva publicada en la ola; solo está aprobación",
+        "ges_valor": 43.0,
+        "ges_fila": 2653,
+        "ges_cat": "Aprueba",
+        "ges_pregunta": "",
+        "ges_universo": "No informado en las fuentes leídas (cobertura: todo el territorio nacional)",
+        "ges_informe": "Aprobación de gestión (fuente secundaria)",
+        "ges_id_informe": "ISASIBURDMAN_2026_09_NAC",
+        "ges_link": "https://elbernabe.com/economia-y-negocios/encuesta-bajos-salarios-y-morosidad-lideran-las-preocupaciones-en-argentina",
+        "ges_dup": [],
+        "ges_secundaria": true
+      },
+      {
+        "cons": "Isasi-Burdman",
+        "mes": "Sep-26",
+        "panel": "des",
+        "campo_ini": "2026-09-24",
+        "campo_fin": "2026-09-30",
+        "estado": "incompleto",
+        "motivo": "falta imagen negativa publicada en la ola; solo está desaprobación",
+        "ges_valor": 49.0,
+        "ges_fila": 2659,
+        "ges_cat": "Desaprueba",
+        "ges_pregunta": "",
+        "ges_universo": "No informado en las fuentes leídas (cobertura: todo el territorio nacional)",
+        "ges_informe": "Aprobación de gestión (fuente secundaria)",
+        "ges_id_informe": "ISASIBURDMAN_2026_09_NAC",
+        "ges_link": "https://elbernabe.com/economia-y-negocios/encuesta-bajos-salarios-y-morosidad-lideran-las-preocupaciones-en-argentina",
+        "ges_dup": [],
+        "ges_secundaria": true
       },
       {
         "cons": "Management & Fit",
@@ -29058,8 +29818,8 @@
         "panel": "fav",
         "campo_ini": "2026-10-01",
         "campo_fin": "2026-10-13",
-        "estado": "incompleto",
-        "motivo": "falta aprobación publicada en la ola; solo está imagen positiva",
+        "estado": "incluido",
+        "motivo": "",
         "img_valor": 41.9,
         "img_fila": 1138,
         "img_cat": "Positiva (muy buena + buena)",
@@ -29069,7 +29829,18 @@
         "img_id_informe": "PROYECCION_2026_10_NAC",
         "img_link": "https://drive.google.com/file/d/1uIfhBnDL_bPLmziw4yTPefaYkySxN_A3/view",
         "img_dup": [],
-        "img_secundaria": false
+        "img_secundaria": false,
+        "ges_valor": 42.0,
+        "ges_fila": 2525,
+        "ges_cat": "Muy bueno + Bueno",
+        "ges_pregunta": "¿Cómo evalúa el trabajo del Gobierno Nacional? (muy bueno / bueno / malo / muy malo)",
+        "ges_universo": "Mayores de 16 años, Argentina",
+        "ges_informe": "Estudio de Opinión Pública Nacional — Octubre 2026",
+        "ges_id_informe": "PROYECCION_2026_10_NAC",
+        "ges_link": "https://drive.google.com/file/d/1uIfhBnDL_bPLmziw4yTPefaYkySxN_A3/view",
+        "ges_dup": [],
+        "ges_secundaria": false,
+        "gap": 0.1
       },
       {
         "cons": "Proyección",
@@ -29160,6 +29931,66 @@
         "ges_dup": [],
         "ges_secundaria": false,
         "gap": -0.2
+      },
+      {
+        "cons": "Proyección",
+        "mes": "Dic-26",
+        "panel": "fav",
+        "campo_ini": "2026-12-01",
+        "campo_fin": "2026-12-09",
+        "estado": "incluido",
+        "motivo": "incluye una cifra de fuente secundaria (evidencia máx. MEDIA)",
+        "img_valor": 37.8,
+        "img_fila": 2661,
+        "img_cat": "Positiva (muy buena + buena)",
+        "img_pregunta": "¿Qué opinión tiene de...?",
+        "img_universo": "Personas de 16 años o más residentes en la República Argentina",
+        "img_informe": "Imagen de Javier Milei (fuente secundaria)",
+        "img_id_informe": "PROYECCION_2026_12_NAC",
+        "img_link": "https://www.diariojunio.com.ar/166953_encuesta-como-cambio-la-imagen-de-milei-y-kicillof-entre-noviembre-y-diciembre-de-cara-a-las-elecciones-2027/",
+        "img_dup": [],
+        "img_secundaria": true,
+        "ges_valor": 37.4,
+        "ges_fila": 2657,
+        "ges_cat": "Muy bueno + Bueno",
+        "ges_pregunta": "",
+        "ges_universo": "Personas de 16 años o más residentes en la República Argentina",
+        "ges_informe": "Evaluación de gestión (fuente secundaria)",
+        "ges_id_informe": "PROYECCION_2026_12_NAC",
+        "ges_link": "https://www.diariojunio.com.ar/166953_encuesta-como-cambio-la-imagen-de-milei-y-kicillof-entre-noviembre-y-diciembre-de-cara-a-las-elecciones-2027/",
+        "ges_dup": [],
+        "ges_secundaria": true,
+        "gap": -0.4
+      },
+      {
+        "cons": "Proyección",
+        "mes": "Dic-26",
+        "panel": "des",
+        "campo_ini": "2026-12-01",
+        "campo_fin": "2026-12-09",
+        "estado": "incluido",
+        "motivo": "incluye una cifra de fuente secundaria (evidencia máx. MEDIA)",
+        "img_valor": 57.5,
+        "img_fila": 2662,
+        "img_cat": "Negativa (mala + muy mala)",
+        "img_pregunta": "¿Qué opinión tiene de...?",
+        "img_universo": "Personas de 16 años o más residentes en la República Argentina",
+        "img_informe": "Imagen de Javier Milei (fuente secundaria)",
+        "img_id_informe": "PROYECCION_2026_12_NAC",
+        "img_link": "https://www.diariojunio.com.ar/166953_encuesta-como-cambio-la-imagen-de-milei-y-kicillof-entre-noviembre-y-diciembre-de-cara-a-las-elecciones-2027/",
+        "img_dup": [],
+        "img_secundaria": true,
+        "ges_valor": 57.2,
+        "ges_fila": 2658,
+        "ges_cat": "Malo + Muy malo",
+        "ges_pregunta": "",
+        "ges_universo": "Personas de 16 años o más residentes en la República Argentina",
+        "ges_informe": "Evaluación de gestión (fuente secundaria)",
+        "ges_id_informe": "PROYECCION_2026_12_NAC",
+        "ges_link": "https://www.diariojunio.com.ar/166953_encuesta-como-cambio-la-imagen-de-milei-y-kicillof-entre-noviembre-y-diciembre-de-cara-a-las-elecciones-2027/",
+        "ges_dup": [],
+        "ges_secundaria": true,
+        "gap": -0.3
       },
       {
         "cons": "Pulso Research",
@@ -30132,7 +30963,7 @@
         "campo_ini": "",
         "campo_fin": "",
         "estado": "excluido",
-        "motivo": "redacción de universo distinta entre imagen y gestión (verificar en el informe): «» vs «Personas residentes en Argentina, mayores de 16 años, con acceso a internet»",
+        "motivo": "universo no acreditado en una o ambas medidas; no se equiparan universos vacíos",
         "img_valor": 35.6,
         "img_fila": 1559,
         "img_cat": "Positiva (muy buena + buena)",
@@ -30163,7 +30994,7 @@
         "campo_ini": "",
         "campo_fin": "",
         "estado": "excluido",
-        "motivo": "redacción de universo distinta entre imagen y gestión (verificar en el informe): «» vs «Personas residentes en Argentina, mayores de 16 años, con acceso a internet»",
+        "motivo": "universo no acreditado en una o ambas medidas; no se equiparan universos vacíos",
         "img_valor": 59.7,
         "img_fila": 1545,
         "img_cat": "Negativa (mala + muy mala)",
@@ -30192,7 +31023,7 @@
         "campo_ini": "",
         "campo_fin": "",
         "estado": "excluido",
-        "motivo": "redacción de universo distinta entre imagen y gestión (verificar en el informe): «» vs «Personas residentes en Argentina, mayores de 16 años, con acceso a internet»",
+        "motivo": "universo no acreditado en una o ambas medidas; no se equiparan universos vacíos",
         "img_valor": 33.8,
         "img_fila": 1560,
         "img_cat": "Positiva (muy buena + buena)",
@@ -30253,7 +31084,7 @@
         "campo_ini": "",
         "campo_fin": "",
         "estado": "excluido",
-        "motivo": "redacción de universo distinta entre imagen y gestión (verificar en el informe): «» vs «Personas residentes en Argentina, mayores de 16 años, con acceso a internet»",
+        "motivo": "universo no acreditado en una o ambas medidas; no se equiparan universos vacíos",
         "img_valor": 30.9,
         "img_fila": 1561,
         "img_cat": "Positiva (muy buena + buena)",
@@ -30314,7 +31145,7 @@
         "campo_ini": "",
         "campo_fin": "",
         "estado": "excluido",
-        "motivo": "redacción de universo distinta entre imagen y gestión (verificar en el informe): «» vs «Personas residentes en Argentina, mayores de 16 años, con acceso a internet»",
+        "motivo": "universo no acreditado en una o ambas medidas; no se equiparan universos vacíos",
         "img_valor": 32.7,
         "img_fila": 1562,
         "img_cat": "Positiva (muy buena + buena)",
@@ -30375,7 +31206,7 @@
         "campo_ini": "",
         "campo_fin": "",
         "estado": "excluido",
-        "motivo": "redacción de universo distinta entre imagen y gestión (verificar en el informe): «» vs «Personas residentes en Argentina, mayores de 16 años, con acceso a internet»",
+        "motivo": "universo no acreditado en una o ambas medidas; no se equiparan universos vacíos",
         "img_valor": 34.9,
         "img_fila": 1563,
         "img_cat": "Positiva (muy buena + buena)",
@@ -30776,32 +31607,32 @@
     ],
     "resumen": {
       "fav": {
-        "consultoras": 16,
-        "olas_pareadas": 37,
-        "cambios": 18,
-        "olas_con_alguna_medida": 82,
-        "incompletas": 40,
-        "excluidas": 5,
-        "falta_gestion": 19,
+        "consultoras": 15,
+        "olas_pareadas": 36,
+        "cambios": 17,
+        "olas_con_alguna_medida": 86,
+        "incompletas": 39,
+        "excluidas": 11,
+        "falta_gestion": 18,
         "falta_imagen": 21,
         "lectura": [
-          "18 cambios entre olas consecutivas de 12 consultoras: 10 en la misma dirección (AtlasIntel (jun–jul, ago–sep), Equipo Mide (may–jun), Isasi-Burdman (jun–jul, jul–ago), Pulso Research (oct–nov), QMonitor (oct–nov), Reale Dalla Torre (jun–jul), Synopsis (may–ago), Zuban Córdoba (sep–oct)); 5 en direcciones opuestas (Analogías (oct–nov), AtlasIntel (may–jun, jul–ago), D'Alessio (ago–sep), Proyección (ago–sep)); 3 con una medida sin variación (ESPOP (UdeSA) (jun–jul), Equipo Mide (jun–ago, ago–sep)).",
-          "Brecha gestión − imagen de -8,9 a 6,0 pp (37 olas); estable (rango ≤2 pp) en 7 de 12 consultoras con 2 o más olas; varía en AtlasIntel, D'Alessio, Equipo Mide, Proyección, Synopsis.",
+          "17 cambios entre olas consecutivas de 9 consultoras: 10 en la misma dirección (AtlasIntel (jun–jul, ago–sep), ESPOP (UdeSA) (sep–oct), Isasi-Burdman (jun–jul, jul–ago), Proyección (oct–nov), Pulso Research (oct–nov), QMonitor (oct–nov), Reale Dalla Torre (jun–jul), Zuban Córdoba (sep–oct)); 5 en direcciones opuestas (AtlasIntel (may–jun, jul–ago), D'Alessio (ago–sep), Proyección (ago–sep, nov–dic)); 2 con una medida sin variación (ESPOP (UdeSA) (jun–jul), Proyección (sep–oct)).",
+          "Brecha gestión − imagen de -7,4 a 6,0 pp (36 olas); estable (rango ≤2 pp) en 6 de 10 consultoras con 2 o más olas; varía en AtlasIntel, D'Alessio, Proyección, Synopsis.",
           "Cobertura suficiente para estimar correlación intra-consultora (ver nota metodológica)."
         ]
       },
       "des": {
-        "consultoras": 15,
-        "olas_pareadas": 36,
-        "cambios": 21,
-        "olas_con_alguna_medida": 75,
-        "incompletas": 37,
-        "excluidas": 2,
+        "consultoras": 14,
+        "olas_pareadas": 34,
+        "cambios": 18,
+        "olas_con_alguna_medida": 80,
+        "incompletas": 38,
+        "excluidas": 8,
         "falta_gestion": 19,
-        "falta_imagen": 18,
+        "falta_imagen": 19,
         "lectura": [
-          "21 cambios entre olas consecutivas de 10 consultoras: 12 en la misma dirección (AtlasIntel (may–jun, jun–jul, ago–sep), Isasi-Burdman (jul–ago), Proyección (jul–ago, sep–oct, oct–nov), Synopsis (may–ago), Zentrix (jun–jul, jul–ago, ago–sep), Zuban Córdoba (sep–oct)); 5 en direcciones opuestas (AtlasIntel (jul–ago), Equipo Mide (may–jun, ago–sep), Proyección (ago–sep), Reale Dalla Torre (jun–jul)); 4 con una medida sin variación (Analogías (oct–nov), D'Alessio (ago–sep), Equipo Mide (jun–ago), Isasi-Burdman (jun–jul)).",
-          "Brecha gestión − imagen de -4,5 a 5,0 pp (36 olas); estable (rango ≤2 pp) en 6 de 10 consultoras con 2 o más olas; varía en AtlasIntel, Equipo Mide, Proyección, Zentrix.",
+          "18 cambios entre olas consecutivas de 8 consultoras: 13 en la misma dirección (AtlasIntel (may–jun, jun–jul, ago–sep), ESPOP (UdeSA) (sep–oct), Isasi-Burdman (jul–ago), Proyección (jul–ago, sep–oct, oct–nov, nov–dic), Zentrix (jun–jul, jul–ago, ago–sep), Zuban Córdoba (sep–oct)); 3 en direcciones opuestas (AtlasIntel (jul–ago), Proyección (ago–sep), Reale Dalla Torre (jun–jul)); 2 con una medida sin variación (D'Alessio (ago–sep), Isasi-Burdman (jun–jul)).",
+          "Brecha gestión − imagen de -4,5 a 5,0 pp (34 olas); estable (rango ≤2 pp) en 6 de 9 consultoras con 2 o más olas; varía en AtlasIntel, Proyección, Zentrix.",
           "Cobertura suficiente para estimar correlación intra-consultora (ver nota metodológica)."
         ],
         "dato_faltante_desaprobacion": [
@@ -30831,7 +31662,7 @@
       "Ola = misma consultora, mismo mes enunciado y mismas fechas de campo; sin fecha de campo solo se agrupa dentro del mismo archivo fuente.",
       "Par favorable = imagen positiva + aprobación; par desfavorable = imagen negativa + desaprobación; se evalúan por separado.",
       "Se usa la desaprobación publicada; si no figura, el par queda incompleto (no se completa por diferencia).",
-      "Universo con redacción distinta entre ambas preguntas: el par se excluye hasta verificar en el informe.",
+      "Universo no acreditado, vacío o con redacción distinta: el par se excluye hasta acreditar equivalencia. Las excepciones de continuidad no habilitan pares.",
       "Cambio = diferencia entre dos olas consecutivas de la misma consultora con par completo; si entre ellas hay una ola con alguna medida sin par, se excluye.",
       "Brecha = gestión − imagen en puntos porcentuales (favorable: aprobación − positiva; desfavorable: desaprobación − negativa)."
     ],

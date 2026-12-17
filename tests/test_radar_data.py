@@ -167,3 +167,67 @@ def test_fuente_secundaria_rotulada():
     for it in sec:
         assert it['secundaria'].startswith('FUENTE SECUNDARIA · ')
         assert 'consultado 2026-' in it['secundaria'] and 'fuente original:' in it['secundaria']
+
+
+class LoteOpinion17DicTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.D = json.loads((ROOT/'data/radar_data.json').read_text())
+        cls.M = json.loads((ROOT/'data/radar_mapping.json').read_text())
+        with (ROOT/'data/radar_trazabilidad.csv').open(encoding='utf-8') as f:
+            cls.T = list(csv.DictReader(f))
+        with (ROOT/'data/bases/lote_opinion_2026-12-17.tsv').open(encoding='utf-8') as f:
+            cls.A = {r['fila']:r for r in csv.DictReader(f,delimiter='\t')}
+    def test_nuevas_olas_y_trazabilidad(self):
+        for grupo, eje, nombre, campo, mes, valor, fila in (
+            ('IMG','MI','Proyección','pos','Dic-26',37.8,2661),
+            ('IMG','MI','Proyección','neg','Dic-26',57.5,2662),
+            ('GESTION','MG','Proyección','aprob','Dic-26',37.4,2657),
+            ('GESTION','MG','Proyección','desaprob','Dic-26',57.2,2658),
+            ('IMG','MI','ESPOP','pos','Dic-26',34,2663),
+            ('IMG','MI','ESPOP','neg','Dic-26',60,2664),
+            ('GESTION','MG','ESPOP','aprob','Dic-26',35,2665),
+            ('GESTION','MG','ESPOP','desaprob','Dic-26',61,2666),
+            ('GESTION','MG','Isasi','aprob','Sep-26',43,2653),
+            ('GESTION','MG','Isasi','desaprob','Sep-26',49,2659),
+        ):
+            self.assertEqual(self.D[grupo][nombre][campo][self.D[eje].index(mes)],valor)
+            t=[t for t in self.T if t['ruta']==f'{grupo}.{nombre}.{campo}' and t['mes']==mes]
+            self.assertEqual([x['fila'] for x in t],[str(fila)])
+    def test_duplicado_y_cortes_no_elegibles(self):
+        self.assertFalse(any(t['fila']=='2478' for t in self.T))
+        self.assertTrue(any(t['fila']=='2525' and t['ruta']=='GESTION.Proyección.aprob' for t in self.T))
+        for t in self.T:
+            self.assertNotIn(t['fila'],list(map(str,range(2667,2676))))
+        self.assertFalse(any(p['fila_img']==2478 or p['fila_ges']==2478 for p in self.D['PARES']['pares']))
+        self.assertFalse(any(p['cons']=='Isasi-Burdman' and p['mes']=='Sep-26' for p in self.D['PARES']['pares']))
+        self.assertFalse(any(p['cons']=='ESPOP (UdeSA)' and p['mes']=='Nov-26' for p in self.D['PARES']['pares']))
+        self.assertFalse(any(p['cons']=='Haime' for p in self.D['PARES']['pares']))
+    def test_secundarias_y_salvedades(self):
+        for fila in (2653,2659,2657,2658,2661,2662,2526,2527,2528,2529):
+            self.assertEqual(self.A[str(fila)]['comparabilidad'],'MEDIA')
+            self.assertTrue(any(str(t['fila'])==str(fila) and t['rotulo'].startswith('FUENTE SECUNDARIA · ') for t in self.D['SECUNDARIA']))
+        self.assertFalse(any(t['fila'] in ['2660','2676','2677'] for t in self.T))
+        for p in self.D['PARES']['pares']:
+            if p['cons']=='Proyección' and p['mes']=='Dic-26':
+                self.assertAlmostEqual(p['gap'],p['gestion']-p['imagen'],places=1)
+        self.assertTrue(any(r['seccion']=='Imagen Milei' and 'Dic-26' in r for r in self.D['COBERTURA']))
+        gest=next(r for r in self.D['COBERTURA'] if r['seccion']=='Gestión nacional')
+        self.assertEqual(sum(x.startswith('Proyección') for x in gest['Oct-26']['fuentes']),1)
+    def test_contrato_rechaza_duplicado_y_salto(self):
+        import copy
+        sys.path.insert(0,str(ROOT/'scripts'))
+        from validar_lote_opinion import validar
+        with (ROOT/'data/bases/nivel2_extracto_radar.tsv').open() as f:n2={r['fila']:r for r in csv.DictReader(f,delimiter='\t')}
+        cfg=copy.deepcopy(self.M);cfg['lote_opinion']['series'][0]['filas']=[1138,2661]
+        with self.assertRaises(ValueError): validar(cfg,n2,list(self.A.values()))
+        cfg=copy.deepcopy(self.M);cfg['asignaciones'].append({'ruta':'GESTION.Proyección.aprob','fila':2478})
+        with self.assertRaises(ValueError): validar(cfg,n2,list(self.A.values()))
+        cfg=copy.deepcopy(self.M);cfg['lote_opinion']['excepciones'].pop('Isasi_sep')
+        with self.assertRaises(ValueError): validar(cfg,n2,list(self.A.values()))
+    def test_dc_escala_corte_aislado(self):
+        for g in self.M['evolucion']:
+            for f in g['filas']:
+                if any(x.get('fila') in range(2421,2439) for x in f['celdas']):
+                    self.assertEqual(len(f['celdas']),1)
+                    self.assertIn('escala',f['nota'])

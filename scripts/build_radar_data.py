@@ -21,6 +21,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pares_imagen_gestion as pares
+from validar_lote_opinion import validar as validar_lote
 
 ROOT = Path(__file__).resolve().parent.parent
 BASES = ROOT / 'data' / 'bases'
@@ -93,6 +94,12 @@ def construir():
     n1 = {r['fila']: r for r in tsv(BASES / 'base_maestra_extracto_oct_nov.tsv')}
     rc = {r['fila']: r for r in tsv(BASES / 'base_maestra_resultados_clave.tsv')}
     complementarias = {r['clave']: r for r in tsv(BASES / 'radar_fuentes_complementarias.tsv')}
+    audit_lote = {}
+    if cfg.get('lote_opinion'):
+        try:
+            audit_lote = validar_lote(cfg, n2, tsv(BASES / cfg['lote_opinion']['extracto']))
+        except ValueError as exc:
+            raise BuildError(f'Lote 17/12: {exc}') from exc
     D = copy.deepcopy(hist)
     traza = []
     # GAP CONV–SL: se reconstruye entero desde cfg['gap_indicadores'] más abajo (paso 6b).
@@ -133,7 +140,7 @@ def construir():
 
     def secundaria(f, r, a):
         # Parte XVI: un dato de fuente secundaria debe llegar rotulado y nunca como ALTA
-        if not r['archivo_fuente_file_id'].startswith('No aplica (fuente secundaria)'):
+        if not (r['archivo_fuente_file_id'].startswith('No aplica (fuente secundaria)') or audit_lote.get(str(f), {}).get('fuente') == 'secundaria'):
             return ''
         rot = a.get('rotulo', '')
         if not rot.startswith('FUENTE SECUNDARIA · '):
@@ -161,12 +168,19 @@ def construir():
             mes = mes_de_fecha(r['fecha_campo_inicio']) if a.get('mes_por_campo') else etiqueta_mes(r['mes'], anio)
             if a.get('mes_por_campo') and r['fecha_campo_fin'] and mes_de_fecha(r['fecha_campo_fin']) != mes:
                 raise BuildError(f'Fila {f}: campo cruza meses; no se puede asignar por campo')
+            nombre = r['consultora']
+            # Canonizar únicamente las familias acreditadas del lote en las series afectadas,
+            # para no contar dos veces una consultora con grafías diferentes.
+            if a.get('ruta', '').startswith(('IMG.', 'GESTION.')):
+                canon = pares.canon(nombre)
+                if canon in ('Proyección', 'ESPOP (UdeSA)', 'Isasi-Burdman', 'Giacobbe'):
+                    nombre = canon
             return num(r['resultado']), mes, {
                 'base': 'nivel2_indicadores', 'fila': int(f), 'id_informe': r['id_informe'], 'id_indicador': r['id_indicador'],
-                'consultora': r['consultora'], 'categoria': r['categoria_respuesta'], 'unidad': r['unidad'],
+                'consultora': nombre, 'categoria': r['categoria_respuesta'], 'unidad': r['unidad'],
                 'campo': f"{r['fecha_campo_inicio']}→{r['fecha_campo_fin']}".strip('→'),
                 'file_id': r['archivo_fuente_file_id'], 'nota': a.get('nota', ''),
-                'secundaria': secundaria(f, r, a)}
+                'secundaria': secundaria(f, r, a), 'url_fuente': audit_lote.get(f, {}).get('url', '') if audit_lote.get(f, {}).get('fuente') == 'secundaria' else ''}
         f = str(a['fila_n1'])
         texto = rc[f]['resultados_clave']
         if a['texto'] not in texto or a['valor_texto'] not in a['texto']:
@@ -661,7 +675,8 @@ def construir():
     COB = []
     for sec in cfg['secciones_cobertura']:
         fila = {'seccion': sec}
-        for mes in ('Oct-26', 'Nov-26'):
+        meses_cob = ('Oct-26', 'Nov-26', 'Dic-26') if sec in ('Imagen Milei', 'Gestión nacional') and cfg.get('lote_opinion') else ('Oct-26', 'Nov-26')
+        for mes in meses_cob:
             datos = [t for t in traza if t['modulo'] == sec and t['mes'] == mes and t['valor'] is not None]
             fuentes = sorted({t['consultora'] for t in datos if t.get('consultora')})
             pend = [p for p in cfg['pendientes'] if p['modulo'] == sec and p['mes'] == mes] + \
@@ -672,7 +687,7 @@ def construir():
             fila[mes] = {'estado': estado, 'n_fuentes': len(fuentes), 'fuentes': fuentes,
                          'filas': sorted({f"{t['base'][:2].upper()}:{t['fila']}" for t in datos if t.get('fila')}),
                          'pendiente': [p['texto'] + (' Necesita: ' + p['necesita'] if p['necesita'] != '—' else '') for p in pend] + [t['nota'] for t in retir]}
-        bases = sorted({t['base'] for t in traza if t['modulo'] == sec and t.get('base') and t['mes'] in ('Oct-26', 'Nov-26')})
+        bases = sorted({t['base'] for t in traza if t['modulo'] == sec and t.get('base') and t['mes'] in meses_cob})
         fila['bases'] = bases
         COB.append(fila)
 
@@ -769,7 +784,20 @@ def construir():
                  'nuevos': sum(t['estado'] == 'nuevo' for t in traza), 'corregidos': sum(t['estado'] == 'corregido' for t in traza),
                  'retirados': sum(t['estado'] == 'retirado' for t in traza), 'puntuales': 0, 'en_series_de_evolucion': sum(t['estado'] == 'serie de evolución' for t in traza),
                  'fuente_secundaria': sorted({t['secundaria'] for t in traza if t.get('secundaria')})}
-    D['PARES'] = pares.bloque(pares.cargar(BASES / 'nivel2_extracto_pares.tsv'), D['MI'])
+    filas_pares = pares.cargar(BASES / 'nivel2_extracto_pares.tsv')
+    # No eliminar del maestro; conservar olas excepcionales como auditoría, sin habilitar par.
+    exclusiones = set(map(str, cfg.get('lote_opinion', {}).get('bloqueo_pares', [])))
+    duplicados = set(cfg.get('lote_opinion', {}).get('duplicados', {}))
+    filas_pares = [r for r in filas_pares if r['fila'] not in duplicados]
+    for r in filas_pares:
+        if r['fila'] in audit_lote and audit_lote[r['fila']]['estado'] == 'elegible':
+            r['id_informe'] = audit_lote[r['fila']]['id_informe_canonico']
+        if r['fila'] in exclusiones:
+            r['reserva_par'] = audit_lote.get(r['fila'], {}).get('nota', 'Exclusión V7')
+    D['PARES'] = pares.bloque(filas_pares, D['MI'])
+    if audit_lote:
+        D['META']['entradas'].extend(['data/bases/' + cfg['lote_opinion']['extracto'], 'data/bases/' + cfg['lote_opinion']['fichas']])
+
     # Serie secundaria QMonitor incorporada al tablero en diciembre de 2026.
     qmonitor = json.loads((BASES / 'qmonitor_economia_publicada.json').read_text(encoding='utf-8'))
     D['ECONO_PAIS_QMON'] = qmonitor['serie']

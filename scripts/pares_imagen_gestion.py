@@ -106,7 +106,7 @@ def construir_pares(filas, meses_eje):
                  val=a_num(r['resultado']), raw=r['resultado'], cat=r['categoria_respuesta'],
                  preg=r['pregunta_original'], univ=r['universo'], muestra=r['muestra'],
                  file=r['archivo_fuente_file_id'], link=r['link'], titulo=r['informe_titulo'],
-                 idinf=r['id_informe'].split(' | ')[0], iddic=r['id_indicador'])
+                 idinf=r['id_informe'].split(' | ')[0], iddic=r['id_indicador'], reserva=r.get('reserva_par', ''))
         obs.append(o)
     # ── olas ──
     olas = defaultdict(list)
@@ -137,7 +137,7 @@ def construir_pares(filas, meses_eje):
             p = num[0]
             ola['medidas'][rol] = dict(val=p['val'], fila=p['fila'], cat=p['cat'], preg=p['preg'], univ=p['univ'],
                                        file=p['file'], link=p['link'], titulo=p['titulo'], idinf=p['idinf'],
-                                       muestra=p['muestra'], filas_dup=[o['fila'] for o in num[1:]],
+                                       muestra=p['muestra'], reserva=p['reserva'], filas_dup=[o['fila'] for o in num[1:]],
                                        secundaria=p['file'].startswith('No aplica'))
         res_olas.append(ola)
     fechadas = defaultdict(list)
@@ -179,7 +179,14 @@ def construir_pares(filas, meses_eje):
                 ent['gestion'] = m[rg]
             if have_i and have_g:
                 ui, ug = norm_univ(m[ri]['univ']), norm_univ(m[rg]['univ'])
-                if ui != ug:
+                reserva = m[ri].get('reserva') or m[rg].get('reserva')
+                if reserva:
+                    ent['estado'] = 'excluido'
+                    ent['motivo'] = reserva
+                elif any(not u or 'no informado' in u or 'pendiente' in u or 'no consta' in u for u in (ui, ug)):
+                    ent['estado'] = 'excluido'
+                    ent['motivo'] = 'universo no acreditado en una o ambas medidas; no se equiparan universos vacíos'
+                elif ui != ug:
                     ent['estado'] = 'excluido'
                     ent['motivo'] = 'redacción de universo distinta entre imagen y gestión (verificar en el informe): «%s» vs «%s»' % (m[ri]['univ'], m[rg]['univ'])
                 else:
@@ -219,6 +226,10 @@ def construir_pares(filas, meses_eje):
                 ex, ey = estado.get((cons, x['mes'], x['ci'], panel, _clave(x))), estado.get((cons, y['mes'], y['ci'], panel, _clave(y)))
                 if not (ex and ey and ex['estado'] == 'incluido' and ey['estado'] == 'incluido'):
                     # cambio entre olas consecutivas sin par completo: no se calcula
+                    continue
+                # No tratar un salto de mes como variación mensual.
+                if x['mes'] is None or y['mes'] is None or y['mes'] - x['mes'] not in (0, 1):
+                    cambios_excl.append(dict(cons=cons, panel=panel, desde=_etq(x), hasta=_etq(y), motivo='meses no consecutivos'))
                     continue
                 cambios.append(_cambio(cons, panel, x, y, ri, rg))
             # cambios que saltean una ola intermedia sin par
@@ -358,7 +369,7 @@ def bloque(filas, meses_eje):
                 reglas=['Ola = misma consultora, mismo mes enunciado y mismas fechas de campo; sin fecha de campo solo se agrupa dentro del mismo archivo fuente.',
                         'Par favorable = imagen positiva + aprobación; par desfavorable = imagen negativa + desaprobación; se evalúan por separado.',
                         'Se usa la desaprobación publicada; si no figura, el par queda incompleto (no se completa por diferencia).',
-                        'Universo con redacción distinta entre ambas preguntas: el par se excluye hasta verificar en el informe.',
+                        'Universo no acreditado, vacío o con redacción distinta: el par se excluye hasta acreditar equivalencia. Las excepciones de continuidad no habilitan pares.',
                         'Cambio = diferencia entre dos olas consecutivas de la misma consultora con par completo; si entre ellas hay una ola con alguna medida sin par, se excluye.',
                         'Brecha = gestión − imagen en puntos porcentuales (favorable: aprobación − positiva; desfavorable: desaprobación − negativa).'],
                 fuente='data/bases/nivel2_extracto_pares.tsv')

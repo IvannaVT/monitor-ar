@@ -55,3 +55,6 @@ Retomar desde el primer paso pendiente, consultando la versión vigente y las re
 | 4 | Resolver excepciones pendientes, aprobar fusión/producción y verificar publicación. | Ivanna → GPT |
 
 La sincronización documental no autoriza ejecutar estos pendientes. No trasladar al sitio automáticamente el candidato experimental. Revisar la documentación y el estado de main de nuevo antes de intervenir. Adecuar tareas programadas por separado si Ivanna lo solicita; GPT secundarias y Claude originales de Drive, sin escritura automática. Los trabajos de otros módulos requieren su propio alcance autorizado.
+
+### Lote incremental 17/12/2026 — candidato para revisión
+Implementación circunscrita a las altas/acreditaciones de la transferencia Claude del 17/12 (N1 502, N2 2677), con controles verificables en `scripts/validar_lote_opinion.py`. Excepciones individuales UdeSA noviembre e Isasi septiembre autorizadas por Ivanna; sin extensión automática a pares. Giacobbe y restantes incidencias conservan reserva; el candidato P2 estricto global y los controles de históricos previos no quedan certificados por este lote. Revisar el PR y únicamente después de «Publicá» considerar fusión/producción.

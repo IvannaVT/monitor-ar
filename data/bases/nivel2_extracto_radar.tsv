@@ -555,7 +555,7 @@ fila	id_informe	mes	fecha_campo_inicio	fecha_campo_fin	consultora	id_indicador	c
 492	UDESAESPOP_2026_06_NAC	6	2026-06-03	2026-06-05	UDESA ESPOP (Laboratorio de Observacion de la Opinion Publica, LOOP, Universidad de San Andres)	GESTION_NACIONAL_APROBACION_UDESA	Aprueba	35	%	1hjSuesE94RV_pmWa1lwfblzxLW-DUBEQ	ok
 493	UDESAESPOP_2026_07_NAC	7	2026-07-03	2026-07-08	UDESA ESPOP (Laboratorio de Observacion de la Opinion Publica, LOOP, Universidad de San Andres)	GESTION_NACIONAL_APROBACION_UDESA	Aprueba	34	%	1M4T33zKGO8sGRGpGpf9i83Lr0qsrJJet	ok
 935	UDESAESPOP_2026_08_NAC	8	2026-08-05	2026-08-11	UDESA ESPOP (Laboratorio de Observacion de la Opinion Publica, LOOP, Universidad de San Andres)	GESTION_NACIONAL_APROBACION_UDESA	Aprueba	35	%	10JolqVQDHCeDZkFZGoE75e4dAsNvtECO	ok
-467	UDESAESPOP_2026_09_NAC	9	2026-09-03	2026-09-09	UDESA ESPOP (Laboratorio de Observacion de la Opinion Publica, LOOP, Universidad de San Andres)	GESTION_NACIONAL_APROBACION_UDESA	Aprueba	35	%	1pNrVH70a-gbULzu7gsghjFQuQbUMZB-K	ok
+467	UDESAESPOP_2026_09_NAC	9	2026-09-03	2026-09-09	UDESA ESPOP (Laboratorio de Observacion de la Opinion Publica, LOOP, Universidad de San Andres)	GESTION_NACIONAL_APROBACION	Aprueba	35	%	1pNrVH70a-gbULzu7gsghjFQuQbUMZB-K	ok
 496	UDESAESPOP_2026_06_NAC	6	2026-06-03	2026-06-05	UDESA ESPOP (Laboratorio de Observacion de la Opinion Publica, LOOP, Universidad de San Andres)	IMG_MILEI_POSITIVA_UDESA	Positiva	33	%	1hjSuesE94RV_pmWa1lwfblzxLW-DUBEQ	ok
 497	UDESAESPOP_2026_07_NAC	7	2026-07-03	2026-07-08	UDESA ESPOP (Laboratorio de Observacion de la Opinion Publica, LOOP, Universidad de San Andres)	IMG_MILEI_POSITIVA_UDESA	Positiva	33	%	1M4T33zKGO8sGRGpGpf9i83Lr0qsrJJet	ok
 1722	ESPOP_2026_10_NAC	10	2026-10-05	2026-10-13	ESPOP (UdeSA)	GESTION_NACIONAL_APROBACION	Aprueba (Apruebo mucho + Apruebo algo)	36	%	1sqyEKazoQMuF5nDAeIDl1Crp0dO43qbY	ok
@@ -669,7 +669,7 @@ fila	id_informe	mes	fecha_campo_inicio	fecha_campo_fin	consultora	id_indicador	c
 2475	CIF_ICC_2026_05_NAC	5			CIF (UTDT) / Poliarquía	ICC_CIF_EXPECTATIVAS	Subindice Expectativas futuras	48.44	puntos (indice 0-100)	1wwmhcomrJWwpRn_33j_TVEL6UEQ-GhxC	ok
 2476	CIF_ICC_2026_07_NAC	6			CIF (UTDT) / Poliarquía	ICC_CIF_CONDICIONES_PRESENTES	Subindice Condiciones presentes	34.63	puntos (indice 0-100)	16kZvKZZye-pAV-1bfWGvpm9bFEo04o0P	ok
 2477	CIF_ICC_2026_07_NAC	6			CIF (UTDT) / Poliarquía	ICC_CIF_EXPECTATIVAS	Subindice Expectativas futuras	50.79	puntos (indice 0-100)	16kZvKZZye-pAV-1bfWGvpm9bFEo04o0P	ok
-2478	PROYECCION_2026_11_NAC	10			Proyección	GESTION_NAC_POSITIVA_MILEI_ICP	Muy bueno + Bueno	42.0	%	1P_43U922vyw_gFYdje1io2SPO-AH_JT1	ok
+2478	PROYECCION_2026_11_NAC	10			Proyección	GESTION_NAC_POSITIVA_MILEI_ICP	Muy bueno + Bueno	42.0	%	1P_43U922vyw_gFYdje1io2SPO-AH_JT1	duplicado_confirmado_2525
 2479	PROYECCION_2026_11_NAC	11	2026-11-01	2026-11-09	Proyección	IMG_MASSA_POSITIVA	Positiva (muy buena + buena)	31.2	%	1P_43U922vyw_gFYdje1io2SPO-AH_JT1	ok
 2480	PROYECCION_2026_11_NAC	11	2026-11-01	2026-11-09	Proyección	IMG_JMACRI_POSITIVA	Positiva (muy buena + buena)	27.9	%	1P_43U922vyw_gFYdje1io2SPO-AH_JT1	ok
 2481	PROYECCION_2026_11_NAC	11	2026-11-01	2026-11-09	Proyección	IMG_GRABOIS_POSITIVA	Positiva (muy buena + buena)	24.3	%	1P_43U922vyw_gFYdje1io2SPO-AH_JT1	ok
@@ -743,3 +743,25 @@ fila	id_informe	mes	fecha_campo_inicio	fecha_campo_fin	consultora	id_indicador	c
 2540	PULSORESEARCH_2026_12_NAC	12	2026-12-01	2026-12-07	Pulso Research	GESTION_NAC_DESAPROBACION	Mal + Muy mal	61.4	%	1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O	ok
 2541	PULSORESEARCH_2026_12_NAC	12	2026-12-01	2026-12-07	Pulso Research	IMG_MILEI_POSITIVA	Positiva	36.4	%	1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O	ok
 2542	PULSORESEARCH_2026_12_NAC	12	2026-12-01	2026-12-07	Pulso Research	IMG_MILEI_NEGATIVA	Negativa	61	%	1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O	ok
+2525	PROYECCION_2026_10_NAC	10	2026-10-01	2026-10-13	Proyección Consultores	GESTION_NAC_POSITIVA_MILEI_ICP	Muy bueno + Bueno	42	%	1uIfhBnDL_bPLmziw4yTPefaYkySxN_A3	ok
+2657	PROYECCION_2026_12_NAC	12	2026-12-01	2026-12-09	Proyección Consultores	GESTION_NAC_POSITIVA_MILEI_ICP	Muy bueno + Bueno	37.4	%	No aplica (fuente secundaria)	ok
+2658	PROYECCION_2026_12_NAC	12	2026-12-01	2026-12-09	Proyección Consultores	GESTION_NAC_NEGATIVA_MILEI_ICP	Malo + Muy malo	57.2	%	No aplica (fuente secundaria)	ok
+2661	PROYECCION_2026_12_NAC	12	2026-12-01	2026-12-09	Proyección Consultores	IMG_MILEI_POSITIVA	Positiva (muy buena + buena)	37.8	%	No aplica (fuente secundaria)	ok
+2662	PROYECCION_2026_12_NAC	12	2026-12-01	2026-12-09	Proyección Consultores	IMG_MILEI_NEGATIVA	Negativa (mala + muy mala)	57.5	%	No aplica (fuente secundaria)	ok
+2519	UDESAESPOP_2026_09_NAC	9	2026-09-03	2026-09-09	UDESA ESPOP (Laboratorio de Observacion de la Opinion Publica, LOOP, Universidad de San Andres)	IMG_MILEI_POSITIVA	Positiva	33	%	1pNrVH70a-gbULzu7gsghjFQuQbUMZB-K	ok
+2520	UDESAESPOP_2026_09_NAC	9	2026-09-03	2026-09-09	UDESA ESPOP (Laboratorio de Observacion de la Opinion Publica, LOOP, Universidad de San Andres)	IMG_MILEI_NEGATIVA	Negativa	61	%	1pNrVH70a-gbULzu7gsghjFQuQbUMZB-K	ok
+2521	UDESAESPOP_2026_09_NAC	9	2026-09-03	2026-09-09	UDESA ESPOP (Laboratorio de Observacion de la Opinion Publica, LOOP, Universidad de San Andres)	GESTION_NACIONAL_DESAPROBACION	Desaprueba	61	%	1pNrVH70a-gbULzu7gsghjFQuQbUMZB-K	ok
+2526	UDESAESPOP_2026_11_NAC	11	2026-11-04	2026-11-12	UDESA ESPOP (Laboratorio de Observacion de la Opinion Publica, LOOP, Universidad de San Andres)	IMG_MILEI_POSITIVA	Positiva	31	%	No aplica (informe primario no disponible en Drive)	ok
+2527	UDESAESPOP_2026_11_NAC	11	2026-11-04	2026-11-12	UDESA ESPOP (Laboratorio de Observacion de la Opinion Publica, LOOP, Universidad de San Andres)	IMG_MILEI_NEGATIVA	Negativa	62	%	No aplica (informe primario no disponible en Drive)	ok
+2528	UDESAESPOP_2026_11_NAC	11	2026-11-04	2026-11-12	UDESA ESPOP (Laboratorio de Observacion de la Opinion Publica, LOOP, Universidad de San Andres)	GESTION_NACIONAL_APROBACION	Aprueba	34	%	No aplica (informe primario no disponible en Drive)	ok
+2529	UDESAESPOP_2026_11_NAC	11	2026-11-04	2026-11-12	UDESA ESPOP (Laboratorio de Observacion de la Opinion Publica, LOOP, Universidad de San Andres)	GESTION_NACIONAL_DESAPROBACION	Desaprueba	62	%	No aplica (informe primario no disponible en Drive)	ok
+2663	UDESAESPOP_2026_12_NAC	12	2026-12-03	2026-12-10	UDESA ESPOP (Laboratorio de Observacion de la Opinion Publica, LOOP, Universidad de San Andres)	IMG_MILEI_POSITIVA	Positiva	34	%	11238TWDJxb93544LgspwfbPdrjUSNaZd	ok
+2664	UDESAESPOP_2026_12_NAC	12	2026-12-03	2026-12-10	UDESA ESPOP (Laboratorio de Observacion de la Opinion Publica, LOOP, Universidad de San Andres)	IMG_MILEI_NEGATIVA	Negativa	60	%	11238TWDJxb93544LgspwfbPdrjUSNaZd	ok
+2665	UDESAESPOP_2026_12_NAC	12	2026-12-03	2026-12-10	UDESA ESPOP (Laboratorio de Observacion de la Opinion Publica, LOOP, Universidad de San Andres)	GESTION_NACIONAL_APROBACION	Aprueba	35	%	11238TWDJxb93544LgspwfbPdrjUSNaZd	ok
+2666	UDESAESPOP_2026_12_NAC	12	2026-12-03	2026-12-10	UDESA ESPOP (Laboratorio de Observacion de la Opinion Publica, LOOP, Universidad de San Andres)	GESTION_NACIONAL_DESAPROBACION	Desaprueba	61	%	11238TWDJxb93544LgspwfbPdrjUSNaZd	ok
+2653	ISASIBURDMAN_2026_09_NAC	9	2026-09-24	2026-09-30	ISASI BURDMAN (Consultores Politicos)	GESTION_NACIONAL_APROBACION	Aprueba	43	%	No aplica (fuente secundaria)	ok
+2659	ISASIBURDMAN_2026_09_NAC	9	2026-09-24	2026-09-30	ISASI BURDMAN (Consultores Politicos)	GESTION_NACIONAL_DESAPROBACION	Desaprueba	49	%	No aplica (fuente secundaria)	ok
+304	ISASIBURDMAN_2026_07_NAC	7	2026-07-19	2026-07-25	ISASI BURDMAN (Consultores Politicos)	GESTION_NACIONAL_APROBACION	Aprueba	46	%	12jdgGaFF7k4O6l4hfhSgVsVMPqJdKZam	ok
+305	ISASIBURDMAN_2026_07_NAC	7	2026-07-19	2026-07-25	ISASI BURDMAN (Consultores Politicos)	GESTION_NACIONAL_DESAPROBACION	Desaprueba	47	%	12jdgGaFF7k4O6l4hfhSgVsVMPqJdKZam	ok
+6	ISASI_BURDMAN_2026_08_NAC	8	2026-08-12	2026-08-21	ISASI BURDMAN (Consultores Politicos)	GESTION_NACIONAL_APROBACION	Aprueba	42	%	1Phw7mb5Dy9q7of8G-5wbfxUqy2lwxKgT	ok
+7	ISASI_BURDMAN_2026_08_NAC	8	2026-08-12	2026-08-21	ISASI BURDMAN (Consultores Politicos)	GESTION_NACIONAL_DESAPROBACION	Desaprueba	48	%	1Phw7mb5Dy9q7of8G-5wbfxUqy2lwxKgT	ok
