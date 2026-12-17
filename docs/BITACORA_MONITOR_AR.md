@@ -123,4 +123,4 @@ PR #111 fusionado en main (`bd94f0b547bf16af25a33c8ad46043f719f107fd`). Se prese
 - Publicado a pedido de Ivanna («subelo a la pagina»).
 
 ## 16/12/2026 — G20: fuentes en el pie (pedido de Ivanna)
-- Pie «Fuentes» en una oración, con el texto indicado por Ivanna; se quitó «Las lecturas para Hacienda son análisis propio». Estado: sin publicar.
+- Pie «Fuentes» en una oración, con el texto indicado por Ivanna; se quitó «Las lecturas para Hacienda son análisis propio». Publicado a pedido de Ivanna («si»).
