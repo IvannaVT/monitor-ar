@@ -140,3 +140,4 @@ PR #111 fusionado en main (`bd94f0b547bf16af25a33c8ad46043f719f107fd`). Se prese
 - Sin abrir: AP (bloqueado) y Cancillería de Brasil (pide captcha).
 - Actualización 17/12: Ivanna aprobó corregir ambas reservas (programa financiero oficial con fuente Infobae; declaración china del 17/12 sumada). Publicado a su pedido.
 - 17/12, ajustes (pedido de Ivanna): México sin «solo saludo»; PortMiami visible en todas las fechas; 10 ene precisa la cena con Xi en Miami. La tarjeta de US$ 24.900M queda sin cambios, pendiente de su decisión.
+- 17/12: Ivanna definió el texto de la tarjeta de US$ 24.900M (programa financiero, con rango de otras estimaciones). Pendiente cerrado.
