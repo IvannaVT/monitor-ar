@@ -127,3 +127,6 @@ PR #111 fusionado en main (`bd94f0b547bf16af25a33c8ad46043f719f107fd`). Se prese
 
 ## 16/12/2026 — G20: lugar junto a la fecha (pedido de Ivanna)
 - «14 y 15 de diciembre de 2026 · Doral, Miami». Publicado a pedido de Ivanna («fusionar y publicar»).
+
+## 16/12/2026 — G20: el logo vuelve al Monitor (pedido de Ivanna)
+- «MonitorAR» es enlace al inicio, sin cambio de aspecto. Estado: sin publicar.
