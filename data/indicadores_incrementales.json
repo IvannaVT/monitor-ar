@@ -21,30 +21,6 @@
   ],
   "calendar": [
     {
-      "modulo": "ICC",
-      "mes": "Dic-26",
-      "icono": "🎯",
-      "nombre": "ICC UTDT",
-      "periodo": "dic-26",
-      "fecha": "22 dic · estimado",
-      "fuente": "UTDT CIF",
-      "metodo": "Fecha estimada; no es confirmación de publicación",
-      "clase": "upcoming",
-      "date_iso": "2026-12-22"
-    },
-    {
-      "modulo": "ICG",
-      "mes": "Dic-26",
-      "icono": "🏛️",
-      "nombre": "ICG UTDT",
-      "periodo": "dic-26",
-      "fecha": "23 dic · estimado",
-      "fuente": "UTDT",
-      "metodo": "Fecha estimada; no es confirmación de publicación",
-      "clase": "upcoming",
-      "date_iso": "2026-12-23"
-    },
-    {
       "modulo": "IPC Nación",
       "mes": "Dic-26",
       "icono": "📊",
@@ -54,6 +30,30 @@
       "date_iso": "2027-01-14",
       "fuente": "INDEC",
       "metodo": "Calendario oficial de difusión INDEC",
+      "clase": "upcoming"
+    },
+    {
+      "modulo": "ICC",
+      "mes": "Dic-26",
+      "icono": "🎯",
+      "nombre": "ICC UTDT",
+      "periodo": "dic-26",
+      "fecha": "2026-12-22 · estimado",
+      "date_iso": "2026-12-22",
+      "fuente": "UTDT CIF",
+      "metodo": "Fecha estimada, no confirmada",
+      "clase": "upcoming"
+    },
+    {
+      "modulo": "ICG",
+      "mes": "Dic-26",
+      "icono": "🏛️",
+      "nombre": "ICG UTDT",
+      "periodo": "dic-26",
+      "fecha": "2026-12-23 · estimado",
+      "date_iso": "2026-12-23",
+      "fuente": "UTDT Escuela de Gobierno",
+      "metodo": "Fecha estimada, no confirmada",
       "clase": "upcoming"
     }
   ]
