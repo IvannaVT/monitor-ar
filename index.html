@@ -428,7 +428,7 @@ footer a{color:var(--accent)}
     <p class="source" id="srcICCICG"></p>
   </div>
   <div class="chart-wrap">
-    <div class="chart-head"><div><h3>Cómo se evalúa la economía del país · QMonitor</h3><p>Sep-25 → Oct-26 por mes de campo · positiva y negativa · <strong>hasta abr-26 fuente secundaria · comparabilidad MEDIA</strong></p></div></div>
+    <div class="chart-head"><div><h3>Cómo se evalúa la economía del país · QMonitor</h3><p id="subEconoPaisQmon">Positiva y negativa · mes nominal del informe; * antecedente secundario sin mes acreditado</p></div></div>
     <div class="chart-box med"><canvas id="chartEconoPaisQmon"></canvas></div>
     <div class="legend" id="legendEconoPaisQmon"></div>
     <p class="source" id="srcEconoPaisQmon"></p>
@@ -640,7 +640,7 @@ footer a{color:var(--accent)}
       <div class="legend" id="legendPos"></div>
     </div>
   </div>
-  <p class="source" style="margin:-6px 0 16px">Las dos caras de la misma pregunta, al mismo nivel y en la misma escala de lectura: positiva y negativa de Milei cubren las mismas consultoras en el período. No se promedian entre sí ni con aprobación de gestión.</p>
+  <p class="source" style="margin:-6px 0 16px">Las dos caras de la misma pregunta, al mismo nivel y en la misma escala de lectura: positiva y negativa de Milei cubren las mismas consultoras en el período. No se promedian entre sí ni con aprobación de gestión. Giacobbe sep–nov: universo específico no informado en los informes; continuidad de imagen, sin habilitar pares.</p>
   <div class="mosaic">
     <div class="chart-wrap">
       <div class="chart-head">
@@ -1776,7 +1776,7 @@ function initTab(tab){
         }
       });
     })();
-    // ── Evaluación economía del país · QMonitor (fuente secundaria) ─
+    // ── Evaluación economía del país · QMonitor (mes nominal y antecedentes) ─
     (function(){
       if(!ECONO_PAIS_QMON) return;
       const ctx=document.getElementById('chartEconoPaisQmon');if(!ctx)return;
@@ -1803,6 +1803,8 @@ function initTab(tab){
         }
       });
       buildLegend('legendEconoPaisQmon','chartEconoPaisQmon',['Positiva','Negativa'],['var(--c2)','var(--c1)']);
+      const subEl=document.getElementById('subEconoPaisQmon');
+      if(subEl) subEl.textContent=ECONO_PAIS_QMON.meses[0]+' → '+ECONO_PAIS_QMON.meses[ECONO_PAIS_QMON.meses.length-1]+' · positiva y negativa · mes nominal del informe; * antecedente secundario sin mes acreditado';
       const srcEl=document.getElementById('srcEconoPaisQmon');
       if(srcEl) srcEl.textContent=ECONO_PAIS_QMON.rotulo;
     })();
