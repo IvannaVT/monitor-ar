@@ -105,18 +105,30 @@ class ColisionesN2(unittest.TestCase):
             return n2[f]
         x = construir_qmonitor(spec, publicable, ident)
         serie=x['serie']
-        self.assertEqual(serie['meses'][:5], ['Sep-25*','Oct-25*','Nov-25*','Dic-25*','Ene-26*'])
-        for mes in ('Feb-26','Jun-26'):
-            i=serie['meses'].index(mes)
-            self.assertIsNone(serie['pos'][i]); self.assertIsNone(serie['neg'][i])
-        self.assertEqual(serie['pos'][serie['meses'].index('Mar-26')], float(n2['2487']['resultado']))
+        self.assertEqual(serie['meses'], ['Oct-25','Nov-25','Dic-25†','Ene-26*','Feb-26','Mar-26',
+                                          'Abr-26','May-26','Jun-26','Jul-26','Ago-26','Sep-26','Oct-26','Nov-26'])
+        self.assertEqual(serie['pos'], [25,28,30,42,31,25,19,19,18,13,11,9,13,17])
+        self.assertEqual(serie['neg'], [50,47,43,44,37,36,48,46,41,45,45,48,50,51])
+        self.assertEqual(serie['estado_periodo'][2:5], ['difusion_reserva','excepcion','acreditado'])
+        self.assertEqual(serie['fuente_periodo'][8], 'secundaria')
+        self.assertEqual(serie['estado_periodo'].count('excepcion'), 1)
         ids={f for grupo in x['pregunta']['filas'] for f in grupo['filas']}
+        self.assertEqual(len(ids),28)
         self.assertFalse(ids & set(range(2329,2335)))
-        self.assertEqual({n['fila'] for n in x['notas']}, set(range(2319,2329)))
-        spec=copy.deepcopy(spec)
-        spec['grupos'][0]['pos'].append(2329)
+        self.assertEqual({n['fila'] for n in x['notas']}, set(range(2319,2329)) | {2702,2703})
+        self.assertTrue(all('https://' in n['rotulo'] and 'MEDIA' in n['rotulo'] for n in x['notas']))
+        excluido=copy.deepcopy(spec)
+        excluido['grupos'][0]['pos'].append(2329)
         with self.assertRaisesRegex(ValueError,'posible_duplicado'):
-            construir_qmonitor(spec, publicable, ident)
+            construir_qmonitor(excluido, publicable, ident)
+        sin_marca=copy.deepcopy(spec)
+        next(g for g in sin_marca['grupos'] if 2325 in g['pos'])['periodo']='acreditado'
+        with self.assertRaisesRegex(ValueError,'enero 2026 no acredita'):
+            construir_qmonitor(sin_marca, publicable, ident)
+        sin_url=copy.deepcopy(spec)
+        del sin_url['grupos'][0]['url']
+        with self.assertRaisesRegex(ValueError,'sin respaldo'):
+            construir_qmonitor(sin_url, publicable, ident)
 
     def test_diccionario_coincide_con_la_grafia_de_drive(self):
         d = cargar()

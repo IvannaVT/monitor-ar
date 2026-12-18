@@ -1260,7 +1260,7 @@ fila	id_informe	jurisdiccion	universo	id_indicador	categoria_respuesta	dirigente
 1260	IDECBA_IPCBA_2026_10_CABA	CABA	Hogares de la Ciudad Autónoma de Buenos Aires	ECONO_IPCBA_VAR_MENSUAL_CABA	Nivel General			ok		2026	10	1AtaqaBQri3qBugGjVA9xDBfus9E5aMD2	N2-001260
 1261	IDECBA_IPCBA_2026_10_CABA	CABA	Hogares de la Ciudad Autónoma de Buenos Aires	ECONO_IPCBA_INTERANUAL_CABA	Nivel General			ok		2026	10	1AtaqaBQri3qBugGjVA9xDBfus9E5aMD2	N2-001261
 1262	IDECBA_IPCBA_2026_10_CABA	CABA	Hogares de la Ciudad Autónoma de Buenos Aires	ECONO_IPCBA_ACUM_ANUAL_CABA	Nivel General			ok		2026	10	1AtaqaBQri3qBugGjVA9xDBfus9E5aMD2	N2-001262
-1263	IDECBA_IPCBA_2026_10_CABA	CABA	Hogares de la Ciudad Autónoma de Buenos Aires	ECONO_IPCBA_INDICE_CABA	46296			ok		2026	10	1AtaqaBQri3qBugGjVA9xDBfus9E5aMD2	N2-001263
+1263	IDECBA_IPCBA_2026_10_CABA	CABA	Hogares de la Ciudad Autónoma de Buenos Aires	ECONO_IPCBA_INDICE_CABA	octubre 2026			ok		2026	10	1AtaqaBQri3qBugGjVA9xDBfus9E5aMD2	N2-001263
 1264	IDECBA_IPCBA_2026_10_CABA	CABA	Hogares de la Ciudad Autónoma de Buenos Aires	ECONO_IPCBA_BIENES_CABA	Bienes			ok		2026	10	1AtaqaBQri3qBugGjVA9xDBfus9E5aMD2	N2-001264
 1265	IDECBA_IPCBA_2026_10_CABA	CABA	Hogares de la Ciudad Autónoma de Buenos Aires	ECONO_IPCBA_SERVICIOS_CABA	Servicios			ok		2026	10	1AtaqaBQri3qBugGjVA9xDBfus9E5aMD2	N2-001265
 1266	IDECBA_IPCBA_2026_10_CABA	CABA	Hogares de la Ciudad Autónoma de Buenos Aires	ECONO_IPCBA_ESTACIONALES_CABA	Estacionales			ok		2026	10	1AtaqaBQri3qBugGjVA9xDBfus9E5aMD2	N2-001266
@@ -2316,16 +2316,16 @@ fila	id_informe	jurisdiccion	universo	id_indicador	categoria_respuesta	dirigente
 2316	CIF_UTDT_2026_11_NAC	Nacional	Población general grandes centros urbanos >18 años	CONV_CIF_EXPECT_INFLACION_12M_NAC	Promedio			ok		2026	11		N2-002316
 2317	CIF_UTDT_2026_11_NAC	Nacional	Población general grandes centros urbanos >18 años	CONV_CIF_EXPECT_INFLACION_12M_NAC	Mediana			ok		2026	11		N2-002317
 2318	CIF_UTDT_2026_11_NAC	Nacional	Población general grandes centros urbanos >18 años	CONV_CIF_EXPECT_INFLACION_MENSUAL_NAC	Promedio			ok		2026	11		N2-002318
-2319	QMONITOR_FUENTE_SEC_ECONOPAIS	Nacional		ECONO_PAIS_EVAL_POSITIVA_QMONITOR_NAC	Positiva			ok		2025	9		N2-002319
-2320	QMONITOR_FUENTE_SEC_ECONOPAIS	Nacional		ECONO_PAIS_EVAL_NEGATIVA_QMONITOR_NAC	Negativa			ok		2025	9		N2-002320
-2321	QMONITOR_FUENTE_SEC_ECONOPAIS	Nacional		ECONO_PAIS_EVAL_POSITIVA_QMONITOR_NAC	Positiva			ok		2025	10		N2-002321
-2322	QMONITOR_FUENTE_SEC_ECONOPAIS	Nacional		ECONO_PAIS_EVAL_NEGATIVA_QMONITOR_NAC	Negativa			ok		2025	10		N2-002322
-2323	QMONITOR_FUENTE_SEC_ECONOPAIS	Nacional		ECONO_PAIS_EVAL_POSITIVA_QMONITOR_NAC	Positiva			ok		2025	11		N2-002323
-2324	QMONITOR_FUENTE_SEC_ECONOPAIS	Nacional		ECONO_PAIS_EVAL_NEGATIVA_QMONITOR_NAC	Negativa			ok		2025	11		N2-002324
-2325	QMONITOR_FUENTE_SEC_ECONOPAIS	Nacional		ECONO_PAIS_EVAL_POSITIVA_QMONITOR_NAC	Positiva			ok		2025	12		N2-002325
-2326	QMONITOR_FUENTE_SEC_ECONOPAIS	Nacional		ECONO_PAIS_EVAL_NEGATIVA_QMONITOR_NAC	Negativa			ok		2025	12		N2-002326
-2327	QMONITOR_FUENTE_SEC_ECONOPAIS	Nacional		ECONO_PAIS_EVAL_POSITIVA_QMONITOR_NAC	Positiva			ok		2026	1		N2-002327
-2328	QMONITOR_FUENTE_SEC_ECONOPAIS	Nacional		ECONO_PAIS_EVAL_NEGATIVA_QMONITOR_NAC	Negativa			ok		2026	1		N2-002328
+2319	QMONITOR_FUENTE_SEC_ECONOPAIS	Nacional		ECONO_PAIS_EVAL_POSITIVA_QMONITOR_NAC	Positiva			ok		2025	10		N2-002319
+2320	QMONITOR_FUENTE_SEC_ECONOPAIS	Nacional		ECONO_PAIS_EVAL_NEGATIVA_QMONITOR_NAC	Negativa			ok		2025	10		N2-002320
+2321	QMONITOR_FUENTE_SEC_ECONOPAIS	Nacional		ECONO_PAIS_EVAL_POSITIVA_QMONITOR_NAC	Positiva			ok		2025	11		N2-002321
+2322	QMONITOR_FUENTE_SEC_ECONOPAIS	Nacional		ECONO_PAIS_EVAL_NEGATIVA_QMONITOR_NAC	Negativa			ok		2025	11		N2-002322
+2323	QMONITOR_FUENTE_SEC_ECONOPAIS	Nacional		ECONO_PAIS_EVAL_POSITIVA_QMONITOR_NAC	Positiva			ok		2025	12		N2-002323
+2324	QMONITOR_FUENTE_SEC_ECONOPAIS	Nacional		ECONO_PAIS_EVAL_NEGATIVA_QMONITOR_NAC	Negativa			ok		2025	12		N2-002324
+2325	QMONITOR_FUENTE_SEC_ECONOPAIS	Nacional		ECONO_PAIS_EVAL_POSITIVA_QMONITOR_NAC	Positiva			ok		2026	1		N2-002325
+2326	QMONITOR_FUENTE_SEC_ECONOPAIS	Nacional		ECONO_PAIS_EVAL_NEGATIVA_QMONITOR_NAC	Negativa			ok		2026	1		N2-002326
+2327	QMONITOR_FUENTE_SEC_ECONOPAIS	Nacional	Personas mayores de 18 años en condiciones de votar, Argentina	ECONO_PAIS_EVAL_POSITIVA_QMONITOR_NAC	Positiva			ok		2026	2		N2-002327
+2328	QMONITOR_FUENTE_SEC_ECONOPAIS	Nacional	Personas mayores de 18 años en condiciones de votar, Argentina	ECONO_PAIS_EVAL_NEGATIVA_QMONITOR_NAC	Negativa			ok		2026	2		N2-002328
 2329	QMONITOR_FUENTE_SEC_ECONOPAIS	Nacional		ECONO_PAIS_EVAL_POSITIVA_QMONITOR_NAC	Positiva			posible_duplicado	N2-002487	2026	2		N2-002329
 2330	QMONITOR_FUENTE_SEC_ECONOPAIS	Nacional		ECONO_PAIS_EVAL_NEGATIVA_QMONITOR_NAC	Negativa			posible_duplicado	N2-002488	2026	2		N2-002330
 2331	QMONITOR_FUENTE_SEC_ECONOPAIS	Nacional		ECONO_PAIS_EVAL_POSITIVA_QMONITOR_NAC	Positiva			posible_duplicado	N2-002489	2026	3		N2-002331
@@ -2675,3 +2675,29 @@ fila	id_informe	jurisdiccion	universo	id_indicador	categoria_respuesta	dirigente
 2675	HAIME_2026_11_NAC	Nacional	Población residente en la República Argentina, de 16 años o más en condiciones de votar	VOTO_ESPACIO_NSNC_HAIME	Ns/Nc		Elecciones presidenciales 2027	ok		2026	11	155MLONYWV_RNEnzYndrnu9Oi3AzeKw1n	N2-002675
 2676	GIACOBBE_2026_11_NAC	Argentina		IMG_MILEI_REGULAR_GIACOBBE	Regular	Javier Milei		ok		2026	11	1Zbhkm2Auj-QhIjLwtt2g1jAzgltitTgu	N2-002676
 2677	GIACOBBE_2026_11_NAC	Argentina		IMG_MILEI_NS_GIACOBBE	No lo conozco / Ns/Nc	Javier Milei		ok		2026	11	1Zbhkm2Auj-QhIjLwtt2g1jAzgltitTgu	N2-002677
+2678	EXPLANANS_2026_12_NAC_DESCANSO	Nacional	Mayores de 18 años, cuotas proporcionales puras de género, edad y zona	PASO_ELIMINACION_ELIMINAR_EXPLANANS	Hay que eliminarlas, no sirven para nada			ok		2026	12	1FnRFVeIIQoXbuGyHqel938J2dVtwb0p8	N2-002678
+2679	EXPLANANS_2026_12_NAC_DESCANSO	Nacional	Mayores de 18 años, cuotas proporcionales puras de género, edad y zona	PASO_ELIMINACION_MANTENER_EXPLANANS	Hay que mantenerlas, son útiles			ok		2026	12	1FnRFVeIIQoXbuGyHqel938J2dVtwb0p8	N2-002679
+2680	EXPLANANS_2026_12_NAC_DESCANSO	Nacional	Mayores de 18 años, cuotas proporcionales puras de género, edad y zona	PASO_ELIMINACION_NS_EXPLANANS	No sé			ok		2026	12	1FnRFVeIIQoXbuGyHqel938J2dVtwb0p8	N2-002680
+2681	EXPLANANS_2026_12_NAC_DESCANSO	Nacional	Mayores de 18 años, cuotas proporcionales puras de género, edad y zona	VACACIONES_VERANO_EXTERIOR_EXPLANANS	Viajar al exterior			ok		2026	12	1FnRFVeIIQoXbuGyHqel938J2dVtwb0p8	N2-002681
+2682	EXPLANANS_2026_12_NAC_DESCANSO	Nacional	Mayores de 18 años, cuotas proporcionales puras de género, edad y zona	VACACIONES_VERANO_ARGENTINA_EXPLANANS	Viajar por Argentina			ok		2026	12	1FnRFVeIIQoXbuGyHqel938J2dVtwb0p8	N2-002682
+2683	EXPLANANS_2026_12_NAC_DESCANSO	Nacional	Mayores de 18 años, cuotas proporcionales puras de género, edad y zona	VACACIONES_VERANO_CASA_EXPLANANS	Quedarme en casa			ok		2026	12	1FnRFVeIIQoXbuGyHqel938J2dVtwb0p8	N2-002683
+2684	EXPLANANS_2026_12_NAC_DESCANSO	Nacional	Mayores de 18 años, cuotas proporcionales puras de género, edad y zona	VACACIONES_VERANO_TRABAJO_EXPLANANS	No puedo tomar vacaciones, seguiré trabajando			ok		2026	12	1FnRFVeIIQoXbuGyHqel938J2dVtwb0p8	N2-002684
+2685	EXPLANANS_2026_12_NAC_DESCANSO	Nacional	Mayores de 18 años, cuotas proporcionales puras de género, edad y zona	VACACIONES_VERANO_SINPLANES_EXPLANANS	No tengo planes			ok		2026	12	1FnRFVeIIQoXbuGyHqel938J2dVtwb0p8	N2-002685
+2686	DELFOS_2026_12_NAC_PAPA	Nacional	Habitantes de la Argentina mayores de 18 años	PAPA_IMAGEN_MUY_BUENA_DELFOS_NAC	Muy buena	León XIV		ok		2026	12	1w-ICIHdCshmpp9Yz6g11eRaoteVTHrJG	N2-002686
+2687	DELFOS_2026_12_NAC_PAPA	Nacional	Habitantes de la Argentina mayores de 18 años	PAPA_IMAGEN_BUENA_DELFOS_NAC	Buena	León XIV		ok		2026	12	1w-ICIHdCshmpp9Yz6g11eRaoteVTHrJG	N2-002687
+2688	DELFOS_2026_12_NAC_PAPA	Nacional	Habitantes de la Argentina mayores de 18 años	PAPA_IMAGEN_REGULAR_DELFOS_NAC	Regular	León XIV		ok		2026	12	1w-ICIHdCshmpp9Yz6g11eRaoteVTHrJG	N2-002688
+2689	DELFOS_2026_12_NAC_PAPA	Nacional	Habitantes de la Argentina mayores de 18 años	PAPA_IMAGEN_MALA_DELFOS_NAC	Mala	León XIV		ok		2026	12	1w-ICIHdCshmpp9Yz6g11eRaoteVTHrJG	N2-002689
+2690	DELFOS_2026_12_NAC_PAPA	Nacional	Habitantes de la Argentina mayores de 18 años	PAPA_IMAGEN_MUY_MALA_DELFOS_NAC	Muy mala	León XIV		ok		2026	12	1w-ICIHdCshmpp9Yz6g11eRaoteVTHrJG	N2-002690
+2691	DELFOS_2026_12_NAC_PAPA	Nacional	Habitantes de la Argentina mayores de 18 años	PAPA_IMAGEN_NS_DELFOS_NAC	Ns/Nc	León XIV		ok		2026	12	1w-ICIHdCshmpp9Yz6g11eRaoteVTHrJG	N2-002691
+2692	DELFOS_2026_12_NAC_PAPA	Nacional	Habitantes de la Argentina mayores de 18 años	PAPA_IMAGEN_FAVORABLE_DELFOS_NAC	Favorable (muy buena + buena, agregado informado por la fuente)	León XIV		ok		2026	12	1w-ICIHdCshmpp9Yz6g11eRaoteVTHrJG	N2-002692
+2693	DELFOS_2026_12_NAC_PAPA	Nacional	Habitantes de la Argentina mayores de 18 años	PAPA_IMAGEN_NEGATIVA_DELFOS_NAC	Negativa (mala + muy mala, agregado informado por la fuente)	León XIV		ok		2026	12	1w-ICIHdCshmpp9Yz6g11eRaoteVTHrJG	N2-002693
+2694	DELFOS_2026_12_NAC_PAPA	Nacional	Habitantes de la Argentina mayores de 18 años	PAPA_VISITA_BALANCE_POSITIVO_DELFOS_NAC	Positivo	León XIV		ok		2026	12	1w-ICIHdCshmpp9Yz6g11eRaoteVTHrJG	N2-002694
+2695	DELFOS_2026_12_NAC_PAPA	Nacional	Habitantes de la Argentina mayores de 18 años	PAPA_VISITA_BALANCE_NINIPOS_DELFOS_NAC	Ni positivo ni negativo	León XIV		ok		2026	12	1w-ICIHdCshmpp9Yz6g11eRaoteVTHrJG	N2-002695
+2696	DELFOS_2026_12_NAC_PAPA	Nacional	Habitantes de la Argentina mayores de 18 años	PAPA_VISITA_BALANCE_NEGATIVO_DELFOS_NAC	Negativo	León XIV		ok		2026	12	1w-ICIHdCshmpp9Yz6g11eRaoteVTHrJG	N2-002696
+2697	DELFOS_2026_12_NAC_PAPA	Nacional	Habitantes de la Argentina mayores de 18 años	PAPA_VISITA_BALANCE_NS_DELFOS_NAC	No sabe / No contesta	León XIV		ok		2026	12	1w-ICIHdCshmpp9Yz6g11eRaoteVTHrJG	N2-002697
+2698	DELFOS_2026_12_NAC_PAPA	Nacional	Habitantes de la Argentina mayores de 18 años	PAPA_VISITA_ASISTIO_ALGUNA_ACTIVIDAD_DELFOS_NAC	Asistió a alguna actividad	León XIV		ok		2026	12	1w-ICIHdCshmpp9Yz6g11eRaoteVTHrJG	N2-002698
+2699	DELFOS_2026_12_NAC_PAPA	Nacional	Habitantes de la Argentina mayores de 18 años	PAPA_VISITA_NO_ASISTIO_DELFOS_NAC	No asistió	León XIV		ok		2026	12	1w-ICIHdCshmpp9Yz6g11eRaoteVTHrJG	N2-002699
+2700	DELFOS_2026_12_NAC_PAPA	Nacional	Habitantes de la Argentina mayores de 18 años	PAPA_VISITA_ASISTENCIA_PROY_DELFOS_NAC	Personas que estuvieron presentes en alguna actividad (proyección del informe)	León XIV		ok		2026	12	1w-ICIHdCshmpp9Yz6g11eRaoteVTHrJG	N2-002700
+2701	DELFOS_2026_12_NAC_PAPA	Nacional	Habitantes de la Argentina mayores de 18 años	PAPA_VISITA_ASISTENCIA_PROY_CBA_DELFOS	Personas que fueron a Córdoba (proyección del informe)	León XIV		ok		2026	12	1w-ICIHdCshmpp9Yz6g11eRaoteVTHrJG	N2-002701
+2702	QMONITOR_2026_06_NAC	Nacional	Personas mayores de 18 años en condiciones de votar, Argentina	ECONO_SITUACION_PAIS_POSITIVA	Positiva			ok		2026	6		N2-002702
+2703	QMONITOR_2026_06_NAC	Nacional	Personas mayores de 18 años en condiciones de votar, Argentina	ECONO_SITUACION_PAIS_NEGATIVA	Negativa			ok		2026	6		N2-002703

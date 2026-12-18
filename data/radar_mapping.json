@@ -7783,28 +7783,91 @@
     ]
   },
   "qmonitor_economia": {
-    "fuente": "QMonitor · fuentes primarias y antecedentes secundarios no acreditados",
-    "nota": "Mes nominal de publicación de QMonitor para los informes primarios. * Antecedente secundario: mes registrado sin acreditar publicación, URL ni archivo de origen; no equivale a mes nominal ni habilita comparabilidad. Feb-26 y Jun-26 sin dato acreditado; no se imputan.",
+    "fuente": "QMonitor · informes en Drive y fuentes secundarias MEDIA",
+    "nota": "Mes de publicación de QMonitor. Fuentes secundarias: comparabilidad MEDIA (ver fuentes). † Dic-25: mes de difusión; identidad de ola acreditada indirectamente. * Ene-26: mes asignado excepcionalmente según campo y secuencia de QMonitor; publicación original no acreditada. El punto de enero no acredita continuidad nominal.",
     "grupos": [
       {
         "fuente": "secundaria",
+        "familia": "historico",
+        "periodo": "acreditado",
         "pos": [
-          2319,
-          2321,
-          2323,
-          2325,
+          2319
+        ],
+        "neg": [
+          2320
+        ],
+        "nota": "Campo sep-25; presentación 7/10/2025. Cifras: QMonitor feb-26 p.54.",
+        "url": "https://yahoraque.com.ar/la-semana-de-su-excelencia/peor-milei-26-27/"
+      },
+      {
+        "fuente": "secundaria",
+        "familia": "historico",
+        "periodo": "acreditado",
+        "pos": [
+          2321
+        ],
+        "neg": [
+          2322
+        ],
+        "nota": "Campo oct-25; presentación anunciada por QSocial el 11/11/2025. Cifras: edición octubre p.76.",
+        "url": "https://yahoraque.com.ar/wp-content/uploads/2025/11/Informe-OCT_QMonitor.pdf#page=76"
+      },
+      {
+        "fuente": "secundaria",
+        "familia": "historico",
+        "periodo": "difusion_reserva",
+        "pos": [
+          2323
+        ],
+        "neg": [
+          2324
+        ],
+        "nota": "Campo nov-25; difusión 22/12/2025; identidad de ola indirecta. Cifras: QMonitor feb-26 p.54.",
+        "url": "https://urgente24.com/actualidad/sondeo-la-mayoria-cree-que-estara-igual-o-peor-2026-pero-viva-milei-n615702/amp"
+      },
+      {
+        "fuente": "secundaria",
+        "familia": "historico",
+        "periodo": "excepcion",
+        "pos": [
+          2325
+        ],
+        "neg": [
+          2326
+        ],
+        "nota": "Campo dic-25; excepción específica de Ivanna (18/12): mes asignado, no acreditado como publicación. Cifras: QMonitor feb-26 p.54.",
+        "url": "https://exclusiva.com.ar/wp-content/uploads/2026/02/QMonitor_-Febrero-2026_-V2.pdf#page=54"
+      },
+      {
+        "fuente": "secundaria",
+        "familia": "historico",
+        "periodo": "acreditado",
+        "pos": [
           2327
         ],
         "neg": [
-          2320,
-          2322,
-          2324,
-          2326,
           2328
-        ]
+        ],
+        "nota": "Edición febrero 2026; campo 5–23/1/2026, 1.200 casos; ficha p.6 y gráfico p.54.",
+        "url": "https://exclusiva.com.ar/wp-content/uploads/2026/02/QMonitor_-Febrero-2026_-V2.pdf#page=54"
+      },
+      {
+        "fuente": "secundaria",
+        "familia": "canonica",
+        "periodo": "acreditado",
+        "pos": [
+          2702
+        ],
+        "neg": [
+          2703
+        ],
+        "nota": "Edición junio 2026; campo 7–28/5/2026, 1.829 casos; ficha p.4, gráfico p.74. Lectura visual de GPT.",
+        "url": "https://yahoraque.com.ar/wp-content/uploads/2026/06/QMonitor_Junio2026.pdf#page=74"
       },
       {
         "fuente": "primaria",
+        "familia": "canonica",
+        "periodo": "acreditado",
         "pos": [
           2487,
           2489,

@@ -428,7 +428,7 @@ footer a{color:var(--accent)}
     <p class="source" id="srcICCICG"></p>
   </div>
   <div class="chart-wrap">
-    <div class="chart-head"><div><h3>Cómo se evalúa la economía del país · QMonitor</h3><p id="subEconoPaisQmon">Positiva y negativa · mes nominal del informe; * antecedente secundario sin mes acreditado</p></div></div>
+    <div class="chart-head"><div><h3>Cómo se evalúa la economía del país · QMonitor</h3><p id="subEconoPaisQmon">Positiva y negativa · mes de publicación; * excepción temporal · † difusión con reserva</p></div></div>
     <div class="chart-box med"><canvas id="chartEconoPaisQmon"></canvas></div>
     <div class="legend" id="legendEconoPaisQmon"></div>
     <p class="source" id="srcEconoPaisQmon"></p>
@@ -1781,20 +1781,27 @@ function initTab(tab){
       if(!ECONO_PAIS_QMON) return;
       const ctx=document.getElementById('chartEconoPaisQmon');if(!ctx)return;
       if(chartRegistry['chartEconoPaisQmon'])try{chartRegistry['chartEconoPaisQmon'].destroy();}catch(e){}
+      const estados=ECONO_PAIS_QMON.estado_periodo||[];
+      const marcaExcepcion=i=>estados[i]==='excepcion';
+      const estiloQmon={pointStyle:estados.map(e=>e==='excepcion'?'rectRot':'circle'),
+        segment:{borderDash:c=>marcaExcepcion(c.p0DataIndex)||marcaExcepcion(c.p1DataIndex)?[5,5]:undefined}};
       chartRegistry['chartEconoPaisQmon']=new Chart(ctx,{
         type:'line',plugins:[endLabelPlugin],
         data:{labels:ECONO_PAIS_QMON.meses,datasets:[
           {label:'Positiva',data:ECONO_PAIS_QMON.pos,borderColor:cv('var(--c2)'),backgroundColor:cv('var(--c2)'),
-           borderWidth:2.5,pointRadius:lastPts(ECONO_PAIS_QMON.pos,6,3),pointHoverRadius:7,tension:0.3,spanGaps:false,endLabel:true,endDec:0},
+           borderWidth:2.5,pointRadius:lastPts(ECONO_PAIS_QMON.pos,6,3).map((v,i)=>marcaExcepcion(i)?5:v),pointHoverRadius:7,tension:0.3,spanGaps:false,endLabel:true,endDec:0,...estiloQmon},
           {label:'Negativa',data:ECONO_PAIS_QMON.neg,borderColor:cv('var(--c1)'),backgroundColor:cv('var(--c1)'),
-           borderWidth:2.5,pointRadius:lastPts(ECONO_PAIS_QMON.neg,6,3),pointHoverRadius:7,tension:0.3,spanGaps:false,endLabel:true,endDec:0}
+           borderWidth:2.5,pointRadius:lastPts(ECONO_PAIS_QMON.neg,6,3).map((v,i)=>marcaExcepcion(i)?5:v),pointHoverRadius:7,tension:0.3,spanGaps:false,endLabel:true,endDec:0,...estiloQmon}
         ]},
         options:{
           responsive:true,maintainAspectRatio:false,layout:{padding:{right:40,top:8}},
           interaction:{mode:'index',intersect:false},
           plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>{
             const v=c.parsed.y;if(v===null)return null;
-            return c.dataset.label+': '+v.toFixed(0)+'%';
+            const estado=estados[c.dataIndex];
+            const reserva=estado==='excepcion'?' · publicación no acreditada':estado==='difusion_reserva'?' · difusión con reserva':'';
+            const fuente=ECONO_PAIS_QMON.fuente_periodo?.[c.dataIndex]==='secundaria'?' · MEDIA':'';
+            return c.dataset.label+': '+v.toFixed(0)+'%'+fuente+reserva;
           }}}},
           scales:{
             x:{ticks:{font:{family:"'IBM Plex Mono',monospace",size:10},color:tok('--fg-dim')},grid:{color:tok('--border')}},
@@ -1804,7 +1811,7 @@ function initTab(tab){
       });
       buildLegend('legendEconoPaisQmon','chartEconoPaisQmon',['Positiva','Negativa'],['var(--c2)','var(--c1)']);
       const subEl=document.getElementById('subEconoPaisQmon');
-      if(subEl) subEl.textContent=ECONO_PAIS_QMON.meses[0]+' → '+ECONO_PAIS_QMON.meses[ECONO_PAIS_QMON.meses.length-1]+' · positiva y negativa · mes nominal del informe; * antecedente secundario sin mes acreditado';
+      if(subEl) subEl.textContent=ECONO_PAIS_QMON.meses[0]+' → '+ECONO_PAIS_QMON.meses[ECONO_PAIS_QMON.meses.length-1]+' · positiva y negativa · mes de publicación; * excepción temporal · † difusión con reserva';
       const srcEl=document.getElementById('srcEconoPaisQmon');
       if(srcEl) srcEl.textContent=ECONO_PAIS_QMON.rotulo;
     })();
@@ -2525,7 +2532,7 @@ function renderEvol(){
 function secDe(ruta,mes){return (SECUNDARIA||[]).find(x=>x.ruta===ruta&&x.mes===mes);}
 function renderNotaSec(){
   const el=document.getElementById('notaSecBody');if(!el)return;const NS=(window.__NS=(typeof NOTA_SECUNDARIA!=='undefined'?NOTA_SECUNDARIA:[]));
-  el.innerHTML=`<p>Cuando falta un dato en una serie ya existente y no hay informe primario en Drive, se completa con una fuente secundaria autorizada (Parte XVI): monitorargy.com para indicadores económicos, encuestas-argentinas.com y medios periodísticos identificables para encuestas. La fuente secundaria puede acreditar una edición nominal explícita cuando cumple las reglas metodológicas; se cita el organismo o consultora original y la evidencia es como máximo MEDIA. Cuando el informe primario llega a Drive, lo reemplaza. Los gráficos no marcan estos valores; el detalle está acá y en la trazabilidad de cada sección.</p>
+  el.innerHTML=`<p>Cuando falta un dato en una serie ya existente y no hay informe primario en Drive, se completa con una fuente secundaria autorizada (Parte XVI): monitorargy.com para indicadores económicos, encuestas-argentinas.com y medios periodísticos identificables para encuestas. La fuente secundaria puede acreditar una edición nominal explícita cuando cumple las reglas metodológicas; se cita el organismo o consultora original y la evidencia es como máximo MEDIA. Cuando el informe primario llega a Drive, lo reemplaza. La procedencia se detalla acá y en la trazabilidad de cada sección. QMonitor identifica además sus reservas temporales en el gráfico.</p>
   <div class="table-wrap"><table><thead><tr><th>Indicador</th><th>Mes</th><th class="num">Valor</th><th>Rótulo de origen</th><th>Base</th></tr></thead><tbody>${NS.map(x=>{const url=(x.rotulo.match(/https?:\/\/[^\s)]+/)||[''])[0];
     return `<tr><td>${esc(x.indicador)}</td><td>${esc(x.mes)}</td><td class="num">${fmt(x.valor)}</td><td>${esc(x.rotulo)}${url?` · <a href="${esc(url)}" target="_blank" rel="noopener">ver</a>`:''}</td><td>N2 fila ${esc(x.fila)}</td></tr>`}).join('')}</tbody></table></div>`;
 }
