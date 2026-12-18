@@ -8719,7 +8719,7 @@
       "modulo": "Economía del país · evaluación",
       "tab": "indicadores",
       "titulo": "Evaluación de la economía del país · QMonitor",
-      "nota": "Mes nominal de publicación de QMonitor para los informes primarios. * Antecedente secundario: mes registrado sin acreditar publicación, URL ni archivo de origen; no equivale a mes nominal ni habilita comparabilidad. Feb-26 y Jun-26 sin dato acreditado; no se imputan.",
+      "nota": "Mes de publicación de QMonitor. Fuentes secundarias: comparabilidad MEDIA (ver fuentes). † Dic-25: mes de difusión; identidad de ola acreditada indirectamente. * Ene-26: mes asignado excepcionalmente según campo y secuencia de QMonitor; publicación original no acreditada. El punto de enero no acredita continuidad nominal.",
       "filas": [
         {
           "consultora": "QMonitor",
@@ -8730,6 +8730,7 @@
             2323,
             2325,
             2327,
+            2702,
             2487,
             2489,
             2491,
@@ -8749,6 +8750,7 @@
             2324,
             2326,
             2328,
+            2703,
             2488,
             2490,
             2492,
@@ -17802,73 +17804,87 @@
     },
     {
       "indicador": "Evaluación economía del país · positiva",
-      "mes": "Sep-25*",
+      "mes": "Oct-25",
       "valor": 25.0,
       "fila": 2319,
-      "rotulo": "FUENTE SECUNDARIA histórica · QMonitor · N2 fila 2319 · mes registrado no acreditado, sin URL ni fecha de publicación"
-    },
-    {
-      "indicador": "Evaluación economía del país · positiva",
-      "mes": "Oct-25*",
-      "valor": 28.0,
-      "fila": 2321,
-      "rotulo": "FUENTE SECUNDARIA histórica · QMonitor · N2 fila 2321 · mes registrado no acreditado, sin URL ni fecha de publicación"
-    },
-    {
-      "indicador": "Evaluación economía del país · positiva",
-      "mes": "Nov-25*",
-      "valor": 30.0,
-      "fila": 2323,
-      "rotulo": "FUENTE SECUNDARIA histórica · QMonitor · N2 fila 2323 · mes registrado no acreditado, sin URL ni fecha de publicación"
-    },
-    {
-      "indicador": "Evaluación economía del país · positiva",
-      "mes": "Dic-25*",
-      "valor": 42.0,
-      "fila": 2325,
-      "rotulo": "FUENTE SECUNDARIA histórica · QMonitor · N2 fila 2325 · mes registrado no acreditado, sin URL ni fecha de publicación"
-    },
-    {
-      "indicador": "Evaluación economía del país · positiva",
-      "mes": "Ene-26*",
-      "valor": 31.0,
-      "fila": 2327,
-      "rotulo": "FUENTE SECUNDARIA histórica · QMonitor · N2 fila 2327 · mes registrado no acreditado, sin URL ni fecha de publicación"
+      "rotulo": "FUENTE SECUNDARIA · QMonitor · MEDIA · N2 fila 2319 · Campo sep-25; presentación 7/10/2025. Cifras: QMonitor feb-26 p.54. https://yahoraque.com.ar/la-semana-de-su-excelencia/peor-milei-26-27/"
     },
     {
       "indicador": "Evaluación economía del país · negativa",
-      "mes": "Sep-25*",
+      "mes": "Oct-25",
       "valor": 50.0,
       "fila": 2320,
-      "rotulo": "FUENTE SECUNDARIA histórica · QMonitor · N2 fila 2320 · mes registrado no acreditado, sin URL ni fecha de publicación"
+      "rotulo": "FUENTE SECUNDARIA · QMonitor · MEDIA · N2 fila 2320 · Campo sep-25; presentación 7/10/2025. Cifras: QMonitor feb-26 p.54. https://yahoraque.com.ar/la-semana-de-su-excelencia/peor-milei-26-27/"
+    },
+    {
+      "indicador": "Evaluación economía del país · positiva",
+      "mes": "Nov-25",
+      "valor": 28.0,
+      "fila": 2321,
+      "rotulo": "FUENTE SECUNDARIA · QMonitor · MEDIA · N2 fila 2321 · Campo oct-25; presentación anunciada por QSocial el 11/11/2025. Cifras: edición octubre p.76. https://yahoraque.com.ar/wp-content/uploads/2025/11/Informe-OCT_QMonitor.pdf#page=76"
     },
     {
       "indicador": "Evaluación economía del país · negativa",
-      "mes": "Oct-25*",
+      "mes": "Nov-25",
       "valor": 47.0,
       "fila": 2322,
-      "rotulo": "FUENTE SECUNDARIA histórica · QMonitor · N2 fila 2322 · mes registrado no acreditado, sin URL ni fecha de publicación"
+      "rotulo": "FUENTE SECUNDARIA · QMonitor · MEDIA · N2 fila 2322 · Campo oct-25; presentación anunciada por QSocial el 11/11/2025. Cifras: edición octubre p.76. https://yahoraque.com.ar/wp-content/uploads/2025/11/Informe-OCT_QMonitor.pdf#page=76"
+    },
+    {
+      "indicador": "Evaluación economía del país · positiva",
+      "mes": "Dic-25†",
+      "valor": 30.0,
+      "fila": 2323,
+      "rotulo": "FUENTE SECUNDARIA · QMonitor · MEDIA · N2 fila 2323 · Campo nov-25; difusión 22/12/2025; identidad de ola indirecta. Cifras: QMonitor feb-26 p.54. https://urgente24.com/actualidad/sondeo-la-mayoria-cree-que-estara-igual-o-peor-2026-pero-viva-milei-n615702/amp"
     },
     {
       "indicador": "Evaluación economía del país · negativa",
-      "mes": "Nov-25*",
+      "mes": "Dic-25†",
       "valor": 43.0,
       "fila": 2324,
-      "rotulo": "FUENTE SECUNDARIA histórica · QMonitor · N2 fila 2324 · mes registrado no acreditado, sin URL ni fecha de publicación"
+      "rotulo": "FUENTE SECUNDARIA · QMonitor · MEDIA · N2 fila 2324 · Campo nov-25; difusión 22/12/2025; identidad de ola indirecta. Cifras: QMonitor feb-26 p.54. https://urgente24.com/actualidad/sondeo-la-mayoria-cree-que-estara-igual-o-peor-2026-pero-viva-milei-n615702/amp"
     },
     {
-      "indicador": "Evaluación economía del país · negativa",
-      "mes": "Dic-25*",
-      "valor": 44.0,
-      "fila": 2326,
-      "rotulo": "FUENTE SECUNDARIA histórica · QMonitor · N2 fila 2326 · mes registrado no acreditado, sin URL ni fecha de publicación"
+      "indicador": "Evaluación economía del país · positiva",
+      "mes": "Ene-26*",
+      "valor": 42.0,
+      "fila": 2325,
+      "rotulo": "FUENTE SECUNDARIA · QMonitor · MEDIA · N2 fila 2325 · Campo dic-25; excepción específica de Ivanna (18/12): mes asignado, no acreditado como publicación. Cifras: QMonitor feb-26 p.54. https://exclusiva.com.ar/wp-content/uploads/2026/02/QMonitor_-Febrero-2026_-V2.pdf#page=54"
     },
     {
       "indicador": "Evaluación economía del país · negativa",
       "mes": "Ene-26*",
+      "valor": 44.0,
+      "fila": 2326,
+      "rotulo": "FUENTE SECUNDARIA · QMonitor · MEDIA · N2 fila 2326 · Campo dic-25; excepción específica de Ivanna (18/12): mes asignado, no acreditado como publicación. Cifras: QMonitor feb-26 p.54. https://exclusiva.com.ar/wp-content/uploads/2026/02/QMonitor_-Febrero-2026_-V2.pdf#page=54"
+    },
+    {
+      "indicador": "Evaluación economía del país · positiva",
+      "mes": "Feb-26",
+      "valor": 31.0,
+      "fila": 2327,
+      "rotulo": "FUENTE SECUNDARIA · QMonitor · MEDIA · N2 fila 2327 · Edición febrero 2026; campo 5–23/1/2026, 1.200 casos; ficha p.6 y gráfico p.54. https://exclusiva.com.ar/wp-content/uploads/2026/02/QMonitor_-Febrero-2026_-V2.pdf#page=54"
+    },
+    {
+      "indicador": "Evaluación economía del país · negativa",
+      "mes": "Feb-26",
       "valor": 37.0,
       "fila": 2328,
-      "rotulo": "FUENTE SECUNDARIA histórica · QMonitor · N2 fila 2328 · mes registrado no acreditado, sin URL ni fecha de publicación"
+      "rotulo": "FUENTE SECUNDARIA · QMonitor · MEDIA · N2 fila 2328 · Edición febrero 2026; campo 5–23/1/2026, 1.200 casos; ficha p.6 y gráfico p.54. https://exclusiva.com.ar/wp-content/uploads/2026/02/QMonitor_-Febrero-2026_-V2.pdf#page=54"
+    },
+    {
+      "indicador": "Evaluación economía del país · positiva",
+      "mes": "Jun-26",
+      "valor": 18.0,
+      "fila": 2702,
+      "rotulo": "FUENTE SECUNDARIA · QMonitor · MEDIA · N2 fila 2702 · Edición junio 2026; campo 7–28/5/2026, 1.829 casos; ficha p.4, gráfico p.74. Lectura visual de GPT. https://yahoraque.com.ar/wp-content/uploads/2026/06/QMonitor_Junio2026.pdf#page=74"
+    },
+    {
+      "indicador": "Evaluación economía del país · negativa",
+      "mes": "Jun-26",
+      "valor": 41.0,
+      "fila": 2703,
+      "rotulo": "FUENTE SECUNDARIA · QMonitor · MEDIA · N2 fila 2703 · Edición junio 2026; campo 7–28/5/2026, 1.829 casos; ficha p.4, gráfico p.74. Lectura visual de GPT. https://yahoraque.com.ar/wp-content/uploads/2026/06/QMonitor_Junio2026.pdf#page=74"
     }
   ],
   "UPD": {
@@ -31745,10 +31761,9 @@
   },
   "ECONO_PAIS_QMON": {
     "meses": [
-      "Sep-25*",
-      "Oct-25*",
-      "Nov-25*",
-      "Dic-25*",
+      "Oct-25",
+      "Nov-25",
+      "Dic-25†",
       "Ene-26*",
       "Feb-26",
       "Mar-26",
@@ -31767,11 +31782,10 @@
       30.0,
       42.0,
       31.0,
-      null,
       25.0,
       19.0,
       19.0,
-      null,
+      18.0,
       13.0,
       11.0,
       9.0,
@@ -31784,18 +31798,49 @@
       43.0,
       44.0,
       37.0,
-      null,
       36.0,
       48.0,
       46.0,
-      null,
+      41.0,
       45.0,
       45.0,
       48.0,
       50.0,
       51.0
     ],
-    "fuente": "QMonitor · fuentes primarias y antecedentes secundarios no acreditados",
-    "rotulo": "Mes nominal de publicación de QMonitor para los informes primarios. * Antecedente secundario: mes registrado sin acreditar publicación, URL ni archivo de origen; no equivale a mes nominal ni habilita comparabilidad. Feb-26 y Jun-26 sin dato acreditado; no se imputan."
+    "estado_periodo": [
+      "acreditado",
+      "acreditado",
+      "difusion_reserva",
+      "excepcion",
+      "acreditado",
+      "acreditado",
+      "acreditado",
+      "acreditado",
+      "acreditado",
+      "acreditado",
+      "acreditado",
+      "acreditado",
+      "acreditado",
+      "acreditado"
+    ],
+    "fuente_periodo": [
+      "secundaria",
+      "secundaria",
+      "secundaria",
+      "secundaria",
+      "secundaria",
+      "primaria",
+      "primaria",
+      "primaria",
+      "secundaria",
+      "primaria",
+      "primaria",
+      "primaria",
+      "primaria",
+      "primaria"
+    ],
+    "fuente": "QMonitor · informes en Drive y fuentes secundarias MEDIA",
+    "rotulo": "Mes de publicación de QMonitor. Fuentes secundarias: comparabilidad MEDIA (ver fuentes). † Dic-25: mes de difusión; identidad de ola acreditada indirectamente. * Ene-26: mes asignado excepcionalmente según campo y secuencia de QMonitor; publicación original no acreditada. El punto de enero no acredita continuidad nominal."
   }
 }
