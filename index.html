@@ -343,6 +343,7 @@ footer a{color:var(--accent)}
 .lk-nota{margin-bottom:14px}
 .det-txt{margin:4px 0 14px}
 .det-txt>summary::-webkit-details-marker{display:none}
+.imagen-nav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}.imagen-nav button,.imagen-volver{font:inherit;font-size:12px;color:var(--accent);background:var(--surface);border:1px solid var(--border);border-radius:7px;padding:8px 11px;cursor:pointer;min-height:44px}.imagen-nav button:hover,.imagen-volver:hover{border-color:var(--accent)}.imagen-nav button:focus-visible,.imagen-volver:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 #tab-imagen .notas-horizontales{display:flex;flex-wrap:wrap;align-items:flex-start;gap:6px 24px;margin:4px 0 14px}
 #tab-imagen .notas-horizontales>.det-txt{margin:0;min-width:0;max-width:100%;flex:0 1 auto}
 #tab-imagen .notas-horizontales>.det-txt[open]{flex:1 1 280px}
@@ -373,7 +374,7 @@ footer a{color:var(--accent)}
 <nav class="nav-tabs">
   <div class="nav-inner">
     <button class="tab-btn active" data-tab="indicadores">Economía y confianza</button>
-    <button class="tab-btn" data-tab="imagen">Imagen y aprobación</button>
+    <button class="tab-btn" data-tab="imagen">Imagen y gestión</button>
     <button class="tab-btn" data-tab="sl">Conversación digital</button>
     <button class="tab-btn" data-tab="agenda">Preocupaciones</button>
     <button class="tab-btn" data-tab="semaforo">Señales clave</button>
@@ -621,31 +622,43 @@ footer a{color:var(--accent)}
 
 <!-- ── TAB 3: IMAGEN + GESTIÓN ──────────────── -->
 <section class="panel" id="tab-imagen">
-  <p class="sec">Imagen de Milei y evaluación de su Gobierno</p>
+  <p class="sec" id="imagenInicio" tabindex="-1">Imagen de Milei y evaluación de su Gobierno</p>
+  <nav class="imagen-nav" aria-label="Navegación de Imagen y gestión">
+    <button type="button" onclick="irImagen('imagenPositiva')">Imagen positiva</button>
+    <button type="button" onclick="irImagen('imagenNegativa')">Imagen negativa</button>
+    <button type="button" onclick="irImagen('imagenGestion')">Gestión nacional</button>
+    <button type="button" onclick="irImagen('imagenIsasi')">Isasi-Burdman</button>
+    <button type="button" onclick="irImagen('imagenVariacion')">Variaciones</button>
+    <button type="button" onclick="irImagen('parModulo')">Comparaciones</button>
+    <button type="button" onclick="irImagen('imagenHallazgos')">Hallazgos</button>
+    <button type="button" onclick="irImagen('imagenFuentes')">Fuentes</button>
+  </nav>
+  <h2 class="sec" id="imagenPersonal" tabindex="-1">Imagen personal de Javier Milei</h2>
   <div class="mosaic">
-    <div class="chart-wrap">
-      <div class="chart-head">
-        <div><h3>Imagen negativa · Milei</h3><p><span data-rango="IMG.neg"></span> · por consultora · clic en leyenda para filtrar</p></div>
-        <span class="signal mix">~ mixta</span>
-      </div>
-      <div class="chart-box"><canvas id="chartNeg"></canvas></div>
-      <div class="legend" id="legendNeg"></div>
-    </div>
-    <div class="chart-wrap">
+    <div class="chart-wrap" id="imagenPositiva" tabindex="-1">
       <div class="chart-head">
         <div><h3>Imagen positiva · Milei</h3><p><span data-rango="IMG.pos"></span> · por consultora · clic en leyenda para filtrar</p></div>
-        <span class="signal mix">~ mixta</span>
+        
       </div>
       <div class="chart-box"><canvas id="chartPos"></canvas></div>
       <div class="legend" id="legendPos"></div>
     </div>
+    <div class="chart-wrap" id="imagenNegativa" tabindex="-1">
+      <div class="chart-head">
+        <div><h3>Imagen negativa · Milei</h3><p><span data-rango="IMG.neg"></span> · por consultora · clic en leyenda para filtrar</p></div>
+        
+      </div>
+      <div class="chart-box"><canvas id="chartNeg"></canvas></div>
+      <div class="legend" id="legendNeg"></div>
+    </div>
   </div>
-  <p class="source" style="margin:-6px 0 16px">Las dos caras de la misma pregunta, al mismo nivel y en la misma escala de lectura: positiva y negativa de Milei cubren las mismas consultoras en el período. No se promedian entre sí ni con aprobación de gestión. Giacobbe sep–nov: universo específico no informado en los informes; continuidad de imagen, sin habilitar pares.</p>
+  <p class="source" style="margin:-6px 0 16px">Series disponibles de imagen positiva y negativa, por consultora. No se promedian entre sí ni con la gestión nacional. Giacobbe sep–nov: universo específico no informado en los informes; continuidad de imagen, sin habilitar pares.</p>
+  <h2 class="sec" id="imagenGestion" tabindex="-1">Evaluación de la gestión nacional</h2>
   <div class="mosaic">
     <div class="chart-wrap">
       <div class="chart-head">
-        <div><h3>Aprobación gestión nacional · por consultora</h3><p><span data-rango="GESTION.aprob"></span> · <span data-consultoras="GESTION"></span> · clic en leyenda para filtrar</p></div>
-        <span class="signal conv">▲ conv.</span>
+        <div><h3>Gestión positiva · por consultora</h3><p><span data-rango="GESTION.aprob"></span> · <span data-consultoras="GESTION"></span> · clic en leyenda para filtrar</p></div>
+        
       </div>
       <div class="chart-box"><canvas id="chartGestion"></canvas></div>
       <div class="legend" id="legendGestion"></div>
@@ -653,44 +666,46 @@ footer a{color:var(--accent)}
     </div>
     <div class="chart-wrap">
       <div class="chart-head">
-        <div><h3>Aprobación de gestión nacional · tendencia</h3><p id="subGestionFull"></p></div>
-        <span class="signal conv">▲ mejora</span>
+        <div><h3>Series seleccionadas · gestión e imagen positiva</h3><p id="subGestionFull"></p></div>
+        
       </div>
       <div class="chart-box"><canvas id="chartGestionFull"></canvas></div>
       <div class="legend" id="legendGestionFull"></div>
       <p class="source">Proyección: campo 1–10 de cada mes · Isasi-Burdman: campo en torno al 20 de cada mes · preguntas distintas entre consultoras</p>
     </div>
   </div>
-  <p class="source" style="margin:-6px 0 16px">Dos lecturas de la misma variable, al mismo nivel: a la izquierda el corte por consultora, a la derecha la evolución de las series con más de un registro. Gestión ≠ imagen personal · preguntas distintas · no comparar niveles entre consultoras.</p>
+  <p class="source" style="margin:-6px 0 16px">El gráfico de series seleccionadas incluye imagen positiva de Isasi-Burdman como referencia separada. Imagen y gestión son preguntas distintas; no se promedian ni se comparan niveles entre consultoras.</p>
   <!-- ── CRUCE IMAGEN–GESTIÓN ─────────────────── -->
-  <div style="margin:24px 0 8px"><p class="sec">Imagen y aprobación, lado a lado</p></div>
+  <div style="margin:24px 0 8px"><h2 class="sec" id="imagenIsasi" tabindex="-1">Isasi-Burdman · imagen y gestión</h2></div>
   <div class="info-box" style="margin-bottom:12px">
     <strong>Lectura:</strong> Isasi-Burdman agosto: gestión de Javier Milei, <strong>42% aprueba, 48% desaprueba y 10% no sabe</strong>. Jun→Ago: aprobación <strong>−3 pp</strong> (45→42); imagen positiva <strong>−4 pp</strong> (42→38). Son preguntas distintas: no se promedian. <a href="https://drive.google.com/file/d/1Phw7mb5Dy9q7of8G-5wbfxUqy2lwxKgT/view" target="_blank" rel="noopener">Informe de agosto, p. 3</a>.
+    <p class="source">Imagen: mayo permanece en reserva de continuidad; septiembre no tiene identidad de ola acreditada. La comparación se limita a junio–agosto.</p>
   </div>
   <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px" class="cross-grid">
     <div class="chart-wrap" style="margin-bottom:0">
       <div class="chart-head">
-        <div><h3>Positiva vs. aprobación gestión</h3><p>Isasi-Burdman · Jun–Ago 2026</p></div>
-        <span class="signal div">↓ bajan juntas</span>
+        <div><h3>Imagen positiva y aprobación de gestión</h3><p>Isasi-Burdman · Jun–Ago 2026</p></div>
+        <span class="signal div">Jun–ago: ambas bajan</span>
       </div>
       <div class="chart-box med"><canvas id="chartCrossPos"></canvas></div>
       <div class="legend" id="legendCrossPos"></div>
     </div>
     <div class="chart-wrap" style="margin-bottom:0">
       <div class="chart-head">
-        <div><h3>Negativa vs. desaprobación gestión</h3><p>Isasi-Burdman · Jun–Ago 2026</p></div>
-        <span class="signal div">↑ suben jul–ago</span>
+        <div><h3>Imagen negativa y desaprobación de gestión</h3><p>Isasi-Burdman · Jun–Ago 2026</p></div>
+        <span class="signal div">Imagen +2 p.p. · gestión 0 p.p.</span>
       </div>
       <div class="chart-box med"><canvas id="chartCrossNeg"></canvas></div>
       <div class="legend" id="legendCrossNeg"></div>
     </div>
   </div>
+  <h2 class="sec" id="imagenVariacion" tabindex="-1">Variaciones por consultora</h2>
   <div id="tablaVar" style="margin-bottom:16px"></div>
   <p class="source" style="margin:-8px 0 16px">CELAG oct: valoración negativa (incluye regular mal). Ver notas metodológicas.</p>
   <p class="source" style="margin-top:-8px;margin-bottom:16px">Tabla por variable desplegable · filas = consultoras · Δ = última medición vs. la anterior de la misma consultora · gestión ≠ imagen personal · preguntas distintas: no comparar niveles entre consultoras · * valor del Radar publicado sin fila en la base (pendiente de cargar)</p>
 
   <!-- ── CO-MOVIMIENTO IMAGEN–GESTIÓN (pares comparables, generado desde PARES) ── -->
-  <div id="parModulo" style="margin:28px 0 8px"><p class="sec">Imagen y evaluación: ¿se mueven igual?</p></div>
+  <div id="parModulo" tabindex="-1" style="margin:28px 0 8px"><h2 class="sec">Comparación de imagen y gestión: ¿se mueven igual?</h2></div>
   <div class="info-box" style="margin-bottom:12px">
     <strong>Qué responde:</strong> cuando cambia la imagen de Milei, ¿se mueve en el mismo sentido, en el opuesto o de forma mixta la valoración de la gestión nacional? Solo se emparejan mediciones de <strong>la misma consultora, misma ola</strong> (mismo mes enunciado y mismas fechas de campo) y mismo universo. Dos comparaciones independientes: imagen positiva ↔ aprobación, imagen negativa ↔ desaprobación publicada. <strong>Brecha = gestión − imagen</strong> (p.p.). Sin promedios entre consultoras; la lectura es sobre porcentajes agregados por encuesta.
   </div>
@@ -758,6 +773,7 @@ footer a{color:var(--accent)}
 
   <!-- HALLAZGOS OCTUBRE 2026 -->
   <div class="chart-wrap" style="margin-top:20px">
+    <h2 class="sec" id="imagenHallazgos" tabindex="-1">Hallazgos</h2>
     <div id="destacadosImagen"></div>
 
     <button class="btn-ver-anteriores" data-toggle="img-oct-ant" onclick="toggleMesAnterior('img-oct-ant')">▾ Ver meses anteriores (may–sep)</button>
@@ -790,10 +806,11 @@ footer a{color:var(--accent)}
     <p class="source">n=2055 · campo 12–21/08/2026 · LLA no publicado desagregado</p>
   </div>
   <div class="evolc-box" data-evolc="imagen"></div>
-  <details class="det-fin" data-fin="imagen"><summary>Fuentes y origen de los datos · <span class="det-fin-n" data-finn="imagen"></span></summary>
+  <details class="det-fin" data-fin="imagen" id="imagenFuentes" tabindex="-1"><summary>Fuentes y origen de los datos · <span class="det-fin-n" data-finn="imagen"></span></summary>
     <div class="upd-box" data-upd="imagen"></div>
     <div class="evol-box" data-evol="imagen"></div>
   </details>
+  <button type="button" class="imagen-volver" onclick="irImagen('imagenInicio')">Volver al inicio de Imagen y gestión</button>
 </section>
 
 
@@ -1403,6 +1420,14 @@ function abrirTab(t){
 }
 document.getElementById('navCaba').addEventListener('click',e=>{e.preventDefault();abrirTab('caba');});
 document.querySelectorAll('.tab-btn').forEach(b=>b.addEventListener('click',()=>document.getElementById('navCaba').classList.remove('on')));
+function irImagen(id){
+  const target=document.getElementById(id);if(!target)return;
+  if(target.tagName==='DETAILS')target.open=true;
+  target.focus({preventScroll:true});
+  const header=document.querySelector('.site-header');
+  const offset=(header?.getBoundingClientRect().height||0)+12;
+  window.scrollTo({top:window.scrollY+target.getBoundingClientRect().top-offset,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+}
 function applyHash(){const h=location.hash.replace('#','');if(h==='caba'){abrirTab('caba');return;}if(h){const b=document.querySelector(`[data-tab="${h}"]`);if(b)b.click();}}
 
 /* ── MES ACCORDION ─────────────────────────── */
@@ -1826,14 +1851,14 @@ function initTab(tab){
   }
 
   if(tab==='imagen'){
-    const ns=Object.keys(IMG),cs=ns.map(n=>IMG[n].color);
-    mkLine('chartNeg',MI,ns.map(n=>({label:n,data:IMG[n].neg,color:IMG[n].color})));
-    mkLine('chartPos',MI,ns.map(n=>({label:n,data:IMG[n].pos,color:IMG[n].color})));
-    buildLegend('legendNeg','chartNeg',ns,cs);
-    buildLegend('legendPos','chartPos',ns,cs);
+    const ns=Object.keys(IMG),cs=ns.map(n=>IMG[n].color),nombreImagen=n=>n==='Isasi'?'Isasi-Burdman':n;
+    mkLine('chartNeg',MI,ns.map(n=>({label:nombreImagen(n),data:IMG[n].neg,color:IMG[n].color})));
+    mkLine('chartPos',MI,ns.map(n=>({label:nombreImagen(n),data:IMG[n].pos,color:IMG[n].color})));
+    buildLegend('legendNeg','chartNeg',ns.map(nombreImagen),cs);
+    buildLegend('legendPos','chartPos',ns.map(nombreImagen),cs);
     const gns=Object.keys(GESTION),gcs=gns.map(n=>GESTION[n].color);
-    mkLine('chartGestion',MG,gns.map(n=>({label:n,data:GESTION[n].aprob,color:GESTION[n].color})));
-    buildLegend('legendGestion','chartGestion',gns,gcs);
+    mkLine('chartGestion',MG,gns.map(n=>({label:nombreImagen(n),data:GESTION[n].aprob,color:GESTION[n].color})));
+    buildLegend('legendGestion','chartGestion',gns.map(nombreImagen),gcs);
     // Cross charts
     mkLine('chartCrossPos',CROSS_MES,[
       {label:CROSS.imgPos.label,    data:CROSS.imgPos.data,    color:CROSS.imgPos.color},

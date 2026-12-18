@@ -1570,7 +1570,7 @@
   ],
   "CROSS": {
     "imgPos": {
-      "label": "Imagen positiva (Isasi-Burdman) ↓",
+      "label": "Imagen positiva",
       "color": "var(--c4)",
       "data": [
         42,
@@ -1579,7 +1579,7 @@
       ]
     },
     "gestAprob": {
-      "label": "Aprobación gestión (Isasi-Burdman) ↓",
+      "label": "Aprobación de gestión",
       "color": "var(--pos)",
       "data": [
         45,
@@ -1588,16 +1588,16 @@
       ]
     },
     "imgNeg": {
-      "label": "Imagen negativa (Isasi-Burdman) ↑",
+      "label": "Imagen negativa",
       "color": "var(--neg)",
       "data": [
-        null,
+        44,
         44,
         46
       ]
     },
     "gestDesaprob": {
-      "label": "Desaprobación gestión (Isasi-Burdman) →",
+      "label": "Desaprobación de gestión",
       "color": "var(--warn)",
       "data": [
         48,
