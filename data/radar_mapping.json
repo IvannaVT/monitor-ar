@@ -1,9 +1,9 @@
 {
   "_descripcion": "Especificación de qué fila de las bases alimenta cada celda del Radar. No contiene valores: build_radar_data.py los lee de data/bases/*.tsv (extractos de base_maestra_2026 y nivel2_indicadores). Las filas son números de fila de Google Sheets.",
   "corte": {
-    "fecha": "2026-12-17",
+    "fecha": "2026-12-18",
     "mes_parcial": "Nov-26",
-    "etiqueta": "Actualizado al 17 de diciembre de 2026 · corte al 17/12/2026",
+    "etiqueta": "Actualizado al 18 de diciembre de 2026 · corte al 18/12/2026",
     "base_publicada": "b43fcb8 (index.html publicado en ivannavt.github.io/monitor-ar)"
   },
   "extender_ejes_diciembre": {
@@ -702,14 +702,14 @@
       "ruta": "IMG.Giacobbe.neg",
       "eje": "MI",
       "fila": 1206,
-      "nota": "Informe primario Giacobbe octubre (PDF Drive 1AY_KfEN, p. 2). Corrige 56 → 56,8."
+      "nota": "Informe primario Giacobbe octubre (PDF Drive 1AY_KfEN, p. 2). Corrige 56 → 56,8. Universo específico no informado en el documento; no se habilitan pares."
     },
     {
       "modulo": "Imagen Milei",
       "ruta": "IMG.Giacobbe.pos",
       "eje": "MI",
       "fila": 1573,
-      "nota": "Informe primario Giacobbe octubre (PDF Drive 1AY_KfEN, p. 2), campo 28/10–2/11/2026, 2.500 casos. Reemplaza la carga inicial de EncuestAR (36)."
+      "nota": "Informe primario Giacobbe octubre (PDF Drive 1AY_KfEN, p. 2), campo 28/10–2/11/2026, 2.500 casos. Reemplaza la carga inicial de EncuestAR (36). Universo específico no informado en el documento; no se habilitan pares."
     },
     {
       "modulo": "Imagen Milei",
@@ -870,16 +870,14 @@
       "ruta": "GESTION.M&F.desaprob",
       "eje": "MG",
       "fila": 1205,
-      "nota": "mes 10 según la base: se aplica la fecha indicada por el informe/publicación de la consultora (criterio confirmado 11/11); campo en septiembre",
-      "rotulo": "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (registro sin URL propia; hilo X: https://x.com/_EncuestAR_/status/2109835471689777618) · consultado 2026-11-17 · fuente original: Management & Fit"
+      "nota": "Informe primario Management & Fit septiembre; campo 14–28/9, 2.600 efectivos, universo Argentina 16–75. Excepción temporal autorizada por Ivanna (solo esta ola). No habilita continuidad."
     },
     {
       "modulo": "Gestión nacional",
       "ruta": "GESTION.M&F.aprob",
       "eje": "MG",
-      "nota": "mes 10 según la base (criterio confirmado 11/11); campo en septiembre. Fuente secundaria; universo no acreditado.",
-      "fila": 1576,
-      "rotulo": "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (registro sin URL propia; hilo X: https://x.com/_EncuestAR_/status/2109835471689777618) · consultado 2026-11-17 · fuente original: Management & Fit"
+      "nota": "Informe primario Management & Fit septiembre; campo 14–28/9, 2.600 efectivos, universo Argentina 16–75. Excepción temporal autorizada por Ivanna (solo esta ola). No habilita continuidad.",
+      "fila": 1576
     },
     {
       "modulo": "Gestión nacional",
@@ -1684,14 +1682,14 @@
       "ruta": "IMG.Giacobbe.pos",
       "eje": "MI",
       "fila": 2152,
-      "nota": "Completa el hueco de septiembre. Informe Público de Giacobbe de septiembre (PDF Drive 1QsRUsN7, p. 2), campo 30/09–05/10/2026: positiva 36,0 / regular 6,9 / negativa 56,0."
+      "nota": "Completa el hueco de septiembre. Informe Público de Giacobbe de septiembre (PDF Drive 1QsRUsN7, p. 2), campo 30/09–05/10/2026: positiva 36,0 / regular 6,9 / negativa 56,0. Universo específico no informado en el documento; no se habilitan pares."
     },
     {
       "modulo": "Imagen Milei",
       "ruta": "IMG.Giacobbe.neg",
       "eje": "MI",
       "fila": 2154,
-      "nota": "Informe Público de Giacobbe de septiembre (PDF Drive 1QsRUsN7, p. 2): 56,0 − 55,7 (agosto) = +0,3 p.p."
+      "nota": "Informe Público de Giacobbe de septiembre (PDF Drive 1QsRUsN7, p. 2): 56,0 − 55,7 (agosto) = +0,3 p.p. Universo específico no informado en el documento; no se habilitan pares."
     },
     {
       "modulo": "Gestión nacional",
@@ -2783,6 +2781,20 @@
       "eje": "MG",
       "fila": 7,
       "nota": "Fuente primaria N2. La corrección del 26/10 de agosto se conserva trazada por la fila principal."
+    },
+    {
+      "modulo": "Imagen Milei",
+      "ruta": "IMG.Giacobbe.pos",
+      "eje": "MI",
+      "fila": 2645,
+      "nota": "Continuidad de imagen Giacobbe sep–nov conforme al cierre documental de Claude 18/12. Universo específico no informado en los informes; muestra 2.500 por cuotas y móviles. No habilita pares."
+    },
+    {
+      "modulo": "Imagen Milei",
+      "ruta": "IMG.Giacobbe.neg",
+      "eje": "MI",
+      "fila": 2646,
+      "nota": "Continuidad de imagen Giacobbe sep–nov conforme al cierre documental de Claude 18/12. Universo específico no informado en los informes; muestra 2.500 por cuotas y móviles. No habilita pares."
     }
   ],
   "retiros": [],
@@ -2874,12 +2886,6 @@
       "necesita": "informes de Vozna de mayo, julio y septiembre de 2026 para cargarlos en Nivel 1 y Nivel 2"
     },
     {
-      "modulo": "Gestión nacional",
-      "mes": "Nov-26",
-      "texto": "Management & Fit sep-26: el registro de encuestar no informa el universo. La pregunta textual y la técnica quedaron acreditadas el 17/11 («Más allá de tu voto a presidente, ¿aprobás o desaprobás la gestión de Javier Milei en el gobierno nacional?»; presencial + online + CATI).",
-      "necesita": "informe original de Management & Fit con el universo"
-    },
-    {
       "modulo": "Intención de voto",
       "mes": "Nov-26",
       "texto": "Equipo Mide «oficialismo vs. oposición» 42/34/12/12 (N2 1569–1572): excluido de gráficos, rangos, contadores y conclusiones. Aplicada la definición acordada (oficialismo = LLA; oposición = todo lo que no es LLA; no votaría, blanco e indecisos aparte), la lámina de voto por espacio del 18–25/09 da 33 / 48 / 6 / 13 y no 34 / 42 / 12 / 12. El conflicto queda registrado en N2 sin sobrescribir.",
@@ -2955,7 +2961,7 @@
       "modulo": "Imagen Milei",
       "mes": "Nov-26",
       "texto": "Giacobbe noviembre: cifras y ficha primaria acreditadas; universo específico no informado.",
-      "necesita": "Decisión metodológica sobre universo; no se inventa ni se habilitan pares."
+      "necesita": "Reserva visible: universo específico no informado; no habilita pares."
     },
     {
       "modulo": "Gestión nacional",
@@ -2972,7 +2978,7 @@
     {
       "modulo": "Gestión nacional",
       "mes": "Dic-26",
-      "texto": "Zuban diciembre: discrepancia de portada y gráfico longitudinal.",
+      "texto": "Zuban diciembre: Misiones Online verifica los valores y el mes nominal. Falta continuidad de noviembre y queda reserva sobre el gráfico del informe original.",
       "necesita": "Aclaración documental."
     }
   ],
@@ -6348,7 +6354,7 @@
           "consultora": "Pulso Research",
           "celdas": [
             {
-              "fila": 2377
+              "fila": 1950
             }
           ],
           "nota": ""
@@ -7395,7 +7401,7 @@
         "aprob",
         "desaprob"
       ],
-      "verificacion": "Pregunta de aprobación de la gestión nacional. Universo y técnica difieren; Management & Fit entra por fuente secundaria con evidencia máxima MEDIA. Incluye la categoría «no sabe» de Proyección, que estaba clasificada en rumbo del país. No se compara con imagen personal.",
+      "verificacion": "Pregunta de aprobación de la gestión nacional. Universo y técnica difieren; Management & Fit septiembre cuenta con informe primario; excepción temporal individual, sin certificar continuidad. Incluye la categoría «no sabe» de Proyección, que estaba clasificada en rumbo del país. No se compara con imagen personal.",
       "evolucion_extra": [
         {
           "modulo": "Clima / rumbo",
@@ -7667,11 +7673,28 @@
           7,
           2659
         ]
+      },
+      {
+        "ruta": "IMG.Giacobbe.pos",
+        "filas": [
+          2152,
+          1573,
+          2645
+        ]
+      },
+      {
+        "ruta": "IMG.Giacobbe.neg",
+        "filas": [
+          2154,
+          1206,
+          2646
+        ]
       }
     ],
     "excepciones": {
       "ESPOP_nov": "Continuidad de ESPOP noviembre autorizada por Ivanna el 17/12/2026 con su ficha aportada (18+ conectados a internet, estratificación/ponderación); la nota oficial acredita cifras, pero la ficha no fue contrastada con el PDF. Evidencia máxima MEDIA en noviembre. Excepción de continuidad, no habilita pares de noviembre.",
-      "Isasi_sep": "Universo por edad no informado en la fuente periodística de septiembre. Continuidad de gestión autorizada expresamente por Ivanna el 17/12/2026; no habilita pares."
+      "Isasi_sep": "Universo por edad no informado en la fuente periodística de septiembre. Continuidad de gestión autorizada expresamente por Ivanna el 17/12/2026; no habilita pares.",
+      "Giacobbe": "Continuidad de imagen Giacobbe sep–nov conforme al cierre documental de Claude 18/12. Universo específico no informado en los informes; muestra 2.500 por cuotas y móviles. No habilita pares."
     },
     "duplicados": {
       "2478": 2525
@@ -7697,7 +7720,19 @@
       2672,
       2673,
       2674,
-      2675
+      2675,
+      2329,
+      2330,
+      2331,
+      2332,
+      2333,
+      2334,
+      2152,
+      2154,
+      1573,
+      1206,
+      1205,
+      1576
     ],
     "bloqueo_series": [
       2421,
@@ -7737,10 +7772,60 @@
       2673,
       2674,
       2675,
-      2645,
-      2646,
       2676,
-      2677
+      2677,
+      2329,
+      2330,
+      2331,
+      2332,
+      2333,
+      2334
+    ]
+  },
+  "qmonitor_economia": {
+    "fuente": "QMonitor · fuentes primarias y antecedentes secundarios no acreditados",
+    "nota": "Mes nominal de publicación de QMonitor para los informes primarios. * Antecedente secundario: mes registrado sin acreditar publicación, URL ni archivo de origen; no equivale a mes nominal ni habilita comparabilidad. Feb-26 y Jun-26 sin dato acreditado; no se imputan.",
+    "grupos": [
+      {
+        "fuente": "secundaria",
+        "pos": [
+          2319,
+          2321,
+          2323,
+          2325,
+          2327
+        ],
+        "neg": [
+          2320,
+          2322,
+          2324,
+          2326,
+          2328
+        ]
+      },
+      {
+        "fuente": "primaria",
+        "pos": [
+          2487,
+          2489,
+          2491,
+          2466,
+          2468,
+          2470,
+          1189,
+          1359
+        ],
+        "neg": [
+          2488,
+          2490,
+          2492,
+          2467,
+          2469,
+          2471,
+          1190,
+          1360
+        ]
+      }
     ]
   }
 }

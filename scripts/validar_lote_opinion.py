@@ -1,10 +1,32 @@
 """Controles selectivos del lote 17/12/2026. No certifica los históricos heredados."""
 import re
 from collections import defaultdict
+from normalizar_indicador import cargar as cargar_diccionario, canonico_informe
+
+def periodo_observado(r, diccionario):
+    """No confundir la portada con el período de una serie retrospectiva acreditada."""
+    ident = canonico_informe(r['id_informe_canonico'], diccionario)
+    m = re.search(r'_(20\d{2})_(\d{2})_', ident)
+    try:
+        mes = int(r['mes'])
+    except (ValueError, TypeError):
+        mes = 0
+    if not m or not 1 <= mes <= 12:
+        raise ValueError(f"fila {r['fila']}: periodo nominal incoherente")
+    if mes != int(m.group(2)):
+        doc = diccionario.get('documentos_retrospectivos_acreditados', {}).get(ident, {})
+        period = f'{m.group(1)}-{mes:02}'
+        if not (doc.get('archivo_fuente_file_id') and doc.get('evidencia')
+                and r.get('archivo_fuente_file_id') == doc['archivo_fuente_file_id']
+                and period in doc.get('indicadores', {}).get(r.get('id_indicador'), [])):
+            raise ValueError(f"fila {r['fila']}: periodo nominal incoherente")
+    return mes
+
 
 def validar(cfg, n2, registros):
     """Garantiza trazabilidad y admisión explícita; los IDs maestros permanecen intactos."""
     contrato=cfg['lote_opinion']
+    diccionario=cargar_diccionario()
     audit={str(r['fila']):r for r in registros}
     if len(audit)!=len(registros):
         raise ValueError('filas de auditoría duplicadas')
@@ -33,10 +55,7 @@ def validar(cfg, n2, registros):
             if r['comparabilidad']!='MEDIA' or not r['url'].startswith('https://') or not a.get('rotulo','').startswith('FUENTE SECUNDARIA · '):
                 raise ValueError(f'fila {f}: secundaria sin trazabilidad o evidencia MEDIA')
     def mes(r):
-        m=re.search(r'_2026_(\d{2})_',r['id_informe_canonico'])
-        if not m or not r['mes'] or int(m.group(1))!=int(r['mes']):
-            raise ValueError(f"fila {r['fila']}: periodo nominal incoherente")
-        return int(r['mes'])
+        return periodo_observado(r, diccionario)
     for s in contrato['series']:
         fids=list(map(str,s['filas']))
         if len(fids)<3 or len(fids)!=len(set(fids)):
@@ -55,10 +74,11 @@ def validar(cfg, n2, registros):
                 raise ValueError(f'{f}: extracto ausente o divergente')
             if float(n2[f]['resultado'].replace(',','.'))!=float(r['resultado'].replace(',','.')):
                 raise ValueError(f'{f}: resultado divergente del extracto')
-            i=r['id_informe_canonico']
-            if i in ids or not r['url'].startswith('https://'):
+            i=canonico_informe(r['id_informe_canonico'],diccionario)
+            identidad_ola = (i, mes(r)) if i in diccionario.get('documentos_retrospectivos_acreditados', {}) else i
+            if identidad_ola in ids or not r['url'].startswith('https://'):
                 raise ValueError(f'{f}: identidad de ola o fuente inválida')
-            ids.add(i)
+            ids.add(identidad_ola)
             u=r['universo'].lower()
             sin_univ=not u.strip() or any(x in u for x in ('pendiente','no informado'))
             if sin_univ:

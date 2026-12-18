@@ -22,6 +22,9 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pares_imagen_gestion as pares
 from validar_lote_opinion import validar as validar_lote
+from estado_n2 import EstadoN2
+from check_colisiones_n2 import exigir_sin_colisiones, cargar_identidades
+from qmonitor_economia import construir_qmonitor
 
 ROOT = Path(__file__).resolve().parent.parent
 BASES = ROOT / 'data' / 'bases'
@@ -90,14 +93,35 @@ def resolver(D, ruta, crear=None):
 def construir():
     hist = json.loads((BASES / 'radar_historico_publicado_b43fcb8.json').read_text(encoding='utf-8'))
     cfg = json.loads((ROOT / 'data' / 'radar_mapping.json').read_text(encoding='utf-8'))
-    n2 = {r['fila']: r for r in tsv(BASES / 'nivel2_extracto_radar.tsv')}
+    try:
+        estado_n2 = EstadoN2.cargar()
+        n2 = {r['fila']: r for r in estado_n2.anotar(tsv(BASES / 'nivel2_extracto_radar.tsv'))}
+    except ValueError as exc:
+        raise BuildError(str(exc)) from exc
+
+    def fila_n2_publicable(f):
+        f = str(f)
+        try:
+            estado_n2.exigir_publicable(f)
+        except ValueError as exc:
+            raise BuildError(str(exc)) from exc
+        if f not in n2:
+            raise BuildError(f'Fila N2 {f} no está en el extracto')
+        r = n2[f]
+        if r['estado_fila'] != 'ok':
+            raise BuildError(f'Fila N2 {f} marcada {r["estado_fila"]}: no puede alimentar el Radar')
+        return r
     n1 = {r['fila']: r for r in tsv(BASES / 'base_maestra_extracto_oct_nov.tsv')}
     rc = {r['fila']: r for r in tsv(BASES / 'base_maestra_resultados_clave.tsv')}
     complementarias = {r['clave']: r for r in tsv(BASES / 'radar_fuentes_complementarias.tsv')}
     audit_lote = {}
     if cfg.get('lote_opinion'):
         try:
-            audit_lote = validar_lote(cfg, n2, tsv(BASES / cfg['lote_opinion']['extracto']))
+            for f, principal in cfg['lote_opinion'].get('duplicados', {}).items():
+                marca = estado_n2.estado(f)
+                if marca['estado_fila'] != 'duplicado_confirmado' or marca['duplicado_de'] != estado_n2.estado(principal)['id_registro']:
+                    raise ValueError(f'Duplicado del lote {f} no coincide con estado estructurado')
+            audit_lote = validar_lote(cfg, n2, estado_n2.anotar(tsv(BASES / cfg['lote_opinion']['extracto'])))
         except ValueError as exc:
             raise BuildError(f'Lote 17/12: {exc}') from exc
     D = copy.deepcopy(hist)
@@ -159,11 +183,7 @@ def construir():
                 'nota': a.get('nota', ''), 'secundaria': r['secundaria']}
         if 'fila' in a:
             f = str(a['fila'])
-            if f not in n2:
-                raise BuildError(f'Fila N2 {f} no está en el extracto')
-            r = n2[f]
-            if r['estado_fila'] != 'ok':
-                raise BuildError(f'Fila N2 {f} marcada {r["estado_fila"]}: no puede alimentar el Radar')
+            r = fila_n2_publicable(f)
             anio = 2025 if '_2025_' in r['id_informe'] else 2026
             mes = mes_de_fecha(r['fecha_campo_inicio']) if a.get('mes_por_campo') else etiqueta_mes(r['mes'], anio)
             if a.get('mes_por_campo') and r['fecha_campo_fin'] and mes_de_fecha(r['fecha_campo_fin']) != mes:
@@ -328,11 +348,7 @@ def construir():
     # numérica entre capas nunca se calcula; se muestran las lecturas por separado).
     def lectura_fila(f):
         f = str(f)
-        if f not in n2:
-            raise BuildError(f'Fila N2 {f} no está en el extracto')
-        r = n2[f]
-        if r['estado_fila'] != 'ok':
-            raise BuildError(f'Fila N2 {f} marcada {r["estado_fila"]}: no puede alimentar el Radar')
+        r = fila_n2_publicable(f)
         anio = 2025 if '_2025_' in r['id_informe'] else 2026
         return {'valor': num(r['resultado']), 'unidad': r['unidad'], 'mes': etiqueta_mes(r['mes'], anio),
                 'consultora': r['consultora'], 'categoria': r['categoria_respuesta'],
@@ -743,7 +759,7 @@ def construir():
     # SL: tono entre cuentas reales por tramo (Reputación Digital, informe sep–nov)
     D['SL_TRAMOS'] = []
     for t in cfg['sl_tramos']:
-        r = n2[str(t['fila'])]
+        r = fila_n2_publicable(t['fila'])
         D['SL_TRAMOS'].append({'tramo': t['etiqueta'], 'valor': num(r['resultado']), 'fila': t['fila'], 'file_id': r['archivo_fuente_file_id']})
         traza.append({'ruta': 'SL_TRAMOS', 'mes': t['etiqueta'], 'valor': num(r['resultado']), 'anterior': None, 'estado': 'nuevo', 'modulo': 'Conversación digital',
                       'base': 'nivel2_indicadores', 'fila': t['fila'], 'consultora': r['consultora'], 'file_id': r['archivo_fuente_file_id'], 'nota': 'tramo del informe sep–nov'})
@@ -752,7 +768,7 @@ def construir():
     for c in cfg['sl_estudios']:
         mets = []
         for mt in c['metricas']:
-            r = n2[str(mt['fila'])]
+            r = fila_n2_publicable(mt['fila'])
             v = num(r['resultado'])
             mets.append({**mt, 'valor': v})
             traza.append({'ruta': 'SL_ESTUDIOS.' + c['titulo'], 'mes': c['mes'], 'valor': v, 'anterior': None, 'estado': 'nuevo',
@@ -771,7 +787,7 @@ def construir():
         vistos.add(k)
         NS.append({'indicador': ETQ.get(x['ruta'], x['ruta']), 'mes': x['mes'], 'valor': x['valor'], 'fila': x['fila'], 'rotulo': x['rotulo']})
     for e in cfg['nota_secundaria_extra']:
-        r = n2[str(e['fila'])]
+        r = fila_n2_publicable(e['fila'])
         NS.append({'indicador': e['etiqueta'], 'mes': etiqueta_mes(r['mes']), 'valor': num(r['resultado']), 'fila': e['fila'], 'rotulo': e['rotulo']})
     D['NOTA_SECUNDARIA'] = NS
     D['UPD'] = UPD
@@ -784,11 +800,9 @@ def construir():
                  'nuevos': sum(t['estado'] == 'nuevo' for t in traza), 'corregidos': sum(t['estado'] == 'corregido' for t in traza),
                  'retirados': sum(t['estado'] == 'retirado' for t in traza), 'puntuales': 0, 'en_series_de_evolucion': sum(t['estado'] == 'serie de evolución' for t in traza),
                  'fuente_secundaria': sorted({t['secundaria'] for t in traza if t.get('secundaria')})}
-    filas_pares = pares.cargar(BASES / 'nivel2_extracto_pares.tsv')
+    filas_pares = pares.cargar(BASES / 'nivel2_extracto_pares.tsv', estado_n2)
     # No eliminar del maestro; conservar olas excepcionales como auditoría, sin habilitar par.
     exclusiones = set(map(str, cfg.get('lote_opinion', {}).get('bloqueo_pares', [])))
-    duplicados = set(cfg.get('lote_opinion', {}).get('duplicados', {}))
-    filas_pares = [r for r in filas_pares if r['fila'] not in duplicados]
     for r in filas_pares:
         if r['fila'] in audit_lote and audit_lote[r['fila']]['estado'] == 'elegible':
             r['id_informe'] = audit_lote[r['fila']]['id_informe_canonico']
@@ -798,8 +812,9 @@ def construir():
     if audit_lote:
         D['META']['entradas'].extend(['data/bases/' + cfg['lote_opinion']['extracto'], 'data/bases/' + cfg['lote_opinion']['fichas']])
 
-    # Serie secundaria QMonitor incorporada al tablero en diciembre de 2026.
-    qmonitor = json.loads((BASES / 'qmonitor_economia_publicada.json').read_text(encoding='utf-8'))
+    # QMonitor: retirar la vía histórica precargada; resolver todas las celdas por N2.
+    identidades = {r['fila']: r for r in cargar_identidades()}
+    qmonitor = construir_qmonitor(cfg['qmonitor_economia'], fila_n2_publicable, identidades)
     D['ECONO_PAIS_QMON'] = qmonitor['serie']
     D['PREGUNTAS_ESPECIFICAS'].append(qmonitor['pregunta'])
     D['NOTA_SECUNDARIA'].extend(qmonitor['notas'])
@@ -819,8 +834,9 @@ def serializar(D, traza):
 
 def main():
     try:
+        exigir_sin_colisiones()
         D, traza = construir()
-    except BuildError as e:
+    except (BuildError, ValueError, OSError) as e:
         sys.exit('ERROR: ' + str(e))
     js, tr = serializar(D, traza)
     dst, dst_t = ROOT / 'data' / 'radar_data.json', ROOT / 'data' / 'radar_trazabilidad.csv'

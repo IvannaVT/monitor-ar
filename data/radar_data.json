@@ -823,7 +823,7 @@
         55.7,
         56,
         56.8,
-        null,
+        56.5,
         null
       ],
       "pos": [
@@ -833,7 +833,7 @@
         36.1,
         36,
         34.9,
-        null,
+        33.5,
         null
       ]
     },
@@ -1408,8 +1408,8 @@
         37.3,
         null,
         null,
-        null,
         36.6,
+        null,
         37.6,
         null
       ],
@@ -1418,8 +1418,8 @@
         58.2,
         null,
         null,
-        null,
         58.1,
+        null,
         58.1,
         null
       ]
@@ -2090,16 +2090,21 @@
         "tipo": "rango",
         "mes": "Nov-26",
         "unidad": "%",
-        "n": 7,
+        "n": 8,
         "grupos": [
           {
             "composicion": "estandar",
-            "n": 7,
+            "n": 8,
             "min": 54.1,
             "max": 62,
             "rango_valido": true,
             "direccion": "sin dirección común entre consultoras",
             "direcciones": {
+              "Giacobbe": {
+                "estado": "estable",
+                "detalle": "Oct-26 → Nov-26",
+                "delta": -0.3
+              },
               "Analogías": {
                 "estado": "estable",
                 "detalle": "Oct-26 → Nov-26",
@@ -2196,6 +2201,18 @@
                   "secundaria": ""
                 }
               },
+              "Giacobbe": {
+                "valor": 56.5,
+                "ref": {
+                  "fila": 2646,
+                  "base": "nivel2_indicadores",
+                  "file_id": "1Zbhkm2Auj-QhIjLwtt2g1jAzgltitTgu",
+                  "campo": "2026-11-26→2026-12-01",
+                  "categoria": "Negativa",
+                  "composicion": "estandar",
+                  "secundaria": ""
+                }
+              },
               "Proyección": {
                 "valor": 56.1,
                 "ref": {
@@ -2224,6 +2241,7 @@
           }
         ],
         "por_consultora": {
+          "Giacobbe": 56.5,
           "Analogías": 56.7,
           "Proyección": 56.1,
           "QMonitor": 57,
@@ -2257,16 +2275,21 @@
         "tipo": "rango",
         "mes": "Nov-26",
         "unidad": "%",
-        "n": 7,
+        "n": 8,
         "grupos": [
           {
             "composicion": "estandar",
-            "n": 7,
+            "n": 8,
             "min": 31,
             "max": 39.2,
             "rango_valido": true,
             "direccion": "sin dirección común entre consultoras",
             "direcciones": {
+              "Giacobbe": {
+                "estado": "baja",
+                "detalle": "Oct-26 → Nov-26",
+                "delta": -1.4
+              },
               "Analogías": {
                 "estado": "estable",
                 "detalle": "Oct-26 → Nov-26",
@@ -2363,6 +2386,18 @@
                   "secundaria": ""
                 }
               },
+              "Giacobbe": {
+                "valor": 33.5,
+                "ref": {
+                  "fila": 2645,
+                  "base": "nivel2_indicadores",
+                  "file_id": "1Zbhkm2Auj-QhIjLwtt2g1jAzgltitTgu",
+                  "campo": "2026-11-26→2026-12-01",
+                  "categoria": "Positiva",
+                  "composicion": "estandar",
+                  "secundaria": ""
+                }
+              },
               "QMonitor": {
                 "valor": 32,
                 "ref": {
@@ -2391,6 +2426,7 @@
           }
         ],
         "por_consultora": {
+          "Giacobbe": 33.5,
           "Analogías": 39.2,
           "Proyección": 38.9,
           "QMonitor": 32,
@@ -2456,7 +2492,7 @@
               },
               "M&F": {
                 "estado": "sube",
-                "detalle": "Oct-26 → Nov-26",
+                "detalle": "Sep-26 → Nov-26",
                 "delta": 1.0
               },
               "Pulso Research": {
@@ -2714,7 +2750,7 @@
               },
               "M&F": {
                 "estado": "sube",
-                "detalle": "Oct-26 → Nov-26",
+                "detalle": "Sep-26 → Nov-26",
                 "delta": 1.0
               },
               "Pulso Research": {
@@ -2828,9 +2864,9 @@
         "una_composicion": true
       },
       "tendencia": "may–nov 2026",
-      "cobertura": "12 consultoras en oct-26 (mes completo) · 7 en nov-26 (corte al 27/11)",
+      "cobertura": "11 consultoras en oct-26 (mes completo) · 7 en nov-26 (corte al 27/11)",
       "comparabilidad": "MEDIA — misma pregunta de aprobación, pero universo, técnica y escala difieren entre consultoras",
-      "direccion": "sin dirección común entre consultoras: Proyección baja (Oct-26 → Nov-26) · Analogías baja (Oct-26 → Nov-26) · QMonitor sube (Oct-26 → Nov-26) · AtlasIntel sube (Oct-26 → Nov-26) · M&F sube (Oct-26 → Nov-26) · Pulso Research sube (Oct-26 → Nov-26) · ESPOP baja (Oct-26 → Nov-26)",
+      "direccion": "sin dirección común entre consultoras: Proyección baja (Oct-26 → Nov-26) · Analogías baja (Oct-26 → Nov-26) · QMonitor sube (Oct-26 → Nov-26) · AtlasIntel sube (Oct-26 → Nov-26) · M&F sube (Sep-26 → Nov-26) · Pulso Research sube (Oct-26 → Nov-26) · ESPOP baja (Oct-26 → Nov-26)",
       "nota": "Rango de oct-26: 28,9–42%; no se promedian. Intra-consultora: Proyección 42% en sep → 35,6% en nov; QMonitor 35% → 36%. La cantidad de consultoras acredita cobertura, no dirección."
     },
     {
@@ -2841,16 +2877,21 @@
         "tipo": "rango",
         "mes": "Nov-26",
         "unidad": "%",
-        "n": 7,
+        "n": 8,
         "grupos": [
           {
             "composicion": "estandar",
-            "n": 7,
+            "n": 8,
             "min": 31,
             "max": 39.2,
             "rango_valido": true,
             "direccion": "sin dirección común entre consultoras",
             "direcciones": {
+              "Giacobbe": {
+                "estado": "baja",
+                "detalle": "Oct-26 → Nov-26",
+                "delta": -1.4
+              },
               "Analogías": {
                 "estado": "estable",
                 "detalle": "Oct-26 → Nov-26",
@@ -2947,6 +2988,18 @@
                   "secundaria": ""
                 }
               },
+              "Giacobbe": {
+                "valor": 33.5,
+                "ref": {
+                  "fila": 2645,
+                  "base": "nivel2_indicadores",
+                  "file_id": "1Zbhkm2Auj-QhIjLwtt2g1jAzgltitTgu",
+                  "campo": "2026-11-26→2026-12-01",
+                  "categoria": "Positiva",
+                  "composicion": "estandar",
+                  "secundaria": ""
+                }
+              },
               "QMonitor": {
                 "valor": 32,
                 "ref": {
@@ -2975,6 +3028,7 @@
           }
         ],
         "por_consultora": {
+          "Giacobbe": 33.5,
           "Analogías": 39.2,
           "Proyección": 38.9,
           "QMonitor": 32,
@@ -2986,9 +3040,9 @@
         "una_composicion": true
       },
       "tendencia": "may–nov 2026",
-      "cobertura": "12 consultoras en oct-26 · 7 en nov-26 (corte al 27/11)",
+      "cobertura": "12 consultoras en oct-26 · 8 en nov-26 (corte al 27/11)",
       "comparabilidad": "MEDIA — misma pregunta de imagen personal; las escalas difieren (algunas consultoras suman buena + muy buena)",
-      "direccion": "sin dirección común entre consultoras: Analogías estable (Oct-26 → Nov-26) · Proyección baja (Oct-26 → Nov-26) · QMonitor sube (Oct-26 → Nov-26) · Pulso Research sube (Oct-26 → Nov-26) · ESPOP baja (Oct-26 → Nov-26) · AtlasIntel sube (Oct-26 → Nov-26) · sin par comparable: Management & Fit",
+      "direccion": "sin dirección común entre consultoras: Giacobbe baja (Oct-26 → Nov-26) · Analogías estable (Oct-26 → Nov-26) · Proyección baja (Oct-26 → Nov-26) · QMonitor sube (Oct-26 → Nov-26) · Pulso Research sube (Oct-26 → Nov-26) · ESPOP baja (Oct-26 → Nov-26) · AtlasIntel sube (Oct-26 → Nov-26) · sin par comparable: Management & Fit",
       "nota": "Rango de oct-26: 31–43,8%. La dispersión entre consultoras supera la variación mensual de cada serie. Imagen personal ≠ aprobación de gestión."
     },
     {
@@ -2999,16 +3053,21 @@
         "tipo": "rango",
         "mes": "Nov-26",
         "unidad": "%",
-        "n": 7,
+        "n": 8,
         "grupos": [
           {
             "composicion": "estandar",
-            "n": 7,
+            "n": 8,
             "min": 54.1,
             "max": 62,
             "rango_valido": true,
             "direccion": "sin dirección común entre consultoras",
             "direcciones": {
+              "Giacobbe": {
+                "estado": "estable",
+                "detalle": "Oct-26 → Nov-26",
+                "delta": -0.3
+              },
               "Analogías": {
                 "estado": "estable",
                 "detalle": "Oct-26 → Nov-26",
@@ -3105,6 +3164,18 @@
                   "secundaria": ""
                 }
               },
+              "Giacobbe": {
+                "valor": 56.5,
+                "ref": {
+                  "fila": 2646,
+                  "base": "nivel2_indicadores",
+                  "file_id": "1Zbhkm2Auj-QhIjLwtt2g1jAzgltitTgu",
+                  "campo": "2026-11-26→2026-12-01",
+                  "categoria": "Negativa",
+                  "composicion": "estandar",
+                  "secundaria": ""
+                }
+              },
               "Proyección": {
                 "valor": 56.1,
                 "ref": {
@@ -3133,6 +3204,7 @@
           }
         ],
         "por_consultora": {
+          "Giacobbe": 56.5,
           "Analogías": 56.7,
           "Proyección": 56.1,
           "QMonitor": 57,
@@ -3144,9 +3216,9 @@
         "una_composicion": true
       },
       "tendencia": "may–nov 2026",
-      "cobertura": "12 consultoras en oct-26 · 7 en nov-26 (corte al 27/11)",
+      "cobertura": "12 consultoras en oct-26 · 8 en nov-26 (corte al 27/11)",
       "comparabilidad": "MEDIA — misma pregunta; Zentrix agrega mala + muy mala y Giacobbe separa «regular» y «no lo conozco»",
-      "direccion": "sin dirección común entre consultoras: Analogías estable (Oct-26 → Nov-26) · Proyección estable (Oct-26 → Nov-26) · QMonitor sube (Oct-26 → Nov-26) · Pulso Research baja (Oct-26 → Nov-26) · ESPOP sube (Oct-26 → Nov-26) · AtlasIntel baja (Oct-26 → Nov-26) · sin par comparable: Management & Fit",
+      "direccion": "sin dirección común entre consultoras: Giacobbe estable (Oct-26 → Nov-26) · Analogías estable (Oct-26 → Nov-26) · Proyección estable (Oct-26 → Nov-26) · QMonitor sube (Oct-26 → Nov-26) · Pulso Research baja (Oct-26 → Nov-26) · ESPOP sube (Oct-26 → Nov-26) · AtlasIntel baja (Oct-26 → Nov-26) · sin par comparable: Management & Fit",
       "nota": "Rango de oct-26: 53–64,6%. Giacobbe oct-26 corregida a 56,8% con el PDF primario (campo 28/10–2/11)."
     },
     {
@@ -3858,12 +3930,17 @@
           "campo": "pos",
           "mes": "Nov-26",
           "composicion": "estandar",
-          "n": 7,
+          "n": 8,
           "min": 31,
           "max": 39.2,
           "rango_valido": true,
           "direccion": "sin dirección común entre consultoras",
           "direcciones": {
+            "Giacobbe": {
+              "estado": "baja",
+              "detalle": "Oct-26 → Nov-26",
+              "delta": -1.4
+            },
             "Analogías": {
               "estado": "estable",
               "detalle": "Oct-26 → Nov-26",
@@ -3960,6 +4037,18 @@
                 "secundaria": ""
               }
             },
+            "Giacobbe": {
+              "valor": 33.5,
+              "ref": {
+                "fila": 2645,
+                "base": "nivel2_indicadores",
+                "file_id": "1Zbhkm2Auj-QhIjLwtt2g1jAzgltitTgu",
+                "campo": "2026-11-26→2026-12-01",
+                "categoria": "Positiva",
+                "composicion": "estandar",
+                "secundaria": ""
+              }
+            },
             "QMonitor": {
               "valor": 32,
               "ref": {
@@ -3990,12 +4079,17 @@
           "campo": "neg",
           "mes": "Nov-26",
           "composicion": "estandar",
-          "n": 7,
+          "n": 8,
           "min": 54.1,
           "max": 62,
           "rango_valido": true,
           "direccion": "sin dirección común entre consultoras",
           "direcciones": {
+            "Giacobbe": {
+              "estado": "estable",
+              "detalle": "Oct-26 → Nov-26",
+              "delta": -0.3
+            },
             "Analogías": {
               "estado": "estable",
               "detalle": "Oct-26 → Nov-26",
@@ -4088,6 +4182,18 @@
                 "file_id": "1hqm_RbINFpsNIMA-W7ZaNjZ_r762KpVN",
                 "campo": "2026-11-15→2026-11-18",
                 "categoria": "Negativa (mala + muy mala)",
+                "composicion": "estandar",
+                "secundaria": ""
+              }
+            },
+            "Giacobbe": {
+              "valor": 56.5,
+              "ref": {
+                "fila": 2646,
+                "base": "nivel2_indicadores",
+                "file_id": "1Zbhkm2Auj-QhIjLwtt2g1jAzgltitTgu",
+                "campo": "2026-11-26→2026-12-01",
+                "categoria": "Negativa",
                 "composicion": "estandar",
                 "secundaria": ""
               }
@@ -4505,6 +4611,7 @@
         "AtlasIntel",
         "DC Consultores",
         "ESPOP",
+        "Giacobbe",
         "Management & Fit",
         "Proyección",
         "Pulso Research",
@@ -4515,7 +4622,7 @@
     },
     {
       "nombre": "Aprobación de gestión",
-      "verificacion": "Pregunta de aprobación de la gestión nacional. Universo y técnica difieren; Management & Fit entra por fuente secundaria con evidencia máxima MEDIA. Incluye la categoría «no sabe» de Proyección, que estaba clasificada en rumbo del país. No se compara con imagen personal.",
+      "verificacion": "Pregunta de aprobación de la gestión nacional. Universo y técnica difieren; Management & Fit septiembre cuenta con informe primario; excepción temporal individual, sin certificar continuidad. Incluye la categoría «no sabe» de Proyección, que estaba clasificada en rumbo del país. No se compara con imagen personal.",
       "grupos": [
         {
           "campo": "aprob",
@@ -4549,7 +4656,7 @@
             },
             "M&F": {
               "estado": "sube",
-              "detalle": "Oct-26 → Nov-26",
+              "detalle": "Sep-26 → Nov-26",
               "delta": 1.0
             },
             "Pulso Research": {
@@ -4682,7 +4789,7 @@
             },
             "M&F": {
               "estado": "estable",
-              "detalle": "Oct-26 → Nov-26",
+              "detalle": "Sep-26 → Nov-26",
               "delta": 0.0
             },
             "Pulso Research": {
@@ -7615,7 +7722,7 @@
           "etiqueta": "Imagen positiva · Pulso Research · Javier Milei",
           "consultora": "Pulso Research",
           "filas": [
-            2377
+            1950
           ]
         },
         {
@@ -8611,35 +8718,45 @@
     {
       "modulo": "Economía del país · evaluación",
       "tab": "indicadores",
-      "titulo": "Evaluación de la economía del país · QMonitor · sep-25 a abr-26",
-      "nota": "Fuente secundaria · comparabilidad MEDIA · no comparable con otras series de economía sin verificar metodología",
+      "titulo": "Evaluación de la economía del país · QMonitor",
+      "nota": "Mes nominal de publicación de QMonitor para los informes primarios. * Antecedente secundario: mes registrado sin acreditar publicación, URL ni archivo de origen; no equivale a mes nominal ni habilita comparabilidad. Feb-26 y Jun-26 sin dato acreditado; no se imputan.",
       "filas": [
         {
           "consultora": "QMonitor",
           "etiqueta": "QMonitor · evaluación economía positiva",
           "filas": [
             2319,
-            2320,
             2321,
-            2322,
             2323,
-            2324,
             2325,
-            2326
+            2327,
+            2487,
+            2489,
+            2491,
+            2466,
+            2468,
+            2470,
+            1189,
+            1359
           ]
         },
         {
           "consultora": "QMonitor",
           "etiqueta": "QMonitor · evaluación economía negativa",
           "filas": [
-            2327,
+            2320,
+            2322,
+            2324,
+            2326,
             2328,
-            2329,
-            2330,
-            2331,
-            2332,
-            2333,
-            2334
+            2488,
+            2490,
+            2492,
+            2467,
+            2469,
+            2471,
+            1190,
+            1360
           ]
         }
       ]
@@ -8671,7 +8788,7 @@
       "min12": 1.94
     },
     "GESTION_OCT": {
-      "n": 12,
+      "n": 11,
       "min": 28.9,
       "max": 42,
       "rango": 13.1,
@@ -8683,7 +8800,6 @@
         "CELAG": 38.7,
         "QMonitor": 35,
         "AtlasIntel": 36.2,
-        "M&F": 36.6,
         "Zentrix": 36.2,
         "RDT": 29.5,
         "Pulso Research": 28.9,
@@ -8764,24 +8880,6 @@
       "rotulo": "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (ficha del 04/08/2026, registro sin URL propia; hilo X: https://x.com/_EncuestAR_/status/2084520359408148892) · consultado 2026-11-18 · fuente original: Zuban Córdoba",
       "modulo": "Imagen Milei",
       "fuente_original": "Zuban Córdoba"
-    },
-    {
-      "ruta": "GESTION.M&F.desaprob",
-      "mes": "Oct-26",
-      "valor": 58.1,
-      "fila": 1205,
-      "rotulo": "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (registro sin URL propia; hilo X: https://x.com/_EncuestAR_/status/2109835471689777618) · consultado 2026-11-17 · fuente original: Management & Fit",
-      "modulo": "Gestión nacional",
-      "fuente_original": "Management & Fit"
-    },
-    {
-      "ruta": "GESTION.M&F.aprob",
-      "mes": "Oct-26",
-      "valor": 36.6,
-      "fila": 1576,
-      "rotulo": "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (registro sin URL propia; hilo X: https://x.com/_EncuestAR_/status/2109835471689777618) · consultado 2026-11-17 · fuente original: Management & Fit",
-      "modulo": "Gestión nacional",
-      "fuente_original": "Management & Fit"
     },
     {
       "ruta": "ICC",
@@ -14027,9 +14125,9 @@
             "celdas": {
               "Nov-26": {
                 "v": 38.6,
-                "fila": 2377,
+                "fila": 1950,
                 "base": "nivel2_indicadores",
-                "file_id": "",
+                "file_id": "1eoMG0IJq0ArLCUXPemLwyvuS1EDbP-C5",
                 "clave_fuente": "",
                 "url_fuente": "",
                 "campo": "2026-11-07→2026-11-16",
@@ -17507,20 +17605,6 @@
       "rotulo": "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (ficha del 04/08/2026, registro sin URL propia; hilo X: https://x.com/_EncuestAR_/status/2084520359408148892) · consultado 2026-11-18 · fuente original: Zuban Córdoba"
     },
     {
-      "indicador": "GESTION.M&F.desaprob",
-      "mes": "Oct-26",
-      "valor": 58.1,
-      "fila": 1205,
-      "rotulo": "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (registro sin URL propia; hilo X: https://x.com/_EncuestAR_/status/2109835471689777618) · consultado 2026-11-17 · fuente original: Management & Fit"
-    },
-    {
-      "indicador": "GESTION.M&F.aprob",
-      "mes": "Oct-26",
-      "valor": 36.6,
-      "fila": 1576,
-      "rotulo": "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (registro sin URL propia; hilo X: https://x.com/_EncuestAR_/status/2109835471689777618) · consultado 2026-11-17 · fuente original: Management & Fit"
-    },
-    {
       "indicador": "ICC",
       "mes": "Nov-26",
       "valor": 40.99,
@@ -17718,115 +17802,73 @@
     },
     {
       "indicador": "Evaluación economía del país · positiva",
-      "mes": "Sep-25",
-      "valor": 25,
+      "mes": "Sep-25*",
+      "valor": 25.0,
       "fila": 2319,
-      "rotulo": "FUENTE SECUNDARIA · QMonitor · ECONO_PAIS_EVAL_POSITIVA_QMONITOR_NAC · comparabilidad MEDIA · N2 fila 2319"
+      "rotulo": "FUENTE SECUNDARIA histórica · QMonitor · N2 fila 2319 · mes registrado no acreditado, sin URL ni fecha de publicación"
     },
     {
       "indicador": "Evaluación economía del país · positiva",
-      "mes": "Oct-25",
-      "valor": 28,
-      "fila": 2320,
-      "rotulo": "FUENTE SECUNDARIA · QMonitor · ECONO_PAIS_EVAL_POSITIVA_QMONITOR_NAC · comparabilidad MEDIA · N2 fila 2320"
-    },
-    {
-      "indicador": "Evaluación economía del país · positiva",
-      "mes": "Nov-25",
-      "valor": 30,
+      "mes": "Oct-25*",
+      "valor": 28.0,
       "fila": 2321,
-      "rotulo": "FUENTE SECUNDARIA · QMonitor · ECONO_PAIS_EVAL_POSITIVA_QMONITOR_NAC · comparabilidad MEDIA · N2 fila 2321"
+      "rotulo": "FUENTE SECUNDARIA histórica · QMonitor · N2 fila 2321 · mes registrado no acreditado, sin URL ni fecha de publicación"
     },
     {
       "indicador": "Evaluación economía del país · positiva",
-      "mes": "Dic-25",
-      "valor": 42,
-      "fila": 2322,
-      "rotulo": "FUENTE SECUNDARIA · QMonitor · ECONO_PAIS_EVAL_POSITIVA_QMONITOR_NAC · comparabilidad MEDIA · N2 fila 2322"
-    },
-    {
-      "indicador": "Evaluación economía del país · positiva",
-      "mes": "Ene-26",
-      "valor": 31,
+      "mes": "Nov-25*",
+      "valor": 30.0,
       "fila": 2323,
-      "rotulo": "FUENTE SECUNDARIA · QMonitor · ECONO_PAIS_EVAL_POSITIVA_QMONITOR_NAC · comparabilidad MEDIA · N2 fila 2323"
+      "rotulo": "FUENTE SECUNDARIA histórica · QMonitor · N2 fila 2323 · mes registrado no acreditado, sin URL ni fecha de publicación"
     },
     {
       "indicador": "Evaluación economía del país · positiva",
-      "mes": "Feb-26",
-      "valor": 25,
-      "fila": 2324,
-      "rotulo": "FUENTE SECUNDARIA · QMonitor · ECONO_PAIS_EVAL_POSITIVA_QMONITOR_NAC · comparabilidad MEDIA · N2 fila 2324"
-    },
-    {
-      "indicador": "Evaluación economía del país · positiva",
-      "mes": "Mar-26",
-      "valor": 19,
+      "mes": "Dic-25*",
+      "valor": 42.0,
       "fila": 2325,
-      "rotulo": "FUENTE SECUNDARIA · QMonitor · ECONO_PAIS_EVAL_POSITIVA_QMONITOR_NAC · comparabilidad MEDIA · N2 fila 2325"
+      "rotulo": "FUENTE SECUNDARIA histórica · QMonitor · N2 fila 2325 · mes registrado no acreditado, sin URL ni fecha de publicación"
     },
     {
       "indicador": "Evaluación economía del país · positiva",
-      "mes": "Abr-26",
-      "valor": 19,
-      "fila": 2326,
-      "rotulo": "FUENTE SECUNDARIA · QMonitor · ECONO_PAIS_EVAL_POSITIVA_QMONITOR_NAC · comparabilidad MEDIA · N2 fila 2326"
-    },
-    {
-      "indicador": "Evaluación economía del país · negativa",
-      "mes": "Sep-25",
-      "valor": 50,
+      "mes": "Ene-26*",
+      "valor": 31.0,
       "fila": 2327,
-      "rotulo": "FUENTE SECUNDARIA · QMonitor · ECONO_PAIS_EVAL_NEGATIVA_QMONITOR_NAC · comparabilidad MEDIA · N2 fila 2327"
+      "rotulo": "FUENTE SECUNDARIA histórica · QMonitor · N2 fila 2327 · mes registrado no acreditado, sin URL ni fecha de publicación"
     },
     {
       "indicador": "Evaluación economía del país · negativa",
-      "mes": "Oct-25",
-      "valor": 47,
+      "mes": "Sep-25*",
+      "valor": 50.0,
+      "fila": 2320,
+      "rotulo": "FUENTE SECUNDARIA histórica · QMonitor · N2 fila 2320 · mes registrado no acreditado, sin URL ni fecha de publicación"
+    },
+    {
+      "indicador": "Evaluación economía del país · negativa",
+      "mes": "Oct-25*",
+      "valor": 47.0,
+      "fila": 2322,
+      "rotulo": "FUENTE SECUNDARIA histórica · QMonitor · N2 fila 2322 · mes registrado no acreditado, sin URL ni fecha de publicación"
+    },
+    {
+      "indicador": "Evaluación economía del país · negativa",
+      "mes": "Nov-25*",
+      "valor": 43.0,
+      "fila": 2324,
+      "rotulo": "FUENTE SECUNDARIA histórica · QMonitor · N2 fila 2324 · mes registrado no acreditado, sin URL ni fecha de publicación"
+    },
+    {
+      "indicador": "Evaluación economía del país · negativa",
+      "mes": "Dic-25*",
+      "valor": 44.0,
+      "fila": 2326,
+      "rotulo": "FUENTE SECUNDARIA histórica · QMonitor · N2 fila 2326 · mes registrado no acreditado, sin URL ni fecha de publicación"
+    },
+    {
+      "indicador": "Evaluación economía del país · negativa",
+      "mes": "Ene-26*",
+      "valor": 37.0,
       "fila": 2328,
-      "rotulo": "FUENTE SECUNDARIA · QMonitor · ECONO_PAIS_EVAL_NEGATIVA_QMONITOR_NAC · comparabilidad MEDIA · N2 fila 2328"
-    },
-    {
-      "indicador": "Evaluación economía del país · negativa",
-      "mes": "Nov-25",
-      "valor": 43,
-      "fila": 2329,
-      "rotulo": "FUENTE SECUNDARIA · QMonitor · ECONO_PAIS_EVAL_NEGATIVA_QMONITOR_NAC · comparabilidad MEDIA · N2 fila 2329"
-    },
-    {
-      "indicador": "Evaluación economía del país · negativa",
-      "mes": "Dic-25",
-      "valor": 44,
-      "fila": 2330,
-      "rotulo": "FUENTE SECUNDARIA · QMonitor · ECONO_PAIS_EVAL_NEGATIVA_QMONITOR_NAC · comparabilidad MEDIA · N2 fila 2330"
-    },
-    {
-      "indicador": "Evaluación economía del país · negativa",
-      "mes": "Ene-26",
-      "valor": 37,
-      "fila": 2331,
-      "rotulo": "FUENTE SECUNDARIA · QMonitor · ECONO_PAIS_EVAL_NEGATIVA_QMONITOR_NAC · comparabilidad MEDIA · N2 fila 2331"
-    },
-    {
-      "indicador": "Evaluación economía del país · negativa",
-      "mes": "Feb-26",
-      "valor": 36,
-      "fila": 2332,
-      "rotulo": "FUENTE SECUNDARIA · QMonitor · ECONO_PAIS_EVAL_NEGATIVA_QMONITOR_NAC · comparabilidad MEDIA · N2 fila 2332"
-    },
-    {
-      "indicador": "Evaluación economía del país · negativa",
-      "mes": "Mar-26",
-      "valor": 48,
-      "fila": 2333,
-      "rotulo": "FUENTE SECUNDARIA · QMonitor · ECONO_PAIS_EVAL_NEGATIVA_QMONITOR_NAC · comparabilidad MEDIA · N2 fila 2333"
-    },
-    {
-      "indicador": "Evaluación economía del país · negativa",
-      "mes": "Abr-26",
-      "valor": 46,
-      "fila": 2334,
-      "rotulo": "FUENTE SECUNDARIA · QMonitor · ECONO_PAIS_EVAL_NEGATIVA_QMONITOR_NAC · comparabilidad MEDIA · N2 fila 2334"
+      "rotulo": "FUENTE SECUNDARIA histórica · QMonitor · N2 fila 2328 · mes registrado no acreditado, sin URL ni fecha de publicación"
     }
   ],
   "UPD": {
@@ -18107,7 +18149,7 @@
         {
           "tipo": "pendiente",
           "modulo": "Gestión nacional",
-          "etiqueta": "Zuban diciembre: discrepancia de portada y gráfico longitudinal.",
+          "etiqueta": "Zuban diciembre: Misiones Online verifica los valores y el mes nominal. Falta continuidad de noviembre y queda reserva sobre el gráfico del informe original.",
           "necesita": "Aclaración documental."
         }
       ],
@@ -18363,7 +18405,7 @@
           "file_id": "1AY_KfEN_Vj6Iku_p46l6dAT_WCk6Po9o",
           "campo": "2026-10-28→2026-11-02",
           "unidad": "%",
-          "nota": "Informe primario Giacobbe octubre (PDF Drive 1AY_KfEN, p. 2). Corrige 56 → 56,8.",
+          "nota": "Informe primario Giacobbe octubre (PDF Drive 1AY_KfEN, p. 2). Corrige 56 → 56,8. Universo específico no informado en el documento; no se habilitan pares.",
           "secundaria": "",
           "categoria": "Negativa"
         },
@@ -18380,7 +18422,7 @@
           "file_id": "1AY_KfEN_Vj6Iku_p46l6dAT_WCk6Po9o",
           "campo": "2026-10-28→2026-11-02",
           "unidad": "%",
-          "nota": "Informe primario Giacobbe octubre (PDF Drive 1AY_KfEN, p. 2), campo 28/10–2/11/2026, 2.500 casos. Reemplaza la carga inicial de EncuestAR (36).",
+          "nota": "Informe primario Giacobbe octubre (PDF Drive 1AY_KfEN, p. 2), campo 28/10–2/11/2026, 2.500 casos. Reemplaza la carga inicial de EncuestAR (36). Universo específico no informado en el documento; no se habilitan pares.",
           "secundaria": "",
           "categoria": "Positiva"
         },
@@ -18587,40 +18629,6 @@
           "nota": "",
           "secundaria": "",
           "categoria": "Desaprueba"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "Gestión nacional",
-          "etiqueta": "GESTION · M&F · desaprob",
-          "valor": 58.1,
-          "anterior": null,
-          "estado": "nuevo",
-          "consultora": "Management & Fit",
-          "fila": 1205,
-          "base": "nivel2_indicadores",
-          "file_id": "No aplica (fuente secundaria)",
-          "campo": "2026-09-14→2026-09-28",
-          "unidad": "%",
-          "nota": "mes 10 según la base: se aplica la fecha indicada por el informe/publicación de la consultora (criterio confirmado 11/11); campo en septiembre",
-          "secundaria": "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (registro sin URL propia; hilo X: https://x.com/_EncuestAR_/status/2109835471689777618) · consultado 2026-11-17 · fuente original: Management & Fit",
-          "categoria": "Negativa / Desaprueba"
-        },
-        {
-          "tipo": "serie",
-          "modulo": "Gestión nacional",
-          "etiqueta": "GESTION · M&F · aprob",
-          "valor": 36.6,
-          "anterior": null,
-          "estado": "nuevo",
-          "consultora": "Management & Fit",
-          "fila": 1576,
-          "base": "nivel2_indicadores",
-          "file_id": "No aplica (fuente secundaria)",
-          "campo": "2026-09-14→2026-09-28",
-          "unidad": "%",
-          "nota": "mes 10 según la base (criterio confirmado 11/11); campo en septiembre. Fuente secundaria; universo no acreditado.",
-          "secundaria": "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (registro sin URL propia; hilo X: https://x.com/_EncuestAR_/status/2109835471689777618) · consultado 2026-11-17 · fuente original: Management & Fit",
-          "categoria": "Positiva / Aprueba"
         },
         {
           "tipo": "serie",
@@ -19485,6 +19493,40 @@
         {
           "tipo": "serie",
           "modulo": "Gestión nacional",
+          "etiqueta": "GESTION · M&F · desaprob",
+          "valor": 58.1,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "Management & Fit",
+          "fila": 1205,
+          "base": "nivel2_indicadores",
+          "file_id": "10tkEAW3L4rKm2L9r02f6kQMDlrs8h1EG",
+          "campo": "2026-09-14→2026-09-28",
+          "unidad": "%",
+          "nota": "Informe primario Management & Fit septiembre; campo 14–28/9, 2.600 efectivos, universo Argentina 16–75. Excepción temporal autorizada por Ivanna (solo esta ola). No habilita continuidad.",
+          "secundaria": "",
+          "categoria": "Desaprueba"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "Gestión nacional",
+          "etiqueta": "GESTION · M&F · aprob",
+          "valor": 36.6,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "Management & Fit",
+          "fila": 1576,
+          "base": "nivel2_indicadores",
+          "file_id": "10tkEAW3L4rKm2L9r02f6kQMDlrs8h1EG",
+          "campo": "2026-09-14→2026-09-28",
+          "unidad": "%",
+          "nota": "Informe primario Management & Fit septiembre; campo 14–28/9, 2.600 efectivos, universo Argentina 16–75. Excepción temporal autorizada por Ivanna (solo esta ola). No habilita continuidad.",
+          "secundaria": "",
+          "categoria": "Aprueba"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "Gestión nacional",
           "etiqueta": "GESTION · D'Alessio · aprob",
           "valor": 39,
           "anterior": null,
@@ -19648,7 +19690,7 @@
           "file_id": "1QsRUsN7Lx50_PMvD-JxEu53JNYxLbOgb",
           "campo": "2026-09-30→2026-10-05",
           "unidad": "%",
-          "nota": "Completa el hueco de septiembre. Informe Público de Giacobbe de septiembre (PDF Drive 1QsRUsN7, p. 2), campo 30/09–05/10/2026: positiva 36,0 / regular 6,9 / negativa 56,0.",
+          "nota": "Completa el hueco de septiembre. Informe Público de Giacobbe de septiembre (PDF Drive 1QsRUsN7, p. 2), campo 30/09–05/10/2026: positiva 36,0 / regular 6,9 / negativa 56,0. Universo específico no informado en el documento; no se habilitan pares.",
           "secundaria": "",
           "categoria": "Positiva"
         },
@@ -19665,7 +19707,7 @@
           "file_id": "1QsRUsN7Lx50_PMvD-JxEu53JNYxLbOgb",
           "campo": "2026-09-30→2026-10-05",
           "unidad": "%",
-          "nota": "Informe Público de Giacobbe de septiembre (PDF Drive 1QsRUsN7, p. 2): 56,0 − 55,7 (agosto) = +0,3 p.p.",
+          "nota": "Informe Público de Giacobbe de septiembre (PDF Drive 1QsRUsN7, p. 2): 56,0 − 55,7 (agosto) = +0,3 p.p. Universo específico no informado en el documento; no se habilitan pares.",
           "secundaria": "",
           "categoria": "Negativa"
         },
@@ -21518,16 +21560,44 @@
           "categoria": "Desaprueba"
         },
         {
+          "tipo": "serie",
+          "modulo": "Imagen Milei",
+          "etiqueta": "IMG · Giacobbe · pos",
+          "valor": 33.5,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "Giacobbe",
+          "fila": 2645,
+          "base": "nivel2_indicadores",
+          "file_id": "1Zbhkm2Auj-QhIjLwtt2g1jAzgltitTgu",
+          "campo": "2026-11-26→2026-12-01",
+          "unidad": "%",
+          "nota": "Continuidad de imagen Giacobbe sep–nov conforme al cierre documental de Claude 18/12. Universo específico no informado en los informes; muestra 2.500 por cuotas y móviles. No habilita pares.",
+          "secundaria": "",
+          "categoria": "Positiva"
+        },
+        {
+          "tipo": "serie",
+          "modulo": "Imagen Milei",
+          "etiqueta": "IMG · Giacobbe · neg",
+          "valor": 56.5,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "Giacobbe",
+          "fila": 2646,
+          "base": "nivel2_indicadores",
+          "file_id": "1Zbhkm2Auj-QhIjLwtt2g1jAzgltitTgu",
+          "campo": "2026-11-26→2026-12-01",
+          "unidad": "%",
+          "nota": "Continuidad de imagen Giacobbe sep–nov conforme al cierre documental de Claude 18/12. Universo específico no informado en los informes; muestra 2.500 por cuotas y móviles. No habilita pares.",
+          "secundaria": "",
+          "categoria": "Negativa"
+        },
+        {
           "tipo": "pendiente",
           "modulo": "Imagen Milei",
           "etiqueta": "Vozna: imagen positiva (may 36,3 · jul 32,1 · sep 31,3), negativa (sep 63,5) y aprobación (jul 36,3 · sep 32,6) seguían escritas dentro del código de index.html, fuera de las bases. Retiradas de los gráficos.",
           "necesita": "informes de Vozna de mayo, julio y septiembre de 2026 para cargarlos en Nivel 1 y Nivel 2"
-        },
-        {
-          "tipo": "pendiente",
-          "modulo": "Gestión nacional",
-          "etiqueta": "Management & Fit sep-26: el registro de encuestar no informa el universo. La pregunta textual y la técnica quedaron acreditadas el 17/11 («Más allá de tu voto a presidente, ¿aprobás o desaprobás la gestión de Javier Milei en el gobierno nacional?»; presencial + online + CATI).",
-          "necesita": "informe original de Management & Fit con el universo"
         },
         {
           "tipo": "pendiente",
@@ -21551,7 +21621,7 @@
           "tipo": "pendiente",
           "modulo": "Imagen Milei",
           "etiqueta": "Giacobbe noviembre: cifras y ficha primaria acreditadas; universo específico no informado.",
-          "necesita": "Decisión metodológica sobre universo; no se inventa ni se habilitan pares."
+          "necesita": "Reserva visible: universo específico no informado; no habilita pares."
         },
         {
           "tipo": "pendiente",
@@ -24627,14 +24697,13 @@
       "seccion": "Gestión nacional",
       "Oct-26": {
         "estado": "con datos",
-        "n_fuentes": 12,
+        "n_fuentes": 11,
         "fuentes": [
           "Analogías",
           "AtlasIntel",
           "CELAG",
           "ESPOP (UdeSA)",
           "Equipo Mide",
-          "Management & Fit",
           "Proyección",
           "Pulso Research",
           "QMonitor",
@@ -24649,7 +24718,6 @@
           "NI:1113",
           "NI:1128",
           "NI:1150",
-          "NI:1205",
           "NI:1217",
           "NI:1218",
           "NI:1229",
@@ -24658,7 +24726,6 @@
           "NI:1246",
           "NI:1432",
           "NI:1433",
-          "NI:1576",
           "NI:1722",
           "NI:1723",
           "NI:2303",
@@ -24695,7 +24762,6 @@
           "NI:2529"
         ],
         "pendiente": [
-          "Management & Fit sep-26: el registro de encuestar no informa el universo. La pregunta textual y la técnica quedaron acreditadas el 17/11 («Más allá de tu voto a presidente, ¿aprobás o desaprobás la gestión de Javier Milei en el gobierno nacional?»; presencial + online + CATI). Necesita: informe original de Management & Fit con el universo",
           "Pulso Research nov-26 trae saltos grandes frente a octubre (aprobación 28,9 → 34,0; imagen positiva de Milei 32,4 → 38,6). La base los marca «verificar»: no se confirmó que pregunta y escala de octubre sean idénticas. Necesita: contrastar el cuestionario de Brújula Social de octubre y noviembre",
           "Haime noviembre: falta la ola de octubre; no hay variación mensual. Necesita: Acreditar ola de octubre."
         ]
@@ -24723,7 +24789,7 @@
           "NI:2666"
         ],
         "pendiente": [
-          "Zuban diciembre: discrepancia de portada y gráfico longitudinal. Necesita: Aclaración documental."
+          "Zuban diciembre: Misiones Online verifica los valores y el mes nominal. Falta continuidad de noviembre y queda reserva sobre el gráfico del informe original. Necesita: Aclaración documental."
         ]
       },
       "bases": [
@@ -24780,11 +24846,12 @@
       },
       "Nov-26": {
         "estado": "parcial",
-        "n_fuentes": 7,
+        "n_fuentes": 8,
         "fuentes": [
           "Analogías Investigación & Estrategia",
           "AtlasIntel",
           "ESPOP (UdeSA)",
+          "Giacobbe",
           "Management & Fit",
           "Proyección",
           "Pulso Research",
@@ -24804,13 +24871,15 @@
           "NI:2459",
           "NI:2460",
           "NI:2526",
-          "NI:2527"
+          "NI:2527",
+          "NI:2645",
+          "NI:2646"
         ],
         "pendiente": [
           "Vozna: imagen positiva (may 36,3 · jul 32,1 · sep 31,3), negativa (sep 63,5) y aprobación (jul 36,3 · sep 32,6) seguían escritas dentro del código de index.html, fuera de las bases. Retiradas de los gráficos. Necesita: informes de Vozna de mayo, julio y septiembre de 2026 para cargarlos en Nivel 1 y Nivel 2",
           "Imagen positiva de Milei: sin huecos. Los 11 meses que tenían negativa sin su contracara se cerraron el 18/11: Giacobbe jul y ago, Proyección sep, D'Alessio jun y jul, Zentrix may–sep desde informes primarios de Drive, y Zuban jul por fuente secundaria, único caso sin informe primario.",
           "Vozna nacional nov-26 (campo 5–11/11, n=2.195): aprobación 36% (N2 fila 1943). Sin serie comparable: septiembre fue muestra de PBA. Los cuatro segmentos del electorado son perfiles estadísticos, no una pregunta, y no entran a series.",
-          "Giacobbe noviembre: cifras y ficha primaria acreditadas; universo específico no informado. Necesita: Decisión metodológica sobre universo; no se inventa ni se habilitan pares."
+          "Giacobbe noviembre: cifras y ficha primaria acreditadas; universo específico no informado. Necesita: Reserva visible: universo específico no informado; no habilita pares."
         ]
       },
       "Dic-26": {
@@ -25423,9 +25492,9 @@
   ],
   "META": {
     "corte": {
-      "fecha": "2026-12-17",
+      "fecha": "2026-12-18",
       "mes_parcial": "Nov-26",
-      "etiqueta": "Actualizado al 17 de diciembre de 2026 · corte al 17/12/2026",
+      "etiqueta": "Actualizado al 18 de diciembre de 2026 · corte al 18/12/2026",
       "base_publicada": "b43fcb8 (index.html publicado en ivannavt.github.io/monitor-ar)"
     },
     "generado_por": "scripts/build_radar_data.py",
@@ -25439,8 +25508,8 @@
       "data/bases/lote_opinion_2026-12-17.tsv",
       "data/bases/base_maestra_lote_2026-12-17.tsv"
     ],
-    "valores_trazados": 817,
-    "nuevos": 358,
+    "valores_trazados": 819,
+    "nuevos": 360,
     "corregidos": 15,
     "retirados": 0,
     "puntuales": 0,
@@ -25463,7 +25532,6 @@
       "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (ficha del 14/07/2026; hilo X: https://x.com/_EncuestAR_/status/2077066045437665785) · consultado 2026-11-27 · fuente original: ESPOP (UdeSA)",
       "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (ficha del 18/08/2026; hilo X: https://x.com/_EncuestAR_/status/2089872813440049343) · consultado 2026-11-27 · fuente original: DC Consultores",
       "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (ficha del 20/11/2026; hilo X: https://x.com/_EncuestAR_/status/2123810422591484376) · consultado 2026-11-27 · fuente original: ESPOP (UdeSA)",
-      "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (registro sin URL propia; hilo X: https://x.com/_EncuestAR_/status/2109835471689777618) · consultado 2026-11-17 · fuente original: Management & Fit",
       "FUENTE SECUNDARIA · monitorargy.com · https://monitorargy.com/serie/ipc_mensual · consultado 2026-11-11 · fuente original: INDEC"
     ]
   },
@@ -27602,7 +27670,7 @@
         "img_pregunta": "¿Tiene una imagen positiva o negativa de los siguientes líderes políticos? (Javier Milei)",
         "img_universo": "Población adulta de Argentina",
         "img_informe": "Latam Pulse Argentina (Mayo 2026)",
-        "img_id_informe": "ATLASINTEL_BLOOMBERG_2026_05_NAC",
+        "img_id_informe": "ATLASINTEL_2026_05_NAC",
         "img_link": "https://drive.google.com/file/d/1l3kf-vg3SZaWpV6sBgJeKcmjxJ2dzWEh/view",
         "img_dup": [],
         "img_secundaria": false,
@@ -27612,7 +27680,7 @@
         "ges_pregunta": "¿Apruebas o desapruebas el desempeño del presidente Javier Milei?",
         "ges_universo": "Población adulta de Argentina",
         "ges_informe": "Latam Pulse Argentina (Mayo 2026)",
-        "ges_id_informe": "ATLASINTEL_BLOOMBERG_2026_05_NAC",
+        "ges_id_informe": "ATLASINTEL_2026_05_NAC",
         "ges_link": "https://drive.google.com/file/d/1l3kf-vg3SZaWpV6sBgJeKcmjxJ2dzWEh/view",
         "ges_dup": [],
         "ges_secundaria": false,
@@ -27632,7 +27700,7 @@
         "img_pregunta": "¿Tiene una imagen positiva o negativa de los siguientes líderes políticos? (Javier Milei)",
         "img_universo": "Población adulta de Argentina",
         "img_informe": "Latam Pulse Argentina (Mayo 2026)",
-        "img_id_informe": "ATLASINTEL_BLOOMBERG_2026_05_NAC",
+        "img_id_informe": "ATLASINTEL_2026_05_NAC",
         "img_link": "https://drive.google.com/file/d/1l3kf-vg3SZaWpV6sBgJeKcmjxJ2dzWEh/view",
         "img_dup": [],
         "img_secundaria": false,
@@ -27642,7 +27710,7 @@
         "ges_pregunta": "¿Apruebas o desapruebas el desempeño del presidente Javier Milei?",
         "ges_universo": "Población adulta de Argentina",
         "ges_informe": "Latam Pulse Argentina (Mayo 2026)",
-        "ges_id_informe": "ATLASINTEL_BLOOMBERG_2026_05_NAC",
+        "ges_id_informe": "ATLASINTEL_2026_05_NAC",
         "ges_link": "https://drive.google.com/file/d/1l3kf-vg3SZaWpV6sBgJeKcmjxJ2dzWEh/view",
         "ges_dup": [],
         "ges_secundaria": false,
@@ -27662,7 +27730,7 @@
         "img_pregunta": "¿Tiene una imagen positiva o negativa de los siguientes líderes políticos? (Javier Milei)",
         "img_universo": "Población adulta de Argentina",
         "img_informe": "Latam Pulse Argentina (Junio 2026)",
-        "img_id_informe": "ATLASINTEL_BLOOMBERG_2026_06_NAC",
+        "img_id_informe": "ATLASINTEL_2026_06_NAC",
         "img_link": "https://drive.google.com/file/d/1ZxKkp-gwt_n7Hw4wx7DSO59DOzHTTT2R/view",
         "img_dup": [],
         "img_secundaria": false,
@@ -27672,7 +27740,7 @@
         "ges_pregunta": "¿Apruebas o desapruebas el desempeño del presidente Javier Milei?",
         "ges_universo": "Población adulta de Argentina",
         "ges_informe": "Latam Pulse Argentina (Junio 2026)",
-        "ges_id_informe": "ATLASINTEL_BLOOMBERG_2026_06_NAC",
+        "ges_id_informe": "ATLASINTEL_2026_06_NAC",
         "ges_link": "https://drive.google.com/file/d/1ZxKkp-gwt_n7Hw4wx7DSO59DOzHTTT2R/view",
         "ges_dup": [],
         "ges_secundaria": false,
@@ -27692,7 +27760,7 @@
         "img_pregunta": "¿Tiene una imagen positiva o negativa de los siguientes líderes políticos? (Javier Milei)",
         "img_universo": "Población adulta de Argentina",
         "img_informe": "Latam Pulse Argentina (Junio 2026)",
-        "img_id_informe": "ATLASINTEL_BLOOMBERG_2026_06_NAC",
+        "img_id_informe": "ATLASINTEL_2026_06_NAC",
         "img_link": "https://drive.google.com/file/d/1ZxKkp-gwt_n7Hw4wx7DSO59DOzHTTT2R/view",
         "img_dup": [],
         "img_secundaria": false,
@@ -27702,7 +27770,7 @@
         "ges_pregunta": "¿Apruebas o desapruebas el desempeño del presidente Javier Milei?",
         "ges_universo": "Población adulta de Argentina",
         "ges_informe": "Latam Pulse Argentina (Junio 2026)",
-        "ges_id_informe": "ATLASINTEL_BLOOMBERG_2026_06_NAC",
+        "ges_id_informe": "ATLASINTEL_2026_06_NAC",
         "ges_link": "https://drive.google.com/file/d/1ZxKkp-gwt_n7Hw4wx7DSO59DOzHTTT2R/view",
         "ges_dup": [],
         "ges_secundaria": false,
@@ -27722,7 +27790,7 @@
         "img_pregunta": "¿Tiene una imagen positiva o negativa de los siguientes líderes políticos? (Javier Milei)",
         "img_universo": "Población adulta de Argentina",
         "img_informe": "Latam Pulse Argentina (Julio 2026)",
-        "img_id_informe": "ATLASINTEL_BLOOMBERG_2026_07_NAC",
+        "img_id_informe": "ATLASINTEL_2026_07_NAC",
         "img_link": "https://drive.google.com/file/d/1TAMxQw1xW1CO8KTcQ4xL0zwWL9STWeq8/view",
         "img_dup": [],
         "img_secundaria": false,
@@ -27732,7 +27800,7 @@
         "ges_pregunta": "¿Apruebas o desapruebas el desempeño del presidente Javier Milei?",
         "ges_universo": "Población adulta de Argentina",
         "ges_informe": "Latam Pulse Argentina (Julio 2026)",
-        "ges_id_informe": "ATLASINTEL_BLOOMBERG_2026_07_NAC",
+        "ges_id_informe": "ATLASINTEL_2026_07_NAC",
         "ges_link": "https://drive.google.com/file/d/1TAMxQw1xW1CO8KTcQ4xL0zwWL9STWeq8/view",
         "ges_dup": [],
         "ges_secundaria": false,
@@ -27752,7 +27820,7 @@
         "img_pregunta": "¿Tiene una imagen positiva o negativa de los siguientes líderes políticos? (Javier Milei)",
         "img_universo": "Población adulta de Argentina",
         "img_informe": "Latam Pulse Argentina (Julio 2026)",
-        "img_id_informe": "ATLASINTEL_BLOOMBERG_2026_07_NAC",
+        "img_id_informe": "ATLASINTEL_2026_07_NAC",
         "img_link": "https://drive.google.com/file/d/1TAMxQw1xW1CO8KTcQ4xL0zwWL9STWeq8/view",
         "img_dup": [],
         "img_secundaria": false,
@@ -27762,7 +27830,7 @@
         "ges_pregunta": "¿Apruebas o desapruebas el desempeño del presidente Javier Milei?",
         "ges_universo": "Población adulta de Argentina",
         "ges_informe": "Latam Pulse Argentina (Julio 2026)",
-        "ges_id_informe": "ATLASINTEL_BLOOMBERG_2026_07_NAC",
+        "ges_id_informe": "ATLASINTEL_2026_07_NAC",
         "ges_link": "https://drive.google.com/file/d/1TAMxQw1xW1CO8KTcQ4xL0zwWL9STWeq8/view",
         "ges_dup": [],
         "ges_secundaria": false,
@@ -27782,7 +27850,7 @@
         "img_pregunta": "¿Tiene una imagen positiva o negativa de los siguientes líderes políticos? (Javier Milei)",
         "img_universo": "Población adulta de Argentina",
         "img_informe": "Latam Pulse Argentina (Agosto 2026)",
-        "img_id_informe": "ATLASINTEL_BLOOMBERG_2026_08_NAC",
+        "img_id_informe": "ATLASINTEL_2026_08_NAC",
         "img_link": "https://drive.google.com/file/d/126yGCWcPPL_0x15MVYQNeOVLBk1hFMSg/view",
         "img_dup": [],
         "img_secundaria": false,
@@ -27792,7 +27860,7 @@
         "ges_pregunta": "¿Apruebas o desapruebas el desempeño del presidente Javier Milei?",
         "ges_universo": "Población adulta de Argentina",
         "ges_informe": "Latam Pulse Argentina (Agosto 2026)",
-        "ges_id_informe": "ATLASINTEL_BLOOMBERG_2026_08_NAC",
+        "ges_id_informe": "ATLASINTEL_2026_08_NAC",
         "ges_link": "https://drive.google.com/file/d/126yGCWcPPL_0x15MVYQNeOVLBk1hFMSg/view",
         "ges_dup": [],
         "ges_secundaria": false,
@@ -27812,7 +27880,7 @@
         "img_pregunta": "¿Tiene una imagen positiva o negativa de los siguientes líderes políticos? (Javier Milei)",
         "img_universo": "Población adulta de Argentina",
         "img_informe": "Latam Pulse Argentina (Agosto 2026)",
-        "img_id_informe": "ATLASINTEL_BLOOMBERG_2026_08_NAC",
+        "img_id_informe": "ATLASINTEL_2026_08_NAC",
         "img_link": "https://drive.google.com/file/d/126yGCWcPPL_0x15MVYQNeOVLBk1hFMSg/view",
         "img_dup": [],
         "img_secundaria": false,
@@ -27822,7 +27890,7 @@
         "ges_pregunta": "¿Apruebas o desapruebas el desempeño del presidente Javier Milei?",
         "ges_universo": "Población adulta de Argentina",
         "ges_informe": "Latam Pulse Argentina (Agosto 2026)",
-        "ges_id_informe": "ATLASINTEL_BLOOMBERG_2026_08_NAC",
+        "ges_id_informe": "ATLASINTEL_2026_08_NAC",
         "ges_link": "https://drive.google.com/file/d/126yGCWcPPL_0x15MVYQNeOVLBk1hFMSg/view",
         "ges_dup": [],
         "ges_secundaria": false,
@@ -27842,7 +27910,7 @@
         "img_pregunta": "¿Tiene una imagen positiva o negativa de los siguientes líderes políticos? (Javier Milei)",
         "img_universo": "Población adulta de Argentina",
         "img_informe": "Latam Pulse Argentina (Noviembre 2026)",
-        "img_id_informe": "ATLASINTEL_BLOOMBERG_2026_11_NAC",
+        "img_id_informe": "ATLASINTEL_2026_11_NAC",
         "img_link": "https://drive.google.com/file/d/1bR1Gu0l-K_7BpLO6AperiImVlVjCo6xR/view",
         "img_dup": [],
         "img_secundaria": false,
@@ -27852,7 +27920,7 @@
         "ges_pregunta": "Aprobación de la gestión de Javier Milei",
         "ges_universo": "Población adulta de Argentina",
         "ges_informe": "Aprobación de la gestión de Javier Milei — Septiembre 2026",
-        "ges_id_informe": "ATLASINT_2026_09_NAC",
+        "ges_id_informe": "ATLASINTEL_2026_09_NAC",
         "ges_link": "https://drive.google.com/file/d/1mSXcyw7ZrO31lVCEhJ7c-cePMnuyDzKS/view",
         "ges_dup": [],
         "ges_secundaria": false,
@@ -27872,7 +27940,7 @@
         "img_pregunta": "¿Tiene una imagen positiva o negativa de los siguientes líderes políticos? (Javier Milei)",
         "img_universo": "Población adulta de Argentina",
         "img_informe": "Latam Pulse Argentina (Noviembre 2026)",
-        "img_id_informe": "ATLASINTEL_BLOOMBERG_2026_11_NAC",
+        "img_id_informe": "ATLASINTEL_2026_11_NAC",
         "img_link": "https://drive.google.com/file/d/1bR1Gu0l-K_7BpLO6AperiImVlVjCo6xR/view",
         "img_dup": [],
         "img_secundaria": false,
@@ -27882,7 +27950,7 @@
         "ges_pregunta": "Aprobación de la gestión de Javier Milei",
         "ges_universo": "Población adulta de Argentina",
         "ges_informe": "Aprobación de la gestión de Javier Milei — Septiembre 2026",
-        "ges_id_informe": "ATLASINT_2026_09_NAC",
+        "ges_id_informe": "ATLASINTEL_2026_09_NAC",
         "ges_link": "https://drive.google.com/file/d/1mSXcyw7ZrO31lVCEhJ7c-cePMnuyDzKS/view",
         "ges_dup": [],
         "ges_secundaria": false,
@@ -27902,7 +27970,7 @@
         "ges_pregunta": "¿Apruebas o desapruebas el desempeño del presidente Javier Milei?",
         "ges_universo": "Población adulta de Argentina",
         "ges_informe": "Latam Pulse Octubre 2026 — Aprobación del presidente Milei (AtlasIntel/Bloomberg)",
-        "ges_id_informe": "ATLASINT_2026_10_NAC",
+        "ges_id_informe": "ATLASINTEL_2026_10_NAC",
         "ges_link": "https://drive.google.com/file/d/1cHzbci31ceOSjvSTB133VA5ROj3jMxPq/view?usp=drivesdk",
         "ges_dup": [],
         "ges_secundaria": false
@@ -27921,7 +27989,7 @@
         "ges_pregunta": "¿Apruebas o desapruebas el desempeño del presidente Javier Milei?",
         "ges_universo": "Población adulta de Argentina",
         "ges_informe": "Latam Pulse Octubre 2026 — Aprobación del presidente Milei (AtlasIntel/Bloomberg)",
-        "ges_id_informe": "ATLASINT_2026_10_NAC",
+        "ges_id_informe": "ATLASINTEL_2026_10_NAC",
         "ges_link": "https://drive.google.com/file/d/1cHzbci31ceOSjvSTB133VA5ROj3jMxPq/view?usp=drivesdk",
         "ges_dup": [],
         "ges_secundaria": false
@@ -28049,7 +28117,7 @@
         "img_pregunta": "Que imagen tiene de los siguientes dirigentes?",
         "img_universo": "",
         "img_informe": "Humor Social y Politico Nacional (Agosto) - Los 1000 dias de Milei",
-        "img_id_informe": "DALESSIO_IROL_BERENSZTEIN_2026_05_NAC",
+        "img_id_informe": "DALESSIOIROLBERENSZTEIN_2026_08_NAC_1000DIAS",
         "img_link": "https://drive.google.com/file/d/1mTV-KdwP9o_UnL0r7o19dmBIqi2efLpu/view",
         "img_dup": [],
         "img_secundaria": false
@@ -28063,17 +28131,18 @@
         "estado": "incompleto",
         "motivo": "falta aprobación publicada en la ola; solo está imagen positiva",
         "img_valor": 36.0,
-        "img_fila": 1564,
+        "img_fila": 1581,
         "img_cat": "Positiva",
-        "img_pregunta": "Que imagen tiene de los siguientes dirigentes?",
-        "img_universo": "",
-        "img_informe": "Humor Social y Politico Nacional (Agosto) - Los 1000 dias de Milei",
-        "img_id_informe": "DALESSIO_IROL_BERENSZTEIN_2026_06_NAC",
+        "img_pregunta": "IMAGEN DE JAVIER MILEI — % Tendencia desde septiembre 2024 (lámina de serie)",
+        "img_universo": "Población general mayor de 18 años, de todo el país",
+        "img_informe": "Humor Social y Político Nacional — serie de imagen (informe de agosto)",
+        "img_id_informe": "DALESSIOIROLBERENSZTEIN_2026_06_NAC",
         "img_link": "https://drive.google.com/file/d/1mTV-KdwP9o_UnL0r7o19dmBIqi2efLpu/view",
-        "img_dup": [
-          1581
-        ],
-        "img_secundaria": false
+        "img_dup": [],
+        "img_secundaria": false,
+        "img_posibles": [
+          1564
+        ]
       },
       {
         "cons": "D'Alessio",
@@ -28089,7 +28158,7 @@
         "img_pregunta": "Que imagen tiene de los siguientes dirigentes?",
         "img_universo": "",
         "img_informe": "Humor Social y Politico Nacional (Agosto) - Los 1000 dias de Milei",
-        "img_id_informe": "DALESSIO_IROL_BERENSZTEIN_2026_06_NAC",
+        "img_id_informe": "DALESSIOIROLBERENSZTEIN_2026_08_NAC_1000DIAS",
         "img_link": "https://drive.google.com/file/d/1mTV-KdwP9o_UnL0r7o19dmBIqi2efLpu/view",
         "img_dup": [],
         "img_secundaria": false
@@ -28103,17 +28172,18 @@
         "estado": "incompleto",
         "motivo": "falta aprobación publicada en la ola; solo está imagen positiva",
         "img_valor": 35.0,
-        "img_fila": 1565,
+        "img_fila": 1582,
         "img_cat": "Positiva",
-        "img_pregunta": "Que imagen tiene de los siguientes dirigentes?",
-        "img_universo": "",
-        "img_informe": "Humor Social y Politico Nacional (Agosto) - Los 1000 dias de Milei",
-        "img_id_informe": "DALESSIO_IROL_BERENSZTEIN_2026_07_NAC",
+        "img_pregunta": "IMAGEN DE JAVIER MILEI — % Tendencia desde septiembre 2024 (lámina de serie)",
+        "img_universo": "Población general mayor de 18 años, de todo el país",
+        "img_informe": "Humor Social y Político Nacional — serie de imagen (informe de agosto)",
+        "img_id_informe": "DALESSIOIROLBERENSZTEIN_2026_07_NAC",
         "img_link": "https://drive.google.com/file/d/1mTV-KdwP9o_UnL0r7o19dmBIqi2efLpu/view",
-        "img_dup": [
-          1582
-        ],
-        "img_secundaria": false
+        "img_dup": [],
+        "img_secundaria": false,
+        "img_posibles": [
+          1565
+        ]
       },
       {
         "cons": "D'Alessio",
@@ -28129,7 +28199,7 @@
         "img_pregunta": "Que imagen tiene de los siguientes dirigentes?",
         "img_universo": "",
         "img_informe": "Humor Social y Politico Nacional (Agosto) - Los 1000 dias de Milei",
-        "img_id_informe": "DALESSIO_IROL_BERENSZTEIN_2026_07_NAC",
+        "img_id_informe": "DALESSIOIROLBERENSZTEIN_2026_08_NAC_1000DIAS",
         "img_link": "https://drive.google.com/file/d/1mTV-KdwP9o_UnL0r7o19dmBIqi2efLpu/view",
         "img_dup": [],
         "img_secundaria": false
@@ -28208,7 +28278,7 @@
         "img_pregunta": "¿Qué imagen tiene de Javier Milei?",
         "img_universo": "Mayores de 18 años",
         "img_informe": "Humor Social y Político Nacional — Septiembre 2026",
-        "img_id_informe": "DALESSIO_IROL_BERENSZTEIN_2026_09_NAC",
+        "img_id_informe": "DALESSIOIROLBERENSZTEIN_2026_09_NAC",
         "img_link": "https://drive.google.com/file/d/15xCCxnLfLvu_VZihlCtlLG8Izil_23de/view",
         "img_dup": [],
         "img_secundaria": false,
@@ -28218,7 +28288,7 @@
         "ges_pregunta": "¿Cómo evalúa la gestión del Gobierno Nacional? (muy buena / buena / mala / muy mala)",
         "ges_universo": "Mayores de 18 años",
         "ges_informe": "Humor Social y Político Nacional — Septiembre 2026",
-        "ges_id_informe": "DALESSIO_IROL_BERENSZTEIN_2026_09_NAC",
+        "ges_id_informe": "DALESSIOIROLBERENSZTEIN_2026_09_NAC",
         "ges_link": "https://drive.google.com/file/d/15xCCxnLfLvu_VZihlCtlLG8Izil_23de/view",
         "ges_dup": [],
         "ges_secundaria": false,
@@ -28238,7 +28308,7 @@
         "img_pregunta": "¿Qué imagen tiene de Javier Milei?",
         "img_universo": "Mayores de 18 años",
         "img_informe": "Humor Social y Político Nacional — Septiembre 2026",
-        "img_id_informe": "DALESSIO_IROL_BERENSZTEIN_2026_09_NAC",
+        "img_id_informe": "DALESSIOIROLBERENSZTEIN_2026_09_NAC",
         "img_link": "https://drive.google.com/file/d/15xCCxnLfLvu_VZihlCtlLG8Izil_23de/view",
         "img_dup": [],
         "img_secundaria": false,
@@ -28248,7 +28318,7 @@
         "ges_pregunta": "¿Cómo evalúa la gestión del Gobierno Nacional?",
         "ges_universo": "Mayores de 18 años",
         "ges_informe": "Humor Social y Político Nacional — Septiembre 2026",
-        "ges_id_informe": "DALESSIO_IROL_BERENSZTEIN_2026_09_NAC",
+        "ges_id_informe": "DALESSIOIROLBERENSZTEIN_2026_09_NAC",
         "ges_link": "https://drive.google.com/file/d/15xCCxnLfLvu_VZihlCtlLG8Izil_23de/view",
         "ges_dup": [],
         "ges_secundaria": false,
@@ -29241,7 +29311,7 @@
         "img_pregunta": "Imagen personal de Javier Milei",
         "img_universo": "Personas mayores de 16 anios, muestra estratificada por region",
         "img_informe": "Adelanto Encuesta Nacional (Agosto)",
-        "img_id_informe": "ISASI_BURDMAN_2026_08_NAC",
+        "img_id_informe": "ISASIBURDMAN_2026_08_NAC",
         "img_link": "https://drive.google.com/file/d/1Phw7mb5Dy9q7of8G-5wbfxUqy2lwxKgT/view",
         "img_dup": [],
         "img_secundaria": false,
@@ -29271,7 +29341,7 @@
         "img_pregunta": "Imagen personal de Javier Milei",
         "img_universo": "Personas mayores de 16 anios, muestra estratificada por region",
         "img_informe": "Adelanto Encuesta Nacional (Agosto)",
-        "img_id_informe": "ISASI_BURDMAN_2026_08_NAC",
+        "img_id_informe": "ISASIBURDMAN_2026_08_NAC",
         "img_link": "https://drive.google.com/file/d/1Phw7mb5Dy9q7of8G-5wbfxUqy2lwxKgT/view",
         "img_dup": [],
         "img_secundaria": false,
@@ -29339,7 +29409,7 @@
         "ges_pregunta": "Más allá de su voto a presidente, ¿usted aprueba o desaprueba la gestión de Javier Milei en el gobierno nacional?",
         "ges_universo": "Personas residentes en Argentina de 16 a 75 años (muestra no probabilística por cuotas de sexo/edad/nivel educativo según Censo 2022)",
         "ges_informe": "Opinión Pública y Religión en la Argentina (Sondeo mayo 2026)",
-        "ges_id_informe": "MANAGEMENTFIT_2026_05_NAC",
+        "ges_id_informe": "MANAGFIT_2026_05_NAC",
         "ges_link": "https://drive.google.com/file/d/19T-9ISg-Iu_300ZMFAZxO93DE__6Buzn/view",
         "ges_dup": [],
         "ges_secundaria": false
@@ -29358,7 +29428,7 @@
         "ges_pregunta": "Mas alla de su voto a presidente, ¿usted aprueba o desaprueba la gestion de Javier Milei en el gobierno nacional?",
         "ges_universo": "Personas residentes en Argentina de 16 a 75 anios (muestra no probabilistica por cuotas de sexo/edad/nivel educativo segun Censo 2022)",
         "ges_informe": "Opinion Publica y Religion en la Argentina (Sondeo mayo 2026)",
-        "ges_id_informe": "MANAGEMENTFIT_2026_05_NAC",
+        "ges_id_informe": "MANAGFIT_2026_05_NAC",
         "ges_link": "https://drive.google.com/file/d/19T-9ISg-Iu_300ZMFAZxO93DE__6Buzn/view",
         "ges_dup": [],
         "ges_secundaria": false
@@ -29377,7 +29447,7 @@
         "ges_pregunta": "Mas alla de tu voto a presidente ¿Aprobas o desaprobas la gestion de Javier Milei en el gobierno nacional?",
         "ges_universo": "Personas residentes en Argentina de 16 a 75 anios (muestra no probabilistica por cuotas de sexo/edad/nivel educativo segun Censo 2022)",
         "ges_informe": "Monitoreo de la Opinion Publica - Informe Nacional (Junio)",
-        "ges_id_informe": "MANAGEMENTFIT_2026_06_NAC",
+        "ges_id_informe": "MANAGFIT_2026_06_NAC",
         "ges_link": "https://drive.google.com/file/d/1UbJlpbFctHlVGvU1FY43tluOxjBCreu_/view",
         "ges_dup": [],
         "ges_secundaria": false
@@ -29396,14 +29466,14 @@
         "ges_pregunta": "Mas alla de tu voto a presidente ¿Aprobas o desaprobas la gestion de Javier Milei en el gobierno nacional?",
         "ges_universo": "Personas residentes en Argentina de 16 a 75 anios (muestra no probabilistica por cuotas de sexo/edad/nivel educativo segun Censo 2022)",
         "ges_informe": "Monitoreo de la Opinion Publica - Informe Nacional (Junio)",
-        "ges_id_informe": "MANAGEMENTFIT_2026_06_NAC",
+        "ges_id_informe": "MANAGFIT_2026_06_NAC",
         "ges_link": "https://drive.google.com/file/d/1UbJlpbFctHlVGvU1FY43tluOxjBCreu_/view",
         "ges_dup": [],
         "ges_secundaria": false
       },
       {
         "cons": "Management & Fit",
-        "mes": "Oct-26",
+        "mes": "Sep-26",
         "panel": "fav",
         "campo_ini": "2026-09-14",
         "campo_fin": "2026-09-28",
@@ -29411,18 +29481,18 @@
         "motivo": "falta imagen positiva publicada en la ola; solo está aprobación",
         "ges_valor": 36.6,
         "ges_fila": 1576,
-        "ges_cat": "Positiva / Aprueba",
-        "ges_pregunta": "Aprobación de la gestión de Javier Milei",
-        "ges_universo": "No informado en el documento",
+        "ges_cat": "Aprueba",
+        "ges_pregunta": "Más allá de tu voto a presidente ¿Aprobás o desaprobás la gestión de Javier Milei en el gobierno nacional?",
+        "ges_universo": "Población residente en Argentina entre 16 y 75 años",
         "ges_informe": "Aprobación de la gestión de Javier Milei — Septiembre 2026 (publicado oct)",
-        "ges_id_informe": "MANAGFIT_2026_10_NAC",
-        "ges_link": "https://encuestas-argentinas.com/encuestas/",
+        "ges_id_informe": "MANAGFIT_2026_09_NAC",
+        "ges_link": "https://drive.google.com/file/d/10tkEAW3L4rKm2L9r02f6kQMDlrs8h1EG/view",
         "ges_dup": [],
-        "ges_secundaria": true
+        "ges_secundaria": false
       },
       {
         "cons": "Management & Fit",
-        "mes": "Oct-26",
+        "mes": "Sep-26",
         "panel": "des",
         "campo_ini": "2026-09-14",
         "campo_fin": "2026-09-28",
@@ -29430,14 +29500,14 @@
         "motivo": "falta imagen negativa publicada en la ola; solo está desaprobación",
         "ges_valor": 58.1,
         "ges_fila": 1205,
-        "ges_cat": "Negativa / Desaprueba",
-        "ges_pregunta": "Aprobación de la gestión de Javier Milei",
-        "ges_universo": "No informado en el documento",
+        "ges_cat": "Desaprueba",
+        "ges_pregunta": "Más allá de tu voto a presidente ¿Aprobás o desaprobás la gestión de Javier Milei en el gobierno nacional?",
+        "ges_universo": "Población residente en Argentina entre 16 y 75 años",
         "ges_informe": "Aprobación de la gestión de Javier Milei — Septiembre 2026 (publicado oct)",
-        "ges_id_informe": "MANAGFIT_2026_10_NAC",
-        "ges_link": "https://encuestas-argentinas.com/encuestas/",
+        "ges_id_informe": "MANAGFIT_2026_09_NAC",
+        "ges_link": "https://drive.google.com/file/d/10tkEAW3L4rKm2L9r02f6kQMDlrs8h1EG/view",
         "ges_dup": [],
-        "ges_secundaria": true
+        "ges_secundaria": false
       },
       {
         "cons": "Management & Fit",
@@ -30452,25 +30522,6 @@
         "estado": "incompleto",
         "motivo": "falta imagen positiva en esta ola; la publica otra medición del mismo mes sin campo coincidente (misma ola no confirmable)",
         "ges_valor": 35.0,
-        "ges_fila": 852,
-        "ges_cat": "Aprueba",
-        "ges_pregunta": "Aprobacion y desaprobacion de la gestion de Javier Milei (%)",
-        "ges_universo": "No informado en el documento",
-        "ges_informe": "Dato de la Semana - Milei se desconecto de sus votantes? (Septiembre 2026)",
-        "ges_id_informe": "QSOCIAL_2026_09_NAC",
-        "ges_link": "https://drive.google.com/file/d/1bzEtARgfUuYlM14rVGXP3t4nFvhrh5YJ/view",
-        "ges_dup": [],
-        "ges_secundaria": false
-      },
-      {
-        "cons": "QMonitor",
-        "mes": "Sep-26",
-        "panel": "fav",
-        "campo_ini": "",
-        "campo_fin": "",
-        "estado": "incompleto",
-        "motivo": "falta imagen positiva en esta ola; la publica otra medición del mismo mes sin campo coincidente (misma ola no confirmable)",
-        "ges_valor": 35.0,
         "ges_fila": 1611,
         "ges_cat": "Aprueba",
         "ges_pregunta": "¿Usted aprueba o desaprueba la tarea que está realizando Javier Milei como Presidente del país?",
@@ -30618,6 +30669,25 @@
         "ges_dup": [],
         "ges_secundaria": false,
         "gap": 5.0
+      },
+      {
+        "cons": "QSocial",
+        "mes": "Sep-26",
+        "panel": "fav",
+        "campo_ini": "",
+        "campo_fin": "",
+        "estado": "incompleto",
+        "motivo": "falta imagen positiva publicada en la ola; solo está aprobación",
+        "ges_valor": 35.0,
+        "ges_fila": 852,
+        "ges_cat": "Aprueba",
+        "ges_pregunta": "Aprobacion y desaprobacion de la gestion de Javier Milei (%)",
+        "ges_universo": "No informado en el documento",
+        "ges_informe": "Dato de la Semana - Milei se desconecto de sus votantes? (Septiembre 2026)",
+        "ges_id_informe": "QSOCIAL_2026_09_NAC",
+        "ges_link": "https://drive.google.com/file/d/1bzEtARgfUuYlM14rVGXP3t4nFvhrh5YJ/view",
+        "ges_dup": [],
+        "ges_secundaria": false
       },
       {
         "cons": "Reale Dalla Torre",
@@ -30791,7 +30861,7 @@
         "ges_pregunta": "¿Aprueba o desaprueba la gestión de Javier Milei? (serie como 'adhesión al rumbo')",
         "ges_universo": "Ciudadanos argentinos >16 años",
         "ges_informe": "Estudio de Opinión Nacional - Octubre 2026",
-        "ges_id_informe": "RDT_2026_10_NAC",
+        "ges_id_informe": "REALLEDALLATORRE_2026_10_NAC",
         "ges_link": "https://drive.google.com/file/d/1thu4zIYs1sLkULpQqXY2SIudpO99n8kG/view",
         "ges_dup": [],
         "ges_secundaria": false
@@ -30963,19 +31033,20 @@
         "campo_ini": "",
         "campo_fin": "",
         "estado": "excluido",
-        "motivo": "universo no acreditado en una o ambas medidas; no se equiparan universos vacíos",
+        "motivo": "Posible duplicado en la ola: identidad pendiente",
         "img_valor": 35.6,
-        "img_fila": 1559,
-        "img_cat": "Positiva (muy buena + buena)",
-        "img_pregunta": "Imagen política dirigentes (MB+B) vs (M+MM)",
-        "img_universo": "",
-        "img_informe": "Monitor de Opinión Pública - Octubre 2026",
+        "img_fila": 1583,
+        "img_cat": "Positiva",
+        "img_pregunta": "Análisis de imagen — Javier Milei (muy buena / buena / regular / mala / muy mala)",
+        "img_universo": "Personas residentes en Argentina, mayores de 16 años, con acceso a internet",
+        "img_informe": "Monitor de Opinión Pública — serie de imagen (informe de octubre)",
         "img_id_informe": "ZENTRIX_2026_05_NAC",
         "img_link": "https://drive.google.com/file/d/1KH2QATvGsehaEKBh3fDuLXtb5S93qEWx/view",
-        "img_dup": [
-          1583
-        ],
+        "img_dup": [],
         "img_secundaria": false,
+        "img_posibles": [
+          1559
+        ],
         "ges_valor": 32.2,
         "ges_fila": 2281,
         "ges_cat": "Apruebo",
@@ -31023,19 +31094,20 @@
         "campo_ini": "",
         "campo_fin": "",
         "estado": "excluido",
-        "motivo": "universo no acreditado en una o ambas medidas; no se equiparan universos vacíos",
+        "motivo": "Posible duplicado en la ola: identidad pendiente",
         "img_valor": 33.8,
-        "img_fila": 1560,
-        "img_cat": "Positiva (muy buena + buena)",
-        "img_pregunta": "Imagen política dirigentes (MB+B) vs (M+MM)",
-        "img_universo": "",
-        "img_informe": "Monitor de Opinión Pública - Octubre 2026",
+        "img_fila": 1584,
+        "img_cat": "Positiva",
+        "img_pregunta": "Análisis de imagen — Javier Milei (muy buena / buena / regular / mala / muy mala)",
+        "img_universo": "Personas residentes en Argentina, mayores de 16 años, con acceso a internet",
+        "img_informe": "Monitor de Opinión Pública — serie de imagen (informe de octubre)",
         "img_id_informe": "ZENTRIX_2026_06_NAC",
         "img_link": "https://drive.google.com/file/d/1KH2QATvGsehaEKBh3fDuLXtb5S93qEWx/view",
-        "img_dup": [
-          1584
-        ],
+        "img_dup": [],
         "img_secundaria": false,
+        "img_posibles": [
+          1560
+        ],
         "ges_valor": 33.2,
         "ges_fila": 2283,
         "ges_cat": "Apruebo",
@@ -31084,19 +31156,20 @@
         "campo_ini": "",
         "campo_fin": "",
         "estado": "excluido",
-        "motivo": "universo no acreditado en una o ambas medidas; no se equiparan universos vacíos",
+        "motivo": "Posible duplicado en la ola: identidad pendiente",
         "img_valor": 30.9,
-        "img_fila": 1561,
-        "img_cat": "Positiva (muy buena + buena)",
-        "img_pregunta": "Imagen política dirigentes (MB+B) vs (M+MM)",
-        "img_universo": "",
-        "img_informe": "Monitor de Opinión Pública - Octubre 2026",
+        "img_fila": 1585,
+        "img_cat": "Positiva",
+        "img_pregunta": "Análisis de imagen — Javier Milei (muy buena / buena / regular / mala / muy mala)",
+        "img_universo": "Personas residentes en Argentina, mayores de 16 años, con acceso a internet",
+        "img_informe": "Monitor de Opinión Pública — serie de imagen (informe de octubre)",
         "img_id_informe": "ZENTRIX_2026_07_NAC",
         "img_link": "https://drive.google.com/file/d/1KH2QATvGsehaEKBh3fDuLXtb5S93qEWx/view",
-        "img_dup": [
-          1585
-        ],
+        "img_dup": [],
         "img_secundaria": false,
+        "img_posibles": [
+          1561
+        ],
         "ges_valor": 31.4,
         "ges_fila": 2285,
         "ges_cat": "Apruebo",
@@ -31145,19 +31218,20 @@
         "campo_ini": "",
         "campo_fin": "",
         "estado": "excluido",
-        "motivo": "universo no acreditado en una o ambas medidas; no se equiparan universos vacíos",
+        "motivo": "Posible duplicado en la ola: identidad pendiente",
         "img_valor": 32.7,
-        "img_fila": 1562,
-        "img_cat": "Positiva (muy buena + buena)",
-        "img_pregunta": "Imagen política dirigentes (MB+B) vs (M+MM)",
-        "img_universo": "",
-        "img_informe": "Monitor de Opinión Pública - Octubre 2026",
+        "img_fila": 1586,
+        "img_cat": "Positiva",
+        "img_pregunta": "Análisis de imagen — Javier Milei (muy buena / buena / regular / mala / muy mala)",
+        "img_universo": "Personas residentes en Argentina, mayores de 16 años, con acceso a internet",
+        "img_informe": "Monitor de Opinión Pública — serie de imagen (informe de octubre)",
         "img_id_informe": "ZENTRIX_2026_08_NAC",
         "img_link": "https://drive.google.com/file/d/1KH2QATvGsehaEKBh3fDuLXtb5S93qEWx/view",
-        "img_dup": [
-          1586
-        ],
+        "img_dup": [],
         "img_secundaria": false,
+        "img_posibles": [
+          1562
+        ],
         "ges_valor": 32.2,
         "ges_fila": 2287,
         "ges_cat": "Apruebo",
@@ -31206,19 +31280,20 @@
         "campo_ini": "",
         "campo_fin": "",
         "estado": "excluido",
-        "motivo": "universo no acreditado en una o ambas medidas; no se equiparan universos vacíos",
+        "motivo": "Posible duplicado en la ola: identidad pendiente",
         "img_valor": 34.9,
-        "img_fila": 1563,
-        "img_cat": "Positiva (muy buena + buena)",
-        "img_pregunta": "Imagen política dirigentes (MB+B) vs (M+MM)",
-        "img_universo": "",
-        "img_informe": "Monitor de Opinión Pública - Octubre 2026",
+        "img_fila": 1587,
+        "img_cat": "Positiva",
+        "img_pregunta": "Análisis de imagen — Javier Milei (muy buena / buena / regular / mala / muy mala)",
+        "img_universo": "Personas residentes en Argentina, mayores de 16 años, con acceso a internet",
+        "img_informe": "Monitor de Opinión Pública — serie de imagen (informe de octubre)",
         "img_id_informe": "ZENTRIX_2026_09_NAC",
         "img_link": "https://drive.google.com/file/d/1KH2QATvGsehaEKBh3fDuLXtb5S93qEWx/view",
-        "img_dup": [
-          1587
-        ],
+        "img_dup": [],
         "img_secundaria": false,
+        "img_posibles": [
+          1563
+        ],
         "ges_valor": 35.2,
         "ges_fila": 2289,
         "ges_cat": "Apruebo",
@@ -31558,7 +31633,7 @@
         "img_pregunta": "Ranking de imagen de los dirigentes. ¿Qué imagen tiene de Javier Milei? (muy buena + buena)",
         "img_universo": "Mayores de 16 años",
         "img_informe": "El Silencio de la Mayoría — Octubre 2026",
-        "img_id_informe": "ZUBAN_CORDOBA_2026_10_NAC",
+        "img_id_informe": "ZUBANCORDOBA_2026_10_NAC",
         "img_link": "https://drive.google.com/file/d/1pKNoWnAz0S1BsTZqZnbKKJGwshJLQzpQ/view",
         "img_dup": [],
         "img_secundaria": false,
@@ -31568,7 +31643,7 @@
         "ges_pregunta": "¿Aprobas o desaprobas la gestión del presidente Javier Milei?",
         "ges_universo": "Mayores de 16 años",
         "ges_informe": "El Silencio de la Mayoría — Octubre 2026",
-        "ges_id_informe": "ZUBAN_CORDOBA_2026_10_NAC",
+        "ges_id_informe": "ZUBANCORDOBA_2026_10_NAC",
         "ges_link": "https://drive.google.com/file/d/1pKNoWnAz0S1BsTZqZnbKKJGwshJLQzpQ/view",
         "ges_dup": [],
         "ges_secundaria": false,
@@ -31588,7 +31663,7 @@
         "img_pregunta": "Ranking de imagen de los dirigentes. ¿Qué imagen tiene de Javier Milei?",
         "img_universo": "Mayores de 16 años",
         "img_informe": "El Silencio de la Mayoría — Octubre 2026",
-        "img_id_informe": "ZUBAN_CORDOBA_2026_10_NAC",
+        "img_id_informe": "ZUBANCORDOBA_2026_10_NAC",
         "img_link": "https://drive.google.com/file/d/1pKNoWnAz0S1BsTZqZnbKKJGwshJLQzpQ/view",
         "img_dup": [],
         "img_secundaria": false,
@@ -31598,7 +31673,7 @@
         "ges_pregunta": "¿Aprobas o desaprobas la gestión del presidente Javier Milei?",
         "ges_universo": "Mayores de 16 años",
         "ges_informe": "El Silencio de la Mayoría — Octubre 2026",
-        "ges_id_informe": "ZUBAN_CORDOBA_2026_10_NAC",
+        "ges_id_informe": "ZUBANCORDOBA_2026_10_NAC",
         "ges_link": "https://drive.google.com/file/d/1pKNoWnAz0S1BsTZqZnbKKJGwshJLQzpQ/view",
         "ges_dup": [],
         "ges_secundaria": false,
@@ -31670,11 +31745,11 @@
   },
   "ECONO_PAIS_QMON": {
     "meses": [
-      "Sep-25",
-      "Oct-25",
-      "Nov-25",
-      "Dic-25",
-      "Ene-26",
+      "Sep-25*",
+      "Oct-25*",
+      "Nov-25*",
+      "Dic-25*",
+      "Ene-26*",
       "Feb-26",
       "Mar-26",
       "Abr-26",
@@ -31683,41 +31758,44 @@
       "Jul-26",
       "Ago-26",
       "Sep-26",
-      "Oct-26"
+      "Oct-26",
+      "Nov-26"
     ],
     "pos": [
-      25,
-      28,
-      30,
-      42,
-      31,
-      25,
-      19,
-      19,
+      25.0,
+      28.0,
+      30.0,
+      42.0,
+      31.0,
       null,
-      13,
-      11,
-      9,
-      13,
-      17
+      25.0,
+      19.0,
+      19.0,
+      null,
+      13.0,
+      11.0,
+      9.0,
+      13.0,
+      17.0
     ],
     "neg": [
-      50,
-      47,
-      43,
-      44,
-      37,
-      36,
-      48,
-      46,
+      50.0,
+      47.0,
+      43.0,
+      44.0,
+      37.0,
       null,
-      45,
-      45,
-      48,
-      50,
-      51
+      36.0,
+      48.0,
+      46.0,
+      null,
+      45.0,
+      45.0,
+      48.0,
+      50.0,
+      51.0
     ],
-    "fuente": "QMonitor (fuente secundaria · comparabilidad MEDIA)",
-    "rotulo": "Meses de CAMPO. sep-25 a abr-26: fuente secundaria (N2 2319–2334). jun a oct-26: informe de noviembre de QMonitor, p. 59 (fuente primaria); la lámina no incluye mayo. En las series por consultora del Monitor, QMonitor figura con el mes del informe (campo + 1)."
+    "fuente": "QMonitor · fuentes primarias y antecedentes secundarios no acreditados",
+    "rotulo": "Mes nominal de publicación de QMonitor para los informes primarios. * Antecedente secundario: mes registrado sin acreditar publicación, URL ni archivo de origen; no equivale a mes nominal ni habilita comparabilidad. Feb-26 y Jun-26 sin dato acreditado; no se imputan."
   }
 }
