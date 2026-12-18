@@ -27,6 +27,26 @@ class RadarDataTests(unittest.TestCase):
         self.assertEqual(self.D['GESTION']['Isasi']['aprob'][i], 42)
         self.assertEqual(self.D['GESTION']['Isasi']['desaprob'][i], 48)
 
+    def test_cruce_isasi_reutiliza_serie_principal(self):
+        for k, grupo, eje, campo in (
+            ('imgPos', 'IMG', 'MI', 'pos'),
+            ('imgNeg', 'IMG', 'MI', 'neg'),
+            ('gestAprob', 'GESTION', 'MG', 'aprob'),
+            ('gestDesaprob', 'GESTION', 'MG', 'desaprob'),
+        ):
+            self.assertEqual(self.D['CROSS'][k]['data'],
+                [self.D[grupo]['Isasi'][campo][self.D[eje].index(m)] for m in self.D['CROSS_MES']])
+        self.assertEqual(self.D['CROSS']['imgNeg']['data'], [44,44,46])
+        for mes in ('May-26','Sep-26'):
+            self.assertIsNone(self.D['IMG']['Isasi']['neg'][self.D['MI'].index(mes)])
+        self.assertTrue(any(t['ruta']=='IMG.Isasi.neg' and t['fila']=='297' for t in self.T))
+
+    def test_navegacion_imagen(self):
+        html=(ROOT/'index.html').read_text(encoding='utf-8')
+        for id_ in ('imagenPositiva','imagenNegativa','imagenGestion','imagenIsasi','imagenVariacion','parModulo','imagenHallazgos','imagenFuentes','imagenInicio'):
+            self.assertIn('id="'+id_+'"', html)
+            self.assertIn("irImagen('"+id_+"')", html)
+
     def test_valores_oct_nov_trazados(self):
         trazados = {(t['ruta'], t['mes']) for t in self.T if t['estado'] != 'retirado'}
         for grupo, eje, campos in (('IMG', 'MI', ('pos', 'neg')), ('GESTION', 'MG', ('aprob', 'desaprob')), ('CONS', 'MV', ('lla', 'pj'))):

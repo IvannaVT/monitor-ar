@@ -225,8 +225,16 @@ def construir():
         poner(c['ruta'], c['eje'], c['mes'], c['valor'], {'modulo': c['modulo'], 'base': 'corrección documentada', 'fila': '',
                                                          'consultora': 'Isasi-Burdman', 'file_id': '1Phw7mb5Dy9q7of8G-5wbfxUqy2lwxKgT',
                                                          'nota': c['motivo'] + ' Fuente: ' + c['fuente']})
-    D['CROSS']['gestAprob']['label'] = 'Aprobación gestión (Isasi-Burdman) ↓'
-    D['CROSS']['gestDesaprob']['label'] = 'Desaprobación gestión (Isasi-Burdman) →'
+    # Las vistas cruzadas reutilizan las series canónicas, sin crear nuevas observaciones.
+    # Se conserva el intervalo histórico común y la trazabilidad de las fuentes.
+    for clave, grupo, eje, campo, etiqueta in (
+        ('imgPos', 'IMG', 'MI', 'pos', 'Imagen positiva'),
+        ('imgNeg', 'IMG', 'MI', 'neg', 'Imagen negativa'),
+        ('gestAprob', 'GESTION', 'MG', 'aprob', 'Aprobación de gestión'),
+        ('gestDesaprob', 'GESTION', 'MG', 'desaprob', 'Desaprobación de gestión'),
+    ):
+        D['CROSS'][clave]['data'] = [D[grupo]['Isasi'][campo][D[eje].index(m)] for m in D['CROSS_MES']]
+        D['CROSS'][clave]['label'] = etiqueta
 
     # 6. derivados
     D['BRECHA'] = []
