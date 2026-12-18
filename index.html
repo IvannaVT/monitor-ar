@@ -428,7 +428,7 @@ footer a{color:var(--accent)}
     <p class="source" id="srcICCICG"></p>
   </div>
   <div class="chart-wrap">
-    <div class="chart-head"><div><h3>Cómo se evalúa la economía del país · QMonitor</h3><p>Sep-25 → Oct-26 por mes de campo · positiva y negativa · <strong>hasta abr-26 fuente secundaria · comparabilidad MEDIA</strong></p></div></div>
+    <div class="chart-head"><div><h3>Cómo se evalúa la economía del país · QMonitor</h3><p id="subEconoPaisQmon">Positiva y negativa · mes nominal del informe; * antecedente secundario sin mes acreditado</p></div></div>
     <div class="chart-box med"><canvas id="chartEconoPaisQmon"></canvas></div>
     <div class="legend" id="legendEconoPaisQmon"></div>
     <p class="source" id="srcEconoPaisQmon"></p>
@@ -640,7 +640,7 @@ footer a{color:var(--accent)}
       <div class="legend" id="legendPos"></div>
     </div>
   </div>
-  <p class="source" style="margin:-6px 0 16px">Las dos caras de la misma pregunta, al mismo nivel y en la misma escala de lectura: positiva y negativa de Milei cubren las mismas consultoras en el período. No se promedian entre sí ni con aprobación de gestión.</p>
+  <p class="source" style="margin:-6px 0 16px">Las dos caras de la misma pregunta, al mismo nivel y en la misma escala de lectura: positiva y negativa de Milei cubren las mismas consultoras en el período. No se promedian entre sí ni con aprobación de gestión. Giacobbe sep–nov: universo específico no informado en los informes; continuidad de imagen, sin habilitar pares.</p>
   <div class="mosaic">
     <div class="chart-wrap">
       <div class="chart-head">
@@ -1776,7 +1776,7 @@ function initTab(tab){
         }
       });
     })();
-    // ── Evaluación economía del país · QMonitor (fuente secundaria) ─
+    // ── Evaluación economía del país · QMonitor (mes nominal y antecedentes) ─
     (function(){
       if(!ECONO_PAIS_QMON) return;
       const ctx=document.getElementById('chartEconoPaisQmon');if(!ctx)return;
@@ -1803,6 +1803,8 @@ function initTab(tab){
         }
       });
       buildLegend('legendEconoPaisQmon','chartEconoPaisQmon',['Positiva','Negativa'],['var(--c2)','var(--c1)']);
+      const subEl=document.getElementById('subEconoPaisQmon');
+      if(subEl) subEl.textContent=ECONO_PAIS_QMON.meses[0]+' → '+ECONO_PAIS_QMON.meses[ECONO_PAIS_QMON.meses.length-1]+' · positiva y negativa · mes nominal del informe; * antecedente secundario sin mes acreditado';
       const srcEl=document.getElementById('srcEconoPaisQmon');
       if(srcEl) srcEl.textContent=ECONO_PAIS_QMON.rotulo;
     })();
@@ -2179,17 +2181,18 @@ function itemHTML(it){
 function renderUpd(){
   document.querySelectorAll('.upd-box').forEach(box=>{
     const tabX=box.dataset.upd;let html='';
-    ['Nov-26','Oct-26','Sep-26'].forEach(M=>{MES_SEL=M;html+=updHTML(box,tabX);});
+    const meses=tabX==='imagen'?['Dic-26','Nov-26','Oct-26','Sep-26']:['Nov-26','Oct-26','Sep-26'];
+    meses.forEach(M=>{MES_SEL=M;html+=updHTML(box,tabX);});
     box.innerHTML=html;
   });
 }
 function updHTML(box,tabX){
-    if(MES_SEL==='Nov-26'){const tab=box.dataset.upd,it=((UPD[tab]||{})['Nov-26']||[]).filter(i=>i.tipo!=='pendiente');
+    if(MES_SEL==='Nov-26'&&tabX!=='imagen'){const tab=box.dataset.upd,it=((UPD[tab]||{})['Nov-26']||[]).filter(i=>i.tipo!=='pendiente');
       const tabla=(EVOL[tab]||[]).reduce((a,g)=>a+g.filas.filter(f=>f.n===1&&f.celdas['Nov-26']).length,0);
       return (it.length||tabla)?`<p class="upd-nov">Noviembre 2026 · corte al 27/11: ${it.length} valor${it.length===1?'':'es'} ya en los gráficos de la sección${tabla?` · ${tabla} medición${tabla===1?'':'es'} única${tabla===1?'':'s'} en la tabla de abajo`:''} · publicaciones pendientes en el encabezado.</p>`:'';}
     const tab=box.dataset.upd,porMes=(UPD[tab]||{}),items=(porMes[MES_SEL]||[]);
     if(!items.length)return '';
-    const titulo=MES_SEL==='Nov-26'?'Noviembre 2026 · corte al 27/11':MES_SEL==='Oct-26'?'Octubre 2026':'Septiembre 2026 · valores cargados o corregidos en esta corrida';
+    const titulo=MES_SEL==='Dic-26'?'Diciembre 2026':MES_SEL==='Nov-26'?'Noviembre 2026':MES_SEL==='Oct-26'?'Octubre 2026':'Septiembre 2026 · valores cargados o corregidos en esta corrida';
     const orden={serie:0,puntual:1,pendiente:2};
     const ord=a=>a.slice().sort((a,b)=>(orden[a.tipo]-orden[b.tipo])||String(a.modulo).localeCompare(b.modulo)).map(itemHTML).join('');
     const vistos=new Set(),uno=items.filter(i=>{if(!i.secundaria)return true;const k=i.fila+'|'+i.mes+'|'+i.secundaria;if(vistos.has(k))return false;vistos.add(k);return true});
@@ -2375,11 +2378,11 @@ function renderTablaVar(){
     const last=r=>{let i=r.v.length-1;while(i>=0&&r.v[i]==null)i--;return i};
     filas.sort((a,b)=>last(b)-last(a)||(b.v[last(b)]-a.v[last(a)]));
     const body=filas.map(r=>{const idx=r.v.map((x,i)=>x!=null?i:-1).filter(i=>i>=0);
-      let d='⚪',cl='';if(idx.length>1){const dv=r.v[idx[idx.length-1]]-r.v[idx[idx.length-2]];const good=dv*sg>0;
+      let d='⚪',cl='';if(idx.length>1&&idx[idx.length-1]-idx[idx.length-2]===1){const dv=r.v[idx[idx.length-1]]-r.v[idx[idx.length-2]];const good=dv*sg>0;
         d=(dv>0?'+':dv<0?'−':'')+fmt(Math.abs(dv))+(dv===0?'':good?' 🟢':' 🔴');cl=dv===0?'':good?'up':'down';}
       return `<tr><td>${esc(r.c)}</td>${r.v.map((x,i)=>`<td class="num">${f1(x)}${r.st[i]?'*':''}</td>`).join('')}<td class="num ${cl}">${d}</td></tr>`}).join('');
-    const ult=filas.filter(r=>r.v[M.indexOf('Oct-26')]!=null||r.v[M.indexOf('Nov-26')]!=null).length;
-    return `<details class="det-var"${di===0?' open':''}><summary><b>${tit}</b> · ${filas.length} consultoras · ${ult} con dato oct–nov</summary>
+    const mesesRec=M.slice(M.includes('Dic-26')?-3:-2);const ult=filas.filter(r=>mesesRec.some(m=>r.v[M.indexOf(m)]!=null)).length;
+    return `<details class="det-var"${di===0?' open':''}><summary><b>${tit}</b> · ${filas.length} consultoras · ${ult} con dato ${esc(mesesRec[0].slice(0,3).toLowerCase())}–${esc(mesesRec.at(-1).slice(0,3).toLowerCase())}</summary>
       <div class="table-wrap"><table><thead><tr><th>Consultora</th>${M.map(m=>`<th>${m.slice(0,3)}</th>`).join('')}<th>Δ</th></tr></thead><tbody>${body}</tbody></table></div></details>`}).join('');
 }
 function renderSLEstudios(){
@@ -2522,7 +2525,7 @@ function renderEvol(){
 function secDe(ruta,mes){return (SECUNDARIA||[]).find(x=>x.ruta===ruta&&x.mes===mes);}
 function renderNotaSec(){
   const el=document.getElementById('notaSecBody');if(!el)return;const NS=(window.__NS=(typeof NOTA_SECUNDARIA!=='undefined'?NOTA_SECUNDARIA:[]));
-  el.innerHTML=`<p>Cuando falta un dato en una serie ya existente y no hay informe primario en Drive, se completa con una fuente secundaria autorizada (Parte XVI): monitorargy.com para indicadores económicos y encuestas-argentinas.com para encuestas. La fuente secundaria es solo la vía de localización: se cita el organismo o la consultora original y el dato lleva evidencia máxima MEDIA. Cuando el informe primario llega a Drive, lo reemplaza. Los gráficos no marcan estos valores; el detalle está acá y en la trazabilidad de cada sección.</p>
+  el.innerHTML=`<p>Cuando falta un dato en una serie ya existente y no hay informe primario en Drive, se completa con una fuente secundaria autorizada (Parte XVI): monitorargy.com para indicadores económicos, encuestas-argentinas.com y medios periodísticos identificables para encuestas. La fuente secundaria puede acreditar una edición nominal explícita cuando cumple las reglas metodológicas; se cita el organismo o consultora original y la evidencia es como máximo MEDIA. Cuando el informe primario llega a Drive, lo reemplaza. Los gráficos no marcan estos valores; el detalle está acá y en la trazabilidad de cada sección.</p>
   <div class="table-wrap"><table><thead><tr><th>Indicador</th><th>Mes</th><th class="num">Valor</th><th>Rótulo de origen</th><th>Base</th></tr></thead><tbody>${NS.map(x=>{const url=(x.rotulo.match(/https?:\/\/[^\s)]+/)||[''])[0];
     return `<tr><td>${esc(x.indicador)}</td><td>${esc(x.mes)}</td><td class="num">${fmt(x.valor)}</td><td>${esc(x.rotulo)}${url?` · <a href="${esc(url)}" target="_blank" rel="noopener">ver</a>`:''}</td><td>N2 fila ${esc(x.fila)}</td></tr>`}).join('')}</tbody></table></div>`;
 }
@@ -2542,11 +2545,12 @@ function renderCobertura(){
   const cel=(m,c)=>`${m} ${ic[c.estado]||''} ${c.n_fuentes?c.n_fuentes+' fuente'+(c.n_fuentes>1?'s':''):esc(c.estado)}`;
   const por={};(COBERTURA||[]).forEach(r=>{const t=TAB[r.seccion];if(t)(por[t]=por[t]||[]).push(r)});
   Object.entries(por).forEach(([t,rs])=>{const d=document.querySelector(`[data-fin="${t}"]`);if(!d)return;
-    const line=`<div class="cob-sec"><b>Cobertura oct–nov:</b> ${rs.map(r=>`${esc(r.seccion)} · ${cel('Oct',r['Oct-26'])} · ${cel('Nov',r['Nov-26'])}`).join(' &nbsp;|&nbsp; ')}</div>`;
+    const meses=['Oct-26','Nov-26','Dic-26'], disponibles=r=>meses.filter(m=>r[m]), rango=rs.some(r=>r['Dic-26'])?'oct–dic':'oct–nov';
+    const line=`<div class="cob-sec"><b>Cobertura ${rango}:</b> ${rs.map(r=>`${esc(r.seccion)} · ${disponibles(r).map(m=>cel(m.slice(0,3),r[m])).join(' · ')}`).join(' &nbsp;|&nbsp; ')}</div>`;
     d.insertAdjacentHTML('beforebegin',line);
-    const pend=rs.flatMap(r=>[...r['Oct-26'].pendiente.map(x=>'Oct · '+x),...r['Nov-26'].pendiente.map(x=>'Nov · '+x)]);
-    const fu=rs.map(r=>`${esc(r.seccion)}: ${esc([...new Set([...r['Oct-26'].fuentes,...r['Nov-26'].fuentes])].join(', ')||'—')}`);
-    d.querySelector('summary').insertAdjacentHTML('afterend',`<div class="cob-sec"><b>Fuentes oct–nov</b> — ${fu.join(' · ')}</div>${pend.length?`<div class="cob-sec"><b>Pendiente</b><ul style="margin:4px 0 6px 16px;padding:0">${pend.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`:''}`);});
+    const pend=rs.flatMap(r=>disponibles(r).flatMap(m=>r[m].pendiente.map(x=>m.slice(0,3)+' · '+x)));
+    const fu=rs.map(r=>`${esc(r.seccion)}: ${esc([...new Set(disponibles(r).flatMap(m=>r[m].fuentes))].join(', ')||'—')}`);
+    d.querySelector('summary').insertAdjacentHTML('afterend',`<div class="cob-sec"><b>Fuentes ${rango}</b> — ${fu.join(' · ')}</div>${pend.length?`<div class="cob-sec"><b>Pendiente</b><ul style="margin:4px 0 6px 16px;padding:0">${pend.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`:''}`);});
 }
 document.querySelectorAll('.mes-btn').forEach(b=>b.addEventListener('click',()=>{
   document.querySelectorAll('.mes-btn').forEach(x=>{x.classList.remove('active');x.setAttribute('aria-pressed','false')});

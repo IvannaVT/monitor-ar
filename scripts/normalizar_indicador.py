@@ -34,6 +34,8 @@ import unicodedata
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 DICC = RAIZ / 'data' / 'diccionario_indicadores.json'
+from estado_n2 import EstadoN2
+
 EXTRACTO = RAIZ / 'data' / 'bases' / 'nivel2_extracto_radar.tsv'
 
 
@@ -48,10 +50,26 @@ def _clave(s):
     return re.sub(r'[^A-Z]', '', s.upper())
 
 
+def canonico_informe(ident, dicc):
+    """Normaliza el prefijo de consultora; preserva el resto byte por byte."""
+    m = re.match(r'^(.*?)_(20\d{2})(?=_|$)', ident)
+    if not m:
+        return ident
+    pref = m.group(1)
+    if pref in dicc.get('id_informe_no_unificar', []):
+        return ident
+    for canon, variantes in dicc.get('familias_id_informe', {}).items():
+        if pref in variantes:
+            return canon + ident[m.end(1):]
+    return ident
+
+
 def confirma(token, consultoras_fila, alias=None):
     """¿El sufijo del ID se corresponde con la consultora que firma esas filas?"""
     if not consultoras_fila:
         return False
+    if token == 'UDESA':
+        return all('UDESA' in re.sub(r'[^A-Z]', '', unicodedata.normalize('NFKD', c or '').encode('ascii','ignore').decode().upper()) for c in consultoras_fila)
     t = _clave((alias or {}).get(token, token))
     return all(t and (t in _clave(c) or _clave(c).startswith(t[:6])) for c in consultoras_fila)
 
@@ -95,7 +113,7 @@ def main():
 
     filas = {}
     with io.open(EXTRACTO, encoding='utf-8') as f:
-        for r in csv.DictReader(f, delimiter='\t'):
+        for r in EstadoN2.cargar().sin_confirmados(csv.DictReader(f, delimiter='\t')):
             if r.get('id_indicador'):
                 filas.setdefault(r['id_indicador'], set()).add(r.get('consultora', ''))
 

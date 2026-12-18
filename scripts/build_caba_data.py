@@ -5,6 +5,7 @@ completa nada. Uso: python3 scripts/build_caba_data.py [--check]
 """
 import csv, json, sys
 from pathlib import Path
+from estado_n2 import EstadoN2
 
 ROOT = Path(__file__).resolve().parent.parent
 TSV = ROOT / 'data' / 'bases' / 'nivel2_extracto_caba.tsv'
@@ -14,8 +15,9 @@ VERIF = {2313, 2314, 2315}  # Oct espacio: cifras de N1, verificar categorías
 SEC = {2307, 2308, 2309}  # Oct: Larreta, García Moritán, Otro vía encuestas-argentinas.com (fuente original DC)
 
 rows = []
+estado_n2 = EstadoN2.cargar()
 with open(TSV, encoding='utf-8', newline='') as fh:
-    for r in csv.DictReader(fh, delimiter='\t'):
+    for r in estado_n2.sin_confirmados(csv.DictReader(fh, delimiter='\t')):
         r['fila'] = int(r['fila']); r['resultado'] = float(r['resultado'])
         import re as _re
         r['mes'] = MES[_re.search(r'_(2026_\d\d)', r['id_informe']).group(1)]
@@ -27,6 +29,7 @@ def get(mes, ind, cat, cons='DCCONSULTORES'):
     c = [r for r in rows if r['cons'] == cons and r['mes'] == mes and r['id_indicador'] == ind and r['categoria'].startswith(cat)]
     if len(c) != 1:
         raise SystemExit(f'{mes} {ind} {cat}: {len(c)} filas')
+    estado_n2.exigir_publicable(c[0]['fila'])
     return c[0]
 
 

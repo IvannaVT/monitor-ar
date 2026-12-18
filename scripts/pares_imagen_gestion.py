@@ -19,6 +19,7 @@ import re
 import unicodedata
 from collections import defaultdict
 from pathlib import Path
+from estado_n2 import EstadoN2, CONFIRMADO, POSIBLE
 
 ROOT = Path(__file__).resolve().parent.parent
 MESES = ['', 'Ene', 'Feb', 'Mar', 'Abr', 'May', 'Jun', 'Jul', 'Ago', 'Sep', 'Oct', 'Nov', 'Dic']
@@ -42,7 +43,14 @@ RE_ROL = [
 ]
 
 
-def canon(c):
+def canon(c, id_informe=''):
+    pref = id_informe.split('_202')[0]
+    if pref == 'PULSOCONSUMO':
+        return 'Pulso Consumo'
+    if pref == 'QSOCIAL':
+        return 'QSocial'
+    if pref == 'QMONITOR':
+        return 'QMonitor'
     u = unicodedata.normalize('NFKD', c).encode('ascii', 'ignore').decode().upper()
     for k, v in CANON:
         if k in u:
@@ -89,24 +97,27 @@ def a_mes(s):
     return int(m[1]) if m else None
 
 
-def cargar(path=None):
+def cargar(path=None, registro=None):
     path = path or ROOT / 'data' / 'bases' / 'nivel2_extracto_pares.tsv'
     with open(path, encoding='utf-8', newline='') as f:
-        return list(csv.DictReader(f, delimiter='\t'))
+        return (registro or EstadoN2.cargar()).sin_confirmados(csv.DictReader(f, delimiter='\t'))
 
 
 def construir_pares(filas, meses_eje):
     obs = []
     for r in filas:
+        if r.get('estado_duplicado') == CONFIRMADO:
+            continue
         rol = next((k for k, rx in RE_ROL if rx.match(r['id_indicador'])), None)
         if not rol:
             continue
-        o = dict(fila=int(r['fila']), rol=rol, cons=canon(r['consultora']), mes=a_mes(r['mes']),
+        o = dict(fila=int(r['fila']), rol=rol, cons=canon(r['consultora'], r['id_informe']), mes=a_mes(r['mes']),
                  ci=a_fecha(r['fecha_campo_inicio']), cf=a_fecha(r['fecha_campo_fin']),
                  val=a_num(r['resultado']), raw=r['resultado'], cat=r['categoria_respuesta'],
                  preg=r['pregunta_original'], univ=r['universo'], muestra=r['muestra'],
                  file=r['archivo_fuente_file_id'], link=r['link'], titulo=r['informe_titulo'],
-                 idinf=r['id_informe'].split(' | ')[0], iddic=r['id_indicador'])
+                 idinf=r['id_informe'].split(' | ')[0], iddic=r['id_indicador'], reserva=r.get('reserva_par', '') or ('Posible duplicado: identidad pendiente de resolución' if r.get('estado_duplicado') == POSIBLE else ''),
+                 estado_duplicado=r.get('estado_duplicado', 'ok'))
         obs.append(o)
     # ── olas ──
     olas = defaultdict(list)
@@ -133,12 +144,12 @@ def construir_pares(filas, meses_eje):
                 ola['conflictos'].append(f"{rol}: cifras discrepantes {sorted(vals)} (filas {[o['fila'] for o in num]})")
                 continue
             # preferida: con fuente en Drive y menor fila
-            num.sort(key=lambda o: (o['file'].startswith('No aplica'), o['fila']))
+            num.sort(key=lambda o: (o['estado_duplicado'] == POSIBLE, o['file'].startswith('No aplica'), o['fila']))
             p = num[0]
             ola['medidas'][rol] = dict(val=p['val'], fila=p['fila'], cat=p['cat'], preg=p['preg'], univ=p['univ'],
                                        file=p['file'], link=p['link'], titulo=p['titulo'], idinf=p['idinf'],
-                                       muestra=p['muestra'], filas_dup=[o['fila'] for o in num[1:]],
-                                       secundaria=p['file'].startswith('No aplica'))
+                                       muestra=p['muestra'], reserva=p['reserva'] or ('Posible duplicado en la ola: identidad pendiente' if any(o['estado_duplicado'] == POSIBLE for o in num) else ''), filas_dup=[o['fila'] for o in num[1:] if o['estado_duplicado'] != POSIBLE],
+                                       secundaria=p['file'].startswith('No aplica'), filas_posibles=[o['fila'] for o in num if o['estado_duplicado'] == POSIBLE])
         res_olas.append(ola)
     fechadas = defaultdict(list)
     for a in res_olas:
@@ -148,7 +159,7 @@ def construir_pares(filas, meses_eje):
     vivas = []
     for a in res_olas:
         rep = None
-        if a['sin_campo'] and a['medidas'] and not a['conflictos']:
+        if a['sin_campo'] and a['medidas'] and not a['conflictos'] and not any(m.get('reserva') for m in a['medidas'].values()):
             for b in fechadas[(a['cons'], a['mes'])]:
                 if all(r in b['medidas'] and abs(b['medidas'][r]['val'] - mm['val']) < 0.051 for r, mm in a['medidas'].items()):
                     rep = b
@@ -179,7 +190,14 @@ def construir_pares(filas, meses_eje):
                 ent['gestion'] = m[rg]
             if have_i and have_g:
                 ui, ug = norm_univ(m[ri]['univ']), norm_univ(m[rg]['univ'])
-                if ui != ug:
+                reserva = m[ri].get('reserva') or m[rg].get('reserva')
+                if reserva:
+                    ent['estado'] = 'excluido'
+                    ent['motivo'] = reserva
+                elif any(not u or 'no informado' in u or 'pendiente' in u or 'no consta' in u for u in (ui, ug)):
+                    ent['estado'] = 'excluido'
+                    ent['motivo'] = 'universo no acreditado en una o ambas medidas; no se equiparan universos vacíos'
+                elif ui != ug:
                     ent['estado'] = 'excluido'
                     ent['motivo'] = 'redacción de universo distinta entre imagen y gestión (verificar en el informe): «%s» vs «%s»' % (m[ri]['univ'], m[rg]['univ'])
                 else:
@@ -219,6 +237,10 @@ def construir_pares(filas, meses_eje):
                 ex, ey = estado.get((cons, x['mes'], x['ci'], panel, _clave(x))), estado.get((cons, y['mes'], y['ci'], panel, _clave(y)))
                 if not (ex and ey and ex['estado'] == 'incluido' and ey['estado'] == 'incluido'):
                     # cambio entre olas consecutivas sin par completo: no se calcula
+                    continue
+                # No tratar un salto de mes como variación mensual.
+                if x['mes'] is None or y['mes'] is None or y['mes'] - x['mes'] not in (0, 1):
+                    cambios_excl.append(dict(cons=cons, panel=panel, desde=_etq(x), hasta=_etq(y), motivo='meses no consecutivos'))
                     continue
                 cambios.append(_cambio(cons, panel, x, y, ri, rg))
             # cambios que saltean una ola intermedia sin par
@@ -322,6 +344,8 @@ def bloque(filas, meses_eje):
                             pref + '_pregunta': m['preg'], pref + '_universo': m['univ'], pref + '_informe': m['titulo'],
                             pref + '_id_informe': m['idinf'], pref + '_link': m['link'], pref + '_dup': m['filas_dup'],
                             pref + '_secundaria': m['secundaria']})
+                if m['filas_posibles']:
+                    ent[pref + '_posibles'] = m['filas_posibles']
         if 'gap' in e:
             ent['gap'] = e['gap']
         audit.append(ent)
@@ -358,7 +382,7 @@ def bloque(filas, meses_eje):
                 reglas=['Ola = misma consultora, mismo mes enunciado y mismas fechas de campo; sin fecha de campo solo se agrupa dentro del mismo archivo fuente.',
                         'Par favorable = imagen positiva + aprobación; par desfavorable = imagen negativa + desaprobación; se evalúan por separado.',
                         'Se usa la desaprobación publicada; si no figura, el par queda incompleto (no se completa por diferencia).',
-                        'Universo con redacción distinta entre ambas preguntas: el par se excluye hasta verificar en el informe.',
+                        'Universo no acreditado, vacío o con redacción distinta: el par se excluye hasta acreditar equivalencia. Las excepciones de continuidad no habilitan pares.',
                         'Cambio = diferencia entre dos olas consecutivas de la misma consultora con par completo; si entre ellas hay una ola con alguna medida sin par, se excluye.',
                         'Brecha = gestión − imagen en puntos porcentuales (favorable: aprobación − positiva; desfavorable: desaprobación − negativa).'],
                 fuente='data/bases/nivel2_extracto_pares.tsv')

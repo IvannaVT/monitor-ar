@@ -167,3 +167,156 @@ def test_fuente_secundaria_rotulada():
     for it in sec:
         assert it['secundaria'].startswith('FUENTE SECUNDARIA · ')
         assert 'consultado 2026-' in it['secundaria'] and 'fuente original:' in it['secundaria']
+
+
+class LoteOpinion17DicTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.D = json.loads((ROOT/'data/radar_data.json').read_text())
+        cls.M = json.loads((ROOT/'data/radar_mapping.json').read_text())
+        with (ROOT/'data/radar_trazabilidad.csv').open(encoding='utf-8') as f:
+            cls.T = list(csv.DictReader(f))
+        with (ROOT/'data/bases/lote_opinion_2026-12-17.tsv').open(encoding='utf-8') as f:
+            cls.A = {r['fila']:r for r in csv.DictReader(f,delimiter='\t')}
+    def test_nuevas_olas_y_trazabilidad(self):
+        for grupo, eje, nombre, campo, mes, valor, fila in (
+            ('IMG','MI','Proyección','pos','Dic-26',37.8,2661),
+            ('IMG','MI','Proyección','neg','Dic-26',57.5,2662),
+            ('GESTION','MG','Proyección','aprob','Dic-26',37.4,2657),
+            ('GESTION','MG','Proyección','desaprob','Dic-26',57.2,2658),
+            ('IMG','MI','ESPOP','pos','Dic-26',34,2663),
+            ('IMG','MI','ESPOP','neg','Dic-26',60,2664),
+            ('GESTION','MG','ESPOP','aprob','Dic-26',35,2665),
+            ('GESTION','MG','ESPOP','desaprob','Dic-26',61,2666),
+            ('GESTION','MG','Isasi','aprob','Sep-26',43,2653),
+            ('GESTION','MG','Isasi','desaprob','Sep-26',49,2659),
+        ):
+            self.assertEqual(self.D[grupo][nombre][campo][self.D[eje].index(mes)],valor)
+            t=[t for t in self.T if t['ruta']==f'{grupo}.{nombre}.{campo}' and t['mes']==mes]
+            self.assertEqual([x['fila'] for x in t],[str(fila)])
+    def test_cierre_18_12_giacobbe_y_management_fit(self):
+        for campo, valor, fila in [('pos',33.5,2645),('neg',56.5,2646)]:
+            self.assertEqual(self.D['IMG']['Giacobbe'][campo][self.D['MI'].index('Nov-26')],valor)
+            tr=[x for x in self.T if x['fila']==str(fila) and x['ruta']==f'IMG.Giacobbe.{campo}']
+            self.assertEqual(len(tr),1)
+            self.assertIn('Universo específico no informado',tr[0]['nota'])
+        for campo,valor in [('aprob',36.6),('desaprob',58.1)]:
+            self.assertEqual(self.D['GESTION']['M&F'][campo][self.D['MG'].index('Sep-26')],valor)
+            self.assertIsNone(self.D['GESTION']['M&F'][campo][self.D['MG'].index('Oct-26')])
+        self.assertFalse(any(p['cons']=='Giacobbe' and p['mes'] in ('Sep-26','Oct-26','Nov-26') for p in self.D['PARES']['pares']))
+    def test_cierre_18_12_reservas_zuban_y_isasi(self):
+        for f in ('2654','2655','2656'):
+            self.assertEqual(self.A[f]['mes'],'12')
+            self.assertEqual(self.A[f]['comparabilidad'],'MEDIA')
+            self.assertTrue(self.A[f]['url'].startswith('https://misionesonline.net/'))
+            self.assertFalse(any(t['fila']==f for t in self.T))
+        self.assertFalse(any(t['fila'] in [str(f) for f in range(2329,2335)] for t in self.T))
+
+    def test_duplicado_y_cortes_no_elegibles(self):
+        self.assertFalse(any(t['fila']=='2478' for t in self.T))
+        self.assertTrue(any(t['fila']=='2525' and t['ruta']=='GESTION.Proyección.aprob' for t in self.T))
+        for t in self.T:
+            self.assertNotIn(t['fila'],list(map(str,range(2667,2676))))
+        self.assertFalse(any(p['fila_img']==2478 or p['fila_ges']==2478 for p in self.D['PARES']['pares']))
+        self.assertFalse(any(p['cons']=='Isasi-Burdman' and p['mes']=='Sep-26' for p in self.D['PARES']['pares']))
+        self.assertFalse(any(p['cons']=='ESPOP (UdeSA)' and p['mes']=='Nov-26' for p in self.D['PARES']['pares']))
+        self.assertFalse(any(p['cons']=='Haime' for p in self.D['PARES']['pares']))
+    def test_secundarias_y_salvedades(self):
+        for fila in (2653,2659,2657,2658,2661,2662,2526,2527,2528,2529):
+            self.assertEqual(self.A[str(fila)]['comparabilidad'],'MEDIA')
+            self.assertTrue(any(str(t['fila'])==str(fila) and t['rotulo'].startswith('FUENTE SECUNDARIA · ') for t in self.D['SECUNDARIA']))
+        self.assertFalse(any(t['fila'] in ['2660','2676','2677'] for t in self.T))
+        for p in self.D['PARES']['pares']:
+            if p['cons']=='Proyección' and p['mes']=='Dic-26':
+                self.assertAlmostEqual(p['gap'],p['gestion']-p['imagen'],places=1)
+        self.assertTrue(any(r['seccion']=='Imagen Milei' and 'Dic-26' in r for r in self.D['COBERTURA']))
+        gest=next(r for r in self.D['COBERTURA'] if r['seccion']=='Gestión nacional')
+        self.assertEqual(sum(x.startswith('Proyección') for x in gest['Oct-26']['fuentes']),1)
+    def test_contrato_rechaza_duplicado_y_salto(self):
+        import copy
+        sys.path.insert(0,str(ROOT/'scripts'))
+        from validar_lote_opinion import validar
+        with (ROOT/'data/bases/nivel2_extracto_radar.tsv').open() as f:n2={r['fila']:r for r in csv.DictReader(f,delimiter='\t')}
+        cfg=copy.deepcopy(self.M);cfg['lote_opinion']['series'][0]['filas']=[1138,2661]
+        with self.assertRaises(ValueError): validar(cfg,n2,list(self.A.values()))
+        cfg=copy.deepcopy(self.M);cfg['asignaciones'].append({'ruta':'GESTION.Proyección.aprob','fila':2478})
+        with self.assertRaises(ValueError): validar(cfg,n2,list(self.A.values()))
+        cfg=copy.deepcopy(self.M);cfg['lote_opinion']['excepciones'].pop('Isasi_sep')
+        with self.assertRaises(ValueError): validar(cfg,n2,list(self.A.values()))
+    def test_dc_escala_corte_aislado(self):
+        for g in self.M['evolucion']:
+            for f in g['filas']:
+                if any(x.get('fila') in range(2421,2439) for x in f['celdas']):
+                    self.assertEqual(len(f['celdas']),1)
+                    self.assertIn('escala',f['nota'])
+
+class ControlEstructuradoN2Tests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        sys.path.insert(0, str(ROOT/'scripts'))
+        from estado_n2 import EstadoN2
+        cls.reg = EstadoN2.cargar()
+
+    def test_marcas_vigentes_y_principales(self):
+        from estado_n2 import CONFIRMADO, POSIBLE, OK
+        confirmed = {382:1579, 972:471, 998:296, 999:298, 1000:297, 1002:299,
+                     1003:300, 1008:301, 1009:303, 1010:302, 1012:304, 1013:305,
+                     1219:1086, 1220:1087, 1221:1088, 1222:1089, 1223:1090, 1224:1091,
+                     1228:1150, 1230:1152, 1232:1156, 1233:1112, 1234:1114,
+                     1235:1116, 1236:1119, 1237:1124, 1238:1127, 1259:1178,
+                     1566:1578, 1567:1580, 1568:1588, 2377:1950, 2478:2525}
+        possible = {1559:1583, 1560:1584, 1561:1585, 1562:1586, 1563:1587, 1564:1581, 1565:1582}
+        for group, state in ((confirmed, CONFIRMADO),(possible, POSIBLE)):
+            for f, p in group.items():
+                self.assertEqual(self.reg.estado(f)['estado_fila'], state)
+                self.assertEqual(self.reg.estado(f)['duplicado_de'],self.reg.estado(p)['id_registro'])
+                with self.assertRaises(ValueError):
+                    self.reg.exigir_publicable(f)
+        for f in (1001,1004,1005,1006,1007,1011,1950,2525):
+            self.assertEqual(self.reg.exigir_publicable(f)['estado_fila'], OK)
+        filas=[{'fila':str(f),'id_registro':self.reg.estado(f)['id_registro']} for f in [*confirmed,*possible,1001]]
+        self.assertEqual(len(self.reg.sin_confirmados(filas)),len(possible)+1)
+
+    def test_fail_closed_y_referencia_estable(self):
+        from estado_n2 import EstadoN2
+        with self.assertRaises(ValueError):
+            self.reg.anotar([{'fila':'998','id_registro':'N2-000296'}])
+        with self.assertRaises(ValueError):
+            self.reg.anotar([{'fila':'998'}])
+        with self.assertRaises(ValueError):
+            self.reg.estado(99999999)
+        with self.assertRaises(ValueError):
+            EstadoN2([{'fila':'2','id_registro':'A','estado_fila':'duplicado_confirmado','duplicado_de':'A'}])
+
+    def test_diccionario_informe_y_excepciones(self):
+        from normalizar_indicador import cargar, canonico_informe, canonico
+        d=cargar()
+        self.assertEqual(len(d['familias_id_informe']),13)
+        for canon, aliases in d['familias_id_informe'].items():
+            for a in aliases:
+                self.assertEqual(canonico_informe(a+'_2026_07_NAC_EMBEBIDO',d),canon+'_2026_07_NAC_EMBEBIDO')
+        for x in ('QSOCIAL_2026_11_NAC','QMONITOR_2026_11_NAC','PULSOCONSUMO_2026_10_NAC','PROYECCION_2026_07_NAC_EMBEBIDO'):
+            self.assertEqual(canonico_informe(x,d),x)
+        for suf, nombre in (('UDESA','ESPOP (UdeSA)'),('GIACOBBE','Giacobbe & Asociados')):
+            for cat in ('POSITIVA','NEGATIVA','REGULAR','NS'):
+                self.assertEqual(canonico(f'IMG_MILEI_{cat}_{suf}',d,[nombre])[0],f'IMG_MILEI_{cat}')
+        self.assertEqual(canonico('GESTION_NAC_APROBACION_UDESA',d,['UDESA ESPOP'])[0],'GESTION_NACIONAL_APROBACION')
+        self.assertEqual(canonico('IMG_MILEI_POSITIVA_UDESA',d,['Giacobbe'])[0],'IMG_MILEI_POSITIVA_UDESA')
+        from pares_imagen_gestion import canon
+        self.assertNotEqual(canon('Pulso Research','PULSOCONSUMO_2026_10_NAC'),canon('Pulso Research','PULSORESEARCH_2026_10_NAC'))
+
+    def test_generadores_no_consumen_duplicados(self):
+        from build_radar_data import construir
+        D,T=construir()
+        for r in T:
+            if r.get('base')=='nivel2_indicadores' and r.get('fila'):
+                self.reg.exigir_publicable(r['fila'])
+        for r in D['PARES']['pares']:
+            self.reg.exigir_publicable(r['fila_img'])
+            self.reg.exigir_publicable(r['fila_ges'])
+        for r in D['PARES']['cambios']:
+            for k,v in r.items():
+                if k.startswith('fila_'):
+                    self.reg.exigir_publicable(v)
+        self.assertFalse(any(str(r.get('fila'))=='2377' for r in T))
+        self.assertTrue(any(str(r.get('fila'))=='1950' for r in T))

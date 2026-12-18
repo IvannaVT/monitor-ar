@@ -1,12 +1,25 @@
 {
   "_descripcion": "Especificación de qué fila de las bases alimenta cada celda del Radar. No contiene valores: build_radar_data.py los lee de data/bases/*.tsv (extractos de base_maestra_2026 y nivel2_indicadores). Las filas son números de fila de Google Sheets.",
   "corte": {
-    "fecha": "2026-12-16",
+    "fecha": "2026-12-18",
     "mes_parcial": "Nov-26",
-    "etiqueta": "Actualizado al 16 de diciembre de 2026 · corte al 16/12/2026",
+    "etiqueta": "Actualizado al 18 de diciembre de 2026 · corte al 18/12/2026",
     "base_publicada": "b43fcb8 (index.html publicado en ivannavt.github.io/monitor-ar)"
   },
-  "extender_ejes_diciembre": {"MI": {"mes": "Dic-26", "grupos": ["IMG"]}, "MG": {"mes": "Dic-26", "grupos": ["GESTION"]}},
+  "extender_ejes_diciembre": {
+    "MI": {
+      "mes": "Dic-26",
+      "grupos": [
+        "IMG"
+      ]
+    },
+    "MG": {
+      "mes": "Dic-26",
+      "grupos": [
+        "GESTION"
+      ]
+    }
+  },
   "extender_ejes": {
     "MINFL": {
       "mes": "Nov-26",
@@ -689,14 +702,14 @@
       "ruta": "IMG.Giacobbe.neg",
       "eje": "MI",
       "fila": 1206,
-      "nota": "Informe primario Giacobbe octubre (PDF Drive 1AY_KfEN, p. 2). Corrige 56 → 56,8."
+      "nota": "Informe primario Giacobbe octubre (PDF Drive 1AY_KfEN, p. 2). Corrige 56 → 56,8. Universo específico no informado en el documento; no se habilitan pares."
     },
     {
       "modulo": "Imagen Milei",
       "ruta": "IMG.Giacobbe.pos",
       "eje": "MI",
       "fila": 1573,
-      "nota": "Informe primario Giacobbe octubre (PDF Drive 1AY_KfEN, p. 2), campo 28/10–2/11/2026, 2.500 casos. Reemplaza la carga inicial de EncuestAR (36)."
+      "nota": "Informe primario Giacobbe octubre (PDF Drive 1AY_KfEN, p. 2), campo 28/10–2/11/2026, 2.500 casos. Reemplaza la carga inicial de EncuestAR (36). Universo específico no informado en el documento; no se habilitan pares."
     },
     {
       "modulo": "Imagen Milei",
@@ -857,16 +870,14 @@
       "ruta": "GESTION.M&F.desaprob",
       "eje": "MG",
       "fila": 1205,
-      "nota": "mes 10 según la base: se aplica la fecha indicada por el informe/publicación de la consultora (criterio confirmado 11/11); campo en septiembre",
-      "rotulo": "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (registro sin URL propia; hilo X: https://x.com/_EncuestAR_/status/2109835471689777618) · consultado 2026-11-17 · fuente original: Management & Fit"
+      "nota": "Informe primario Management & Fit septiembre; campo 14–28/9, 2.600 efectivos, universo Argentina 16–75. Excepción temporal autorizada por Ivanna (solo esta ola). No habilita continuidad."
     },
     {
       "modulo": "Gestión nacional",
       "ruta": "GESTION.M&F.aprob",
       "eje": "MG",
-      "nota": "mes 10 según la base (criterio confirmado 11/11); campo en septiembre. Fuente secundaria; universo no acreditado.",
-      "fila": 1576,
-      "rotulo": "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (registro sin URL propia; hilo X: https://x.com/_EncuestAR_/status/2109835471689777618) · consultado 2026-11-17 · fuente original: Management & Fit"
+      "nota": "Informe primario Management & Fit septiembre; campo 14–28/9, 2.600 efectivos, universo Argentina 16–75. Excepción temporal autorizada por Ivanna (solo esta ola). No habilita continuidad.",
+      "fila": 1576
     },
     {
       "modulo": "Gestión nacional",
@@ -1671,14 +1682,14 @@
       "ruta": "IMG.Giacobbe.pos",
       "eje": "MI",
       "fila": 2152,
-      "nota": "Completa el hueco de septiembre. Informe Público de Giacobbe de septiembre (PDF Drive 1QsRUsN7, p. 2), campo 30/09–05/10/2026: positiva 36,0 / regular 6,9 / negativa 56,0."
+      "nota": "Completa el hueco de septiembre. Informe Público de Giacobbe de septiembre (PDF Drive 1QsRUsN7, p. 2), campo 30/09–05/10/2026: positiva 36,0 / regular 6,9 / negativa 56,0. Universo específico no informado en el documento; no se habilitan pares."
     },
     {
       "modulo": "Imagen Milei",
       "ruta": "IMG.Giacobbe.neg",
       "eje": "MI",
       "fila": 2154,
-      "nota": "Informe Público de Giacobbe de septiembre (PDF Drive 1QsRUsN7, p. 2): 56,0 − 55,7 (agosto) = +0,3 p.p."
+      "nota": "Informe Público de Giacobbe de septiembre (PDF Drive 1QsRUsN7, p. 2): 56,0 − 55,7 (agosto) = +0,3 p.p. Universo específico no informado en el documento; no se habilitan pares."
     },
     {
       "modulo": "Gestión nacional",
@@ -2595,8 +2606,8 @@
       "modulo": "Gestión nacional",
       "ruta": "GESTION.Proyección.aprob",
       "eje": "MG",
-      "fila": 2478,
-      "nota": "Lectura visual del informe original."
+      "fila": 2525,
+      "nota": "Fila primaria de la ola de octubre (p.12). N2 2478 duplicado confirmado, excluido. Mes nominal acreditado: octubre."
     },
     {
       "modulo": "Imagen Milei",
@@ -2613,28 +2624,181 @@
       "fila": 2486,
       "rotulo": "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (ficha del 04/09/2026, registro sin URL propia en el listado) · consultado 2026-12-14 · fuente original: RDT Consultores",
       "nota": "Campo del 21 al 24 de agosto de 2026. Sin informe primario en Drive."
-    }
-  ],
-  "retiros": [],
-  "correcciones_documentadas": [
+    },
+    {
+      "modulo": "Imagen Milei",
+      "ruta": "IMG.Proyección.pos",
+      "eje": "MI",
+      "fila": 2661,
+      "nota": "Medición nacional de diciembre identificada expresamente por Diario Junio (16/12); evidencia MEDIA. Misma serie y categorías de evaluación (muy bueno + bueno / malo + muy malo); literal de gestión no informado. No completar NS por diferencia.",
+      "rotulo": "FUENTE SECUNDARIA · Diario Junio · https://www.diariojunio.com.ar/166953_encuesta-como-cambio-la-imagen-de-milei-y-kicillof-entre-noviembre-y-diciembre-de-cara-a-las-elecciones-2027/ · difundido 2026-12-16 · consultado 2026-12-17 · fuente original: Proyección Consultores"
+    },
+    {
+      "modulo": "Imagen Milei",
+      "ruta": "IMG.Proyección.neg",
+      "eje": "MI",
+      "fila": 2662,
+      "nota": "Medición nacional de diciembre identificada expresamente por Diario Junio (16/12); evidencia MEDIA. Misma serie y categorías de evaluación (muy bueno + bueno / malo + muy malo); literal de gestión no informado. No completar NS por diferencia.",
+      "rotulo": "FUENTE SECUNDARIA · Diario Junio · https://www.diariojunio.com.ar/166953_encuesta-como-cambio-la-imagen-de-milei-y-kicillof-entre-noviembre-y-diciembre-de-cara-a-las-elecciones-2027/ · difundido 2026-12-16 · consultado 2026-12-17 · fuente original: Proyección Consultores"
+    },
+    {
+      "modulo": "Gestión nacional",
+      "ruta": "GESTION.Proyección.aprob",
+      "eje": "MG",
+      "fila": 2657,
+      "nota": "Medición nacional de diciembre identificada expresamente por Diario Junio (16/12); evidencia MEDIA. Misma serie y categorías de evaluación (muy bueno + bueno / malo + muy malo); literal de gestión no informado. No completar NS por diferencia.",
+      "rotulo": "FUENTE SECUNDARIA · Diario Junio · https://www.diariojunio.com.ar/166953_encuesta-como-cambio-la-imagen-de-milei-y-kicillof-entre-noviembre-y-diciembre-de-cara-a-las-elecciones-2027/ · difundido 2026-12-16 · consultado 2026-12-17 · fuente original: Proyección Consultores"
+    },
+    {
+      "modulo": "Gestión nacional",
+      "ruta": "GESTION.Proyección.desaprob",
+      "eje": "MG",
+      "fila": 2658,
+      "nota": "Medición nacional de diciembre identificada expresamente por Diario Junio (16/12); evidencia MEDIA. Misma serie y categorías de evaluación (muy bueno + bueno / malo + muy malo); literal de gestión no informado. No completar NS por diferencia.",
+      "rotulo": "FUENTE SECUNDARIA · Diario Junio · https://www.diariojunio.com.ar/166953_encuesta-como-cambio-la-imagen-de-milei-y-kicillof-entre-noviembre-y-diciembre-de-cara-a-las-elecciones-2027/ · difundido 2026-12-16 · consultado 2026-12-17 · fuente original: Proyección Consultores"
+    },
+    {
+      "modulo": "Imagen Milei",
+      "ruta": "IMG.ESPOP.pos",
+      "eje": "MI",
+      "fila": 2519,
+      "nota": "ESPOP nacional, población 18+ conectada a internet; mismo estudio."
+    },
+    {
+      "modulo": "Imagen Milei",
+      "ruta": "IMG.ESPOP.pos",
+      "eje": "MI",
+      "fila": 2526,
+      "nota": "Continuidad de ESPOP noviembre autorizada por Ivanna el 17/12/2026 con su ficha aportada (18+ conectados a internet, estratificación/ponderación); la nota oficial acredita cifras, pero la ficha no fue contrastada con el PDF. Evidencia máxima MEDIA en noviembre. Excepción de continuidad, no habilita pares de noviembre.",
+      "rotulo": "FUENTE SECUNDARIA · Nota oficial UdeSA · https://www.udesa.edu.ar/noticias/espop-la-falta-de-trabajo-desplazo-la-corrupcion-como-mayor-preocupacion-y-cayo-la-imagen-de-milei · difusión 2026-11-17 · consultado 2026-12-14 (registro de Claude, N1 488) · fuente original: ESPOP (UdeSA) · Continuidad de ESPOP noviembre autorizada por Ivanna el 17/12/2026 con su ficha aportada (18+ conectados a internet, estratificación/ponderación); la nota oficial acredita cifras, pero la ficha no fue contrastada con el PDF. Evidencia máxima MEDIA en noviembre. Excepción de continuidad, no habilita pares de noviembre."
+    },
+    {
+      "modulo": "Imagen Milei",
+      "ruta": "IMG.ESPOP.pos",
+      "eje": "MI",
+      "fila": 2663,
+      "nota": "ESPOP nacional, población 18+ conectada a internet; mismo estudio."
+    },
+    {
+      "modulo": "Imagen Milei",
+      "ruta": "IMG.ESPOP.neg",
+      "eje": "MI",
+      "fila": 2520,
+      "nota": "ESPOP nacional, población 18+ conectada a internet; mismo estudio."
+    },
+    {
+      "modulo": "Imagen Milei",
+      "ruta": "IMG.ESPOP.neg",
+      "eje": "MI",
+      "fila": 2527,
+      "nota": "Continuidad de ESPOP noviembre autorizada por Ivanna el 17/12/2026 con su ficha aportada (18+ conectados a internet, estratificación/ponderación); la nota oficial acredita cifras, pero la ficha no fue contrastada con el PDF. Evidencia máxima MEDIA en noviembre. Excepción de continuidad, no habilita pares de noviembre.",
+      "rotulo": "FUENTE SECUNDARIA · Nota oficial UdeSA · https://www.udesa.edu.ar/noticias/espop-la-falta-de-trabajo-desplazo-la-corrupcion-como-mayor-preocupacion-y-cayo-la-imagen-de-milei · difusión 2026-11-17 · consultado 2026-12-14 (registro de Claude, N1 488) · fuente original: ESPOP (UdeSA) · Continuidad de ESPOP noviembre autorizada por Ivanna el 17/12/2026 con su ficha aportada (18+ conectados a internet, estratificación/ponderación); la nota oficial acredita cifras, pero la ficha no fue contrastada con el PDF. Evidencia máxima MEDIA en noviembre. Excepción de continuidad, no habilita pares de noviembre."
+    },
+    {
+      "modulo": "Imagen Milei",
+      "ruta": "IMG.ESPOP.neg",
+      "eje": "MI",
+      "fila": 2664,
+      "nota": "ESPOP nacional, población 18+ conectada a internet; mismo estudio."
+    },
+    {
+      "modulo": "Gestión nacional",
+      "ruta": "GESTION.ESPOP.aprob",
+      "eje": "MG",
+      "fila": 2528,
+      "nota": "Continuidad de ESPOP noviembre autorizada por Ivanna el 17/12/2026 con su ficha aportada (18+ conectados a internet, estratificación/ponderación); la nota oficial acredita cifras, pero la ficha no fue contrastada con el PDF. Evidencia máxima MEDIA en noviembre. Excepción de continuidad, no habilita pares de noviembre.",
+      "rotulo": "FUENTE SECUNDARIA · Nota oficial UdeSA · https://www.udesa.edu.ar/noticias/espop-la-falta-de-trabajo-desplazo-la-corrupcion-como-mayor-preocupacion-y-cayo-la-imagen-de-milei · difusión 2026-11-17 · consultado 2026-12-14 (registro de Claude, N1 488) · fuente original: ESPOP (UdeSA) · Continuidad de ESPOP noviembre autorizada por Ivanna el 17/12/2026 con su ficha aportada (18+ conectados a internet, estratificación/ponderación); la nota oficial acredita cifras, pero la ficha no fue contrastada con el PDF. Evidencia máxima MEDIA en noviembre. Excepción de continuidad, no habilita pares de noviembre."
+    },
+    {
+      "modulo": "Gestión nacional",
+      "ruta": "GESTION.ESPOP.aprob",
+      "eje": "MG",
+      "fila": 2665,
+      "nota": "ESPOP nacional, población 18+ conectada a internet; mismo estudio."
+    },
+    {
+      "modulo": "Gestión nacional",
+      "ruta": "GESTION.ESPOP.desaprob",
+      "eje": "MG",
+      "fila": 2521,
+      "nota": "ESPOP nacional, población 18+ conectada a internet; mismo estudio."
+    },
+    {
+      "modulo": "Gestión nacional",
+      "ruta": "GESTION.ESPOP.desaprob",
+      "eje": "MG",
+      "fila": 2529,
+      "nota": "Continuidad de ESPOP noviembre autorizada por Ivanna el 17/12/2026 con su ficha aportada (18+ conectados a internet, estratificación/ponderación); la nota oficial acredita cifras, pero la ficha no fue contrastada con el PDF. Evidencia máxima MEDIA en noviembre. Excepción de continuidad, no habilita pares de noviembre.",
+      "rotulo": "FUENTE SECUNDARIA · Nota oficial UdeSA · https://www.udesa.edu.ar/noticias/espop-la-falta-de-trabajo-desplazo-la-corrupcion-como-mayor-preocupacion-y-cayo-la-imagen-de-milei · difusión 2026-11-17 · consultado 2026-12-14 (registro de Claude, N1 488) · fuente original: ESPOP (UdeSA) · Continuidad de ESPOP noviembre autorizada por Ivanna el 17/12/2026 con su ficha aportada (18+ conectados a internet, estratificación/ponderación); la nota oficial acredita cifras, pero la ficha no fue contrastada con el PDF. Evidencia máxima MEDIA en noviembre. Excepción de continuidad, no habilita pares de noviembre."
+    },
+    {
+      "modulo": "Gestión nacional",
+      "ruta": "GESTION.ESPOP.desaprob",
+      "eje": "MG",
+      "fila": 2666,
+      "nota": "ESPOP nacional, población 18+ conectada a internet; mismo estudio."
+    },
     {
       "modulo": "Gestión nacional",
       "ruta": "GESTION.Isasi.aprob",
       "eje": "MG",
-      "mes": "Ago-26",
-      "valor": 42,
-      "fuente": "data/indicadores.json · _trazabilidad_correcciones ISASI_GESTION_2026_08 (Drive 1Phw7mb5Dy9q7of8G-5wbfxUqy2lwxKgT, p. 3)",
-      "motivo": "El index.html publicado mostraba 48/42 invertido respecto de la corrección del 26/10 (42 aprueba / 48 desaprueba / 10 NS)."
+      "fila": 2653,
+      "nota": "Universo por edad no informado en la fuente periodística de septiembre. Continuidad de gestión autorizada expresamente por Ivanna el 17/12/2026; no habilita pares.",
+      "rotulo": "FUENTE SECUNDARIA · El Bernabé / Qué Pasa Ciudad · https://elbernabe.com/economia-y-negocios/encuesta-bajos-salarios-y-morosidad-lideran-las-preocupaciones-en-argentina · consultado 2026-12-17 · fuente original: Isasi Burdman · Universo por edad no informado en la fuente periodística de septiembre. Continuidad de gestión autorizada expresamente por Ivanna el 17/12/2026; no habilita pares."
     },
     {
       "modulo": "Gestión nacional",
       "ruta": "GESTION.Isasi.desaprob",
       "eje": "MG",
-      "mes": "Ago-26",
-      "valor": 48,
-      "fuente": "ídem",
-      "motivo": "ídem"
+      "fila": 2659,
+      "nota": "Universo por edad no informado en la fuente periodística de septiembre. Continuidad de gestión autorizada expresamente por Ivanna el 17/12/2026; no habilita pares.",
+      "rotulo": "FUENTE SECUNDARIA · El Bernabé / Qué Pasa Ciudad · https://elbernabe.com/economia-y-negocios/encuesta-bajos-salarios-y-morosidad-lideran-las-preocupaciones-en-argentina · consultado 2026-12-17 · fuente original: Isasi Burdman · Universo por edad no informado en la fuente periodística de septiembre. Continuidad de gestión autorizada expresamente por Ivanna el 17/12/2026; no habilita pares."
     },
+    {
+      "modulo": "Gestión nacional",
+      "ruta": "GESTION.Isasi.aprob",
+      "eje": "MG",
+      "fila": 304,
+      "nota": "Ola primaria de julio."
+    },
+    {
+      "modulo": "Gestión nacional",
+      "ruta": "GESTION.Isasi.desaprob",
+      "eje": "MG",
+      "fila": 305,
+      "nota": "Ola primaria de julio."
+    },
+    {
+      "modulo": "Gestión nacional",
+      "ruta": "GESTION.Isasi.aprob",
+      "eje": "MG",
+      "fila": 6,
+      "nota": "Fuente primaria N2. La corrección del 26/10 de agosto se conserva trazada por la fila principal."
+    },
+    {
+      "modulo": "Gestión nacional",
+      "ruta": "GESTION.Isasi.desaprob",
+      "eje": "MG",
+      "fila": 7,
+      "nota": "Fuente primaria N2. La corrección del 26/10 de agosto se conserva trazada por la fila principal."
+    },
+    {
+      "modulo": "Imagen Milei",
+      "ruta": "IMG.Giacobbe.pos",
+      "eje": "MI",
+      "fila": 2645,
+      "nota": "Continuidad de imagen Giacobbe sep–nov conforme al cierre documental de Claude 18/12. Universo específico no informado en los informes; muestra 2.500 por cuotas y móviles. No habilita pares."
+    },
+    {
+      "modulo": "Imagen Milei",
+      "ruta": "IMG.Giacobbe.neg",
+      "eje": "MI",
+      "fila": 2646,
+      "nota": "Continuidad de imagen Giacobbe sep–nov conforme al cierre documental de Claude 18/12. Universo específico no informado en los informes; muestra 2.500 por cuotas y móviles. No habilita pares."
+    }
+  ],
+  "retiros": [],
+  "correcciones_documentadas": [
     {
       "modulo": "Gestión nacional",
       "ruta": "CROSS.gestAprob.data",
@@ -2660,12 +2824,6 @@
       "mes": "Nov-26",
       "texto": "Sin ranking nacional con fila en nivel 2 en el Monitor. Pulso Research (pregunta abierta, 22 categorías, N2 2100–2121) quedó cargado en la base; Management & Fit solo tiene legibles desocupación 21,9 y corrupción 18,1.",
       "necesita": "relevar a mano el ranking completo de principal problema de M&F (PDF 1cmuEFkd…, pesa más de 10 MB y no se puede bajar por el conector)"
-    },
-    {
-      "modulo": "Gestión nacional",
-      "mes": "Oct-26",
-      "texto": "Proyección octubre: solo la valoración negativa (52,4%) está en N2.",
-      "necesita": "cargar la positiva del ICP de octubre"
     },
     {
       "modulo": "Imagen Milei",
@@ -2726,12 +2884,6 @@
       "mes": "Nov-26",
       "texto": "Vozna: imagen positiva (may 36,3 · jul 32,1 · sep 31,3), negativa (sep 63,5) y aprobación (jul 36,3 · sep 32,6) seguían escritas dentro del código de index.html, fuera de las bases. Retiradas de los gráficos.",
       "necesita": "informes de Vozna de mayo, julio y septiembre de 2026 para cargarlos en Nivel 1 y Nivel 2"
-    },
-    {
-      "modulo": "Gestión nacional",
-      "mes": "Nov-26",
-      "texto": "Management & Fit sep-26: el registro de encuestar no informa el universo. La pregunta textual y la técnica quedaron acreditadas el 17/11 («Más allá de tu voto a presidente, ¿aprobás o desaprobás la gestión de Javier Milei en el gobierno nacional?»; presencial + online + CATI).",
-      "necesita": "informe original de Management & Fit con el universo"
     },
     {
       "modulo": "Intención de voto",
@@ -2804,6 +2956,30 @@
       "mes": "Nov-26",
       "texto": "Management & Fit nov-26: desconfianza cargada (60,1%); falta el resto del ranking de principal problema por celdas ambiguas. El corte de PBA (aprobación Milei 35,8 · Kicillof 37,4) está en la base pero no en el Monitor.",
       "necesita": "relevar a mano el ranking de principal problema del PDF 1cmuEFkd…"
+    },
+    {
+      "modulo": "Imagen Milei",
+      "mes": "Nov-26",
+      "texto": "Giacobbe noviembre: cifras y ficha primaria acreditadas; universo específico no informado.",
+      "necesita": "Reserva visible: universo específico no informado; no habilita pares."
+    },
+    {
+      "modulo": "Gestión nacional",
+      "mes": "Nov-26",
+      "texto": "Haime noviembre: falta la ola de octubre; no hay variación mensual.",
+      "necesita": "Acreditar ola de octubre."
+    },
+    {
+      "modulo": "Imagen Milei",
+      "mes": "Sep-26",
+      "texto": "Isasi imagen septiembre: coincidencia de cifras con agosto; identidad de ola sin acreditar.",
+      "necesita": "Confirmar identidad de ola."
+    },
+    {
+      "modulo": "Gestión nacional",
+      "mes": "Dic-26",
+      "texto": "Zuban diciembre: Misiones Online verifica los valores y el mes nominal. Falta continuidad de noviembre y queda reserva sobre el gráfico del informe original.",
+      "necesita": "Aclaración documental."
     }
   ],
   "secciones_cobertura": [
@@ -5754,7 +5930,7 @@
               "fila": 2421
             }
           ],
-          "nota": "Campo 28/10–2/11, casi superpuesto con el informe de octubre (27/10–1/11): no se calcula variación. Muestreo no probabilístico."
+          "nota": "Campo 28/10–2/11, casi superpuesto con el informe de octubre (27/10–1/11): no se calcula variación. Muestreo no probabilístico. Noviembre: escala Positiva/Negativa/No lo conozco distinta de Buena/Regular/Mala previa; corte descriptivo aislado, no encadenar ni calcular variación. Campo casi superpuesto con octubre."
         },
         {
           "etiqueta": "DC Consultores (inf. nov) · Milei negativa",
@@ -5764,7 +5940,7 @@
               "fila": 2422
             }
           ],
-          "nota": "Campo 28/10–2/11, casi superpuesto con el informe de octubre (27/10–1/11): no se calcula variación. Muestreo no probabilístico."
+          "nota": "Campo 28/10–2/11, casi superpuesto con el informe de octubre (27/10–1/11): no se calcula variación. Muestreo no probabilístico. Noviembre: escala Positiva/Negativa/No lo conozco distinta de Buena/Regular/Mala previa; corte descriptivo aislado, no encadenar ni calcular variación. Campo casi superpuesto con octubre."
         },
         {
           "etiqueta": "DC Consultores (inf. nov) · Bullrich positiva",
@@ -5774,10 +5950,10 @@
               "fila": 2427
             }
           ],
-          "nota": "Campo 28/10–2/11, casi superpuesto con el informe de octubre (27/10–1/11): no se calcula variación. Muestreo no probabilístico."
+          "nota": "Campo 28/10–2/11, casi superpuesto con el informe de octubre (27/10–1/11): no se calcula variación. Muestreo no probabilístico. Noviembre: escala Positiva/Negativa/No lo conozco distinta de Buena/Regular/Mala previa; corte descriptivo aislado, no encadenar ni calcular variación. Campo casi superpuesto con octubre."
         }
       ],
-      "nota": ""
+      "nota": "Noviembre: escala Positiva/Negativa/No lo conozco distinta de Buena/Regular/Mala previa; corte descriptivo aislado, no encadenar ni calcular variación. Campo casi superpuesto con octubre."
     },
     {
       "tab": "imagen",
@@ -6178,7 +6354,7 @@
           "consultora": "Pulso Research",
           "celdas": [
             {
-              "fila": 2377
+              "fila": 1950
             }
           ],
           "nota": ""
@@ -6583,7 +6759,7 @@
               "fila": 2433
             }
           ],
-          "nota": ""
+          "nota": "Noviembre: escala Positiva/Negativa/No lo conozco distinta de Buena/Regular/Mala previa; corte descriptivo aislado, no encadenar ni calcular variación. Campo casi superpuesto con octubre."
         },
         {
           "etiqueta": "Imagen positiva · DC Consultores · Diego Santilli",
@@ -6593,7 +6769,7 @@
               "fila": 2437
             }
           ],
-          "nota": ""
+          "nota": "Noviembre: escala Positiva/Negativa/No lo conozco distinta de Buena/Regular/Mala previa; corte descriptivo aislado, no encadenar ni calcular variación. Campo casi superpuesto con octubre."
         },
         {
           "etiqueta": "Imagen positiva · DC Consultores · Mauricio Macri",
@@ -6603,7 +6779,7 @@
               "fila": 2429
             }
           ],
-          "nota": ""
+          "nota": "Noviembre: escala Positiva/Negativa/No lo conozco distinta de Buena/Regular/Mala previa; corte descriptivo aislado, no encadenar ni calcular variación. Campo casi superpuesto con octubre."
         },
         {
           "etiqueta": "Imagen positiva · DC Consultores · Axel Kicillof",
@@ -6613,7 +6789,7 @@
               "fila": 2423
             }
           ],
-          "nota": ""
+          "nota": "Noviembre: escala Positiva/Negativa/No lo conozco distinta de Buena/Regular/Mala previa; corte descriptivo aislado, no encadenar ni calcular variación. Campo casi superpuesto con octubre."
         },
         {
           "etiqueta": "Imagen positiva · DC Consultores · Cristina Fernández",
@@ -6623,7 +6799,7 @@
               "fila": 2435
             }
           ],
-          "nota": ""
+          "nota": "Noviembre: escala Positiva/Negativa/No lo conozco distinta de Buena/Regular/Mala previa; corte descriptivo aislado, no encadenar ni calcular variación. Campo casi superpuesto con octubre."
         },
         {
           "etiqueta": "Imagen positiva · DC Consultores · Myriam Bregman",
@@ -6633,7 +6809,7 @@
               "fila": 2431
             }
           ],
-          "nota": ""
+          "nota": "Noviembre: escala Positiva/Negativa/No lo conozco distinta de Buena/Regular/Mala previa; corte descriptivo aislado, no encadenar ni calcular variación. Campo casi superpuesto con octubre."
         },
         {
           "etiqueta": "Imagen positiva · DC Consultores · Sergio Massa",
@@ -6643,9 +6819,10 @@
               "fila": 2425
             }
           ],
-          "nota": ""
+          "nota": "Noviembre: escala Positiva/Negativa/No lo conozco distinta de Buena/Regular/Mala previa; corte descriptivo aislado, no encadenar ni calcular variación. Campo casi superpuesto con octubre."
         }
-      ]
+      ],
+      "nota": "Noviembre: escala Positiva/Negativa/No lo conozco distinta de Buena/Regular/Mala previa; corte descriptivo aislado, no encadenar ni calcular variación. Campo casi superpuesto con octubre."
     }
   ],
   "calendario": [
@@ -7224,7 +7401,7 @@
         "aprob",
         "desaprob"
       ],
-      "verificacion": "Pregunta de aprobación de la gestión nacional. Universo y técnica difieren; Management & Fit entra por fuente secundaria con evidencia máxima MEDIA. Incluye la categoría «no sabe» de Proyección, que estaba clasificada en rumbo del país. No se compara con imagen personal.",
+      "verificacion": "Pregunta de aprobación de la gestión nacional. Universo y técnica difieren; Management & Fit septiembre cuenta con informe primario; excepción temporal individual, sin certificar continuidad. Incluye la categoría «no sabe» de Proyección, que estaba clasificada en rumbo del país. No se compara con imagen personal.",
       "evolucion_extra": [
         {
           "modulo": "Clima / rumbo",
@@ -7406,6 +7583,248 @@
           1602
         ],
         "nota": "Campo 8–26 oct, informe de noviembre. Las nueve categorías suman 102 por redondeo a enteros de la propia consultora."
+      }
+    ]
+  },
+  "lote_opinion": {
+    "extracto": "lote_opinion_2026-12-17.tsv",
+    "fichas": "base_maestra_lote_2026-12-17.tsv",
+    "series": [
+      {
+        "ruta": "IMG.Proyección.pos",
+        "filas": [
+          1138,
+          1473,
+          2661
+        ]
+      },
+      {
+        "ruta": "IMG.Proyección.neg",
+        "filas": [
+          1139,
+          1474,
+          2662
+        ]
+      },
+      {
+        "ruta": "GESTION.Proyección.aprob",
+        "filas": [
+          2525,
+          1460,
+          2657
+        ]
+      },
+      {
+        "ruta": "GESTION.Proyección.desaprob",
+        "filas": [
+          1128,
+          1461,
+          2658
+        ]
+      },
+      {
+        "ruta": "IMG.ESPOP.pos",
+        "filas": [
+          2519,
+          1728,
+          2526,
+          2663
+        ]
+      },
+      {
+        "ruta": "IMG.ESPOP.neg",
+        "filas": [
+          2520,
+          1729,
+          2527,
+          2664
+        ]
+      },
+      {
+        "ruta": "GESTION.ESPOP.aprob",
+        "filas": [
+          467,
+          1722,
+          2528,
+          2665
+        ]
+      },
+      {
+        "ruta": "GESTION.ESPOP.desaprob",
+        "filas": [
+          2521,
+          1723,
+          2529,
+          2666
+        ]
+      },
+      {
+        "ruta": "GESTION.Isasi.aprob",
+        "filas": [
+          304,
+          6,
+          2653
+        ]
+      },
+      {
+        "ruta": "GESTION.Isasi.desaprob",
+        "filas": [
+          305,
+          7,
+          2659
+        ]
+      },
+      {
+        "ruta": "IMG.Giacobbe.pos",
+        "filas": [
+          2152,
+          1573,
+          2645
+        ]
+      },
+      {
+        "ruta": "IMG.Giacobbe.neg",
+        "filas": [
+          2154,
+          1206,
+          2646
+        ]
+      }
+    ],
+    "excepciones": {
+      "ESPOP_nov": "Continuidad de ESPOP noviembre autorizada por Ivanna el 17/12/2026 con su ficha aportada (18+ conectados a internet, estratificación/ponderación); la nota oficial acredita cifras, pero la ficha no fue contrastada con el PDF. Evidencia máxima MEDIA en noviembre. Excepción de continuidad, no habilita pares de noviembre.",
+      "Isasi_sep": "Universo por edad no informado en la fuente periodística de septiembre. Continuidad de gestión autorizada expresamente por Ivanna el 17/12/2026; no habilita pares.",
+      "Giacobbe": "Continuidad de imagen Giacobbe sep–nov conforme al cierre documental de Claude 18/12. Universo específico no informado en los informes; muestra 2.500 por cuotas y móviles. No habilita pares."
+    },
+    "duplicados": {
+      "2478": 2525
+    },
+    "bloqueo_pares": [
+      2478,
+      2526,
+      2527,
+      2528,
+      2529,
+      2653,
+      2659,
+      2660,
+      2645,
+      2646,
+      2676,
+      2677,
+      2667,
+      2668,
+      2669,
+      2670,
+      2671,
+      2672,
+      2673,
+      2674,
+      2675,
+      2329,
+      2330,
+      2331,
+      2332,
+      2333,
+      2334,
+      2152,
+      2154,
+      1573,
+      1206,
+      1205,
+      1576
+    ],
+    "bloqueo_series": [
+      2421,
+      2422,
+      2423,
+      2424,
+      2425,
+      2426,
+      2427,
+      2428,
+      2429,
+      2430,
+      2431,
+      2432,
+      2433,
+      2434,
+      2435,
+      2436,
+      2437,
+      2438,
+      2478,
+      2647,
+      2648,
+      2649,
+      2650,
+      2651,
+      2652,
+      2654,
+      2655,
+      2656,
+      2667,
+      2668,
+      2669,
+      2670,
+      2671,
+      2672,
+      2673,
+      2674,
+      2675,
+      2676,
+      2677,
+      2329,
+      2330,
+      2331,
+      2332,
+      2333,
+      2334
+    ]
+  },
+  "qmonitor_economia": {
+    "fuente": "QMonitor · fuentes primarias y antecedentes secundarios no acreditados",
+    "nota": "Mes nominal de publicación de QMonitor para los informes primarios. * Antecedente secundario: mes registrado sin acreditar publicación, URL ni archivo de origen; no equivale a mes nominal ni habilita comparabilidad. Feb-26 y Jun-26 sin dato acreditado; no se imputan.",
+    "grupos": [
+      {
+        "fuente": "secundaria",
+        "pos": [
+          2319,
+          2321,
+          2323,
+          2325,
+          2327
+        ],
+        "neg": [
+          2320,
+          2322,
+          2324,
+          2326,
+          2328
+        ]
+      },
+      {
+        "fuente": "primaria",
+        "pos": [
+          2487,
+          2489,
+          2491,
+          2466,
+          2468,
+          2470,
+          1189,
+          1359
+        ],
+        "neg": [
+          2488,
+          2490,
+          2492,
+          2467,
+          2469,
+          2471,
+          1190,
+          1360
+        ]
       }
     ]
   }

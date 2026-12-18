@@ -45,7 +45,10 @@
     "OSA",
     "LASASTRERIA",
     "QUAEST",
-    "ATLAS"
+    "ATLAS",
+    "ATLASINTEL",
+    "UDESAESPOP",
+    "MANAGEMENTFIT"
   ],
   "territorios": [
     "NAC",
@@ -90,7 +93,8 @@
   },
   "_nota_macri": "MACRI a secas es ambiguo: en unas filas es Mauricio y en otras Jorge. No se colapsa automáticamente; queda como excepción hasta resolverlo fila por fila contra el informe.",
   "excepciones": [
-    "VOTO_BALOTAJE_MILEI_KICILLOF_EXPLANANS", "IMG_MILEI_POSITIVA_LATAM_RANK",
+    "VOTO_BALOTAJE_MILEI_KICILLOF_EXPLANANS",
+    "IMG_MILEI_POSITIVA_LATAM_RANK",
     "IMG_PRESIDENTES_LATAM_RANKING_MILEI",
     "IMG_MACRI_POSITIVA",
     "IMG_MACRI_NEGATIVA",
@@ -180,7 +184,10 @@
     "QM": "QMONITOR",
     "MIDE": "EQUIPOMIDE",
     "CBGLOBAL": "CBGLOBALDATA",
-    "SENTPUB": "SENTIMIENTOSPUBLICOS"
+    "SENTPUB": "SENTIMIENTOSPUBLICOS",
+    "ATLASINTEL": "ATLASINTEL",
+    "UDESAESPOP": "UDESA ESPOP",
+    "MANAGEMENTFIT": "MANAGEMENTFIT"
   },
   "_nota_alias": "El sufijo del ID y el nombre de la consultora no siempre se escriben igual: MANAGFIT es Management & Fit. El alias permite confirmar la equivalencia contra la columna; sin alias y sin coincidencia, el sufijo no se quita.",
   "pendientes_de_normalizar": [
@@ -205,6 +212,8 @@
     "ECONO_IPCBA_VAR_MENSUAL_CABA",
     "ECONO_JUBILACION_MEDIAS_ALTAS_REAL_VAR_MENSUAL_NAC",
     "ECONO_JUBILACION_MINIMA_REAL_VAR_MENSUAL_NAC",
+    "ECONO_PAIS_EVAL_NEGATIVA_QMONITOR_NAC",
+    "ECONO_PAIS_EVAL_POSITIVA_QMONITOR_NAC",
     "ECONO_POBREZA_TASA_2T26_NAC",
     "ECONO_RIFL_CONTRATADOS_ACUM_NAC",
     "ECONO_SALARIO_CONVENIO_CP_REAL_VAR_MENSUAL_NAC",
@@ -214,6 +223,8 @@
     "ECONO_SITUACION_PAIS_POSITIVA",
     "ECONO_SITUACION_PERS_VS_ANIO_ANTERIOR_PEOR",
     "ECONO_SITUACION_VS_ANIO_ANTERIOR_PEOR",
+    "GESTION_NACIONAL_APROBACION_UDESA",
+    "GESTION_NACIONAL_DESAPROBACION_UDESA",
     "GESTION_NAC_APROBACION",
     "GESTION_NAC_APROBACION_MILEI",
     "GESTION_NAC_DESAPROBACION",
@@ -233,9 +244,11 @@
     "IMG_BULLRICH_POSITIVA_DC",
     "IMG_MILEI_NEGATIVA_DC",
     "IMG_MILEI_NEGATIVA_GIACOBBE",
+    "IMG_MILEI_NEGATIVA_UDESA",
     "IMG_MILEI_NS_GIACOBBE",
     "IMG_MILEI_POSITIVA_DC",
     "IMG_MILEI_POSITIVA_GIACOBBE",
+    "IMG_MILEI_POSITIVA_UDESA",
     "IMG_MILEI_REGULAR_GIACOBBE",
     "PROBLEMA_PPAL_CORRUPCION",
     "PROBLEMA_PPAL_EMPLEO",
@@ -266,10 +279,99 @@
     "VOTO_PRES_CAND_NSNC",
     "VOTO_PRES_CAND_PULLARO",
     "VOTO_PRES_ESC1_LLA",
-    "VOTO_PRES_ESC1_PERONISMO",
-    "GESTION_NACIONAL_APROBACION_UDESA",
-    "IMG_MILEI_POSITIVA_UDESA"
+    "VOTO_PRES_ESC1_PERONISMO"
   ],
   "_nota_pendientes": "Backlog explícito: IDs que ya estaban fuera de forma canónica cuando se puso el control el 18/11/2026. Se normalizan por tandas. Un ID nuevo fuera de forma NO entra acá: hace fallar la corrida.",
-  "_nota_alcance": "Las reglas se validaron contra las 190 id_indicador del extracto del Radar y se aplicaron en seco a las 1621 filas del Sheet de Nivel 2 (18/11/2026): 172 IDs cambiarían de grafía y 12 canónicos recibirían más de un ID. La columna id_indicador_normalizado NO se escribió todavía: el invariante de colisión necesita mes, categoría y resultado de la base completa, y antes hay que resolver la discrepancia entre el Sheet (1621 filas) y la copia del Project (4935 filas, 1987 indicadores, snapshot de octubre)."
+  "_nota_alcance": "Las reglas se validaron contra las 190 id_indicador del extracto del Radar y se aplicaron en seco a las 1621 filas del Sheet de Nivel 2 (18/11/2026): 172 IDs cambiarían de grafía y 12 canónicos recibirían más de un ID. La columna id_indicador_normalizado NO se escribió todavía: el invariante de colisión necesita mes, categoría y resultado de la base completa, y antes hay que resolver la discrepancia entre el Sheet (1621 filas) y la copia del Project (4935 filas, 1987 indicadores, snapshot de octubre).",
+  "familias_id_informe": {
+    "ISASIBURDMAN": [
+      "ISASI_BURDMAN"
+    ],
+    "DALESSIOIROLBERENSZTEIN": [
+      "DALESSIO_IROL_BERENSZTEIN"
+    ],
+    "ZUBANCORDOBA": [
+      "ZUBAN_CORDOBA"
+    ],
+    "PULSORESEARCH": [
+      "PULSO_RESEARCH",
+      "PULSO"
+    ],
+    "ADHOC": [
+      "AD_HOC"
+    ],
+    "REPUTACIONDIGITAL": [
+      "REPUTACION_DIGITAL"
+    ],
+    "LASASTRERIA": [
+      "LA_SASTRERIA"
+    ],
+    "OPINAARGENTINA": [
+      "OPINA_ARGENTINA"
+    ],
+    "UDESAESPOP": [
+      "ESPOP"
+    ],
+    "ATLASINTEL": [
+      "ATLASINT",
+      "ATLASINTEL_BLOOMBERG"
+    ],
+    "PROYECCION": [
+      "PROYECCIONCONSULTORES"
+    ],
+    "MANAGFIT": [
+      "MANAGEMENTFIT",
+      "MYF"
+    ],
+    "REALLEDALLATORRE": [
+      "RDT"
+    ]
+  },
+  "nota_familias_id_informe": "18/12/2026: 14 grupos / 13 prefijos canónicos; cotejo con N2 confirma UDESAESPOP, ATLASINTEL y MANAGFIT (no ESPOP, ATLASINT ni MANAGEMENTFIT). La equivalencia solo afecta el prefijo, no fusiona documentos, productos, jurisdicciones ni olas. MYFCONSULTORA identifica Malvinas y no se convierte automáticamente al tracking MANAGFIT. ATLASBLOOMBERG no se unifica automáticamente con ATLASINTEL.",
+  "id_informe_no_unificar": [
+    "QSOCIAL",
+    "QMONITOR",
+    "PULSOCONSUMO"
+  ],
+  "sufijos_id_informe_preservar": [
+    "_EMBEBIDO",
+    "_1000DIAS",
+    "_COMUNICACIONGOBLOCAL",
+    "_FUTBOL"
+  ],
+  "nota_divergencias_id_indicador": "UDESA/ESPOP y GIACOBBE: quitar sus sufijos de consultora únicamente en id_indicador_normalizado con identidad de consultora confirmada; conservar id original y categorías positivas, negativas, regular y Ns/Nc. No convertir el producto retrospectivo _1000DIAS en una ola de agosto: usar mes de la observación acreditada.",
+  "documentos_retrospectivos_acreditados": {
+    "DALESSIOIROLBERENSZTEIN_2026_08_NAC_1000DIAS": {
+      "archivo_fuente_file_id": "1mTV-KdwP9o_UnL0r7o19dmBIqi2efLpu",
+      "indicadores": {
+        "IMG_MILEI_NEGATIVA": [
+          "2026-05",
+          "2026-06",
+          "2026-07"
+        ]
+      },
+      "evidencia": "N1 175, lámina p. 30; N2 1551–1553: meses de mayo, junio y julio expresamente acreditados por Ivanna el 17/12. El ID identifica el documento de agosto, no la ola medida. No autoriza otras series ni completar faltantes."
+    }
+  },
+  "control_colisiones_n2": {
+    "clave": [
+      "id_informe",
+      "id_indicador",
+      "categoria_respuesta",
+      "dirigente_actor",
+      "escenario_electoral",
+      "jurisdiccion",
+      "universo",
+      "anio",
+      "mes"
+    ],
+    "alcance": "Filas ok, año y mes del dato (N2), no el ID del documento. Las claves repetidas bloquean el lote; no imputar períodos.",
+    "decision": "Ivanna 18/12/2026, cierre de colisiones"
+  },
+  "regla_temporal_qmonitor": {
+    "mes_nominal": "publicacion",
+    "secundaria_sin_publicacion": "conservar mes registrado sin corrección ni acreditación",
+    "reserva": "N2 2319–2334 sin URL/fecha/archivo; excluir 2329–2334 por posible_duplicado hasta decisión"
+  },
+  "nota_ids_historicos_18_12": "Se registran en el backlog las grafías originales de QMonitor secundario (ECONO_PAIS_EVAL_*) y sufijos UDESA verificados por lectura N2; normalización técnica, sin escritura en maestros ni declarar nuevas excepciones de pregunta."
 }

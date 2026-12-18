@@ -55,3 +55,15 @@ Retomar desde el primer paso pendiente, consultando la versión vigente y las re
 | 4 | Resolver excepciones pendientes, aprobar fusión/producción y verificar publicación. | Ivanna → GPT |
 
 La sincronización documental no autoriza ejecutar estos pendientes. No trasladar al sitio automáticamente el candidato experimental. Revisar la documentación y el estado de main de nuevo antes de intervenir. Adecuar tareas programadas por separado si Ivanna lo solicita; GPT secundarias y Claude originales de Drive, sin escritura automática. Los trabajos de otros módulos requieren su propio alcance autorizado.
+
+### Lote incremental 17/12/2026 — candidato para revisión
+Implementación circunscrita a las altas/acreditaciones de la transferencia Claude del 17/12 (N1 502, N2 2677), con controles verificables en `scripts/validar_lote_opinion.py`. Excepciones individuales UdeSA noviembre e Isasi septiembre autorizadas por Ivanna; sin extensión automática a pares. Giacobbe y restantes incidencias conservan reserva; el candidato P2 estricto global y los controles de históricos previos no quedan certificados por este lote. Revisar el PR y únicamente después de «Publicá» considerar fusión/producción.
+
+
+### Secuencia autorizada de unificación de IDs
+1. [x] Crear y verificar estado estructurado N2, actualizar el diccionario y aplicar filtro compartido al candidato técnico local, sin Deploy Preview.
+2. [x] Renombres y tratamiento específico de los 15 IDs retenidos releídos el 18/12. Claude marcó 12 duplicados adicionales: 306–316 → 1015–1025, 2376 → 1948. N2 2624 ok, 45 confirmados, 7 posibles. Conservar AF:AH y no repetir.
+   - [x] Claude: cierre de colisiones 18/12; ampliar clave con año/mes del dato; 2329–2334 posibles duplicados de 2487–2492. GPT releyó 2.676 registros: cero claves repetidas ok. No reauditar D’Alessio.
+   - [x] GPT: preparar puerta técnica local de colisiones y alinear UDESAESPOP, ATLASINTEL y MANAGFIT; sin regenerar extractos/JSON ni disparar despliegue.
+3. [x] GPT: registro estructurado y proyección completa N2 renovados y conciliados; 15 IDs releídos por delegación de Ivanna, extractos/mapping integrados y candidato generado. Conservar reservas documentadas. Comparar cobertura real antes de realizar búsquedas secundarias.
+4. [ ] Ejecutar controles y abrir un único Deploy Preview del lote consolidado. Publicación independiente y expresamente autorizada.

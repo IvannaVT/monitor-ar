@@ -21,6 +21,7 @@ import pathlib
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from estado_n2 import EstadoN2
 from normalizar_indicador import cargar, canonico, confirma  # noqa: E402
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
@@ -34,7 +35,7 @@ def main():
 
     filas, datos = {}, {}
     with io.open(EXTRACTO, encoding='utf-8') as f:
-        for r in csv.DictReader(f, delimiter='\t'):
+        for r in EstadoN2.cargar().sin_confirmados(csv.DictReader(f, delimiter='\t')):
             i = r.get('id_indicador')
             if not i:
                 continue
