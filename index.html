@@ -1397,6 +1397,30 @@ footer a{color:var(--accent)}
 .dirigentes-tarjeta { border: 1px solid var(--border); border-radius: 8px; padding: 9px 12px; background: var(--surface); font-size: 12px; }
 .dirigentes-valor { font-family: 'IBM Plex Mono',monospace; font-size: 21px; margin-top: 4px; }
 .dirigentes-valor .evol-pdf { margin-left: 4px; }
+/* Hallazgos: valores pareados de una misma ola, escala de barras 0–100%. */
+.hall-pairs{display:grid;gap:10px;margin:12px 0 16px}
+.hall-pair-card{border:1px solid var(--border);border-radius:9px;padding:12px;background:var(--surface);min-width:0}
+.hall-pair-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.hall-pair-head h3{font-size:14px;margin:0;color:var(--fg)}
+.hall-pair-meta{font-size:11px;color:var(--fg-dim);display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.hall-pair-meta a{color:var(--accent)}
+.hall-pair-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.hall-pair-dim{padding:10px;border:1px solid var(--border);border-radius:7px;min-width:0}
+.hall-pair-title{display:flex;align-items:center;justify-content:space-between;gap:7px;flex-wrap:wrap;margin-bottom:5px}
+.hall-pair-title h4{margin:0;font-size:11px;color:var(--fg-dim);font-weight:600}
+.hall-pair-gap{font:500 11px 'IBM Plex Mono',monospace;color:var(--fg);white-space:nowrap}
+.hall-pair-row{display:grid;grid-template-columns:minmax(94px,1fr) minmax(40px,1fr) 62px;align-items:center;gap:8px;min-height:31px}
+.hall-pair-label{font-size:11px;color:var(--fg)}
+.hall-pair-track{height:7px;background:var(--border);border-radius:5px;overflow:hidden}
+.hall-pair-track span{display:block;height:100%;border-radius:5px}
+.hall-pair-num{font:600 17px 'IBM Plex Mono',monospace;text-align:right;white-space:nowrap;letter-spacing:-.4px}
+.hall-pair-row.img .hall-pair-num{color:var(--c1)}.hall-pair-row.img .hall-pair-track span{background:var(--c1)}
+.hall-pair-row.ges .hall-pair-num{color:var(--c2)}.hall-pair-row.ges .hall-pair-track span{background:var(--c2)}
+.hall-pair-change{margin-top:6px;padding-top:6px;border-top:1px solid var(--border);font-size:11px;color:var(--fg-dim);line-height:1.45}
+.hall-pair-change strong{font-weight:600;color:var(--fg)}
+.hall-pair-note{margin:8px 0 0;font-size:11px;line-height:1.45;color:var(--fg-dim)}
+@media(max-width:680px){.hall-pair-grid{grid-template-columns:1fr}.hall-pair-card{padding:10px}.hall-pair-row{grid-template-columns:minmax(94px,1fr) minmax(38px,1fr) 62px}}
+
 </style>
 <script src="./scripts/elecciones_2027.js"></script>
 <script src="./scripts/indicadores_api.js"></script>
@@ -2252,22 +2276,27 @@ function renderDestacados(){
   const cards=nombres.map(n=>{
     const fav=pares.find(x=>x.cons===n&&x.panel==='fav'),des=pares.find(x=>x.cons===n&&x.panel==='des');
     const cambios=(PARES.cambios||[]).filter(x=>x.cons===n&&x.hasta===mediante);
-    const evidencia=[fav,des].filter(Boolean).map(x=>x.nota).filter(Boolean);
-    const etiquetas=(p,neg)=>p?'<div class="dirigentes-tarjeta"><strong>Imagen '+(neg?'negativa':'positiva')+'</strong><div class="dirigentes-valor">'+fmt(p.imagen,'%')+'</div></div><div class="dirigentes-tarjeta"><strong>'+(neg?'Desaprobación':'Aprobación')+'</strong><div class="dirigentes-valor">'+fmt(p.gestion,'%')+'</div></div>':'';
-    const txt=cambios.map(x=>{
-      const dimension=x.panel==='fav'?'Favorable':'Desfavorable';
-      const lectura=x.convergencia==='converge'?'se reduce la distancia':x.convergencia==='diverge'?'aumenta la distancia':'distancia sin cambio';
-      return dimension+': imagen '+fmtpp(x.d_img)+' · gestión '+fmtpp(x.d_ges)+' · '+lectura+' ('+fmt(Math.abs(x.brecha0))+' → '+fmt(Math.abs(x.brecha1))+' pp).';
-    }).join(' ');
+    const evidencia=[...new Set([fav,des].filter(Boolean).map(x=>x.nota).filter(Boolean))];
+    const barra=(rotulo,v,tipo)=>'<div class="hall-pair-row '+tipo+'"><span class="hall-pair-label">'+esc(rotulo)+'</span><span class="hall-pair-track" aria-hidden="true"><span style="width:'+Math.max(0,Math.min(100,v))+'%"></span></span><strong class="hall-pair-num">'+fmt(v,'%')+'</strong></div>';
+    const dim=(p,neg)=>{
+      const titulo=neg?'Valoración desfavorable':'Valoración favorable';
+      if(!p)return '<div class="hall-pair-dim"><div class="hall-pair-title"><h4>'+titulo+'</h4></div><p class="hall-pair-note">Sin par acreditado en esta ola.</p></div>';
+      const g=neg?'Desaprobación':'Aprobación';
+      const x=cambios.find(c=>c.panel===p.panel);
+      const lectura=x?(x.convergencia==='converge'?'Convergencia':x.convergencia==='diverge'?'Divergencia':'Distancia sin cambio'):'';
+      const cambio=x?'<div class="hall-pair-change"><strong>'+esc(lectura)+'</strong> · '+fmt(Math.abs(x.brecha0))+' → '+fmt(Math.abs(x.brecha1))+' pp<br>'+esc(x.desde)+' → '+esc(x.hasta)+': imagen '+fmtpp(x.d_img)+' · '+g.toLowerCase()+' '+fmtpp(x.d_ges)+'</div>':'';
+      return '<div class="hall-pair-dim"><div class="hall-pair-title"><h4>'+titulo+'</h4><span class="hall-pair-gap" title="Gestión menos imagen">Brecha '+fmtpp(p.gap)+'</span></div>'+barra(neg?'Imagen negativa':'Imagen positiva',p.imagen,'img')+barra(g,p.gestion,'ges')+cambio+'</div>';
+    };
     const nota=n==='Zuban Córdoba'?'Imagen de diciembre disponible solo en el par de la misma ola, no en la serie longitudinal. No hay cambio mensual noviembre–diciembre acreditado.':(!cambios.length?'Sin cambio mensual de pares acreditado.':'');
     const links=[...new Set([fav,des].filter(Boolean).map(x=>x.link).filter(x=>x&&x.startsWith('https://')))];
-    return '<article class="chart-wrap"><div class="chart-head"><div><h3>'+esc(n)+'</h3><p>'+esc(mediante)+' · misma ola</p></div></div><div class="dirigentes-mosaico">'+etiquetas(fav,false)+etiquetas(des,true)+'</div><p class="source">'+esc(txt||nota)+'</p>'+(txt&&nota?'<p class="source">'+esc(nota)+'</p>':'')+(evidencia.length?'<p class="source">'+esc([...new Set(evidencia)].join(' · '))+'</p>':'')+(links.length?'<p class="source">'+links.map((x,i)=>'<a href="'+esc(x)+'" target="_blank" rel="noopener">Fuente'+(links.length>1?' '+(i+1):'')+' ↗</a>').join(' · ')+'</p>':'')+'</article>';
+    const fuentes=links.map((x,i)=>'<a href="'+esc(x)+'" target="_blank" rel="noopener">Fuente'+(links.length>1?' '+(i+1):'')+' ↗</a>').join(' · ');
+    return '<article class="hall-pair-card"><div class="hall-pair-head"><h3>'+esc(n)+'</h3><div class="hall-pair-meta"><span>'+esc(mediante)+' · misma ola</span>'+fuentes+'</div></div><div class="hall-pair-grid">'+dim(fav,false)+dim(des,true)+'</div>'+(nota?'<p class="hall-pair-note">'+esc(nota)+'</p>':'')+(evidencia.length?'<p class="hall-pair-note">'+esc(evidencia.join(' · '))+'</p>':'')+'</article>';
   }).join('');
   const isasi=(PARES?.pares||[]).filter(x=>x.cons==='Isasi-Burdman');
   const may=isasi.find(x=>x.mes==='May-26'&&x.panel==='fav'),sep=isasi.find(x=>x.mes==='Sep-26'&&x.panel==='fav');
   const isasiTxt=may&&sep?'<div class="hallazgo" style="margin-top:12px"><strong>Isasi-Burdman · mayo–septiembre</strong><br>En los extremos del tramo recuperado, imagen positiva '+fmt(may.imagen,'%')+' → '+fmt(sep.imagen,'%')+' y aprobación '+fmt(may.gestion,'%')+' → '+fmt(sep.gestion,'%')+'. Brecha favorable '+fmtpp(may.gap)+' → '+fmtpp(sep.gap)+'. El recorrido mensual no es uniforme; ver las variaciones acreditadas. Mayo y septiembre conservan las excepciones de par autorizadas.</div>':'';
   const historico=(DESTACADOS||[]).map(b=>'<div class="mes-titulo"><span>'+esc(b.titulo)+'</span><span class="mes-badge">'+esc(b.subtitulo)+'</span></div><div class="kpi-grid" style="margin-bottom:12px">'+b.kpis.map(k=>'<div class="kpi"><div class="kpi-val">'+esc(k.valor)+'</div><div class="kpi-label">'+esc(k.label)+'</div><div class="kpi-sub">'+esc(k.sub)+'</div></div>').join('')+'</div>'+b.hallazgos.map(h=>'<div class="hallazgo"><strong>'+esc(h.titulo)+'</strong><br>'+esc(h.texto)+'</div>').join('')).join('');
-  c.innerHTML='<div class="mes-titulo"><span>'+esc(mediante)+'</span><span class="mes-badge">AVANCE DEL MES</span></div><p class="source">Pares completos acreditados; las brechas son gestión menos imagen. Una distancia menor no significa que ambas dimensiones mejoren ni prueba equivalencia estadística.</p><div class="mosaic">'+cards+'</div>'+isasiTxt+'<details class="det-fin"><summary>Hallazgos históricos de octubre</summary>'+historico+'</details>';
+  c.innerHTML='<div class="mes-titulo"><span>'+esc(mediante)+'</span><span class="mes-badge">AVANCE DEL MES</span></div><p class="source">Misma consultora y ola · barras en escala 0–100% · brecha = gestión menos imagen. Convergencia o divergencia solo entre olas consecutivas acreditadas; no indica por sí misma mejora o deterioro.</p><div class="hall-pairs">'+cards+'</div>'+isasiTxt+'<details class="det-fin"><summary>Datos de octubre 2026 · hallazgos históricos</summary>'+historico+'</details>';
   renderHallazgosActuales();
 }
 function renderSemaforo(){
@@ -2543,7 +2572,7 @@ function renderTablaVar(){
         d=(dv>0?'+':dv<0?'−':'')+fmt(Math.abs(dv))+(dv===0?'':good?' 🟢':' 🔴');cl=dv===0?'':good?'up':'down';}
       return `<tr><td>${esc(nombreImagen(r.c))}</td>${r.v.map((x,i)=>`<td class="num">${f1(x)}${r.st[i]?'*':''}</td>`).join('')}<td class="num ${cl}">${d}</td></tr>`}).join('');
     const mesesRec=M.slice(M.includes('Dic-26')?-3:-2);const ult=filas.filter(r=>mesesRec.some(m=>r.v[M.indexOf(m)]!=null)).length;
-    return `<details class="det-var"${di===0?' open':''}><summary><b>${tit}</b> · ${filas.length} consultoras · ${ult} con dato ${esc(mesesRec[0].slice(0,3).toLowerCase())}–${esc(mesesRec.at(-1).slice(0,3).toLowerCase())}</summary>
+    return `<details class="det-var"><summary><b>${tit}</b> · ${filas.length} consultoras · ${ult} con dato ${esc(mesesRec[0].slice(0,3).toLowerCase())}–${esc(mesesRec.at(-1).slice(0,3).toLowerCase())}</summary>
       <div class="table-wrap"><table><thead><tr><th>Consultora</th>${M.map(m=>`<th>${m.slice(0,3)}</th>`).join('')}<th>Δ</th></tr></thead><tbody>${body}</tbody></table></div></details>`}).join('');
 }
 function renderSLEstudios(){
