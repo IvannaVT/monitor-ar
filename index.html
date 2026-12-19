@@ -343,6 +343,33 @@ footer a{color:var(--accent)}
 .lk-nota{margin-bottom:14px}
 .det-txt{margin:4px 0 14px}
 .det-txt>summary::-webkit-details-marker{display:none}
+
+#tab-voto .voto-cortes{margin:0 0 18px}
+#tab-voto .voto-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:10px;margin:8px 0 10px;align-items:start}
+#tab-voto .voto-grid>.chart-wrap{min-width:0;margin:0}
+#tab-voto .voto-periodo{font-size:11px;color:var(--fg-dim);font-weight:500;margin:3px 0 7px}
+#tab-voto .voto-periodo b{color:var(--fg)}
+#tab-voto .voto-corte-anterior{margin:8px 0}
+#tab-voto .voto-card .chart-head{margin-bottom:8px}
+#tab-voto .voto-card .chart-head h3{font-size:15px}
+#tab-voto .voto-diferencia{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap;font-size:11px;color:var(--fg-dim);border:1px solid var(--border);border-radius:6px;padding:6px 9px;margin:5px 0 10px}
+#tab-voto .voto-diferencia strong{font:500 15px 'IBM Plex Mono',monospace;color:var(--fg)}
+#tab-voto .voto-escala{display:grid;grid-template-columns:minmax(108px,1.05fr) minmax(55px,2fr) 56px;gap:8px;align-items:center;margin:0 0 5px;color:var(--fg-dim);font:10px 'IBM Plex Mono',monospace}
+#tab-voto .voto-escala>span:nth-child(2){display:flex;justify-content:space-between}
+#tab-voto .voto-barra{display:grid;grid-template-columns:minmax(108px,1.05fr) minmax(55px,2fr) 56px;gap:8px;align-items:center;padding:5px 0;border-bottom:1px solid color-mix(in srgb,var(--border) 55%,transparent)}
+#tab-voto .voto-barra:last-child{border:0}
+#tab-voto .voto-categoria{font-size:12px;font-weight:500;line-height:1.25;overflow-wrap:anywhere}
+#tab-voto .voto-pista{height:12px;background:color-mix(in srgb,var(--fg-dim) 11%,var(--surface));border-radius:3px;overflow:hidden;position:relative}
+#tab-voto .voto-pista:after{content:"";position:absolute;left:50%;top:0;bottom:0;border-left:1px solid color-mix(in srgb,var(--fg-dim) 35%,transparent)}
+#tab-voto .voto-pista>span{display:block;height:100%;border-radius:3px}
+#tab-voto .voto-valor{text-align:right;font:500 14px 'IBM Plex Mono',monospace;font-variant-numeric:tabular-nums;white-space:nowrap}
+#tab-voto .voto-card .source{margin:8px 0 0}
+#tab-voto .voto-card .det-txt{margin:8px 0 0}
+#tab-voto .voto-card .det-txt>summary{max-width:100%;white-space:normal}
+#tab-voto .voto-nota{font-size:11px;color:var(--fg-dim);line-height:1.45;margin:8px 0}
+#tab-voto .voto-card .voto-nota+.voto-nota{margin-top:0}
+@media(max-width:410px){#tab-voto .voto-barra,#tab-voto .voto-escala{grid-template-columns:minmax(82px,1.1fr) minmax(36px,1fr) 46px;gap:5px}#tab-voto .voto-categoria{font-size:11px}#tab-voto .voto-valor{font-size:12px}}
+
 .imagen-nav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}.imagen-nav button,.imagen-volver{font:inherit;font-size:12px;color:var(--accent);background:var(--surface);border:1px solid var(--border);border-radius:7px;padding:8px 11px;cursor:pointer;min-height:44px}.imagen-nav button:hover,.imagen-volver:hover{border-color:var(--accent)}.imagen-nav button:focus-visible,.imagen-volver:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 #tab-imagen .notas-horizontales{display:flex;flex-wrap:wrap;align-items:flex-start;gap:6px 24px;margin:4px 0 14px}
 #tab-imagen .notas-horizontales>.det-txt{margin:0;min-width:0;max-width:100%;flex:0 1 auto}
@@ -534,15 +561,16 @@ footer a{color:var(--accent)}
     <button type="button" onclick="irImagen('votoContexto')">PASO y otras preguntas</button>
     <button type="button" onclick="irImagen('votoFuentes')">Fuentes</button>
   </nav>
-  <div class="notice">Cada cuadro identifica su consultora, pregunta y mes nominal del informe. Voto por espacio, primera vuelta y balotaje son preguntas distintas. No se promedian ni se completan categorías faltantes. Se muestran las categorías disponibles de cada pregunta.</div>
+  <div class="notice">Barras en escala común de 0 a 100%. Cada cuadro corresponde a una consultora, pregunta y mes nominal. Las diferencias son descriptivas dentro de la misma medición, no una ventaja estadística. No se promedian ni se completan categorías faltantes.</div>
   <h2 class="sec" id="votoCandidatos" tabindex="-1">Primera vuelta · voto por candidato</h2>
-  <div class="mosaic" id="votoCandidatosCards"></div>
+  <div class="voto-cortes" id="votoCandidatosCards"></div>
   <h2 class="sec" id="votoBalotaje" tabindex="-1">Segunda vuelta · Milei–Kicillof</h2>
-  <div class="mosaic" id="votoBalotajeCards"></div>
+  <div class="voto-cortes" id="votoBalotajeCards"></div>
   <h2 class="sec" id="votoEspacio" tabindex="-1">Voto por espacio político</h2>
   <p class="source">Últimas mediciones disponibles de cada pregunta. El escenario por candidato de diciembre no reemplaza el voto por espacio de noviembre.</p>
-  <div class="mosaic" id="votoEspacioCards"></div>
-  <div class="chart-wrap"><div class="chart-head"><div><h3>Oficialismo y oposición · <span id="ofiopoMes"></span></h3><p>Suma de categorías publicadas; no equivale a una pregunta directa.</p></div></div><div id="ofiopoPanel"></div></div>
+  <div class="voto-cortes" id="votoEspacioCards"></div>
+  <details class="det-tab" id="votoEscenarios"><summary><b>Escenarios propios · candidatura y espacio</b></summary><div class="voto-cortes" id="votoEscenarioCards"></div></details>
+  <details class="det-tab" id="votoAgregados"><summary><b>Oficialismo y oposición · <span id="ofiopoMes"></span> · lectura derivada</b></summary><p class="voto-nota">Suma de categorías publicadas; no equivale a una pregunta directa. Barras independientes, sin reescalar los totales.</p><div id="ofiopoPanel"></div></details>
   <details class="det-fin" id="votoHistorico" tabindex="-1"><summary>Series históricas de espacios y escenarios · febrero–noviembre 2026</summary>
   <p class="source">Conservadas como antecedentes. Las categorías peronistas y los escenarios con nombres de candidatos no son equivalentes entre consultoras; no interpretar el conjunto como una serie común.</p>
     <div class="mosaic">
@@ -602,7 +630,7 @@ footer a{color:var(--accent)}
   </div>
 
   <h2 class="sec" id="votoContexto" tabindex="-1">Otras preguntas electorales</h2>
-  <div class="mosaic" id="votoOtrasCards"></div>
+  <details class="det-tab"><summary><b>Preferencias de gobierno y voto potencial</b></summary><div class="voto-cortes" id="votoOtrasCards"></div></details>
   <details class="det-fin"><summary>Escenarios de las PASO · análisis y encuestas</summary>
     <div id="pasoActores" class="chart-wrap" style="border-color:var(--accent)">
     <p class="sec">PASO sí o PASO no: ¿quién gana y quién arriesga?</p>
@@ -626,11 +654,7 @@ footer a{color:var(--accent)}
   </div>
 </details>
     <!-- PROXY SL -->
-  <div style="margin-top:28px">
-    <div style="display:flex;align-items:baseline;gap:10px;margin-bottom:10px">
-      <p class="sec" style="margin:0">Señales de redes (no miden voto)</p>
-      <span style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.4px;padding:2px 8px;border-radius:10px;background:color-mix(in srgb,var(--fg-dim) 12%,transparent);color:var(--fg-dim);font-weight:600">SL NO MIDE VOTO DIRECTO</span>
-    </div>
+  <details class="det-fin" style="margin-top:18px"><summary>Señales de redes · antecedentes, no miden voto</summary>
     <div class="notice" style="margin-bottom:14px">La capa SL no releva intención de voto explícita. Los indicadores de sentimiento y menciones sobre LLA y Milei actúan como <strong>señales complementarias</strong> — no sustituyen la encuesta CONV. Divergencias CONV–SL se registran en la pestaña <a href="#gap" onclick="try{history.replaceState(null,'','#gap');}catch(e){}" style="color:var(--accent)">Encuestas y redes ↗</a>.</div>
     <div class="mosaic mos-sm">
 
@@ -650,7 +674,7 @@ footer a{color:var(--accent)}
 
     </div>
     <p class="source" style="margin-top:10px">SL = Social Listening · ISN = Índice de Sentimiento Neto · Proxy: señal complementaria, no equivalente a CONV · Ver metodología completa en la pestaña «Encuestas y redes»</p>
-  </div>
+  </details>
   <details class="det-fin" data-fin="voto" id="votoFuentes" tabindex="-1"><summary>Fuentes y origen de los datos · <span class="det-fin-n" data-finn="voto"></span></summary>
     <div class="upd-box" data-upd="voto"></div>
     <div class="evol-box" data-evol="voto"></div>
@@ -2255,29 +2279,19 @@ function renderEspecificas(){
     </tbody></table></div></details>`;
 }
 function renderOfiOpo(){
-  var c=document.getElementById("ofiopoPanel"); if(!c||!OFIOPO) return;
-  var h=document.getElementById("ofiopoMes"); if(h) h.textContent=OFIOPO.mes.toLowerCase();
-  var barra=function(f){
-    var tot=f.oficialismo+f.oposicion+f.aparte;
-    var w=function(v){return (v/tot*100).toFixed(1)+"%";};
-    return "<div style=\"margin-bottom:14px\">"+
-      "<div style=\"display:flex;justify-content:space-between;font-size:12px;margin-bottom:4px\">"+
-        "<strong>"+esc(f.consultora)+"</strong><span style=\"color:var(--fg-dim)\">"+esc(f.mes)+"</span></div>"+
-      "<div style=\"display:flex;height:26px;border-radius:4px;overflow:hidden\">"+
-        "<div style=\"width:"+w(f.oficialismo)+";background:var(--c1);display:flex;align-items:center;justify-content:center;font-size:11px;color:#fff\">"+fmt(f.oficialismo)+"</div>"+
-        "<div style=\"width:"+w(f.oposicion)+";background:var(--c2);display:flex;align-items:center;justify-content:center;font-size:11px;color:#fff\">"+fmt(f.oposicion)+"</div>"+
-        "<div style=\"width:"+w(f.aparte)+";background:var(--fg-dim);display:flex;align-items:center;justify-content:center;font-size:11px;color:#fff\">"+fmt(f.aparte)+"</div>"+
-      "</div>"+
-      "<div style=\"font-size:10px;color:var(--fg-dim);margin-top:4px;overflow-wrap:anywhere\">oposición = "+
-        f.comp_oposicion.map(function(x){return esc(x.categoria)+" "+fmt(x.valor);}).join(" + ")+
-        " · fuera del cálculo: "+f.comp_aparte.map(function(x){return esc(x.categoria)+" "+fmt(x.valor);}).join(" + ")+
-        (f.nota?" · "+esc(f.nota):"")+"</div></div>";};
-  c.innerHTML="<div style=\"display:flex;gap:14px;font-size:11px;margin-bottom:10px\">"+
-    "<span><span style=\"display:inline-block;width:9px;height:9px;background:var(--c1);border-radius:2px\"></span> oficialismo (LLA)</span>"+
-    "<span><span style=\"display:inline-block;width:9px;height:9px;background:var(--c2);border-radius:2px\"></span> oposición</span>"+
-    "<span><span style=\"display:inline-block;width:9px;height:9px;background:var(--fg-dim);border-radius:2px\"></span> en blanco / no sabe</span></div>"+
-    OFIOPO.filas.map(barra).join("")+
-    "<p class=\"source\">"+esc(OFIOPO.rotulo)+" · "+esc(OFIOPO.nota)+"</p>";
+  const c=document.getElementById("ofiopoPanel");if(!c||!OFIOPO)return;
+  const h=document.getElementById("ofiopoMes");if(h)h.textContent=OFIOPO.mes.toLowerCase();
+  const tarjeta=f=>{
+    const total=Number((f.oficialismo+f.oposicion+f.aparte).toFixed(2));
+    const comp=(items)=>items.map(x=>esc(x.categoria)+' '+fmt(x.valor,'%')).join(' + ');
+    const fuentes=[...new Set([...f.comp_oficialismo,...f.comp_oposicion,...f.comp_aparte].map(x=>x.file_id).filter(Boolean))];
+    return '<article class="chart-wrap voto-card"><div class="chart-head"><div><h3>'+esc(f.consultora)+'</h3><p>'+esc(f.mes)+'</p></div></div>'+
+      votoEscala()+votoBarra('Oficialismo (LLA)',f.oficialismo,'var(--c2)')+votoBarra('Oposición',f.oposicion,'var(--c1)')+votoBarra('En blanco / no sabe',f.aparte,'var(--neu)')+
+      '<p class="voto-nota">Suma de categorías: <b>'+fmt(total,'%')+'</b>'+(total!==100?' · se conservan los valores publicados sin forzar el total.':'')+'</p>'+
+      '<details class="det-txt"><summary>Ver composición y notas</summary><p class="source">Oficialismo: '+comp(f.comp_oficialismo)+' · Oposición: '+comp(f.comp_oposicion)+' · Fuera del cálculo: '+comp(f.comp_aparte)+(f.nota?' · '+esc(f.nota):'')+'</p></details>'+
+      (fuentes.length?'<p class="source">'+fuentes.map(id=>'<a href="https://drive.google.com/file/d/'+esc(id)+'/view" target="_blank" rel="noopener">Informe ↗</a>').join(' · ')+'</p>':'')+'</article>';
+  };
+  c.innerHTML='<div class="voto-grid">'+OFIOPO.filas.map(tarjeta).join('')+'</div><p class="source">'+esc(OFIOPO.rotulo)+' · '+esc(OFIOPO.nota)+'</p>';
 }
 function renderCifras(){
   document.querySelectorAll("[data-cifra]").forEach(function(e){
@@ -2685,10 +2699,19 @@ function renderDirigentesMosaico(box, meses, series) {
   box.insertAdjacentHTML('beforeend', `<div class="chart-wrap evolc-full"><div class="chart-head"><div>
     <h3>Imagen de otros dirigentes · evolución</h3><p>Mediciones por mes</p></div></div>${html}</div>`);
 }
+// Barras de porcentaje sin normalización por suma ni por máximo de la tarjeta.
+function votoEscala(){
+  return '<div class="voto-escala" aria-hidden="true"><span></span><span><span>0</span><span>50</span><span>100</span></span><span>%</span></div>';
+}
+function votoBarra(label,v,color='var(--accent)',traza=''){
+  const num=Number(v),valido=Number.isFinite(num)&&num>=0&&num<=100;
+  const grafico=valido?'<span style="width:'+num+'%;background:'+color+'"></span>':'';
+  return '<div class="voto-barra" data-voto-categoria="'+esc(label)+'" data-voto-valor="'+esc(v)+'"><span class="voto-categoria">'+esc(label)+'</span><span class="voto-pista" aria-hidden="true">'+grafico+'</span><span class="voto-valor"'+(traza?' title="'+esc(traza)+'"':'')+'>'+fmt(v,'%')+'</span></div>';
+}
 function renderVotoSecciones(){
   const gs=EVOL.voto||[], principal=gs.find(g=>g.titulo.startsWith('Intención de voto · series por consultora'));
   if(!principal)return;
-  const destinos={candidato:'votoCandidatosCards',balotaje:'votoBalotajeCards',espacio:'votoEspacioCards',otro:'votoOtrasCards'};
+  const destinos={candidato:'votoCandidatosCards',balotaje:'votoBalotajeCards',espacio:'votoEspacioCards',escenario:'votoEscenarioCards',otro:'votoOtrasCards'};
   const grupos=new Map();
   const agregar=(tipo,titulo,f,nota='')=>{
     const key=tipo+'|'+titulo;
@@ -2702,7 +2725,7 @@ function renderVotoSecciones(){
     else if(['voto por espacio','espacio'].includes(q))
       agregar('espacio',c+' · voto por espacio',f,c==='QMonitor'?'La composición peronista cambia: octubre agrupa; noviembre separa Peronismo y Kirchnerismo. No calcular variaciones entre ambas composiciones.':'');
     else if(q==='escenario I')
-      agregar('espacio',c+' · escenario I (candidatura/espacio)',f,'Escenario propio, no equivale a la pregunta de voto por espacio.');
+      agregar('escenario',c+' · escenario I (candidatura/espacio)',f,'Escenario propio, no equivale a la pregunta de voto por espacio.');
     else if(q==='voto potencial')
       agregar('otro',c+' · voto potencial · '+part[2],f,'No equivale a intención de voto en primera vuelta.');
     else if(q==='cambio o continuidad')
@@ -2716,27 +2739,61 @@ function renderVotoSecciones(){
   const rangoMes=m=>Number(m.slice(4))*12+['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'].indexOf(m.slice(0,3));
   const nombreMes=m=>new Intl.DateTimeFormat('es-AR',{month:'long',year:'numeric',timeZone:'UTC'}).format(new Date(Date.UTC(2000+Number(m.slice(4)),rangoMes(m)%12,1)));
   const etiqueta=f=>f.etiqueta.split(' · ').at(-1);
+  const esMilei=t=>/^(javier )?milei$/i.test(t),esKicillof=t=>/^(axel )?kicillof$/i.test(t);
+  const neutral=t=>/^(en blanco|no lo sé|no sabe|ns.?nc|indecis|no contesta)/i.test(t);
+  const color=t=>neutral(t)?'var(--neu)':esMilei(t)||/^(LLA|Milei\/LLA)$/i.test(t)?'var(--c2)':esKicillof(t)||/^(PJ|Peronismo|Kirchnerismo)/i.test(t)?'var(--c1)':'var(--c6)';
   const fuente=c=>{
     const url=c.url_fuente?.startsWith('https://')?c.url_fuente:c.file_id&&!c.file_id.startsWith('No aplica')?'https://drive.google.com/file/d/'+c.file_id+'/view':'';
-    return url?'<a href="'+esc(url)+'" target="_blank" rel="noopener">'+(c.secundaria?'Fuente secundaria':'Informe fuente')+' ↗</a>':'';
+    return url?'<a href="'+esc(url)+'" target="_blank" rel="noopener">'+(c.secundaria?'Fuente secundaria':c.base==='radar_fuentes_complementarias'?'Fuente complementaria':'Informe fuente')+' ↗</a>':'';
+  };
+  const traza=c=>c.fila?'N2 fila '+c.fila:c.clave_fuente?'Fuente complementaria · '+c.clave_fuente:'Fuente del informe';
+  const identidad=c=>c.url_fuente||c.file_id&&!c.file_id.startsWith('No aplica')&&c.file_id||'';
+  const diferencia=(g,ult,mes)=>{
+    if(!['candidato','balotaje'].includes(g.tipo))return '';
+    const a=ult.find(f=>esMilei(etiqueta(f)))?.celdas[mes],b=ult.find(f=>esKicillof(etiqueta(f)))?.celdas[mes];
+    if(!a||!b||a.unidad!==b.unidad||a.unidad!=='%'||!a.campo||a.campo!==b.campo||!identidad(a)||identidad(a)!==identidad(b))return '';
+    const dif=Number((a.v-b.v).toFixed(2)),texto=dif===0?'Iguales':(dif>0?'Milei +':'Kicillof +')+fmt(Math.abs(dif))+' pp';
+    return '<div class="voto-diferencia"><span>Diferencia observada · Milei / Kicillof</span><strong>'+esc(texto)+'</strong></div>';
   };
   const ordenados=[...grupos.values()].map(g=>{
-    g.meses=[...new Set(g.filas.flatMap(f=>Object.keys(f.celdas).filter(m=>f.celdas[m]?.v!=null)))].sort((a,b)=>rangoMes(a)-rangoMes(b));
+    g.meses=[...new Set(g.filas.flatMap(f=>Object.keys(f.celdas).filter(m=>f.celdas[m]?.v!=null)))].sort((a,b)=>rangoMes(b)-rangoMes(a));
     return g;
-  }).filter(g=>g.meses.length).sort((a,b)=>rangoMes(b.meses.at(-1))-rangoMes(a.meses.at(-1))||a.titulo.localeCompare(b.titulo,'es'));
+  }).filter(g=>g.meses.length).sort((a,b)=>rangoMes(b.meses[0])-rangoMes(a.meses[0])||a.titulo.localeCompare(b.titulo,'es'));
+  const tarjeta=(g)=>{
+    const mes=g.meses[0],ult=g.filas.filter(f=>f.celdas[mes]?.v!=null),notas=[...new Set(g.filas.map(f=>f.nota).filter(Boolean))];
+    const secundaria=ult.some(f=>f.celdas[mes].secundaria),evidencia=[...new Set(ult.map(f=>f.evidencia).filter(Boolean))];
+    // Orden fijo en el balotaje; primera vuelta/espacios ordenados dentro de la pregunta.
+    const filas=[...ult].sort((a,b)=>{
+      const ta=etiqueta(a),tb=etiqueta(b);
+      if(g.tipo==='balotaje'){
+        const orden=t=>esMilei(t)?0:esKicillof(t)?1:2;
+        if(orden(ta)!==orden(tb))return orden(ta)-orden(tb);
+      }
+      return Number(neutral(ta))-Number(neutral(tb))||b.celdas[mes].v-a.celdas[mes].v;
+    });
+    const barras=votoEscala()+filas.map(f=>{const c=f.celdas[mes];return votoBarra(etiqueta(f),c.v,color(etiqueta(f)),traza(c));}).join('');
+    const ausentes=g.filas.filter(f=>f.celdas[mes]?.v==null).map(etiqueta);
+    const hist=g.meses.length>1?'<details class="det-txt"><summary>Ver evolución por mes</summary><div class="table-wrap"><table><thead><tr><th>Categoría</th>'+g.meses.map(m=>'<th class="num">'+esc(m)+'</th>').join('')+'</tr></thead><tbody>'+g.filas.map(f=>'<tr><td>'+esc(etiqueta(f))+'</td>'+g.meses.map(m=>'<td class="num">'+(f.celdas[m]?.v==null?'—':fmt(f.celdas[m].v,'%'))+'</td>').join('')+'</tr>').join('')+'</tbody></table></div><p class="source">— sin valor acreditado en ese mes. No se completa por diferencia.</p></details>':'';
+    const fuentes=[...new Set(ult.map(f=>fuente(f.celdas[mes])).filter(Boolean))].join(' · ');
+    return '<article class="chart-wrap voto-card" data-voto-pregunta="'+esc(g.tipo)+'" data-voto-mes="'+esc(mes)+'"><div class="chart-head"><div><h3>'+esc(g.titulo)+'</h3><p>'+esc(nombreMes(mes))+(secundaria?' · fuente secundaria':'')+(evidencia.length?' · evidencia '+esc(evidencia.join(' / ')):'')+'</p></div></div>'+
+      diferencia(g,ult,mes)+barras+(ausentes.length?'<p class="voto-nota">Sin dato acreditado en este corte: '+esc(ausentes.join(' · '))+'.</p>':'')+
+      (g.nota?'<p class="voto-nota">'+esc(g.nota)+'</p>':'')+(fuentes?'<p class="source">'+fuentes+'</p>':'')+hist+(notas.length?'<details class="det-txt"><summary>Notas metodológicas</summary><p class="source">'+esc(notas.join(' · '))+'</p></details>':'')+'</article>';
+  };
   for(const [tipo,id] of Object.entries(destinos)){
     const cont=document.getElementById(id);if(!cont)continue;
-    cont.innerHTML=ordenados.filter(g=>g.tipo===tipo).map(g=>{
-      const mes=g.meses.at(-1), ult=g.filas.filter(f=>f.celdas[mes]?.v!=null), notas=[...new Set(g.filas.map(f=>f.nota).filter(Boolean))];
-      const secundaria=ult.some(f=>f.celdas[mes].secundaria), evidencia=[...new Set(ult.map(f=>f.evidencia))];
-      const tarjetas=ult.map(f=>{
-        const c=f.celdas[mes];
-        return '<div class="dirigentes-tarjeta"><strong>'+esc(etiqueta(f))+'</strong><div class="dirigentes-valor" title="'+esc('N2 fila '+c.fila)+'">'+fmt(c.v,'%')+'</div></div>';
-      }).join('');
-      const hist=g.meses.length>1?'<details class="det-txt"><summary>Ver evolución por mes</summary><div class="table-wrap"><table><thead><tr><th>Categoría</th>'+g.meses.map(m=>'<th class="num">'+esc(m)+'</th>').join('')+'</tr></thead><tbody>'+g.filas.map(f=>'<tr><td>'+esc(etiqueta(f))+'</td>'+g.meses.map(m=>'<td class="num">'+(f.celdas[m]?.v==null?'—':fmt(f.celdas[m].v,'%'))+'</td>').join('')+'</tr>').join('')+'</tbody></table></div><p class="source">— sin valor acreditado en ese mes. No se completa por diferencia.</p></details>':'';
-      const fuentes=[...new Set(ult.map(f=>fuente(f.celdas[mes])).filter(Boolean))].join(' · ');
-      return '<article class="chart-wrap" data-voto-pregunta="'+esc(tipo)+'" data-voto-mes="'+esc(mes)+'"><div class="chart-head"><div><h3>'+esc(g.titulo)+'</h3><p>'+esc(nombreMes(mes))+' · '+(secundaria?'fuente secundaria · ':'')+'evidencia '+esc(evidencia.join(' / '))+'</p></div></div><div class="dirigentes-mosaico">'+tarjetas+'</div>'+(g.nota?'<p class="source">'+esc(g.nota)+'</p>':'')+(fuentes?'<p class="source">'+fuentes+'</p>':'')+hist+(notas.length?'<details class="det-txt"><summary>Notas metodológicas</summary><p class="source">'+esc(notas.join(' · '))+'</p></details>':'')+'</article>';
+    const list=ordenados.filter(g=>g.tipo===tipo);
+    const meses=[...new Set(list.map(g=>g.meses[0]))];
+    cont.innerHTML=meses.map((m,i)=>{
+      const gruposMes=list.filter(g=>g.meses[0]===m);
+      const grid='<div class="voto-grid">'+gruposMes.map(tarjeta).join('')+'</div>';
+      return i===0?'<p class="voto-periodo">Último corte disponible · <b>'+esc(nombreMes(m))+'</b></p>'+grid:
+        '<details class="det-tab voto-corte-anterior"><summary><b>'+esc(nombreMes(m))+'</b> · '+gruposMes.length+(gruposMes.length===1?' medición anterior':' mediciones anteriores')+'</summary>'+grid+'</details>';
     }).join('');
+  }
+  const hist=document.getElementById('votoHistorico');
+  if(hist&&!hist.dataset.votoResize){
+    hist.dataset.votoResize='1';
+    hist.addEventListener('toggle',()=>{if(hist.open)requestAnimationFrame(()=>hist.querySelectorAll('canvas').forEach(c=>chartRegistry[c.id]?.resize()));});
   }
 }
 
