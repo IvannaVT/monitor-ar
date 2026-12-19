@@ -896,7 +896,7 @@ footer a{color:var(--accent)}
   <details class="det-txt" id="slOtrosInformes"><summary>Otros informes registrados en noviembre</summary><div id="slCatalogoComplemento"></div></details>
 
   <!-- ISN Scaloneta + Llaryora + Bullrich-Lali -->
-  <p class="sec" style="margin-bottom:12px">Estudios puntuales · datos incorporados · julio–noviembre 2026</p>
+  <details class="det-tab" id="slHistEstudios"><summary><b>Estudios puntuales · julio–noviembre 2026</b></summary>
   <div id="slEstudios" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-bottom:16px">
 
         <div class="hallazgo" style="border-left-color:var(--neg)">
@@ -960,8 +960,9 @@ footer a{color:var(--accent)}
     </div>
 </div>
 
+  </details>
+  <details class="det-tab" id="slHistHallazgos"><summary><b>Hallazgos históricos · mayo–septiembre 2026</b></summary>
   <!-- Hallazgos clave (mosaico) -->
-  <p class="sec" style="margin-top:4px">Hallazgos clave · informes con mayor riqueza analítica</p>
   <div class="mosaic">
 <div class="hallazgo">
     <div class="hallazgo-head">
@@ -1006,6 +1007,8 @@ footer a{color:var(--accent)}
   </div>
 
 
+  </details>
+  <details class="det-tab" id="slHistIndices"><summary><b>Índices y series históricas · mayo–noviembre 2026</b></summary>
   <div class="kpi-grid">
     <div class="kpi">
       <div class="kpi-label">Informes SL</div>
@@ -1152,6 +1155,7 @@ footer a{color:var(--accent)}
 
 
   <div class="evolc-box" data-evolc="sl"></div>
+  </details>
   <details class="det-fin" data-fin="sl"><summary>Fuentes y origen de los datos · <span class="det-fin-n" data-finn="sl"></span></summary>
     <div class="upd-box" data-upd="sl"></div>
     <div class="evol-box" data-evol="sl"></div>
@@ -2633,6 +2637,8 @@ const SL_REGISTRO_N1_COMPLEMENTO=[
   {fila:443,consultora:'Enter Comunicación (Data to Decide)',titulo:'La visita del Papa — Radiografía digital',file_id:'1RBfqbEBSob22IYNSfHmQMGTHwy-kET-h',estado:'Ficha completa · sin indicadores N2'}
 ];
 function renderSLEstudios(){
+  const historico=document.getElementById('slHistIndices');
+  if(historico)historico.addEventListener('toggle',()=>{if(historico.open)requestAnimationFrame(()=>historico.querySelectorAll('canvas').forEach(c=>chartRegistry[c.id]?.resize()));});
   const catalogo=SL_INFORMES||[];
   const ids=new Set(catalogo.map(x=>x.file_id).filter(Boolean));
   const complemento=SL_REGISTRO_N1_COMPLEMENTO.filter(x=>!ids.has(x.file_id));
