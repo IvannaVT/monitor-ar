@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "corte": "2026-12-14",
+  "corte": "2026-12-19",
   "revision": {
     "estado": "aprobado",
-    "fecha": "2026-12-14",
-    "responsable": "ChatGPT · cotejo documental e integración autorizada por la titular; revisión humana del diff y publicación pendientes",
-    "css_sha256": "ce9a442ac0ff880ed3e26266c19d54cfd4f1a2003958fba5d0be83e581454c8c",
-    "contenido_sha256": "929642675f9de9f48c11bb9db88f2fdfa342ea034cab4e7dd22c8d5e1318a847"
+    "fecha": "2026-12-19",
+    "responsable": "ChatGPT · cotejo documental y preparación autorizada; aprobación humana del diff y publicación pendientes",
+    "css_sha256": "c8151a1dfc6a4ed88a32dd151690f911e30dec5eb7ed1f1d5c75e3ff12909b67",
+    "contenido_sha256": "78993d1159877be96200cce90e3df783fd49142e0f7a3d366c211eb6d0f60b33"
   },
   "fuentes": {
     "bloques": {
@@ -324,12 +324,12 @@
     "sesion10dic": {
       "etiqueta": "Legislatura · sesión ordinaria 10/12",
       "url": "https://www.legislatura.gob.ar/InfoSesion/1356",
-      "consultada": "2026-12-14"
+      "consultada": "2026-12-19"
     },
     "cierre10dic": {
       "etiqueta": "Legislatura · balance de sesión 10/12",
       "url": "https://www.legislatura.gob.ar/posts/la-legislatura-de-la-ciudad-concluyo-el-ano-con-reformas-judiciales-ambientales-y-sociales.html",
-      "consultada": "2026-12-14"
+      "consultada": "2026-12-19"
     },
     "amb10dic": {
       "etiqueta": "Ámbito · 10/12, 21:33",
@@ -366,6 +366,42 @@
       "etiqueta": "Exp. 1621-P-2024",
       "url": "https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=131532",
       "consultada": "2026-12-14"
+    },
+    "juristeca16": {
+      "etiqueta": "JURISTECA · publicación del 16/12",
+      "url": "https://juristeca.jusbaires.gob.ar/novedades-del-dia-18-de-diciembre-de-2026/",
+      "consultada": "2026-12-19"
+    },
+    "bo7022": {
+      "etiqueta": "Boletín Oficial · Ley 7022",
+      "url": "https://boletinoficial.buenosaires.gob.ar/normativaba/norma/891841",
+      "consultada": "2026-12-19"
+    },
+    "exp3786": {
+      "etiqueta": "Exp. 3786-D-2026 · Ley 7041",
+      "url": "https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=143430",
+      "consultada": "2026-12-19"
+    },
+    "ivc_letrap5": {
+      "etiqueta": "Letra P · 5/12",
+      "url": "https://www.letrap.com.ar/politica/legislatura-portena-la-reforma-fallida-del-ivc-tenso-el-fino-equilibrio-el-pro-y-lla-n5428766",
+      "consultada": "2026-12-19",
+      "clase": "prensa",
+      "publicada": "2026-12-05"
+    },
+    "trambus18": {
+      "etiqueta": "Página/12 · 18/12",
+      "url": "https://www.pagina12.com.ar/2026/12/18/legislatura-la-oposicion-exige-un-informe-urgente-tras-el-incendio-del-trambus/",
+      "consultada": "2026-12-19",
+      "clase": "prensa",
+      "publicada": "2026-12-18"
+    },
+    "ministerios2": {
+      "etiqueta": "Pura Ciudad · 2/12",
+      "url": "https://www.puraciudad.com.ar/el-jefe-de-gobierno-porteno-envio-a-la-legislatura-la-ley-para-modificar-los-ministerios-de-caba/",
+      "consultada": "2026-12-19",
+      "clase": "prensa",
+      "publicada": "2026-12-02"
     }
   },
   "rondas": [
@@ -536,7 +572,7 @@
     {
       "id": "R-09",
       "titulo": "Defensoría del Pueblo · 2/11",
-      "texto": "María Rosa Muiño presentó las prioridades de la Defensoría del Pueblo ante la Comisión de Presupuesto.",
+      "texto": "María Rosa Muiños presentó las prioridades de la Defensoría del Pueblo ante la Comisión de Presupuesto.",
       "fuentes": [
         "defensoria",
         "agenda_nov"
@@ -572,14 +608,15 @@
     {
       "id": "P-02",
       "titulo": "Belgrano Sur",
-      "texto": "Dictamen de mayoría del 25/11 (despacho 922/2026) sobre el expediente 3084-J-2026, sin preferencia. El dictamen propone autorizar operaciones de crédito público por hasta USD 75.000.000 para completar la conectividad ferroviaria a Constitución, con garantía sobre recursos de la coparticipación federal. Los títulos del Programa de Asistencia Financiera se rigen por la ley de Inglaterra y los del Programa de Financiamiento en el Mercado Local por la ley argentina. Plazo de observaciones hasta el 4/12 a las 14:00. Es el único de los cinco cuyo dictamen fue cotejado contra el proyecto: no registra diferencias en los artículos 1 a 8 y agrega un considerando sobre la presencia de funcionarios.",
+      "texto": "Dictamen de mayoría del 25/11 (despacho 922/2026) sobre el expediente 3084-J-2026, sin preferencia. El dictamen propone autorizar operaciones de crédito público por hasta USD 75.000.000 para completar la conectividad ferroviaria a Constitución, con garantía sobre recursos de la coparticipación federal. Los títulos del Programa de Asistencia Financiera se rigen por la ley de Inglaterra y los del Programa de Financiamiento en el Mercado Local por la ley argentina. Plazo de observaciones hasta el 4/12 a las 14:00. Es el único de los cinco cuyo dictamen fue cotejado contra el proyecto: no registra diferencias en los artículos 1 a 8 y agrega un considerando sobre la presencia de funcionarios. Actualización: sanción definitiva el 10/12 (37 afirmativos, 0 negativos, 22 abstenciones). Publicación no acreditada.",
       "fuentes": [
-        "exp3084"
+        "exp3084",
+        "sesion10dic"
       ],
       "estado": "verificado",
       "tipo": "grey",
-      "simbolo": "🟡",
-      "fecha_hito": "2026-11-25"
+      "simbolo": "🔵",
+      "fecha_hito": "2026-12-10"
     },
     {
       "id": "P-03",
@@ -804,11 +841,13 @@
     {
       "id": "S-05",
       "titulo": "Presupuesto general 2027 · sanción",
-      "texto": "La Legislatura aprobó el Presupuesto 2027 el 3 de diciembre por 38 votos a favor y 22 en contra. Antecedente de comisión. Dictamen de mayoría del 25/11 (despacho 926/2026) sobre el expediente 3083-J-2026, con preferencia. Según la ficha oficial, el plazo de observaciones finalizó el 30/11 a las 14:00. El texto aconsejado fija gastos por $24.094.340.599.263 —$19.768.623.479.401 corrientes y $4.325.717.119.862 de capital— y estima recursos por $24.095.657.042.129. Aprueba fuentes financieras por $918.357.557.463 y aplicaciones por $919.674.000.329, y fija gastos figurativos por $1.728.685.077.476. Las firmas registradas son siete sin disidencia, cuatro con disidencia y doce sin firmar, sobre 23 integrantes de la comisión. La ficha oficial consultada el 14/12 identifica la sanción definitiva como Ley 7022; no se acredita promulgación.",
+      "texto": "La Legislatura aprobó el Presupuesto 2027 el 3 de diciembre por 38 votos a favor y 22 en contra. Antecedente de comisión. Dictamen de mayoría del 25/11 (despacho 926/2026) sobre el expediente 3083-J-2026, con preferencia. Según la ficha oficial, el plazo de observaciones finalizó el 30/11 a las 14:00. El texto aconsejado fija gastos por $24.094.340.599.263 —$19.768.623.479.401 corrientes y $4.325.717.119.862 de capital— y estima recursos por $24.095.657.042.129. Aprueba fuentes financieras por $918.357.557.463 y aplicaciones por $919.674.000.329, y fija gastos figurativos por $1.728.685.077.476. Las firmas registradas son siete sin disidencia, cuatro con disidencia y doce sin firmar, sobre 23 integrantes de la comisión. La ficha oficial consultada el 14/12 identifica la sanción definitiva como Ley 7022; La publicación del 16/12 está acreditada por JURISTECA y el Boletín Oficial.",
       "fuentes": [
         "resultado",
         "exp3083",
-        "leg_sesion"
+        "leg_sesion",
+        "juristeca16",
+        "bo7022"
       ],
       "estado": "verificado",
       "tipo": "yellow",
@@ -898,7 +937,7 @@
     {
       "id": "A-10",
       "titulo": "Última sesión ordinaria del año",
-      "texto": "10/12: asistencia 60/60. La Legislatura informó reformas judiciales, medidas de movilidad y beneficios a veteranos. La ficha de sesión aún no presenta votaciones nominales.",
+      "texto": "10/12: última sesión ordinaria, asistencia 60/60; registro nominal y lista de sanciones disponibles. Jura de María Rosa Muiños y otras autoridades; reformas judiciales y administrativas.",
       "fuentes": [
         "sesion10dic",
         "cierre10dic"
@@ -960,7 +999,7 @@
       "id": "A-05",
       "fecha": "2026-11-02",
       "titulo": "Presupuesto general 2027 · reunión informativa",
-      "texto": "María Rosa Muiño presentó las prioridades de la Defensoría del Pueblo ante la Comisión de Presupuesto.",
+      "texto": "María Rosa Muiños presentó las prioridades de la Defensoría del Pueblo ante la Comisión de Presupuesto.",
       "fuentes": [
         "agenda_nov",
         "defensoria",
@@ -1014,6 +1053,30 @@
       ],
       "estado": "verificado",
       "tipo": "blue"
+    },
+    {
+      "id": "A-11",
+      "titulo": "Publicación · paquete fiscal y Presupuesto 2027",
+      "texto": "Leyes 7019 a 7022 publicadas el 16/12.",
+      "fuentes": [
+        "juristeca16",
+        "bo7022"
+      ],
+      "estado": "verificado",
+      "tipo": "green",
+      "fecha": "2026-12-16"
+    },
+    {
+      "id": "A-12",
+      "titulo": "Inicio del ejercicio 2027",
+      "texto": "Seguimiento de implementación presupuestaria y tributaria.",
+      "fuentes": [
+        "bo7022",
+        "juristeca16"
+      ],
+      "estado": "verificado",
+      "tipo": "green",
+      "fecha": "2027-01-01"
     }
   ],
   "preguntas_bloques": [
@@ -1357,11 +1420,13 @@
     {
       "id": "PAN-03",
       "titulo": "Estado del Presupuesto 2027",
-      "texto": "El 3/12 la Legislatura porteña aprobó el Presupuesto 2027 por 38 votos a favor y 22 en contra. Asistieron los 60 legisladores. En la misma sesión se votaron por separado el Código Fiscal, la Ley Impositiva y la Ley Arancelaria. La ficha identifica la Ley 7022.",
+      "texto": "El 3/12 la Legislatura porteña aprobó el Presupuesto 2027 por 38 votos a favor y 22 en contra. Asistieron los 60 legisladores. En la misma sesión se votaron por separado el Código Fiscal, la Ley Impositiva y la Ley Arancelaria. La ficha identifica la Ley 7022. Publicación de las cuatro leyes el 16/12 acreditada.",
       "fuentes": [
         "resultado",
         "leg_sesion",
-        "sesion_video"
+        "sesion_video",
+        "juristeca16",
+        "bo7022"
       ],
       "estado": "verificado",
       "fecha_hito": "2026-12-03"
@@ -1370,34 +1435,38 @@
   "novedades": [
     {
       "id": "N-DIC14-10",
-      "titulo": "Malvinas · subsidios",
-      "texto": "La Legislatura informó que aprobó la compatibilidad del beneficio porteño para veteranos con prestaciones de otras jurisdicciones.",
+      "titulo": "Malvinas · subsidios · Ley 7041",
+      "texto": "Exp. 3786-D-2026, junto a iniciativas sobre la Ley 6977. Compatibilidad del beneficio local para veteranos con otras prestaciones estatales; votación agrupada 57 afirmativos, 0 negativos. Publicación no acreditada.",
       "fuentes": [
-        "cierre10dic"
+        "cierre10dic",
+        "sesion10dic",
+        "exp3786"
       ],
       "estado": "verificado",
-      "tipo": "green",
+      "tipo": "blue",
       "fecha_hito": "2026-12-10"
     },
     {
       "id": "N-DIC14-09",
-      "titulo": "All Boys · predio Manuel Rocca",
-      "texto": "Exp. 1621-P-2024. El comunicado del 10/12 confirma aprobación del permiso de uso del inmueble de Segurola 1651 para actividades deportivas, educativas y culturales.",
+      "titulo": "All Boys · predio Manuel Rocca · Ley 7047",
+      "texto": "Exp. 1621-P-2024. El comunicado del 10/12 confirma aprobación del permiso de uso del inmueble de Segurola 1651 para actividades deportivas, educativas y culturales. Sanción registrada en la sesión; plazo y superficie no consignados hasta cotejar el texto. Publicación no acreditada.",
       "fuentes": [
         "exp1621dic",
-        "cierre10dic"
+        "cierre10dic",
+        "sesion10dic"
       ],
       "estado": "verificado",
-      "tipo": "green",
+      "tipo": "blue",
       "fecha_hito": "2026-12-10"
     },
     {
       "id": "N-DIC14-08",
       "titulo": "Electromovilidad · edificios",
-      "texto": "Exp. 56-D-2025, agregado 3620-D-2026. Infraestructura de carga de vehículos eléctricos. Aprobación en primera lectura según comunicado del 10/12.",
+      "texto": "Exp. 56-D-2025, agregado 3620-D-2026. Infraestructura de carga de vehículos eléctricos. Aprobación en primera lectura según comunicado del 10/12. Pendiente de audiencia pública y segundo tratamiento.",
       "fuentes": [
         "exp56dic",
-        "cierre10dic"
+        "cierre10dic",
+        "sesion10dic"
       ],
       "estado": "verificado",
       "tipo": "yellow",
@@ -1405,47 +1474,52 @@
     },
     {
       "id": "N-DIC14-07",
-      "titulo": "Régimen procesal penal juvenil",
-      "texto": "La Legislatura informó aprobación de la reforma para adolescentes de 14 a 17 años, con sistema acusatorio especializado y medidas restaurativas.",
+      "titulo": "Régimen procesal penal juvenil · Ley 7044",
+      "texto": "Exp. 249-D-2026. Reforma de Ley 2451; 57–2 en general y particular salvo arts. 1, 20, 36 y 41, con votaciones diferenciadas. Publicación no acreditada.",
       "fuentes": [
-        "cierre10dic"
+        "cierre10dic",
+        "sesion10dic"
       ],
       "estado": "verificado",
-      "tipo": "green",
+      "tipo": "blue",
       "fecha_hito": "2026-12-10"
     },
     {
       "id": "N-DIC14-06",
-      "titulo": "Justicia Laboral",
-      "texto": "La Legislatura informó el 10/12 la ampliación gradual de la Cámara a 30 jueces en 10 salas y de la primera instancia hasta 80 juzgados.",
+      "titulo": "Justicia Laboral · Ley 7042",
+      "texto": "Exp. 1748-J-2026. 56 afirmativos y 2 negativos. Ampliación gradual: Cámara inicial de 15 jueces en 5 salas (hasta 30 en 10) y 40 juzgados de primera instancia (hasta 80); fiscales iniciales 4 (hasta 8). No implica cargos cubiertos. Publicación no acreditada.",
       "fuentes": [
-        "cierre10dic"
+        "cierre10dic",
+        "sesion10dic"
       ],
       "estado": "verificado",
-      "tipo": "green",
+      "tipo": "blue",
       "fecha_hito": "2026-12-10"
     },
     {
       "id": "N-DIC14-05",
-      "titulo": "Procedimiento de Faltas",
-      "texto": "Exp. 2603-J-2026. La Legislatura comunicó su aprobación el 10/12: digitalización, notificación por miBA e instancia judicial centralizada.",
+      "titulo": "Procedimiento de Faltas · Ley 7040",
+      "texto": "Exp. 2603-J-2026. Reforma de Ley 1217: 31 afirmativos, 27 negativos. Una instancia administrativa y otra judicial, digitalización e incentivos al pago. Publicación y vigencia no acreditadas.",
       "fuentes": [
         "exp2603dic",
-        "cierre10dic"
+        "cierre10dic",
+        "sesion10dic"
       ],
       "estado": "verificado",
-      "tipo": "green",
+      "tipo": "blue",
       "fecha_hito": "2026-12-10"
     },
     {
       "id": "N-DIC14-04",
       "titulo": "Ley de Ministerios",
-      "texto": "Exp. 3731-J-2026. Proyecto de modificación de la Ley 6684. La ficha mantiene el giro a Asuntos Constitucionales, en comisión.",
+      "texto": "Exp. 3731-J-2026. Proyecto de modificación de la Ley 6684. Último estado acreditado al 14/12: en Asuntos Constitucionales. La cobertura del 2/12 informa vigencia propuesta 1/1/2027; no equivale a sanción.",
       "fuentes": [
-        "exp3731dic"
+        "exp3731dic",
+        "ministerios2"
       ],
       "estado": "verificado",
-      "tipo": "yellow"
+      "tipo": "yellow",
+      "fecha_hito": "2026-12-02"
     },
     {
       "id": "N-DIC14-03",
@@ -1472,14 +1546,15 @@
     {
       "id": "N-DIC14-01",
       "titulo": "Belgrano Sur · Ley 7039",
-      "texto": "Exp. 3084-J-2026. La ficha registra sanción definitiva y movimiento a MEP el 14/12. Ámbito informa aprobación el 10/12 de autorización de crédito hasta USD 75 millones. No acredita contratación ni desembolso. La ficha consigna 9/12 como fecha de sanción, discrepante con la crónica del recinto.",
+      "texto": "Exp. 3084-J-2026 · despacho 922/26. La sesión oficial del 10/12 registra 37 votos afirmativos, 0 negativos y 22 abstenciones. Autoriza hasta USD 75 millones; no acredita contratación ni desembolso. La ficha anterior consignaba 9/12; prevalece la sesión. Publicación no acreditada al corte.",
       "fuentes": [
         "exp3084",
-        "amb10dic"
+        "amb10dic",
+        "sesion10dic"
       ],
       "estado": "verificado",
-      "tipo": "green",
-      "fecha_hito": "2026-12-14"
+      "tipo": "blue",
+      "fecha_hito": "2026-12-10"
     },
     {
       "id": "N-DIC-03",
@@ -1529,7 +1604,7 @@
     {
       "id": "NOV-DEF-02",
       "titulo": "Defensoría del Pueblo · 2/11",
-      "texto": "María Rosa Muiño presentó las prioridades de la Defensoría del Pueblo ante la Comisión de Presupuesto.",
+      "texto": "María Rosa Muiños presentó las prioridades de la Defensoría del Pueblo ante la Comisión de Presupuesto.",
       "fuentes": [
         "defensoria"
       ],
@@ -1604,6 +1679,18 @@
       "estado": "verificado",
       "tipo": "blue",
       "fecha_hito": "2026-09-30"
+    },
+    {
+      "id": "N-DIC19-PUB",
+      "titulo": "Presupuesto y paquete fiscal · publicación",
+      "texto": "Las leyes 7019–7022 se publicaron el 16/12. La Ley 7022 fija gastos por $24.094.340.599.263. Inicia el seguimiento de implementación del ejercicio 2027.",
+      "fuentes": [
+        "juristeca16",
+        "bo7022"
+      ],
+      "estado": "verificado",
+      "tipo": "green",
+      "fecha_hito": "2026-12-16"
     }
   ],
   "controversias": [
@@ -1693,7 +1780,8 @@
       "texto": "Ámbito informa falta de consenso para la reforma del IVC y atribuye a la UCR disposición a debatir cambios que preserven sus funciones sociales. No equivale a sanción.",
       "fecha": "2026-12-10",
       "fuentes": [
-        "amb10dic"
+        "amb10dic",
+        "ivc_letrap5"
       ],
       "tipo": "blue",
       "estado": "verificado"
@@ -1701,11 +1789,12 @@
     {
       "id": "M-DIC-11",
       "titulo": "Belgrano Sur · repercusión en Hacienda",
-      "texto": "Ámbito informó la autorización de crédito para obras ferroviarias y la intervención del Ministerio de Hacienda. Atribuye al oficialismo, LLA, UCR y CyD el apoyo; 19 abstenciones del PJ y un rechazo. No se cotejó votación nominal.",
+      "texto": "Ámbito informó la autorización de crédito para obras ferroviarias y la intervención del Ministerio de Hacienda. Atribuye al oficialismo, LLA, UCR y CyD el apoyo; 19 abstenciones del PJ y un rechazo. No se cotejó votación nominal. Rectificación al 19/12: el registro oficial da 37 afirmativos, 0 negativos y 22 abstenciones; se conserva la cobertura previa como antecedente.",
       "fecha": "2026-12-10",
       "fuentes": [
         "amb10dic",
-        "exp3084"
+        "exp3084",
+        "sesion10dic"
       ],
       "tipo": "blue",
       "estado": "verificado"
@@ -1765,6 +1854,41 @@
       ],
       "tipo": "blue",
       "estado": "verificado"
+    },
+    {
+      "id": "M-DIC19-TRAM",
+      "titulo": "TramBus · reclamo de informes",
+      "texto": "Página/12 informó reclamos de la oposición tras el incidente de una unidad y cuestionamientos a la empresa operadora. No se acredita aún número de expediente ni resultado del pedido.",
+      "fuentes": [
+        "trambus18"
+      ],
+      "estado": "verificado",
+      "tipo": "blue",
+      "fecha": "2026-12-18"
+    },
+    {
+      "id": "M-DIC19-IVC",
+      "titulo": "IVC · negociación sin dictamen",
+      "texto": "Letra P informó el 5/12 que la UCR presentó una alternativa a la iniciativa de LLA y que esta quedó sin dictamen. La cobertura del 10/12 mantuvo la falta de consenso.",
+      "fuentes": [
+        "ivc_letrap5",
+        "amb10dic"
+      ],
+      "estado": "verificado",
+      "tipo": "blue",
+      "fecha": "2026-12-10"
+    },
+    {
+      "id": "M-DIC19-MIN",
+      "titulo": "Ley de Ministerios · reforma propuesta",
+      "texto": "Pura Ciudad informó la redistribución propuesta de competencias del Ejecutivo, con vigencia proyectada para el 1/1/2027. No implica aprobación.",
+      "fuentes": [
+        "ministerios2",
+        "exp3731dic"
+      ],
+      "estado": "verificado",
+      "tipo": "blue",
+      "fecha": "2026-12-02"
     }
   ],
   "lecturas_previas": [
@@ -1795,7 +1919,7 @@
     {
       "id": "L-03",
       "titulo": "Lectura opositora: ajuste social y entrega política",
-      "texto": "Neira (CD) y Martín (FIT) coincidieron en señalar recorte de servicios esenciales. Larreta votó a favor pero marcó el déficit habitacional como \"inadmisible\". Crítica a la ausencia de debate real.",
+      "texto": "Neira (Fuerza por Buenos Aires) y Martín (FIT) coincidieron en señalar recorte de servicios esenciales. Larreta votó a favor pero marcó el déficit habitacional como \"inadmisible\". Crítica a la ausencia de debate real.",
       "tipo": "red",
       "fuentes": [
         "legislatura_taquigrafica"
@@ -1819,63 +1943,69 @@
   "seguimiento_sesion": [
     {
       "titulo": "Belgrano Sur · Ley 7039",
-      "texto": "Exp. 3084-J-2026. La ficha registra sanción definitiva y movimiento a MEP el 14/12. Ámbito informa aprobación el 10/12 de autorización de crédito hasta USD 75 millones. No acredita contratación ni desembolso. La ficha consigna 9/12 como fecha de sanción, discrepante con la crónica del recinto.",
+      "texto": "Exp. 3084-J-2026 · despacho 922/26. La sesión oficial del 10/12 registra 37 votos afirmativos, 0 negativos y 22 abstenciones. Autoriza hasta USD 75 millones; no acredita contratación ni desembolso. La ficha anterior consignaba 9/12; prevalece la sesión. Publicación no acreditada al corte.",
       "fuentes": [
         "exp3084",
-        "amb10dic"
+        "amb10dic",
+        "sesion10dic"
       ],
-      "tipo": "green",
+      "tipo": "blue",
       "etapa": "Sancionado",
-      "fecha_verificada": "2026-12-14",
-      "fecha_hito": "2026-12-14"
+      "fecha_verificada": "2026-12-19",
+      "fecha_hito": "2026-12-10"
     },
     {
       "titulo": "Presupuesto general 2027 · Ley 7022",
-      "texto": "Exp. 3083-J-2026. Sanción definitiva el 3/12; votación 38–22, sin abstenciones. Promulgación no acreditada en la ficha consultada.",
+      "texto": "Exp. Sanción definitiva el 3/12 (votación 38–22, sin abstenciones). Publicación acreditada el 16/12 por JURISTECA. Gastos: $24.094.340.599.263. Recursos: $24.095.657.042.129. Ejercicio 2027.",
       "fuentes": [
         "exp3083",
-        "leg_sesion"
+        "leg_sesion",
+        "juristeca16",
+        "bo7022"
       ],
       "tipo": "green",
-      "etapa": "Sancionado",
-      "fecha_verificada": "2026-12-14",
-      "fecha_hito": "2026-12-03"
+      "etapa": "Publicado",
+      "fecha_verificada": "2026-12-19",
+      "fecha_hito": "2026-12-16"
     },
     {
       "titulo": "Código Fiscal 2027 · Ley 7019",
-      "texto": "Exp. 3079-J-2026. Sanción definitiva el 3/12; votación 38–22, sin abstenciones. Promulgación no acreditada en la ficha consultada.",
+      "texto": "Exp. Sanción definitiva el 3/12 (votación 38–22, sin abstenciones). Publicación acreditada el 16/12 por JURISTECA. Ejercicio 2027.",
       "fuentes": [
         "exp3079",
-        "leg_sesion"
+        "leg_sesion",
+        "juristeca16"
       ],
       "tipo": "green",
-      "etapa": "Sancionado",
-      "fecha_verificada": "2026-12-14",
-      "fecha_hito": "2026-12-03"
+      "etapa": "Publicado",
+      "fecha_verificada": "2026-12-19",
+      "fecha_hito": "2026-12-16"
     },
     {
       "titulo": "Ley Impositiva 2027 · Ley 7020",
-      "texto": "Exp. 3080-J-2026. Sanción definitiva el 3/12; votación 38–22, sin abstenciones. Promulgación no acreditada en la ficha consultada.",
+      "texto": "Exp. Sanción definitiva el 3/12 (votación 38–22, sin abstenciones). Publicación acreditada el 16/12 por JURISTECA. Ejercicio 2027.",
       "fuentes": [
         "exp3080",
-        "leg_sesion"
+        "leg_sesion",
+        "juristeca16"
       ],
       "tipo": "green",
-      "etapa": "Sancionado",
-      "fecha_verificada": "2026-12-14",
-      "fecha_hito": "2026-12-03"
+      "etapa": "Publicado",
+      "fecha_verificada": "2026-12-19",
+      "fecha_hito": "2026-12-16"
     },
     {
       "titulo": "Ley Arancelaria 2027 · Ley 7021",
-      "texto": "Exp. 3081-J-2026. Sanción definitiva el 3/12; votación 38–21, sin abstenciones. Promulgación no acreditada en la ficha consultada.",
+      "texto": "Exp. Sanción definitiva el 3/12 (votación 38–21, sin abstenciones). Publicación acreditada el 16/12 por JURISTECA. Ejercicio 2027.",
       "fuentes": [
         "exp3081",
-        "leg_sesion"
+        "leg_sesion",
+        "juristeca16"
       ],
       "tipo": "green",
-      "etapa": "Sancionado",
-      "fecha_verificada": "2026-12-14",
-      "fecha_hito": "2026-12-03"
+      "etapa": "Publicado",
+      "fecha_verificada": "2026-12-19",
+      "fecha_hito": "2026-12-16"
     },
     {
       "titulo": "Higiene urbana · contratación SPHU",
@@ -1901,81 +2031,178 @@
     },
     {
       "titulo": "Ley de Ministerios",
-      "texto": "Exp. 3731-J-2026. Proyecto de modificación de la Ley 6684. La ficha mantiene el giro a Asuntos Constitucionales, en comisión.",
+      "texto": "Exp. 3731-J-2026. Proyecto de modificación de la Ley 6684. Último estado acreditado al 14/12: en Asuntos Constitucionales. La cobertura del 2/12 informa vigencia propuesta 1/1/2027; no equivale a sanción.",
       "fuentes": [
-        "exp3731dic"
+        "exp3731dic",
+        "ministerios2"
       ],
       "tipo": "yellow",
       "etapa": "En comisión",
-      "fecha_verificada": "2026-12-14"
+      "fecha_verificada": "2026-12-19",
+      "fecha_hito": "2026-12-02"
     },
     {
-      "titulo": "Procedimiento de Faltas",
-      "texto": "Exp. 2603-J-2026. La Legislatura comunicó su aprobación el 10/12: digitalización, notificación por miBA e instancia judicial centralizada.",
+      "titulo": "Procedimiento de Faltas · Ley 7040",
+      "texto": "Exp. 2603-J-2026. Reforma de Ley 1217: 31 afirmativos, 27 negativos. Una instancia administrativa y otra judicial, digitalización e incentivos al pago. Publicación y vigencia no acreditadas.",
       "fuentes": [
         "exp2603dic",
-        "cierre10dic"
+        "cierre10dic",
+        "sesion10dic"
       ],
-      "tipo": "green",
-      "etapa": "Aprobado según comunicado",
-      "fecha_verificada": "2026-12-14",
+      "tipo": "blue",
+      "etapa": "Sancionado",
+      "fecha_verificada": "2026-12-19",
       "fecha_hito": "2026-12-10"
     },
     {
-      "titulo": "Justicia Laboral",
-      "texto": "La Legislatura informó el 10/12 la ampliación gradual de la Cámara a 30 jueces en 10 salas y de la primera instancia hasta 80 juzgados.",
+      "titulo": "Justicia Laboral · Ley 7042",
+      "texto": "Exp. 1748-J-2026. 56 afirmativos y 2 negativos. Ampliación gradual: Cámara inicial de 15 jueces en 5 salas (hasta 30 en 10) y 40 juzgados de primera instancia (hasta 80); fiscales iniciales 4 (hasta 8). No implica cargos cubiertos. Publicación no acreditada.",
       "fuentes": [
-        "cierre10dic"
+        "cierre10dic",
+        "sesion10dic"
       ],
-      "tipo": "green",
-      "etapa": "Aprobado según comunicado",
-      "fecha_verificada": "2026-12-14",
+      "tipo": "blue",
+      "etapa": "Sancionado",
+      "fecha_verificada": "2026-12-19",
       "fecha_hito": "2026-12-10"
     },
     {
-      "titulo": "Régimen procesal penal juvenil",
-      "texto": "La Legislatura informó aprobación de la reforma para adolescentes de 14 a 17 años, con sistema acusatorio especializado y medidas restaurativas.",
+      "titulo": "Régimen procesal penal juvenil · Ley 7044",
+      "texto": "Exp. 249-D-2026. Reforma de Ley 2451; 57–2 en general y particular salvo arts. 1, 20, 36 y 41, con votaciones diferenciadas. Publicación no acreditada.",
       "fuentes": [
-        "cierre10dic"
+        "cierre10dic",
+        "sesion10dic"
       ],
-      "tipo": "green",
-      "etapa": "Aprobado según comunicado",
-      "fecha_verificada": "2026-12-14",
+      "tipo": "blue",
+      "etapa": "Sancionado",
+      "fecha_verificada": "2026-12-19",
       "fecha_hito": "2026-12-10"
     },
     {
       "titulo": "Electromovilidad · edificios",
-      "texto": "Exp. 56-D-2025, agregado 3620-D-2026. Infraestructura de carga de vehículos eléctricos. Aprobación en primera lectura según comunicado del 10/12.",
+      "texto": "Exp. 56-D-2025, agregado 3620-D-2026. Infraestructura de carga de vehículos eléctricos. Aprobación en primera lectura según comunicado del 10/12. Pendiente de audiencia pública y segundo tratamiento.",
       "fuentes": [
         "exp56dic",
-        "cierre10dic"
+        "cierre10dic",
+        "sesion10dic"
       ],
       "tipo": "yellow",
       "etapa": "Primera lectura",
-      "fecha_verificada": "2026-12-14",
+      "fecha_verificada": "2026-12-19",
       "fecha_hito": "2026-12-10"
     },
     {
-      "titulo": "All Boys · predio Manuel Rocca",
-      "texto": "Exp. 1621-P-2024. El comunicado del 10/12 confirma aprobación del permiso de uso del inmueble de Segurola 1651 para actividades deportivas, educativas y culturales.",
+      "titulo": "All Boys · predio Manuel Rocca · Ley 7047",
+      "texto": "Exp. 1621-P-2024. El comunicado del 10/12 confirma aprobación del permiso de uso del inmueble de Segurola 1651 para actividades deportivas, educativas y culturales. Sanción registrada en la sesión; plazo y superficie no consignados hasta cotejar el texto. Publicación no acreditada.",
       "fuentes": [
         "exp1621dic",
-        "cierre10dic"
+        "cierre10dic",
+        "sesion10dic"
       ],
-      "tipo": "green",
-      "etapa": "Aprobado según comunicado",
-      "fecha_verificada": "2026-12-14",
+      "tipo": "blue",
+      "etapa": "Sancionado",
+      "fecha_verificada": "2026-12-19",
       "fecha_hito": "2026-12-10"
     },
     {
-      "titulo": "Malvinas · subsidios",
-      "texto": "La Legislatura informó que aprobó la compatibilidad del beneficio porteño para veteranos con prestaciones de otras jurisdicciones.",
+      "titulo": "Malvinas · subsidios · Ley 7041",
+      "texto": "Exp. 3786-D-2026, junto a iniciativas sobre la Ley 6977. Compatibilidad del beneficio local para veteranos con otras prestaciones estatales; votación agrupada 57 afirmativos, 0 negativos. Publicación no acreditada.",
       "fuentes": [
-        "cierre10dic"
+        "cierre10dic",
+        "sesion10dic",
+        "exp3786"
       ],
-      "tipo": "green",
-      "etapa": "Aprobado según comunicado",
-      "fecha_verificada": "2026-12-14",
+      "tipo": "blue",
+      "etapa": "Sancionado",
+      "fecha_verificada": "2026-12-19",
+      "fecha_hito": "2026-12-10"
+    },
+    {
+      "titulo": "Conciliación Laboral · Ley 7043",
+      "texto": "Exp. 1749-J-2026. Servicio de conciliación previa y obligatoria: 53 afirmativos y 2 negativos. Publicación no acreditada.",
+      "fuentes": [
+        "sesion10dic"
+      ],
+      "tipo": "blue",
+      "etapa": "Sancionado",
+      "fecha_verificada": "2026-12-19",
+      "fecha_hito": "2026-12-10"
+    },
+    {
+      "titulo": "Educación en contexto de encierro · Ley 7045",
+      "texto": "Exp. 2853-D-2026. Régimen educativo para jóvenes en contexto de encierro; 57 afirmativos y 2 abstenciones. Publicación no acreditada.",
+      "fuentes": [
+        "sesion10dic"
+      ],
+      "tipo": "blue",
+      "etapa": "Sancionado",
+      "fecha_verificada": "2026-12-19",
+      "fecha_hito": "2026-12-10"
+    },
+    {
+      "titulo": "Implementación del régimen juvenil · Ley 7046",
+      "texto": "Exp. 2559-D-2026. Seguimiento y prioridades: 57–2 salvo arts. 23 y 24 (43 afirmativos, 2 negativos, 14 abstenciones). Publicación no acreditada.",
+      "fuentes": [
+        "sesion10dic"
+      ],
+      "tipo": "blue",
+      "etapa": "Sancionado",
+      "fecha_verificada": "2026-12-19",
+      "fecha_hito": "2026-12-10"
+    },
+    {
+      "titulo": "Taxis · Ley 7048",
+      "texto": "Exp. 2921-D-2025. Ordenamiento del transporte de pasajeros en automóviles: 57 afirmativos, 2 abstenciones. Publicación no acreditada.",
+      "fuentes": [
+        "sesion10dic"
+      ],
+      "tipo": "blue",
+      "etapa": "Sancionado",
+      "fecha_verificada": "2026-12-19",
+      "fecha_hito": "2026-12-10"
+    },
+    {
+      "titulo": "Clubes de barrio · Ley 7049",
+      "texto": "Exp. 1740-D-2026. Regularización administrativa excepcional: 53 afirmativos. Publicación no acreditada.",
+      "fuentes": [
+        "sesion10dic"
+      ],
+      "tipo": "blue",
+      "etapa": "Sancionado",
+      "fecha_verificada": "2026-12-19",
+      "fecha_hito": "2026-12-10"
+    },
+    {
+      "titulo": "Mapa bicontinental · Ley 7050",
+      "texto": "Exp. 518-D-2026. Exhibición pública del mapa confeccionado por IGN: 54 afirmativos. Publicación no acreditada.",
+      "fuentes": [
+        "sesion10dic"
+      ],
+      "tipo": "blue",
+      "etapa": "Sancionado",
+      "fecha_verificada": "2026-12-19",
+      "fecha_hito": "2026-12-10"
+    },
+    {
+      "titulo": "Regularización de obras",
+      "texto": "Exp. 1346-J-2026. Régimen excepcional de regularización de obras en contravención; primera lectura 36 afirmativos y 21 negativos. Pendiente de audiencia pública y segundo tratamiento.",
+      "fuentes": [
+        "sesion10dic"
+      ],
+      "tipo": "yellow",
+      "etapa": "Primera lectura",
+      "fecha_verificada": "2026-12-19",
+      "fecha_hito": "2026-12-10"
+    },
+    {
+      "titulo": "Instituto de Gestión Electoral",
+      "texto": "Exp. 3479-J-2026. Designación de titular y adjunto: 50 afirmativos y 2 abstenciones.",
+      "fuentes": [
+        "sesion10dic"
+      ],
+      "tipo": "blue",
+      "etapa": "Designación aprobada",
+      "fecha_verificada": "2026-12-19",
       "fecha_hito": "2026-12-10"
     }
   ],
@@ -1988,12 +2215,12 @@
     ]
   },
   "resumen": [
-    "Belgrano Sur: la ficha confirma Ley 7039; Ámbito reporta autorización de hasta USD 75 millones. No implica crédito contratado.",
-    "Higiene urbana: movimiento del pedido de informes 2961-D a MEP; el 2783-D sigue en condiciones de tratamiento según su ficha.",
-    "10/12: última ordinaria, con reformas judiciales y de movilidad. 9/12: informe de gestión.",
-    "Presupuesto 2027: Ley 7022, sancionada el 3/12 por 38–22; Código Fiscal, Impositiva y Arancelaria: leyes 7019–7021."
+    "Presupuesto 2027 y paquete fiscal: leyes 7019–7022 publicadas el 16/12; gastos aprobados por $24.094.340.599.263.",
+    "Belgrano Sur: Ley 7039 sancionada por 37–0–22, autorización de crédito hasta USD 75 millones; publicación y desembolso no acreditados.",
+    "Última ordinaria del 10/12: reformas judiciales y de faltas; electromovilidad y regularización de obras en primera lectura.",
+    "Agenda pendiente: Ley de Ministerios, IVC y seguimiento de publicación y puesta en marcha de las normas sancionadas."
   ],
-  "hora_corte": "15:05",
+  "hora_corte": "19:03",
   "posturas": [
     [
       "Vamos por Más",
@@ -2010,5 +2237,15 @@
       "Presupuesto general",
       "Claudia Neira explicó el rechazo de su bloque."
     ]
+  ],
+  "resumen_fuentes": [
+    "juristeca16",
+    "bo7022",
+    "leg_sesion",
+    "sesion10dic",
+    "cierre10dic",
+    "exp3084",
+    "exp3731dic",
+    "ivc_letrap5"
   ]
 }

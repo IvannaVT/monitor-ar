@@ -7,10 +7,12 @@
 <script>
 // Apply the saved appearance before the first paint; blue dark is the default.
 try {
- const savedTheme = localStorage.getItem('monitor-leg-theme');
+ const savedTheme = localStorage.getItem('mar-theme') || localStorage.getItem('monitor-leg-theme');
  document.documentElement.dataset.theme = savedTheme === 'light' ? 'light' : 'dark';
 } catch (_) { document.documentElement.dataset.theme = 'dark'; }
 </script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
 :root {
   --bg:#071526;--surface:#0D1E35;--border:#162B48;--text:#E8F0FA;--muted:#8AAFC8;
@@ -25,7 +27,7 @@ try {
   color-scheme:dark;
 }
 :root[data-theme="light"] {
-  --bg:#F3F6FC;--surface:#FFFFFF;--border:#C6D2E2;--text:#14253D;--muted:#455D78;
+  --bg:#FFFFFF;--surface:#FFFFFF;--border:#D5DEEA;--text:#14253D;--muted:#455D78;
   --accent:#205DB5;--accent-light:#E8F0FC;
   --red:#AD243B;--red-bg:#FFF0F2;--red-border:#E9B1BC;
   --yellow:#795000;--yellow-bg:#FFF4D6;--yellow-border:#D6B66D;
@@ -37,8 +39,8 @@ try {
   color-scheme:light;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--bg);color:var(--text);font-family:'Inter',system-ui,sans-serif;font-size:15px;line-height:1.55;padding:0 16px 80px}
-.wrap{max-width:980px;margin:0 auto}
+body{background:var(--bg);color:var(--text);font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:15px;line-height:1.55;padding:0 16px 80px}
+.wrap{max-width:920px;margin:0 auto}
 header{border-bottom:2px solid var(--accent);padding:18px 0 10px;margin-bottom:14px}
 header .kicker{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:3px}
 header h1{font-size:1.3rem;color:var(--accent);font-weight:700}
@@ -80,7 +82,7 @@ section{margin-bottom:24px}
 .mosaico-3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:5px}
 .mosaico-par{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
 @media(max-width:680px){.mosaico,.mosaico-par,.mosaico-3{grid-template-columns:1fr}}
-.mtile{background:var(--surface);border:1px solid var(--border);border-radius:5px;padding:8px 11px;font-size:.79rem;line-height:1.4}
+.mtile{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:12px 14px;font-size:.79rem;line-height:1.4}
 .mtile-red{border-left:3px solid var(--red);background:var(--red-bg)}
 .mtile-blue{border-left:3px solid var(--accent);background:var(--accent-light)}
 .mtile-yellow{border-left:3px solid var(--yellow);background:var(--yellow-bg)}
@@ -276,7 +278,7 @@ function setTheme(theme){
  const selected = theme === 'light' ? 'light' : 'dark';
  document.documentElement.dataset.theme = selected;
  document.querySelectorAll('[data-theme-choice]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.themeChoice === selected)));
- try { localStorage.setItem('monitor-leg-theme',selected); } catch (_) { /* The switch still works without storage. */ }
+ try { localStorage.setItem('mar-theme',selected); localStorage.setItem('monitor-leg-theme',selected); } catch (_) { /* The switch still works without storage. */ }
 }
 setTheme(document.documentElement.dataset.theme);
 function abrirPanel(id,event){

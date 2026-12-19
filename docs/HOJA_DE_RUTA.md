@@ -67,3 +67,7 @@ Implementación circunscrita a las altas/acreditaciones de la transferencia Clau
    - [x] GPT: preparar puerta técnica local de colisiones y alinear UDESAESPOP, ATLASINTEL y MANAGFIT; sin regenerar extractos/JSON ni disparar despliegue.
 3. [x] GPT: registro estructurado y proyección completa N2 renovados y conciliados; 15 IDs releídos por delegación de Ivanna, extractos/mapping integrados y candidato generado. Conservar reservas documentadas. Comparar cobertura real antes de realizar búsquedas secundarias.
 4. [ ] Ejecutar controles y abrir un único Deploy Preview del lote consolidado. Publicación independiente y expresamente autorizada.
+
+### Eje 2027 — decisión Ivanna 19/12/2026
+- [x] Composición, renovación por bloque y territorio; conexión API independiente y corte base local contrastado.
+- [ ] Validar visualmente en el próximo Deploy Preview consolidado, verificar CORS desde Netlify, integrar cronograma y resultados oficiales cuando estén disponibles; evaluar histórico compartido de cambios sin despliegues automáticos.

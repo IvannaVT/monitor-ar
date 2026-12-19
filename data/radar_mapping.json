@@ -1,9 +1,9 @@
 {
   "_descripcion": "Especificación de qué fila de las bases alimenta cada celda del Radar. No contiene valores: build_radar_data.py los lee de data/bases/*.tsv (extractos de base_maestra_2026 y nivel2_indicadores). Las filas son números de fila de Google Sheets.",
   "corte": {
-    "fecha": "2026-12-18",
-    "mes_parcial": "Nov-26",
-    "etiqueta": "Actualizado al 18 de diciembre de 2026 · corte al 18/12/2026",
+    "fecha": "2026-12-19",
+    "mes_parcial": "Dic-26",
+    "etiqueta": "Actualizado al 19 de diciembre de 2026 · corte al 19/12/2026",
     "base_publicada": "b43fcb8 (index.html publicado en ivannavt.github.io/monitor-ar)"
   },
   "extender_ejes_diciembre": {
@@ -2743,7 +2743,7 @@
       "ruta": "GESTION.Isasi.aprob",
       "eje": "MG",
       "fila": 2653,
-      "nota": "Universo por edad no informado en la fuente periodística de septiembre. Continuidad de gestión autorizada expresamente por Ivanna el 17/12/2026; no habilita pares.",
+      "nota": "Excepción documental Ivanna/Claude 19/12: ola septiembre acreditada; identificación por campo y muestra; universo por edad no informado. Par habilitado por excepción expresa.",
       "rotulo": "FUENTE SECUNDARIA · El Bernabé / Qué Pasa Ciudad · https://elbernabe.com/economia-y-negocios/encuesta-bajos-salarios-y-morosidad-lideran-las-preocupaciones-en-argentina · consultado 2026-12-17 · fuente original: Isasi Burdman · Universo por edad no informado en la fuente periodística de septiembre. Continuidad de gestión autorizada expresamente por Ivanna el 17/12/2026; no habilita pares."
     },
     {
@@ -2751,7 +2751,7 @@
       "ruta": "GESTION.Isasi.desaprob",
       "eje": "MG",
       "fila": 2659,
-      "nota": "Universo por edad no informado en la fuente periodística de septiembre. Continuidad de gestión autorizada expresamente por Ivanna el 17/12/2026; no habilita pares.",
+      "nota": "Excepción documental Ivanna/Claude 19/12: ola septiembre acreditada; identificación por campo y muestra; universo por edad no informado. Par habilitado por excepción expresa.",
       "rotulo": "FUENTE SECUNDARIA · El Bernabé / Qué Pasa Ciudad · https://elbernabe.com/economia-y-negocios/encuesta-bajos-salarios-y-morosidad-lideran-las-preocupaciones-en-argentina · consultado 2026-12-17 · fuente original: Isasi Burdman · Universo por edad no informado en la fuente periodística de septiembre. Continuidad de gestión autorizada expresamente por Ivanna el 17/12/2026; no habilita pares."
     },
     {
@@ -2795,6 +2795,142 @@
       "eje": "MI",
       "fila": 2646,
       "nota": "Continuidad de imagen Giacobbe sep–nov conforme al cierre documental de Claude 18/12. Universo específico no informado en los informes; muestra 2.500 por cuotas y móviles. No habilita pares."
+    },
+    {
+      "modulo": "Imagen Milei",
+      "ruta": "IMG.Isasi.pos",
+      "eje": "MI",
+      "fila": 2647,
+      "nota": "Cierre Claude 19/12/2026: FUENTE SECUNDARIA · https://fenix951.com.ar/noticia.php?id=340835 · difusión 29/5/2026 · alta 2026-12-17 autorizada por Ivanna; cifra declarada, enlace no abierto. Mes nominal sin acreditar (id con 05 es solo referencia de difusión). | 2026-12-19 (autorizada): respaldo Clarín 29/5/2026 (https://www.clarin.com/politica/nueva-encuesta-electoral-consultora-optimista-milei-amplia-ventaja-2027_0_xCuWUsclBg.html), leído por Claude: campo 21–26/5, 1.976 casos, imagen 42/15/43, gestión 46/45/9. Comparabilidad MEDIA → ALTA por excepción de Ivanna. Reserva abierta: discrepancia «Poliwave» sin contenido identificado.",
+      "url_fuente": "https://www.clarin.com/politica/nueva-encuesta-electoral-consultora-optimista-milei-amplia-ventaja-2027_0_xCuWUsclBg.html",
+      "rotulo": "FUENTE SECUNDARIA · Clarín (excepción ALTA autorizada) · https://www.clarin.com/politica/nueva-encuesta-electoral-consultora-optimista-milei-amplia-ventaja-2027_0_xCuWUsclBg.html"
+    },
+    {
+      "modulo": "Imagen Milei",
+      "ruta": "IMG.Isasi.neg",
+      "eje": "MI",
+      "fila": 2649,
+      "nota": "Cierre Claude 19/12/2026: FUENTE SECUNDARIA · https://fenix951.com.ar/noticia.php?id=340835 · difusión 29/5/2026 · alta 2026-12-17 autorizada por Ivanna; cifra declarada, enlace no abierto. Mes nominal sin acreditar (id con 05 es solo referencia de difusión). | 2026-12-19 (autorizada): respaldo Clarín 29/5/2026 (https://www.clarin.com/politica/nueva-encuesta-electoral-consultora-optimista-milei-amplia-ventaja-2027_0_xCuWUsclBg.html), leído por Claude: campo 21–26/5, 1.976 casos, imagen 42/15/43, gestión 46/45/9. Comparabilidad MEDIA → ALTA por excepción de Ivanna. Reserva abierta: discrepancia «Poliwave» sin contenido identificado.",
+      "url_fuente": "https://www.clarin.com/politica/nueva-encuesta-electoral-consultora-optimista-milei-amplia-ventaja-2027_0_xCuWUsclBg.html",
+      "rotulo": "FUENTE SECUNDARIA · Clarín (excepción ALTA autorizada) · https://www.clarin.com/politica/nueva-encuesta-electoral-consultora-optimista-milei-amplia-ventaja-2027_0_xCuWUsclBg.html"
+    },
+    {
+      "modulo": "Imagen Milei",
+      "ruta": "IMG.Isasi.pos",
+      "eje": "MI",
+      "fila": 296,
+      "nota": "Cierre Claude 19/12/2026: ",
+      "url_fuente": "https://drive.google.com/file/d/13SpEgyOeV4bf2WqDQ6IMmcTjRIMvCTtc/view"
+    },
+    {
+      "modulo": "Imagen Milei",
+      "ruta": "IMG.Isasi.pos",
+      "eje": "MI",
+      "fila": 301,
+      "nota": "Cierre Claude 19/12/2026: ",
+      "url_fuente": "https://drive.google.com/file/d/12jdgGaFF7k4O6l4hfhSgVsVMPqJdKZam/view"
+    },
+    {
+      "modulo": "Imagen Milei",
+      "ruta": "IMG.Isasi.neg",
+      "eje": "MI",
+      "fila": 302,
+      "nota": "Cierre Claude 19/12/2026: ",
+      "url_fuente": "https://drive.google.com/file/d/12jdgGaFF7k4O6l4hfhSgVsVMPqJdKZam/view"
+    },
+    {
+      "modulo": "Imagen Milei",
+      "ruta": "IMG.Isasi.pos",
+      "eje": "MI",
+      "fila": 2,
+      "nota": "Cierre Claude 19/12/2026: Comparabilidad PENDIENTE → ALTA el 2026-12-19 (autorizada por Ivanna): base = verificación de GPT del PDF primario de agosto; Claude no vio ese PDF.",
+      "url_fuente": "https://drive.google.com/file/d/1Phw7mb5Dy9q7of8G-5wbfxUqy2lwxKgT/view"
+    },
+    {
+      "modulo": "Imagen Milei",
+      "ruta": "IMG.Isasi.neg",
+      "eje": "MI",
+      "fila": 4,
+      "nota": "Cierre Claude 19/12/2026: Comparabilidad PENDIENTE → ALTA el 2026-12-19 (autorizada por Ivanna): base = verificación de GPT del PDF primario de agosto; Claude no vio ese PDF.",
+      "url_fuente": "https://drive.google.com/file/d/1Phw7mb5Dy9q7of8G-5wbfxUqy2lwxKgT/view"
+    },
+    {
+      "modulo": "Imagen Milei",
+      "ruta": "IMG.Isasi.pos",
+      "eje": "MI",
+      "fila": 2743,
+      "nota": "Cierre Claude 19/12/2026: Alta 2026-12-19 autorizada por Ivanna. FUENTE SECUNDARIA · Qué Pasa Ciudad (campo 24–30/9, 2.065 casos, regular 15) y El Bernabé 5/10/2026 (38/46, sin regular), leídas por Claude el 19/12/2026. Mes nominal septiembre acreditado (N1 498). Coincide con agosto (N2 2–5) pero es otra ola: campo, muestra y gestión distintos; no es duplicado. NS de imagen no publicado: no se completa por diferencia.",
+      "url_fuente": "https://quepasaciudad.com.ar/los-bajos-salarios-se-consolidaron-como-la-mayor-preocupacion-de-los-argentinos-y-desplazaron-a-la-inflacion-en-la-agenda-publica/",
+      "rotulo": "FUENTE SECUNDARIA · Qué Pasa Ciudad / El Bernabé (MEDIA) · https://quepasaciudad.com.ar/los-bajos-salarios-se-consolidaron-como-la-mayor-preocupacion-de-los-argentinos-y-desplazaron-a-la-inflacion-en-la-agenda-publica/"
+    },
+    {
+      "modulo": "Imagen Milei",
+      "ruta": "IMG.Isasi.neg",
+      "eje": "MI",
+      "fila": 2745,
+      "nota": "Cierre Claude 19/12/2026: Alta 2026-12-19 autorizada por Ivanna. FUENTE SECUNDARIA · Qué Pasa Ciudad (campo 24–30/9, 2.065 casos, regular 15) y El Bernabé 5/10/2026 (38/46, sin regular), leídas por Claude el 19/12/2026. Mes nominal septiembre acreditado (N1 498). Coincide con agosto (N2 2–5) pero es otra ola: campo, muestra y gestión distintos; no es duplicado. NS de imagen no publicado: no se completa por diferencia.",
+      "url_fuente": "https://quepasaciudad.com.ar/los-bajos-salarios-se-consolidaron-como-la-mayor-preocupacion-de-los-argentinos-y-desplazaron-a-la-inflacion-en-la-agenda-publica/",
+      "rotulo": "FUENTE SECUNDARIA · Qué Pasa Ciudad / El Bernabé (MEDIA) · https://quepasaciudad.com.ar/los-bajos-salarios-se-consolidaron-como-la-mayor-preocupacion-de-los-argentinos-y-desplazaron-a-la-inflacion-en-la-agenda-publica/"
+    },
+    {
+      "modulo": "Gestión nacional",
+      "ruta": "GESTION.Isasi.aprob",
+      "eje": "MG",
+      "fila": 2650,
+      "nota": "Cierre Claude 19/12/2026: FUENTE SECUNDARIA · alta 2026-12-17 autorizada por Ivanna · sin URL propia para gestión; cifra declarada. Mes nominal sin acreditar. | 2026-12-19 (autorizada): respaldo Clarín 29/5/2026 (https://www.clarin.com/politica/nueva-encuesta-electoral-consultora-optimista-milei-amplia-ventaja-2027_0_xCuWUsclBg.html), leído por Claude: campo 21–26/5, 1.976 casos, imagen 42/15/43, gestión 46/45/9. Comparabilidad MEDIA → ALTA por excepción de Ivanna. Reserva abierta: discrepancia «Poliwave» sin contenido identificado.",
+      "url_fuente": "https://www.clarin.com/politica/nueva-encuesta-electoral-consultora-optimista-milei-amplia-ventaja-2027_0_xCuWUsclBg.html",
+      "rotulo": "FUENTE SECUNDARIA · Clarín (excepción ALTA autorizada) · https://www.clarin.com/politica/nueva-encuesta-electoral-consultora-optimista-milei-amplia-ventaja-2027_0_xCuWUsclBg.html"
+    },
+    {
+      "modulo": "Gestión nacional",
+      "ruta": "GESTION.Isasi.desaprob",
+      "eje": "MG",
+      "fila": 2651,
+      "nota": "Cierre Claude 19/12/2026: FUENTE SECUNDARIA · alta 2026-12-17 autorizada por Ivanna · sin URL propia para gestión; cifra declarada. Mes nominal sin acreditar. | 2026-12-19 (autorizada): respaldo Clarín 29/5/2026 (https://www.clarin.com/politica/nueva-encuesta-electoral-consultora-optimista-milei-amplia-ventaja-2027_0_xCuWUsclBg.html), leído por Claude: campo 21–26/5, 1.976 casos, imagen 42/15/43, gestión 46/45/9. Comparabilidad MEDIA → ALTA por excepción de Ivanna. Reserva abierta: discrepancia «Poliwave» sin contenido identificado.",
+      "url_fuente": "https://www.clarin.com/politica/nueva-encuesta-electoral-consultora-optimista-milei-amplia-ventaja-2027_0_xCuWUsclBg.html",
+      "rotulo": "FUENTE SECUNDARIA · Clarín (excepción ALTA autorizada) · https://www.clarin.com/politica/nueva-encuesta-electoral-consultora-optimista-milei-amplia-ventaja-2027_0_xCuWUsclBg.html"
+    },
+    {
+      "modulo": "Gestión nacional",
+      "ruta": "GESTION.Isasi.aprob",
+      "eje": "MG",
+      "fila": 299,
+      "nota": "Cierre Claude 19/12/2026: ",
+      "url_fuente": "https://drive.google.com/file/d/13SpEgyOeV4bf2WqDQ6IMmcTjRIMvCTtc/view"
+    },
+    {
+      "modulo": "Gestión nacional",
+      "ruta": "GESTION.Isasi.desaprob",
+      "eje": "MG",
+      "fila": 300,
+      "nota": "Cierre Claude 19/12/2026: ",
+      "url_fuente": "https://drive.google.com/file/d/13SpEgyOeV4bf2WqDQ6IMmcTjRIMvCTtc/view"
+    },
+    {
+      "modulo": "Gestión nacional",
+      "ruta": "GESTION.Pulso Research.desaprob",
+      "eje": "MG",
+      "fila": 2742,
+      "nota": "Cierre Claude 19/12/2026: Alta 2026-12-19 autorizada por Ivanna. Verificado por Claude en el PDF primario (Drive, 19/12/2026): Mal 15,9 + Muy mal 50,5 = 66,4; NsNc 4,7 (Muy bien 13,0 + Bien 15,9 = 28,9, fila 1246). Mismo instrumento que nov (N2 1949) y dic (N2 2540). Cierra el hueco: antes figuraba solo en observaciones de 1246.",
+      "url_fuente": "https://drive.google.com/file/d/1SYJnQQ_LTJGcLQV4hkx0PjLOwmDmP-aj/view"
+    },
+    {
+      "modulo": "Gestión nacional",
+      "ruta": "GESTION.Zuban.aprob",
+      "eje": "MG",
+      "fila": 2654,
+      "nota": "Cierre Claude 19/12/2026: FUENTE SECUNDARIA · Misiones Online / iProfesional 9–10/12/2026, URL pendientes · alta 2026-12-17 autorizada por Ivanna. Mes nominal sin acreditar (id con 12 es referencia de campo). | 2026-12-19 (autorizada): valores verificados por Claude en el PDF primario https://sinfiltro.ar/wp-content/uploads/2026/12/Zuban-Cordoba-dic-2026.pdf (gestión 35,1/63,8/1,1; ficha campo 1–5/12, 2.000 casos). Respaldo secundario Misiones Online se conserva. RESERVA: la lámina evolutiva y el archivo (ZC-INFORME-11-26) rotulan nov-26; mes nominal 12 por decisión de Ivanna. EXCEPCIÓN de Ivanna (19/12): gestión Sep–Oct–Dic cuenta como tres olas consecutivas, sin ola de noviembre documentada.",
+      "url_fuente": "https://sinfiltro.ar/wp-content/uploads/2026/12/Zuban-Cordoba-dic-2026.pdf",
+      "rotulo": "FUENTE SECUNDARIA · lámina Isasi-Burdman reproducida en prensa (MEDIA; medio no identificado) · "
+    },
+    {
+      "modulo": "Gestión nacional",
+      "ruta": "GESTION.Zuban.desaprob",
+      "eje": "MG",
+      "fila": 2655,
+      "nota": "Cierre Claude 19/12/2026: FUENTE SECUNDARIA · Misiones Online / iProfesional 9–10/12/2026, URL pendientes · alta 2026-12-17 autorizada por Ivanna. Mes nominal sin acreditar (id con 12 es referencia de campo). | 2026-12-19 (autorizada): valores verificados por Claude en el PDF primario https://sinfiltro.ar/wp-content/uploads/2026/12/Zuban-Cordoba-dic-2026.pdf (gestión 35,1/63,8/1,1; ficha campo 1–5/12, 2.000 casos). Respaldo secundario Misiones Online se conserva. RESERVA: la lámina evolutiva y el archivo (ZC-INFORME-11-26) rotulan nov-26; mes nominal 12 por decisión de Ivanna. EXCEPCIÓN de Ivanna (19/12): gestión Sep–Oct–Dic cuenta como tres olas consecutivas, sin ola de noviembre documentada.",
+      "url_fuente": "https://sinfiltro.ar/wp-content/uploads/2026/12/Zuban-Cordoba-dic-2026.pdf",
+      "rotulo": "FUENTE SECUNDARIA · lámina Isasi-Burdman reproducida en prensa (MEDIA; medio no identificado) · "
     }
   ],
   "retiros": [],
@@ -2971,15 +3107,9 @@
     },
     {
       "modulo": "Imagen Milei",
-      "mes": "Sep-26",
-      "texto": "Isasi imagen septiembre: coincidencia de cifras con agosto; identidad de ola sin acreditar.",
-      "necesita": "Confirmar identidad de ola."
-    },
-    {
-      "modulo": "Gestión nacional",
       "mes": "Dic-26",
-      "texto": "Zuban diciembre: Misiones Online verifica los valores y el mes nominal. Falta continuidad de noviembre y queda reserva sobre el gráfico del informe original.",
-      "necesita": "Aclaración documental."
+      "texto": "Zuban diciembre: imagen 35,2/63,8 disponible como par de misma ola; no extiende la serie longitudinal de imagen.",
+      "necesita": "Continuidad mensual de imagen acreditada."
     }
   ],
   "secciones_cobertura": [
@@ -3040,9 +3170,16 @@
             },
             {
               "fila": 1487
+            },
+            {
+              "fila": 2725,
+              "rotulo": "FUENTE SECUNDARIA · Electomanía, 12/12/2026 (contraste del relevamiento Contexto24/Instinct)",
+              "url_fuente": "https://electomania.es/encuesta-argentina-proyeccion-10-dic-2026/",
+              "nota": "Diciembre: fuente secundaria; coincidencia con prensa, sin PDF original ni pregunta literal. Comparabilidad MEDIA."
             }
           ],
-          "nota": ""
+          "nota": "Diciembre: fuente secundaria; coincidencia con prensa, sin PDF original ni pregunta literal. Comparabilidad MEDIA.",
+          "evidencia": "MEDIA"
         },
         {
           "etiqueta": "Proyección · candidato · Kicillof",
@@ -3053,9 +3190,16 @@
             },
             {
               "fila": 1488
+            },
+            {
+              "fila": 2726,
+              "rotulo": "FUENTE SECUNDARIA · Electomanía, 12/12/2026 (contraste del relevamiento Contexto24/Instinct)",
+              "url_fuente": "https://electomania.es/encuesta-argentina-proyeccion-10-dic-2026/",
+              "nota": "Diciembre: fuente secundaria; coincidencia con prensa, sin PDF original ni pregunta literal. Comparabilidad MEDIA. Letra P menciona 31,4% en el cuerpo; Electomanía y Radio Mitre coinciden con N2 (31,5%)."
             }
           ],
-          "nota": ""
+          "nota": "Diciembre: fuente secundaria; coincidencia con prensa, sin PDF original ni pregunta literal. Comparabilidad MEDIA. Letra P menciona 31,4% en el cuerpo; Electomanía y Radio Mitre coinciden con N2 (31,5%).",
+          "evidencia": "MEDIA"
         },
         {
           "etiqueta": "Analogías · escenario I · Milei/LLA",
@@ -3217,9 +3361,16 @@
           "celdas": [
             {
               "fila": 1489
+            },
+            {
+              "fila": 2727,
+              "rotulo": "FUENTE SECUNDARIA · Electomanía, 12/12/2026 (contraste del relevamiento Contexto24/Instinct)",
+              "url_fuente": "https://electomania.es/encuesta-argentina-proyeccion-10-dic-2026/",
+              "nota": "Diciembre: fuente secundaria; coincidencia con prensa, sin PDF original ni pregunta literal. Comparabilidad MEDIA."
             }
           ],
-          "nota": ""
+          "nota": "Diciembre: fuente secundaria; coincidencia con prensa, sin PDF original ni pregunta literal. Comparabilidad MEDIA.",
+          "evidencia": "MEDIA"
         },
         {
           "etiqueta": "Proyección · voto presidencial por candidato · Maximiliano Pullaro",
@@ -3227,9 +3378,16 @@
           "celdas": [
             {
               "fila": 1490
+            },
+            {
+              "fila": 2728,
+              "rotulo": "FUENTE SECUNDARIA · Electomanía, 12/12/2026 (contraste del relevamiento Contexto24/Instinct)",
+              "url_fuente": "https://electomania.es/encuesta-argentina-proyeccion-10-dic-2026/",
+              "nota": "Diciembre: fuente secundaria; coincidencia con prensa, sin PDF original ni pregunta literal. Comparabilidad MEDIA."
             }
           ],
-          "nota": ""
+          "nota": "Diciembre: fuente secundaria; coincidencia con prensa, sin PDF original ni pregunta literal. Comparabilidad MEDIA.",
+          "evidencia": "MEDIA"
         },
         {
           "etiqueta": "Proyección · voto presidencial por candidato · En blanco / impugnado",
@@ -3237,9 +3395,16 @@
           "celdas": [
             {
               "fila": 1491
+            },
+            {
+              "fila": 2729,
+              "rotulo": "FUENTE SECUNDARIA · Electomanía, 12/12/2026 (contraste del relevamiento Contexto24/Instinct)",
+              "url_fuente": "https://electomania.es/encuesta-argentina-proyeccion-10-dic-2026/",
+              "nota": "Diciembre: fuente secundaria; coincidencia con prensa, sin PDF original ni pregunta literal. Comparabilidad MEDIA."
             }
           ],
-          "nota": ""
+          "nota": "Diciembre: fuente secundaria; coincidencia con prensa, sin PDF original ni pregunta literal. Comparabilidad MEDIA.",
+          "evidencia": "MEDIA"
         },
         {
           "etiqueta": "Proyección · voto presidencial por candidato · No lo sé",
@@ -3247,9 +3412,16 @@
           "celdas": [
             {
               "fila": 1492
+            },
+            {
+              "fila": 2730,
+              "rotulo": "FUENTE SECUNDARIA · Electomanía, 12/12/2026 (contraste del relevamiento Contexto24/Instinct)",
+              "url_fuente": "https://electomania.es/encuesta-argentina-proyeccion-10-dic-2026/",
+              "nota": "Diciembre: fuente secundaria; coincidencia con prensa, sin PDF original ni pregunta literal. Comparabilidad MEDIA."
             }
           ],
-          "nota": ""
+          "nota": "Diciembre: fuente secundaria; coincidencia con prensa, sin PDF original ni pregunta literal. Comparabilidad MEDIA.",
+          "evidencia": "MEDIA"
         },
         {
           "etiqueta": "Proyección · cambio o continuidad · Que continúe el gobierno actual de Milei",
@@ -3417,9 +3589,16 @@
             },
             {
               "fila": 1468
+            },
+            {
+              "fila": 2733,
+              "rotulo": "FUENTE SECUNDARIA · Electomanía, 12/12/2026 (contraste del relevamiento Contexto24/Instinct)",
+              "url_fuente": "https://electomania.es/encuesta-argentina-proyeccion-10-dic-2026/",
+              "nota": "Diciembre: fuente secundaria; coincidencia con prensa, sin PDF original ni pregunta literal. Comparabilidad MEDIA. Respuesta múltiple; no sumar."
             }
           ],
-          "nota": "respuesta múltiple (hasta 3)"
+          "nota": "respuesta múltiple (hasta 3) · Diciembre: fuente secundaria; coincidencia con prensa, sin PDF original ni pregunta literal. Comparabilidad MEDIA. Respuesta múltiple; no sumar.",
+          "evidencia": "MEDIA"
         },
         {
           "etiqueta": "Proyección · inseguridad",
@@ -3430,9 +3609,16 @@
             },
             {
               "fila": 1469
+            },
+            {
+              "fila": 2735,
+              "rotulo": "FUENTE SECUNDARIA · Electomanía, 12/12/2026 (contraste del relevamiento Contexto24/Instinct)",
+              "url_fuente": "https://electomania.es/encuesta-argentina-proyeccion-10-dic-2026/",
+              "nota": "Diciembre: fuente secundaria; coincidencia con prensa, sin PDF original ni pregunta literal. Comparabilidad MEDIA. Respuesta múltiple; no sumar."
             }
           ],
-          "nota": ""
+          "nota": "Diciembre: fuente secundaria; coincidencia con prensa, sin PDF original ni pregunta literal. Comparabilidad MEDIA. Respuesta múltiple; no sumar.",
+          "evidencia": "MEDIA"
         },
         {
           "etiqueta": "Proyección · inflación",
@@ -3443,9 +3629,16 @@
             },
             {
               "fila": 1470
+            },
+            {
+              "fila": 2734,
+              "rotulo": "FUENTE SECUNDARIA · Electomanía, 12/12/2026 (contraste del relevamiento Contexto24/Instinct)",
+              "url_fuente": "https://electomania.es/encuesta-argentina-proyeccion-10-dic-2026/",
+              "nota": "Diciembre: fuente secundaria; coincidencia con prensa, sin PDF original ni pregunta literal. Comparabilidad MEDIA. Respuesta múltiple; no sumar."
             }
           ],
-          "nota": ""
+          "nota": "Diciembre: fuente secundaria; coincidencia con prensa, sin PDF original ni pregunta literal. Comparabilidad MEDIA. Respuesta múltiple; no sumar.",
+          "evidencia": "MEDIA"
         },
         {
           "etiqueta": "Proyección · corrupción",
@@ -4636,8 +4829,16 @@
             },
             {
               "fila": 1493
+            },
+            {
+              "fila": 2731,
+              "rotulo": "FUENTE SECUNDARIA · Electomanía, 12/12/2026 (contraste del relevamiento Contexto24/Instinct)",
+              "url_fuente": "https://electomania.es/encuesta-argentina-proyeccion-10-dic-2026/",
+              "nota": "Diciembre: fuente secundaria; coincidencia con prensa, sin PDF original ni pregunta literal. Comparabilidad MEDIA."
             }
-          ]
+          ],
+          "evidencia": "MEDIA",
+          "nota": "Diciembre: fuente secundaria; coincidencia con prensa, sin PDF original ni pregunta literal. Comparabilidad MEDIA."
         },
         {
           "etiqueta": "Proyección · Axel Kicillof",
@@ -4651,8 +4852,16 @@
             },
             {
               "fila": 1494
+            },
+            {
+              "fila": 2732,
+              "rotulo": "FUENTE SECUNDARIA · Electomanía, 12/12/2026 (contraste del relevamiento Contexto24/Instinct)",
+              "url_fuente": "https://electomania.es/encuesta-argentina-proyeccion-10-dic-2026/",
+              "nota": "Diciembre: fuente secundaria; coincidencia con prensa, sin PDF original ni pregunta literal. Comparabilidad MEDIA."
             }
-          ]
+          ],
+          "evidencia": "MEDIA",
+          "nota": "Diciembre: fuente secundaria; coincidencia con prensa, sin PDF original ni pregunta literal. Comparabilidad MEDIA."
         },
         {
           "etiqueta": "Proyección · En blanco / impugnado",
@@ -7068,7 +7277,7 @@
       "grupo": "Principales problemas",
       "label": "Problema principal: bajos ingresos",
       "conv": {
-        "fila": 1468
+        "fila": 2733
       },
       "sl": null,
       "estado": "nd_sl",
@@ -7078,7 +7287,7 @@
       "grupo": "Principales problemas",
       "label": "Problema principal: inseguridad",
       "conv": {
-        "fila": 1469
+        "fila": 2735
       },
       "sl": null,
       "estado": "nd_sl",
@@ -7088,7 +7297,7 @@
       "grupo": "Principales problemas",
       "label": "Problema principal: inflación",
       "conv": {
-        "fila": 1470
+        "fila": 2734
       },
       "sl": null,
       "estado": "nd_sl",
@@ -7102,7 +7311,7 @@
       },
       "sl": null,
       "estado": "nd_sl",
-      "motivo": "Sin indicador SL de agenda en la base. No corresponde calcular una brecha."
+      "motivo": "Sin indicador SL de agenda en la base. No corresponde calcular una brecha. Último valor disponible de Proyección: noviembre; no hay un valor de diciembre acreditado."
     },
     {
       "grupo": "Imagen · Gestión",
@@ -7161,10 +7370,10 @@
         "serie": "GESTION",
         "campo": "aprob"
       },
-      "tendencia": "may–nov 2026",
-      "cobertura": "{n:GESTION.aprob|Oct-26} consultoras en oct-26 (mes completo) · {n:GESTION.aprob|Nov-26} en nov-26 (corte al 27/11)",
+      "tendencia": "may–nov 2026 · avance dic.",
+      "cobertura": "{n:GESTION.aprob|Oct-26} consultoras en oct-26 (mes completo) · {n:GESTION.aprob|Nov-26} en nov-26",
       "comparabilidad": "MEDIA — misma pregunta de aprobación, pero universo, técnica y escala difieren entre consultoras",
-      "nota": "Rango de oct-26: {rango:GESTION.aprob|Oct-26}; no se promedian. Intra-consultora: Proyección {val:GESTION.Proyección.aprob|Sep-26} en sep → {val:GESTION.Proyección.aprob|Nov-26} en nov; QMonitor {val:GESTION.QMonitor.aprob|Oct-26} → {val:GESTION.QMonitor.aprob|Nov-26}. La cantidad de consultoras acredita cobertura, no dirección."
+      "nota": "Avance de diciembre: Proyección, Pulso Research y ESPOP suben respecto de noviembre. Zuban y Equipo Mide no tienen ola inmediata anterior; no calcular variación mensual a través del hueco. No generalizar al total."
     },
     {
       "bloque": "Nacional",
@@ -7174,10 +7383,10 @@
         "serie": "IMG",
         "campo": "pos"
       },
-      "tendencia": "may–nov 2026",
-      "cobertura": "{n:IMG.pos|Oct-26} consultoras en oct-26 · {n:IMG.pos|Nov-26} en nov-26 (corte al 27/11)",
+      "tendencia": "may–nov 2026 · avance dic.",
+      "cobertura": "{n:IMG.pos|Oct-26} consultoras en oct-26 · {n:IMG.pos|Nov-26} en nov-26",
       "comparabilidad": "MEDIA — misma pregunta de imagen personal; las escalas difieren (algunas consultoras suman buena + muy buena)",
-      "nota": "Rango de oct-26: {rango:IMG.pos|Oct-26}. La dispersión entre consultoras supera la variación mensual de cada serie. Imagen personal ≠ aprobación de gestión."
+      "nota": "Avance de diciembre: dos consultoras con ola inmediata anterior muestran caída y una suba; otras no tienen par mensual. No se promedian las mediciones ni se infiere dirección común."
     },
     {
       "bloque": "Nacional",
@@ -7187,10 +7396,10 @@
         "serie": "IMG",
         "campo": "neg"
       },
-      "tendencia": "may–nov 2026",
-      "cobertura": "{n:IMG.neg|Oct-26} consultoras en oct-26 · {n:IMG.neg|Nov-26} en nov-26 (corte al 27/11)",
+      "tendencia": "may–nov 2026 · avance dic.",
+      "cobertura": "{n:IMG.neg|Oct-26} consultoras en oct-26 · {n:IMG.neg|Nov-26} en nov-26",
       "comparabilidad": "MEDIA — misma pregunta; Zentrix agrega mala + muy mala y Giacobbe separa «regular» y «no lo conozco»",
-      "nota": "Rango de oct-26: {rango:IMG.neg|Oct-26}. Giacobbe oct-26 corregida a {val:IMG.Giacobbe.neg|Oct-26} con el PDF primario (campo 28/10–2/11)."
+      "nota": "Avance de diciembre: dos consultoras con ola inmediata anterior muestran suba y una baja. Sin dirección común; no se extrapola al total de consultoras."
     },
     {
       "bloque": "Nacional",
@@ -7202,11 +7411,11 @@
         "unidad": " / 5",
         "fuente": "UTDT Escuela de Gobierno"
       },
-      "tendencia": "may–oct 2026",
+      "tendencia": "may–nov 2026",
       "cobertura": "fuente única (UTDT) · serie mensual continua",
       "comparabilidad": "ALTA — misma serie, misma metodología (Poliarquía)",
-      "direccion": "sube en octubre (+0,9% m/m oficial); el recorrido may–oct no tiene dirección sostenida",
-      "nota": "Variación oficial informada por UTDT: +0,9% m/m sobre {serieval:ICG|MESI|Oct-26} puntos. Noviembre todavía sin publicar al 17/11. Las oscilaciones son compatibles con el error muestral: no constituyen tendencia."
+      "direccion": "Sube en noviembre (+4,1% mensual oficial); sin dirección sostenida en el recorrido.",
+      "nota": "UTDT: {serieval:ICG|MESI|Nov-26} puntos en noviembre, frente a {serieval:ICG|MESI|Oct-26} en octubre. Variación oficial +4,1% (calculada sobre valores no redondeados). Un cambio mensual no acredita tendencia."
     },
     {
       "bloque": "Nacional",
@@ -7217,11 +7426,11 @@
         "eje": "MESI",
         "fuente": "UTDT CIF"
       },
-      "tendencia": "may–oct 2026",
+      "tendencia": "may–nov 2026",
       "cobertura": "fuente única (UTDT CIF) · serie mensual continua",
       "comparabilidad": "ALTA — misma serie",
-      "direccion": "sube en octubre; sin dirección sostenida en el período",
-      "nota": "Octubre marca {serieval:ICC|MESI|Oct-26} puntos frente a {serieval:ICC|MESI|Sep-26} en septiembre. Mide expectativas económicas: no se mezcla con imagen, gestión ni voto. Noviembre todavía sin publicar al 17/11."
+      "direccion": "Baja en noviembre (−1,27% mensual oficial); sin dirección sostenida.",
+      "nota": "UTDT: {serieval:ICC|MESI|Nov-26} puntos en noviembre frente a {serieval:ICC|MESI|Oct-26} en octubre. Variación oficial −1,27% (valores no redondeados). Índice general de confianza del consumidor, no equivale al subíndice de expectativas."
     },
     {
       "bloque": "Nacional",
@@ -7260,46 +7469,48 @@
       "cobertura": "1 proveedor (Reputación Digital) · 4 tramos",
       "comparabilidad": "NO COMPARABLE con encuestas de opinión (capa SL)",
       "direccion": "el tono negativo sube entre tramos: 63% → 60% → 68% → 74%",
-      "nota": "Antecedente ISN de Reputación Digital: −43 (ago-26) y −33 (1–7 sep-26), métrica distinta de estos tramos. Sin medición mensual de ISN para octubre ni noviembre."
+      "nota": "Antecedente ISN de Reputación Digital: −43 (ago-26) y −33 (1–7 sep-26), métrica distinta de estos tramos. Sin medición mensual de ISN para octubre–diciembre."
     },
     {
       "bloque": "Electoral",
-      "indicador": "Intención de voto · LLA",
+      "indicador": "Voto · LLA y candidaturas asociadas",
       "estado": "🟡",
       "ultima": {
         "serie": "CONS",
         "campo": "lla"
       },
       "tendencia": "feb–nov 2026",
-      "cobertura": "{n:CONS.lla|Oct-26} consultoras en oct-26 · 2 en nov-26 (corte parcial)",
-      "comparabilidad": "MEDIA — todas preguntan por espacio y LLA es una categoría única; DC Consultores usa muestreo no probabilístico",
-      "nota": "Rango de oct-26: {rango:CONS.lla|Oct-26}. La dispersión entre consultoras supera la diferencia entre espacios: es dispersión metodológica, no estabilidad."
+      "cobertura": "{n:CONS.lla|Nov-26} consultoras en noviembre; preguntas y categorías propias",
+      "comparabilidad": "BAJA entre instrumentos — espacio, candidatura asociada y composiciones partidarias no equivalentes",
+      "nota": "Últimas lecturas de noviembre en sus escenarios propios. Los cortes de diciembre de primera vuelta por candidato y balotaje no reemplazan el voto por espacio. Ver preguntas y series en Intención de voto.",
+      "direccion": "Lecturas separadas por consultora; no se establece dirección colectiva."
     },
     {
       "bloque": "Electoral",
-      "indicador": "Intención de voto · PJ",
+      "indicador": "Voto · categorías peronistas",
       "estado": "🟡",
       "ultima": {
         "serie": "CONS",
         "campo": "pj"
       },
       "tendencia": "feb–nov 2026",
-      "cobertura": "{n:CONS.pj|Oct-26} consultoras en oct-26 · 2 en nov-26 (corte parcial)",
-      "comparabilidad": "BAJA entre composiciones — unas consultoras agregan peronismo y kirchnerismo y otras los separan",
-      "nota": "El rango no cruza composiciones. En oct-26, las {nc:CONS.pj|Oct-26|estandar} consultoras que agregan peronismo y kirchnerismo van de {rangoc:CONS.pj|Oct-26|estandar}; DC Consultores, que mide peronismo sin kirchnerismo, queda en {rangoc:CONS.pj|Oct-26|peronismo sin kirchnerismo} y forma su propio grupo. Los dos valores no se comparan entre sí ni se promedian."
+      "cobertura": "{n:CONS.pj|Nov-26} consultoras en noviembre; preguntas y categorías propias",
+      "comparabilidad": "BAJA entre instrumentos — espacio, candidatura asociada y composiciones partidarias no equivalentes",
+      "nota": "Últimas lecturas de noviembre en sus escenarios propios. Los cortes de diciembre de primera vuelta por candidato y balotaje no reemplazan el voto por espacio. Ver preguntas y series en Intención de voto.",
+      "direccion": "Lecturas separadas por consultora; no se establece dirección colectiva."
     },
     {
       "bloque": "Electoral",
-      "indicador": "Balotaje Milei–Kicillof",
+      "indicador": "Balotaje Milei–Kicillof · Milei",
       "estado": "🟡",
       "ultima": {
-        "fila": 1493
+        "fila": 2731
       },
-      "tendencia": "sep–nov 2026",
-      "cobertura": "1 consultora con serie (Proyección) · 3 cortes",
-      "comparabilidad": "MEDIA — serie intra-Proyección; Synopsis oct es fuente secundaria",
-      "direccion": "estable: la diferencia entre ambos queda dentro del margen en los tres cortes",
-      "nota": "Proyección sep 40,8–40,2 · oct 41,0–39,1 · nov 40,7–39,1. Synopsis oct (41,9–41,8) es fuente secundaria, evidencia máxima MEDIA, y no se encadena. Se retiraron las referencias a Explanans y OPSA: sin fila ni informe en la base. QSocial (octubre, n=4.000, dato puntual): Milei 40 · Kicillof 45 · no sabe 15; el propio informe consigna Milei sin cambio y Kicillof +12 pp frente a feb-26. No se encadena con Proyección: pregunta, muestra y fecha de campo distintas (fila N2 1940–1942)."
+      "tendencia": "sep–dic 2026",
+      "cobertura": "Proyección · 4 cortes, diciembre fuente secundaria",
+      "comparabilidad": "MEDIA — serie intra-Proyección, última ola sin PDF original",
+      "direccion": "Sin inferencia de significación: margen de error no acreditado para diciembre.",
+      "nota": "Proyección diciembre: Milei 41,3% y Kicillof 41,5% (N2 2731–2732). Septiembre a noviembre quedan en el histórico; no se encadenan con balotajes de otras consultoras."
     },
     {
       "bloque": "Territorial",
@@ -7310,11 +7521,11 @@
         "eje": "MESI",
         "fuente": "UTDT CIF"
       },
-      "tendencia": "ago–oct 2026",
-      "cobertura": "fuente única (UTDT CIF) · 3 cortes",
+      "tendencia": "jul–nov 2026",
+      "cobertura": "fuente única (UTDT CIF) · 5 cortes consecutivos jul–nov",
       "comparabilidad": "ALTA intra-serie; MEDIA contra el nivel nacional (otra canasta territorial)",
-      "direccion": "rebota en octubre tras el mínimo de septiembre",
-      "nota": "39,87 → 37,16 → {serieval:ICC_CABA_13|MESI|Oct-26} puntos. Sigue por debajo del nivel nacional ({serieval:ICC|MESI|Oct-26}). Señal, no tendencia."
+      "direccion": "Sube en octubre y noviembre después del mínimo de septiembre.",
+      "nota": "Septiembre {serieval:ICC_CABA_13|MESI|Sep-26} → octubre {serieval:ICC_CABA_13|MESI|Oct-26} → noviembre {serieval:ICC_CABA_13|MESI|Nov-26} puntos. ICC nacional de noviembre: {serieval:ICC|MESI|Nov-26}. No inferir representatividad fuera de cada territorio."
     },
     {
       "bloque": "Territorial",
@@ -7369,14 +7580,12 @@
     "nota": "Variación oficial informada por UTDT (−1,27% vs octubre; el titular la redondea a −1,3%), calculada con valores sin redondear. El cociente de los índices redondeados de la serie (40,99 / 41,52) da −1,28%: no es equivalente y no se publica como tal."
   },
   "agenda_ranking": {
-    "titulo": "Problema principal · Proyección · nov-26 (corte parcial)",
-    "nota": "Una sola consultora: los porcentajes no se promedian entre fuentes. Respuesta múltiple, no suman 100.",
+    "titulo": "Preocupaciones relevadas · Proyección · diciembre 2026 (corte parcial)",
+    "nota": "Tres resultados disponibles de la misma ola; no constituyen un ranking completo. Respuesta múltiple; fuente secundaria, comparabilidad MEDIA.",
     "filas": [
-      1468,
-      1469,
-      1471,
-      1472,
-      1470
+      2733,
+      2734,
+      2735
     ]
   },
   "ejes": [
@@ -7418,7 +7627,7 @@
         "lla",
         "pj"
       ],
-      "verificacion": "Voto a un espacio político, no a un candidato. LLA es categoría única en todas las fuentes; el agregado peronista no lo es, así que se separa por composición y los rangos no cruzan composiciones.",
+      "verificacion": "Las preguntas de voto por espacio, las candidaturas asociadas y las categorías peronistas de diferente composición se muestran por consultora y categoría, sin formar un rango común.",
       "evolucion_extra": [
         {
           "modulo": "Intención de voto",
@@ -7493,7 +7702,7 @@
   "destacados": [
     {
       "titulo": "OCTUBRE 2026",
-      "subtitulo": "ÚLTIMO MES COMPLETO",
+      "subtitulo": "ANTECEDENTE HISTÓRICO",
       "kpis": [
         {
           "valor": "{val:IMG.Zuban.neg|Oct-26}",
@@ -7754,14 +7963,8 @@
       2437,
       2438,
       2478,
-      2647,
       2648,
-      2649,
-      2650,
-      2651,
       2652,
-      2654,
-      2655,
       2656,
       2667,
       2668,
@@ -7890,5 +8093,53 @@
         ]
       }
     ]
-  }
+  },
+  "pares_excepciones_19dic": [
+    {
+      "filas": [
+        2647,
+        2650
+      ],
+      "nota": "Excepción documental Ivanna/Claude 19/12: misma ola de mayo; universo por edad no informado."
+    },
+    {
+      "filas": [
+        2649,
+        2651
+      ],
+      "nota": "Excepción documental Ivanna/Claude 19/12: misma ola de mayo; universo por edad no informado."
+    },
+    {
+      "filas": [
+        2743,
+        2653
+      ],
+      "nota": "Excepción documental Ivanna/Claude 19/12: misma ola de septiembre; universo por edad no informado."
+    },
+    {
+      "filas": [
+        2745,
+        2659
+      ],
+      "nota": "Excepción documental Ivanna/Claude 19/12: misma ola de septiembre; universo por edad no informado."
+    }
+  ],
+  "pares_desbloqueo_19dic": [
+    2653,
+    2659,
+    2660
+  ],
+  "fuentes_primarias_19dic": {
+    "2654": "https://sinfiltro.ar/wp-content/uploads/2026/12/Zuban-Cordoba-dic-2026.pdf",
+    "2655": "https://sinfiltro.ar/wp-content/uploads/2026/12/Zuban-Cordoba-dic-2026.pdf",
+    "2746": "https://sinfiltro.ar/wp-content/uploads/2026/12/Zuban-Cordoba-dic-2026.pdf",
+    "2747": "https://sinfiltro.ar/wp-content/uploads/2026/12/Zuban-Cordoba-dic-2026.pdf"
+  },
+  "cross_meses_19dic": [
+    "May-26",
+    "Jun-26",
+    "Jul-26",
+    "Ago-26",
+    "Sep-26"
+  ]
 }

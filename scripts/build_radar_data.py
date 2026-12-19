@@ -163,6 +163,8 @@ def construir():
         traza.append({'ruta': ruta, 'mes': mes, 'valor': valor, 'anterior': anterior, 'estado': estado, **origen})
 
     def secundaria(f, r, a):
+        if str(f) in cfg.get('fuentes_primarias_19dic', {}):
+            return ''
         # Parte XVI: un dato de fuente secundaria debe llegar rotulado y nunca como ALTA
         if not (r['archivo_fuente_file_id'].startswith('No aplica (fuente secundaria)') or audit_lote.get(str(f), {}).get('fuente') == 'secundaria'):
             return ''
@@ -200,7 +202,7 @@ def construir():
                 'consultora': nombre, 'categoria': r['categoria_respuesta'], 'unidad': r['unidad'],
                 'campo': f"{r['fecha_campo_inicio']}→{r['fecha_campo_fin']}".strip('→'),
                 'file_id': r['archivo_fuente_file_id'], 'nota': a.get('nota', ''),
-                'secundaria': secundaria(f, r, a), 'url_fuente': audit_lote.get(f, {}).get('url', '') if audit_lote.get(f, {}).get('fuente') == 'secundaria' else ''}
+                'secundaria': secundaria(f, r, a), 'url_fuente': cfg.get('fuentes_primarias_19dic', {}).get(f) or a.get('url_fuente') or (audit_lote.get(f, {}).get('url', '') if audit_lote.get(f, {}).get('fuente') == 'secundaria' else '')}
         f = str(a['fila_n1'])
         texto = rc[f]['resultados_clave']
         if a['texto'] not in texto or a['valor_texto'] not in a['texto']:
@@ -227,6 +229,7 @@ def construir():
                                                          'nota': c['motivo'] + ' Fuente: ' + c['fuente']})
     # Las vistas cruzadas reutilizan las series canónicas, sin crear nuevas observaciones.
     # Se conserva el intervalo histórico común y la trazabilidad de las fuentes.
+    D['CROSS_MES'] = cfg.get('cross_meses_19dic', D['CROSS_MES'])
     for clave, grupo, eje, campo, etiqueta in (
         ('imgPos', 'IMG', 'MI', 'pos', 'Imagen positiva'),
         ('imgNeg', 'IMG', 'MI', 'neg', 'Imagen negativa'),
@@ -339,6 +342,9 @@ def construir():
                 dirs[n] = {'estado': 'sin medición anterior comparable',
                            'detalle': f'la composición de la pregunta cambió entre {D[eje][idx[-2]]} y {D[eje][ult]}'}
                 continue
+            if grupo in ('IMG', 'GESTION') and ult - prev != 1:
+                dirs[n] = {'estado': 'sin medición anterior comparable', 'detalle': 'sin ola mensual inmediata anterior'}
+                continue
             d = round(ser[ult] - ser[prev], 1)
             dirs[n] = {'estado': 'estable' if abs(d) < 1 else ('sube' if d > 0 else 'baja'),
                        'detalle': f'{D[eje][prev]} → {D[eje][ult]}', 'delta': d}
@@ -358,13 +364,15 @@ def construir():
         f = str(f)
         r = fila_n2_publicable(f)
         anio = 2025 if '_2025_' in r['id_informe'] else 2026
+        evidencia = next((c for b in cfg.get('evolucion', []) for serie in b['filas'] for c in serie.get('celdas', []) if str(c.get('fila')) == f and c.get('url_fuente')), {})
         return {'valor': num(r['resultado']), 'unidad': r['unidad'], 'mes': etiqueta_mes(r['mes'], anio),
+                'url_fuente': evidencia.get('url_fuente', ''), 'secundaria': evidencia.get('rotulo', ''),
                 'consultora': r['consultora'], 'categoria': r['categoria_respuesta'],
                 'id_indicador': r['id_indicador'], 'fila': int(f), 'base': 'nivel2_indicadores',
                 'file_id': r['archivo_fuente_file_id'],
                 'campo': f"{r['fecha_campo_inicio']}→{r['fecha_campo_fin']}".strip('→')}
 
-    def lectura_serie(grupo, campo):
+    def lectura_serie(grupo, campo, incluir_parcial=False):
         """Último mes con dato, agrupado por composición de la pregunta. Nunca se promedia
         ni se arma un rango entre composiciones distintas (p. ej. PJ agregado vs. sin kirchnerismo)."""
         eje = EJE_DE_GRUPO[grupo]
@@ -372,13 +380,17 @@ def construir():
             vals = {n: ser[campo][i] for n, ser in D[grupo].items() if ser.get(campo) and ser[campo][i] is not None}
             # Un mes todavía parcial (recién abierto) no reemplaza la lectura comparada.
             recien = {s['mes'] for s in cfg.get('extender_ejes_diciembre', {}).values()}
-            if not vals or D[eje][i] in recien:
+            if not vals or (D[eje][i] in recien and not incluir_parcial):
                 continue
             mes = D[eje][i]
             subs = {}
             for n, v in vals.items():
                 r = refs_de(grupo, campo, n, mes)
                 comp = (r or {}).get('composicion') or 'estandar'
+                # CONS conserva escenarios históricos heterogéneos: no inferir equivalencia
+                # entre instrumentos/categorías distintos, mostrar por consultora.
+                if grupo == 'CONS':
+                    comp = n + ' · ' + ((r or {}).get('categoria') or comp)
                 subs.setdefault(comp, {})[n] = {'valor': v, 'ref': r}
             grupos = []
             for comp, items in sorted(subs.items()):
@@ -391,7 +403,7 @@ def construir():
                                'consultoras': {n: x for n, x in sorted(items.items(), key=lambda kv: -kv[1]['valor'])}})
             return {'mes': mes, 'unidad': '%', 'n': len(vals), 'grupos': grupos,
                     'por_consultora': vals,
-                    'una_composicion': len(grupos) == 1}
+                    'una_composicion': len(grupos) == 1, 'lecturas_separadas': grupo == 'CONS'}
         return None
 
     def lectura_simple(serie, eje, unidad='', fuente=''):
@@ -400,13 +412,13 @@ def construir():
                 return {'valor': D[serie][i], 'mes': D[eje][i], 'unidad': unidad, 'fuente': fuente}
         return None
 
-    def resolver_lectura(spec):
+    def resolver_lectura(spec, incluir_parcial=False):
         if not spec:
             return None
         if 'fila' in spec:
             return {'tipo': 'fila', **lectura_fila(spec['fila'])}
         if 'serie' in spec and 'campo' in spec:
-            r = lectura_serie(spec['serie'], spec['campo'])
+            r = lectura_serie(spec['serie'], spec['campo'], incluir_parcial)
             return {'tipo': 'rango', **r} if r else None
         r = lectura_simple(spec['serie'], spec.get('eje', 'MESI'), spec.get('unidad', ''), spec.get('fuente', ''))
         return {'tipo': 'simple', **r} if r else None
@@ -484,7 +496,7 @@ def construir():
 
     GAP = []
     for g in cfg['gap_indicadores']:
-        conv, sl = resolver_lectura(g.get('conv')), resolver_lectura(g.get('sl'))
+        conv, sl = resolver_lectura(g.get('conv'), incluir_parcial=True), resolver_lectura(g.get('sl'))
         if g['estado'] in ('nd_sl', 'ncomp') and not conv:
             raise BuildError(f"GAP «{g['label']}»: sin lectura CONV")
         if g['estado'] in ('nd_conv', 'ncomp') and not sl:
@@ -498,7 +510,7 @@ def construir():
                           'anterior': None, 'estado': 'nuevo', 'modulo': 'GAP CONV–SL', 'base': lec['base'],
                           'fila': lec['fila'], 'id_informe': '', 'id_indicador': lec['id_indicador'],
                           'consultora': lec['consultora'], 'categoria': lec['categoria'], 'unidad': lec['unidad'],
-                          'campo': lec['campo'], 'file_id': lec['file_id'], 'nota': g['motivo'], 'secundaria': ''})
+                          'campo': lec['campo'], 'file_id': lec['file_id'], 'nota': g['motivo'], 'secundaria': lec.get('secundaria', '')})
     D['GAP'] = GAP
     D['GAP_STATUS'] = [g['estado'] for g in GAP]
 
@@ -509,7 +521,10 @@ def construir():
     SEM = []
     for r in cfg['semaforo']:
         lec = resolver_lectura(r['ultima'])
-        donde = f"semáforo · {r['indicador']}"
+        avance = resolver_lectura(r['ultima'], incluir_parcial=True)
+        if not avance or not lec or avance['mes'] == lec['mes']:
+            avance = None
+        donde = f"semáforo · {r['indicador']}" 
         if lec and lec['tipo'] == 'rango':
             cob = f"{lec['n']} consultora{'' if lec['n'] == 1 else 's'} en {lec['mes']}"
             todas = {n: v for g in lec['grupos'] for n, v in g['direcciones'].items()}
@@ -530,7 +545,7 @@ def construir():
             cob = r.get('cobertura', 'medición única')
             direccion = r.get('direccion', 'evidencia insuficiente para establecer dirección')
         SEM.append({'bloque': r['bloque'], 'indicador': r['indicador'], 'estado': r['estado'],
-                    'ultima': lec,
+                    'ultima': lec, 'avance': avance,
                     'tendencia': resolver_plantilla(r['tendencia'], donde),
                     'cobertura': resolver_plantilla(r.get('cobertura') or cob, donde),
                     'comparabilidad': r['comparabilidad'],
@@ -699,7 +714,7 @@ def construir():
     COB = []
     for sec in cfg['secciones_cobertura']:
         fila = {'seccion': sec}
-        meses_cob = ('Oct-26', 'Nov-26', 'Dic-26') if sec in ('Imagen Milei', 'Gestión nacional') and cfg.get('lote_opinion') else ('Oct-26', 'Nov-26')
+        meses_cob = ('Oct-26', 'Nov-26', 'Dic-26') if (sec in ('Imagen Milei', 'Gestión nacional') and cfg.get('lote_opinion')) or any(t['modulo'] == sec and t['mes'] == 'Dic-26' and t['valor'] is not None for t in traza) else ('Oct-26', 'Nov-26')
         for mes in meses_cob:
             datos = [t for t in traza if t['modulo'] == sec and t['mes'] == mes and t['valor'] is not None]
             fuentes = sorted({t['consultora'] for t in datos if t.get('consultora')})
@@ -810,13 +825,13 @@ def construir():
                  'fuente_secundaria': sorted({t['secundaria'] for t in traza if t.get('secundaria')})}
     filas_pares = pares.cargar(BASES / 'nivel2_extracto_pares.tsv', estado_n2)
     # No eliminar del maestro; conservar olas excepcionales como auditoría, sin habilitar par.
-    exclusiones = set(map(str, cfg.get('lote_opinion', {}).get('bloqueo_pares', [])))
+    exclusiones = set(map(str, cfg.get('lote_opinion', {}).get('bloqueo_pares', []))) - set(map(str, cfg.get('pares_desbloqueo_19dic', [])))
     for r in filas_pares:
         if r['fila'] in audit_lote and audit_lote[r['fila']]['estado'] == 'elegible':
             r['id_informe'] = audit_lote[r['fila']]['id_informe_canonico']
         if r['fila'] in exclusiones:
             r['reserva_par'] = audit_lote.get(r['fila'], {}).get('nota', 'Exclusión V7')
-    D['PARES'] = pares.bloque(filas_pares, D['MI'])
+    D['PARES'] = pares.bloque(filas_pares, D['MI'], cfg.get('pares_excepciones_19dic', []), cfg.get('fuentes_primarias_19dic', {}))
     if audit_lote:
         D['META']['entradas'].extend(['data/bases/' + cfg['lote_opinion']['extracto'], 'data/bases/' + cfg['lote_opinion']['fichas']])
 

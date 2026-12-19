@@ -24,7 +24,7 @@ def build():
     sources = d['fuentes']
     for source in sources.values():
         u = urlparse(source['url'])
-        official = u.hostname and u.hostname.endswith('.gob.ar')
+        official = u.hostname and (u.hostname.endswith('.gob.ar') or u.hostname == 'juristeca.jusbaires.gob.ar')
         attributed = {
             'www.ambito.com': 'prensa', 'www.tiempoar.com.ar': 'prensa',
             'www.noticiasurbanas.com.ar': 'prensa',

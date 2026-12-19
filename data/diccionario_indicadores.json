@@ -273,9 +273,11 @@
     "VOTO_ESPACIO_PROVINCIASUNIDAS_PROYECCION",
     "VOTO_ESPACIO_PRO_PROYECCION",
     "VOTO_PRES_CAND_BLANCO",
+    "VOTO_PRES_CAND_BLANCO_IMPUGNADO",
     "VOTO_PRES_CAND_BREGMAN",
     "VOTO_PRES_CAND_KICILLOF",
     "VOTO_PRES_CAND_MILEI",
+    "VOTO_PRES_CAND_NO_SABE",
     "VOTO_PRES_CAND_NSNC",
     "VOTO_PRES_CAND_PULLARO",
     "VOTO_PRES_ESC1_LLA",
@@ -373,5 +375,6 @@
     "secundaria_sin_publicacion": "conservar mes registrado sin corrección ni acreditación",
     "reserva": "N2 2319–2334 sin URL/fecha/archivo; excluir 2329–2334 por posible_duplicado hasta decisión"
   },
-  "nota_ids_historicos_18_12": "Se registran en el backlog las grafías originales de QMonitor secundario (ECONO_PAIS_EVAL_*) y sufijos UDESA verificados por lectura N2; normalización técnica, sin escritura en maestros ni declarar nuevas excepciones de pregunta."
+  "nota_ids_historicos_18_12": "Se registran en el backlog las grafías originales de QMonitor secundario (ECONO_PAIS_EVAL_*) y sufijos UDESA verificados por lectura N2; normalización técnica, sin escritura en maestros ni declarar nuevas excepciones de pregunta.",
+  "nota_ids_lote_19_12": "N2 2729 y 2730: variantes nuevas registradas en backlog, sin renombrar ni declarar equivalencia canónica. Propuesta a Claude: cotejar con 1491/1492 y confirmar identidad de pregunta y categoría."
 }

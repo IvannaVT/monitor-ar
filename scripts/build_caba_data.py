@@ -1,4 +1,4 @@
-"""Genera data/caba_data.json (pestaña CABA de index.html) desde data/bases/nivel2_extracto_caba.tsv.
+"""Genera data/caba_data.json (pestaña CABA de index.html) desde data/bases/nivel2_extracto_caba_historico.tsv.
 
 Cada valor sale de una fila del extracto (fila = fila de nivel2_indicadores). No se promedia ni se
 completa nada. Uso: python3 scripts/build_caba_data.py [--check]
@@ -8,7 +8,7 @@ from pathlib import Path
 from estado_n2 import EstadoN2
 
 ROOT = Path(__file__).resolve().parent.parent
-TSV = ROOT / 'data' / 'bases' / 'nivel2_extracto_caba.tsv'
+TSV = ROOT / 'data' / 'bases' / 'nivel2_extracto_caba_historico.tsv'
 OUT = ROOT / 'data' / 'caba_data.json'
 MES = {'2026_08': 'Ago', '2026_09': 'Sep', '2026_10': 'Oct', '2026_11': 'Nov'}
 VERIF = {2313, 2314, 2315}  # Oct espacio: cifras de N1, verificar categorías
@@ -125,7 +125,9 @@ CORTES = {
 }
 
 data = {'cortes': CORTES, 'cobertura': COB, 'jefatura': {'series': jef}, 'cambio': cambio, 'espacio': {'series': esp}, 'imagen': img, 'prob_voto': prob}
-txt = json.dumps(data, ensure_ascii=False, indent=1) + '\n'
+from build_caba_update import build as extend_caba
+data = extend_caba(data)
+txt = json.dumps(data, ensure_ascii=False, indent=2) + '\n'
 if '--check' in sys.argv:
     if OUT.read_text(encoding='utf-8') != txt:
         raise SystemExit('caba_data.json desactualizado')

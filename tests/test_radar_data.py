@@ -36,9 +36,9 @@ class RadarDataTests(unittest.TestCase):
         ):
             self.assertEqual(self.D['CROSS'][k]['data'],
                 [self.D[grupo]['Isasi'][campo][self.D[eje].index(m)] for m in self.D['CROSS_MES']])
-        self.assertEqual(self.D['CROSS']['imgNeg']['data'], [44,44,46])
-        for mes in ('May-26','Sep-26'):
-            self.assertIsNone(self.D['IMG']['Isasi']['neg'][self.D['MI'].index(mes)])
+        self.assertEqual(self.D['CROSS']['imgNeg']['data'], [43,44,44,46,46])
+        self.assertEqual(self.D['MI'][0], 'May-26')
+        self.assertEqual(self.D['MG'][0], 'May-26')
         self.assertTrue(any(t['ruta']=='IMG.Isasi.neg' and t['fila']=='297' for t in self.T))
 
     def test_navegacion_imagen(self):
@@ -229,7 +229,7 @@ class LoteOpinion17DicTests(unittest.TestCase):
             self.assertEqual(self.A[f]['mes'],'12')
             self.assertEqual(self.A[f]['comparabilidad'],'MEDIA')
             self.assertTrue(self.A[f]['url'].startswith('https://misionesonline.net/'))
-            self.assertFalse(any(t['fila']==f for t in self.T))
+            self.assertEqual(any(t['fila']==f for t in self.T), f in ('2654','2655'))
         self.assertFalse(any(t['fila'] in [str(f) for f in range(2329,2335)] for t in self.T))
 
     def test_duplicado_y_cortes_no_elegibles(self):
@@ -238,7 +238,7 @@ class LoteOpinion17DicTests(unittest.TestCase):
         for t in self.T:
             self.assertNotIn(t['fila'],list(map(str,range(2667,2676))))
         self.assertFalse(any(p['fila_img']==2478 or p['fila_ges']==2478 for p in self.D['PARES']['pares']))
-        self.assertFalse(any(p['cons']=='Isasi-Burdman' and p['mes']=='Sep-26' for p in self.D['PARES']['pares']))
+        self.assertEqual(sum(p['cons']=='Isasi-Burdman' and p['mes']=='Sep-26' for p in self.D['PARES']['pares']),2)
         self.assertFalse(any(p['cons']=='ESPOP (UdeSA)' and p['mes']=='Nov-26' for p in self.D['PARES']['pares']))
         self.assertFalse(any(p['cons']=='Haime' for p in self.D['PARES']['pares']))
     def test_secundarias_y_salvedades(self):

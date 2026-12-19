@@ -1,506 +1,1406 @@
 {
- "cortes": {
-  "Sep": {
-   "consultora": "DC Consultores",
-   "campo": "22–27/09",
-   "muestra": "1.043 casos efectivos · ±2,2%"
-  },
-  "Oct": {
-   "consultora": "DC Consultores",
-   "campo": "22–26/10",
-   "muestra": "1.360 casos efectivos · ±2,5%"
-  },
-  "Nov": {
-   "consultora": "DC Consultores",
-   "campo": "18–22/11",
-   "muestra": "1.293 casos efectivos · ±2,7%"
-  }
- },
- "cobertura": [
-  {
-   "consultora": "DC Consultores",
-   "tipo": "CONV",
-   "informes": [
-    {
-     "mes": "Jul",
-     "campo": "19–22/07",
-     "muestra": "1.360 · ±2,7",
-     "carga": "Solo imagen 50/50 de Macri y Milei",
-     "estado": "Parcial",
-     "serie": "No comparable: escala sin «regular» ni «no lo conozco»"
-    },
-    {
-     "mes": "Ago",
-     "campo": "23–27/08",
-     "muestra": "918 · ±2,5",
-     "carga": "3 cifras de clima (casa porteña, esperanza, desolación)",
-     "estado": "Parcial",
-     "serie": "Sin imagen ni voto cargados"
-    },
-    {
-     "mes": "Sep",
-     "campo": "22–27/09",
-     "muestra": "1.043 · ±2,2",
-     "carga": "Imagen de 13 dirigentes, continuidad/cambio, clima",
-     "estado": "Cargado",
-     "serie": "Imagen y continuidad/cambio: ALTA con nov"
-    },
-    {
-     "mes": "Oct",
-     "campo": "22–26/10",
-     "muestra": "1.360 · ±2,5",
-     "carga": "Voto por espacio, Jefatura, continuidad/cambio",
-     "estado": "Cargado",
-     "serie": "Continuidad/cambio ALTA; Jefatura y espacio MEDIA"
-    },
-    {
-     "mes": "Nov",
-     "campo": "18–22/11",
-     "muestra": "1.293 · ±2,7",
-     "carga": "Voto, Jefatura, imagen, emociones, probabilidad de voto",
-     "estado": "Cargado",
-     "serie": "Cierra las series sep–nov"
-    }
-   ]
-  },
-  {
-   "consultora": "CB Global Data",
-   "tipo": "CONV",
-   "informes": [
-    {
-     "mes": "Sep",
-     "campo": "21–25/09",
-     "muestra": "",
-     "carga": "Imagen positiva del Jefe de Gobierno de CABA",
-     "valor": [
-      46.9,
-      928
-     ],
-     "serie": "Un corte; ranking de alcaldes de América Latina"
-    },
-    {
-     "mes": "Nov",
-     "campo": "08–13/11",
-     "muestra": "",
-     "carga": "Imagen positiva de Milei, Bullrich y Kicillof en CABA",
-     "valor": null,
-     "serie": "Un corte; no se mezcla con DC"
-    }
-   ]
-  },
-  {
-   "consultora": "OPSA UBA",
-   "tipo": "CONV",
-   "informes": [
-    {
-     "mes": "Ago",
-     "campo": "25/08–01/09",
-     "muestra": "1.258 residentes CABA",
-     "carga": "Calificación 1–10 al Gobierno de la Ciudad",
-     "valor": [
-      4.5,
-      366
-     ],
-     "serie": "Un corte; escala distinta de la aprobación"
-    }
-   ]
-  },
-  {
-   "consultora": "CIF / UTDT",
-   "tipo": "CONV",
-   "informes": [
-    {
-     "mes": "Jul–Nov",
-     "campo": "mensual",
-     "muestra": "",
-     "carga": "ICC con apertura CABA",
-     "serie": "Serie mensual propia (expectativas)"
-    }
-   ]
-  },
-  {
-   "consultora": "IDECBA",
-   "tipo": "TEM",
-   "informes": [
-    {
-     "mes": "Abr–Oct",
-     "campo": "mensual",
-     "muestra": "",
-     "carga": "IPCBA",
-     "serie": "Serie mensual propia (dato duro)"
-    }
-   ]
-  }
- ],
- "jefatura": {
-  "series": [
-   {
-    "nombre": "Patricia Bullrich",
-    "puntos": {
-     "Oct": {
-      "v": 27.6,
-      "fila": 2305
-     },
-     "Nov": {
-      "v": 28.4,
-      "fila": 1898
-     }
-    }
-   },
-   {
-    "nombre": "Jorge Macri",
-    "puntos": {
-     "Oct": {
-      "v": 33.8,
-      "fila": 1252
-     },
-     "Nov": {
-      "v": 25.3,
-      "fila": 1899
-     }
-    }
-   },
-   {
-    "nombre": "Leandro Santoro",
-    "puntos": {
-     "Oct": {
-      "v": 19.2,
-      "fila": 2306
-     },
-     "Nov": {
-      "v": 24.8,
-      "fila": 1900
-     }
-    }
-   },
-   {
-    "nombre": "Horacio Rodríguez Larreta",
-    "puntos": {
-     "Oct": {
-      "v": 7.9,
-      "fila": 2307,
-      "sec": true
-     },
-     "Nov": {
-      "v": 4.7,
-      "fila": 1902
-     }
-    }
-   },
-   {
-    "nombre": "Roberto García Moritán",
-    "puntos": {
-     "Oct": {
-      "v": 5.8,
-      "fila": 2308,
-      "sec": true
-     },
-     "Nov": {
-      "v": 0.6,
-      "fila": 1903
-     }
-    }
-   },
-   {
-    "nombre": "Otro",
-    "puntos": {
-     "Oct": {
-      "v": 5.7,
-      "fila": 2309,
-      "sec": true
-     },
-     "Nov": {
-      "v": 16.2,
-      "fila": 1901
-     }
-    }
-   }
-  ]
- },
- "cambio": {
-  "titulo": "Continuidad o cambio · 2027",
-  "series": [
-   {
-    "nombre": "Cambio de rumbo total",
-    "puntos": {
-     "Sep": {
-      "v": 41.2,
-      "fila": 853
-     },
-     "Oct": {
-      "v": 39.1,
-      "fila": 2310
-     },
-     "Nov": {
-      "v": 52.4,
-      "fila": 1890
-     }
-    }
-   },
-   {
-    "nombre": "Continuidad de J. Macri y PRO",
-    "puntos": {
-     "Oct": {
-      "v": 35.6,
-      "fila": 2311
-     },
-     "Nov": {
-      "v": 28.5,
-      "fila": 1891
-     }
-    }
-   },
-   {
-    "nombre": "Continuidad de la LLA (sin J. Macri)",
-    "puntos": {
-     "Oct": {
-      "v": 25.3,
-      "fila": 2312
-     },
-     "Nov": {
-      "v": 19.1,
-      "fila": 1892
-     }
-    }
-   }
-  ]
- },
- "espacio": {
-  "series": [
-   {
-    "nombre": "La Libertad Avanza",
-    "puntos": {
-     "Oct": {
-      "v": 29.9,
-      "fila": 1251
-     },
-     "Nov": {
-      "v": 23.5,
-      "fila": 1894
-     }
-    }
-   },
-   {
-    "nombre": "PRO",
-    "puntos": {
-     "Oct": {
-      "v": 28.3,
-      "fila": 2304
-     },
-     "Nov": {
-      "v": 20.2,
-      "fila": 1895
-     }
-    }
-   },
-   {
-    "nombre": "Peronismo",
-    "puntos": {
-     "Oct": {
-      "v": 5.2,
-      "fila": 2315,
-      "ver": true
-     },
-     "Nov": {
-      "v": 18.4,
-      "fila": 1896
-     }
-    }
-   },
-   {
-    "nombre": "Kirchnerismo",
-    "puntos": {
-     "Oct": {
-      "v": 13.7,
-      "fila": 2314,
-      "ver": true
-     },
-     "Nov": {
-      "v": 11.3,
-      "fila": 1897
-     }
-    }
-   },
-   {
-    "nombre": "Otro / indefinidos",
-    "puntos": {
-     "Oct": {
-      "v": 22.9,
-      "fila": 2313,
-      "ver": true
-     },
-     "Nov": {
-      "v": 26.6,
-      "fila": 1893
-     }
-    }
-   }
-  ]
- },
- "imagen": [
-  {
-   "nombre": "Patricia Bullrich",
-   "pos": {
+  "cortes": {
     "Sep": {
-     "v": 47.1,
-     "fila": 923
+      "consultora": "DC Consultores",
+      "campo": "22–27/09",
+      "muestra": "1.043 casos efectivos · ±2,2%"
+    },
+    "Oct": {
+      "consultora": "DC Consultores",
+      "campo": "22–26/10",
+      "muestra": "1.360 casos efectivos · ±2,5%"
     },
     "Nov": {
-     "v": 45.2,
-     "fila": 1912
+      "consultora": "DC Consultores",
+      "campo": "18–22/11",
+      "muestra": "1.293 casos efectivos · ±2,7%"
     }
-   },
-   "neg": {
-    "Sep": {
-     "v": 28.7,
-     "fila": 925
-    }
-   }
   },
-  {
-   "nombre": "Sandra Pettovello",
-   "pos": {
-    "Sep": {
-     "v": 39.2,
-     "fila": 887
+  "cobertura": [
+    {
+      "consultora": "DC Consultores",
+      "tipo": "CONV",
+      "informes": [
+        {
+          "mes": "Jul",
+          "campo": "19–22/07",
+          "muestra": "1.360 · ±2,7",
+          "carga": "Solo imagen 50/50 de Macri y Milei",
+          "estado": "Parcial",
+          "serie": "No comparable: escala sin «regular» ni «no lo conozco»"
+        },
+        {
+          "mes": "Ago",
+          "campo": "23–27/08",
+          "muestra": "918 · ±2,5",
+          "carga": "3 cifras de clima (casa porteña, esperanza, desolación)",
+          "estado": "Parcial",
+          "serie": "Sin imagen ni voto cargados"
+        },
+        {
+          "mes": "Sep",
+          "campo": "22–27/09",
+          "muestra": "1.043 · ±2,2",
+          "carga": "Imagen de 13 dirigentes, continuidad/cambio, clima",
+          "estado": "Cargado",
+          "serie": "Imagen: medición aislada; sin octubre acreditado."
+        },
+        {
+          "mes": "Oct",
+          "campo": "22–26/10",
+          "muestra": "1.360 · ±2,5",
+          "carga": "Voto por espacio, Jefatura, continuidad/cambio",
+          "estado": "Cargado",
+          "serie": "Continuidad/cambio ALTA; Jefatura y espacio MEDIA"
+        },
+        {
+          "mes": "Nov",
+          "campo": "18–22/11",
+          "muestra": "1.293 · ±2,7",
+          "carga": "Voto, Jefatura, imagen, emociones, probabilidad y potencial electoral de outsiders",
+          "estado": "Cargado",
+          "serie": "Imagen: no elegible longitudinalmente (falta octubre); medición de noviembre disponible."
+        }
+      ]
     },
-    "Nov": {
-     "v": 40.5,
-     "fila": 1913
-    }
-   },
-   "neg": {
-    "Sep": {
-     "v": 28.9,
-     "fila": 889
-    }
-   }
-  },
-  {
-   "nombre": "Javier Milei",
-   "pos": {
-    "Sep": {
-     "v": 31.3,
-     "fila": 907
+    {
+      "consultora": "CB Global Data",
+      "tipo": "CONV",
+      "informes": [
+        {
+          "mes": "Sep",
+          "campo": "21–25/09",
+          "muestra": "1.115 · ±2,9%",
+          "carga": "Imagen positiva del Jefe de Gobierno de CABA",
+          "valor": [
+            46.9,
+            928
+          ],
+          "serie": "Un corte; ranking de alcaldes de América Latina"
+        },
+        {
+          "mes": "Nov",
+          "campo": "08–13/11",
+          "muestra": "",
+          "carga": "Imagen positiva de Milei, Bullrich y Kicillof en CABA",
+          "valor": null,
+          "serie": "Un corte; no se mezcla con DC"
+        }
+      ]
     },
-    "Nov": {
-     "v": 37.2,
-     "fila": 1914
-    }
-   },
-   "neg": {
-    "Sep": {
-     "v": 41.6,
-     "fila": 909
-    }
-   }
-  },
-  {
-   "nombre": "Victoria Villarruel",
-   "pos": {
-    "Sep": {
-     "v": 28.6,
-     "fila": 911
+    {
+      "consultora": "OPSA UBA",
+      "tipo": "CONV",
+      "informes": [
+        {
+          "mes": "Ago",
+          "campo": "25/08–01/09",
+          "muestra": "1.258 residentes CABA",
+          "carga": "Calificación 1–10 al Gobierno de la Ciudad",
+          "valor": [
+            4.5,
+            366
+          ],
+          "serie": "Un corte; escala distinta de la aprobación"
+        }
+      ]
     },
-    "Nov": {
-     "v": 35.5,
-     "fila": 1915
-    }
-   },
-   "neg": {
-    "Sep": {
-     "v": 38.4,
-     "fila": 913
-    }
-   }
-  },
-  {
-   "nombre": "Jorge Macri",
-   "pos": {
-    "Sep": {
-     "v": 30.3,
-     "fila": 879
+    {
+      "consultora": "CIF / UTDT",
+      "tipo": "CONV",
+      "informes": [
+        {
+          "mes": "Jul–Nov",
+          "campo": "mensual",
+          "muestra": "",
+          "carga": "ICC con apertura CABA",
+          "serie": "Serie mensual propia (expectativas)"
+        }
+      ]
     },
-    "Nov": {
-     "v": 30.8,
-     "fila": 1916
-    }
-   },
-   "neg": {
-    "Sep": {
-     "v": 32.6,
-     "fila": 881
+    {
+      "consultora": "IDECBA",
+      "tipo": "TEM",
+      "informes": [
+        {
+          "mes": "Abr–Nov",
+          "campo": "mensual",
+          "muestra": "",
+          "carga": "IPCBA",
+          "serie": "Serie mensual propia (dato duro)"
+        }
+      ]
     },
-    "Nov": {
-     "v": 39.8,
-     "fila": 1917
-    }
-   }
-  },
-  {
-   "nombre": "Axel Kicillof",
-   "pos": {
-    "Sep": {
-     "v": 20.0,
-     "fila": 915
+    {
+      "consultora": "Aresco",
+      "tipo": "CONV",
+      "informes": [
+        {
+          "mes": "Jul",
+          "campo": "13–16/07",
+          "muestra": "2.000 · 900 CATI + 1.100 online · margen no informado",
+          "carga": "Valoración de gestión porteña (fuente secundaria con reserva)",
+          "estado": "Parcial",
+          "serie": "Medición puntual; original sin localizar."
+        }
+      ]
     },
-    "Nov": {
-     "v": 23.1,
-     "fila": 1919
-    }
-   },
-   "neg": {
-    "Sep": {
-     "v": 71.1,
-     "fila": 917
+    {
+      "consultora": "Explanans (apertura CABA)",
+      "tipo": "CONV",
+      "informes": [
+        {
+          "mes": "Dic",
+          "campo": "03–10/12",
+          "muestra": "n CABA no informado (7.936 nacionales)",
+          "carga": "Gestión nacional, bolsillo, crisis, presidencial 2027",
+          "estado": "Apertura territorial",
+          "serie": "Sin serie CABA previa; no encuesta independiente."
+        }
+      ]
     },
-    "Nov": {
-     "v": 55.3,
-     "fila": 1920
+    {
+      "consultora": "Survei Consultores",
+      "tipo": "CONV",
+      "informes": [
+        {
+          "mes": "Nov",
+          "campo": "13–18/11",
+          "muestra": "440 · margen, universo y técnica no informados",
+          "carga": "Jefatura 2027: candidatos y espacios (dos escenarios, fuente secundaria)",
+          "estado": "Parcial",
+          "serie": "Medición puntual; original sin localizar."
+        }
+      ]
     }
-   }
-  }
- ],
- "prob_voto": [
-  {
-   "nombre": "Javier Milei",
-   "v": 4.6,
-   "fila": 1904
+  ],
+  "jefatura": {
+    "series": [
+      {
+        "nombre": "Patricia Bullrich",
+        "puntos": {
+          "Oct": {
+            "v": 27.6,
+            "fila": 2305
+          },
+          "Nov": {
+            "v": 28.4,
+            "fila": 1898
+          }
+        }
+      },
+      {
+        "nombre": "Jorge Macri",
+        "puntos": {
+          "Oct": {
+            "v": 33.8,
+            "fila": 1252
+          },
+          "Nov": {
+            "v": 25.3,
+            "fila": 1899
+          }
+        }
+      },
+      {
+        "nombre": "Leandro Santoro",
+        "puntos": {
+          "Oct": {
+            "v": 19.2,
+            "fila": 2306
+          },
+          "Nov": {
+            "v": 24.8,
+            "fila": 1900
+          }
+        }
+      },
+      {
+        "nombre": "Horacio Rodríguez Larreta",
+        "puntos": {
+          "Oct": {
+            "v": 7.9,
+            "fila": 2307,
+            "sec": true
+          },
+          "Nov": {
+            "v": 4.7,
+            "fila": 1902
+          }
+        }
+      },
+      {
+        "nombre": "Roberto García Moritán",
+        "puntos": {
+          "Oct": {
+            "v": 5.8,
+            "fila": 2308,
+            "sec": true
+          },
+          "Nov": {
+            "v": 0.6,
+            "fila": 1903
+          }
+        }
+      },
+      {
+        "nombre": "Otro",
+        "puntos": {
+          "Oct": {
+            "v": 5.7,
+            "fila": 2309,
+            "sec": true
+          },
+          "Nov": {
+            "v": 16.2,
+            "fila": 1901
+          }
+        }
+      }
+    ]
   },
-  {
-   "nombre": "Patricia Bullrich",
-   "v": 4.2,
-   "fila": 1905
+  "cambio": {
+    "titulo": "Continuidad o cambio · 2027",
+    "series": [
+      {
+        "nombre": "Cambio de rumbo total",
+        "puntos": {
+          "Sep": {
+            "v": 41.2,
+            "fila": 853
+          },
+          "Oct": {
+            "v": 39.1,
+            "fila": 2310
+          },
+          "Nov": {
+            "v": 52.4,
+            "fila": 1890
+          }
+        }
+      },
+      {
+        "nombre": "Continuidad de J. Macri y PRO",
+        "puntos": {
+          "Oct": {
+            "v": 35.6,
+            "fila": 2311
+          },
+          "Nov": {
+            "v": 28.5,
+            "fila": 1891
+          }
+        }
+      },
+      {
+        "nombre": "Continuidad de la LLA (sin J. Macri)",
+        "puntos": {
+          "Oct": {
+            "v": 25.3,
+            "fila": 2312
+          },
+          "Nov": {
+            "v": 19.1,
+            "fila": 1892
+          }
+        }
+      }
+    ]
   },
-  {
-   "nombre": "Leandro Santoro",
-   "v": 4.0,
-   "fila": 1906
+  "espacio": {
+    "series": [
+      {
+        "nombre": "La Libertad Avanza",
+        "puntos": {
+          "Oct": {
+            "v": 29.9,
+            "fila": 1251
+          },
+          "Nov": {
+            "v": 23.5,
+            "fila": 1894
+          }
+        }
+      },
+      {
+        "nombre": "PRO",
+        "puntos": {
+          "Oct": {
+            "v": 28.3,
+            "fila": 2304
+          },
+          "Nov": {
+            "v": 20.2,
+            "fila": 1895
+          }
+        }
+      },
+      {
+        "nombre": "Peronismo",
+        "puntos": {
+          "Oct": {
+            "v": 5.2,
+            "fila": 2315,
+            "ver": true
+          },
+          "Nov": {
+            "v": 18.4,
+            "fila": 1896
+          }
+        }
+      },
+      {
+        "nombre": "Kirchnerismo",
+        "puntos": {
+          "Oct": {
+            "v": 13.7,
+            "fila": 2314,
+            "ver": true
+          },
+          "Nov": {
+            "v": 11.3,
+            "fila": 1897
+          }
+        }
+      },
+      {
+        "nombre": "Otro / indefinidos",
+        "puntos": {
+          "Oct": {
+            "v": 22.9,
+            "fila": 2313,
+            "ver": true
+          },
+          "Nov": {
+            "v": 26.6,
+            "fila": 1893
+          }
+        }
+      }
+    ]
   },
-  {
-   "nombre": "Jorge Macri",
-   "v": 3.7,
-   "fila": 1907
+  "imagen": [
+    {
+      "nombre": "Patricia Bullrich",
+      "pos": {
+        "Sep": {
+          "v": 47.1,
+          "fila": 923
+        },
+        "Nov": {
+          "v": 45.2,
+          "fila": 1912
+        }
+      },
+      "neg": {
+        "Sep": {
+          "v": 28.7,
+          "fila": 925
+        }
+      }
+    },
+    {
+      "nombre": "Sandra Pettovello",
+      "pos": {
+        "Sep": {
+          "v": 39.2,
+          "fila": 887
+        },
+        "Nov": {
+          "v": 40.5,
+          "fila": 1913
+        }
+      },
+      "neg": {
+        "Sep": {
+          "v": 28.9,
+          "fila": 889
+        }
+      }
+    },
+    {
+      "nombre": "Javier Milei",
+      "pos": {
+        "Sep": {
+          "v": 31.3,
+          "fila": 907
+        },
+        "Nov": {
+          "v": 37.2,
+          "fila": 1914
+        }
+      },
+      "neg": {
+        "Sep": {
+          "v": 41.6,
+          "fila": 909
+        }
+      }
+    },
+    {
+      "nombre": "Victoria Villarruel",
+      "pos": {
+        "Sep": {
+          "v": 28.6,
+          "fila": 911
+        },
+        "Nov": {
+          "v": 35.5,
+          "fila": 1915
+        }
+      },
+      "neg": {
+        "Sep": {
+          "v": 38.4,
+          "fila": 913
+        }
+      }
+    },
+    {
+      "nombre": "Jorge Macri",
+      "pos": {
+        "Sep": {
+          "v": 30.3,
+          "fila": 879
+        },
+        "Nov": {
+          "v": 30.8,
+          "fila": 1916
+        }
+      },
+      "neg": {
+        "Sep": {
+          "v": 32.6,
+          "fila": 881
+        },
+        "Nov": {
+          "v": 39.8,
+          "fila": 1917
+        }
+      }
+    },
+    {
+      "nombre": "Axel Kicillof",
+      "pos": {
+        "Sep": {
+          "v": 20.0,
+          "fila": 915
+        },
+        "Nov": {
+          "v": 23.1,
+          "fila": 1919
+        }
+      },
+      "neg": {
+        "Sep": {
+          "v": 71.1,
+          "fila": 917
+        },
+        "Nov": {
+          "v": 55.3,
+          "fila": 1920
+        }
+      }
+    }
+  ],
+  "prob_voto": [
+    {
+      "nombre": "Javier Milei",
+      "v": 4.6,
+      "fila": 1904
+    },
+    {
+      "nombre": "Patricia Bullrich",
+      "v": 4.2,
+      "fila": 1905
+    },
+    {
+      "nombre": "Leandro Santoro",
+      "v": 4.0,
+      "fila": 1906
+    },
+    {
+      "nombre": "Jorge Macri",
+      "v": 3.7,
+      "fila": 1907
+    },
+    {
+      "nombre": "Axel Kicillof",
+      "v": 3.2,
+      "fila": 1908
+    },
+    {
+      "nombre": "Horacio Rodríguez Larreta",
+      "v": 3.1,
+      "fila": 1909
+    },
+    {
+      "nombre": "Cristina Kirchner",
+      "v": 3.1,
+      "fila": 1910
+    },
+    {
+      "nombre": "Sandra Pettovello",
+      "v": 2.7,
+      "fila": 1911
+    }
+  ],
+  "imagen_nov": [
+    {
+      "nombre": "Patricia Bullrich",
+      "pos": {
+        "v": 45.2,
+        "fila": 1912,
+        "id": "N2-001912"
+      },
+      "neg": {
+        "v": 34.3,
+        "fila": 2772,
+        "id": "N2-002772"
+      }
+    },
+    {
+      "nombre": "Sandra Pettovello",
+      "pos": {
+        "v": 40.5,
+        "fila": 1913,
+        "id": "N2-001913"
+      },
+      "neg": {
+        "v": 37.1,
+        "fila": 2773,
+        "id": "N2-002773"
+      }
+    },
+    {
+      "nombre": "Javier Milei",
+      "pos": {
+        "v": 37.2,
+        "fila": 1914,
+        "id": "N2-001914"
+      },
+      "neg": {
+        "v": 41.0,
+        "fila": 2774,
+        "id": "N2-002774"
+      }
+    },
+    {
+      "nombre": "Victoria Villarruel",
+      "pos": {
+        "v": 35.5,
+        "fila": 1915,
+        "id": "N2-001915"
+      },
+      "neg": {
+        "v": 34.1,
+        "fila": 2775,
+        "id": "N2-002775"
+      }
+    },
+    {
+      "nombre": "Jorge Macri",
+      "pos": {
+        "v": 30.8,
+        "fila": 1916,
+        "id": "N2-001916"
+      },
+      "neg": {
+        "v": 39.8,
+        "fila": 1917,
+        "id": "N2-001917"
+      }
+    },
+    {
+      "nombre": "Axel Kicillof",
+      "pos": {
+        "v": 23.1,
+        "fila": 1919,
+        "id": "N2-001919"
+      },
+      "neg": {
+        "v": 55.3,
+        "fila": 1920,
+        "id": "N2-001920"
+      }
+    },
+    {
+      "nombre": "Mauricio Macri",
+      "pos": {
+        "v": 27.6,
+        "fila": 2776,
+        "id": "N2-002776"
+      },
+      "neg": {
+        "v": 45.9,
+        "fila": 2782,
+        "id": "N2-002782"
+      }
+    },
+    {
+      "nombre": "Daniel Hadad",
+      "pos": {
+        "v": 22.3,
+        "fila": 2777,
+        "id": "N2-002777"
+      },
+      "neg": {
+        "v": 26.8,
+        "fila": 2783,
+        "id": "N2-002783"
+      }
+    },
+    {
+      "nombre": "Myriam Bregman",
+      "pos": {
+        "v": 20.3,
+        "fila": 2778,
+        "id": "N2-002778"
+      },
+      "neg": {
+        "v": 54.5,
+        "fila": 2784,
+        "id": "N2-002784"
+      }
+    },
+    {
+      "nombre": "Horacio Rodríguez Larreta",
+      "pos": {
+        "v": 17.0,
+        "fila": 2779,
+        "id": "N2-002779"
+      },
+      "neg": {
+        "v": 46.7,
+        "fila": 2785,
+        "id": "N2-002785"
+      }
+    },
+    {
+      "nombre": "Pilar Ramírez",
+      "pos": {
+        "v": 8.9,
+        "fila": 2780,
+        "id": "N2-002780"
+      },
+      "neg": {
+        "v": 24.7,
+        "fila": 2786,
+        "id": "N2-002786"
+      }
+    },
+    {
+      "nombre": "Leonardo Cositorto",
+      "pos": {
+        "v": 7.4,
+        "fila": 2781,
+        "id": "N2-002781"
+      },
+      "neg": {
+        "v": 59.2,
+        "fila": 2787,
+        "id": "N2-002787"
+      }
+    }
+  ],
+  "outsiders_nov": [
+    {
+      "nombre": "Daniel Angelici",
+      "LO_VOTO": {
+        "v": 9.8,
+        "fila": 2789,
+        "id": "N2-002789"
+      },
+      "PODRIA_VOTARLO": {
+        "v": 13.9,
+        "fila": 2790,
+        "id": "N2-002790"
+      },
+      "NUNCA_LO_VOTARIA": {
+        "v": 76.3,
+        "fila": 2791,
+        "id": "N2-002791"
+      }
+    },
+    {
+      "nombre": "Daniel Hadad",
+      "LO_VOTO": {
+        "v": 15.6,
+        "fila": 2792,
+        "id": "N2-002792"
+      },
+      "PODRIA_VOTARLO": {
+        "v": 29.3,
+        "fila": 2793,
+        "id": "N2-002793"
+      },
+      "NUNCA_LO_VOTARIA": {
+        "v": 55.1,
+        "fila": 2794,
+        "id": "N2-002794"
+      }
+    },
+    {
+      "nombre": "Dante Gebel",
+      "LO_VOTO": {
+        "v": 2.1,
+        "fila": 2795,
+        "id": "N2-002795"
+      },
+      "PODRIA_VOTARLO": {
+        "v": 8.5,
+        "fila": 2796,
+        "id": "N2-002796"
+      },
+      "NUNCA_LO_VOTARIA": {
+        "v": 89.4,
+        "fila": 2797,
+        "id": "N2-002797"
+      }
+    },
+    {
+      "nombre": "Leonardo Cositorto",
+      "LO_VOTO": {
+        "v": 5.6,
+        "fila": 2798,
+        "id": "N2-002798"
+      },
+      "PODRIA_VOTARLO": {
+        "v": 10.1,
+        "fila": 2799,
+        "id": "N2-002799"
+      },
+      "NUNCA_LO_VOTARIA": {
+        "v": 84.3,
+        "fila": 2800,
+        "id": "N2-002800"
+      }
+    },
+    {
+      "nombre": "Jorge Brito",
+      "LO_VOTO": {
+        "v": 8.2,
+        "fila": 2801,
+        "id": "N2-002801"
+      },
+      "PODRIA_VOTARLO": {
+        "v": 25.4,
+        "fila": 2802,
+        "id": "N2-002802"
+      },
+      "NUNCA_LO_VOTARIA": {
+        "v": 66.4,
+        "fila": 2803,
+        "id": "N2-002803"
+      }
+    },
+    {
+      "nombre": "Mario Pergolini",
+      "LO_VOTO": {
+        "v": 18.5,
+        "fila": 2804,
+        "id": "N2-002804"
+      },
+      "PODRIA_VOTARLO": {
+        "v": 26.7,
+        "fila": 2805,
+        "id": "N2-002805"
+      },
+      "NUNCA_LO_VOTARIA": {
+        "v": 54.8,
+        "fila": 2806,
+        "id": "N2-002806"
+      }
+    },
+    {
+      "nombre": "Diego Recalde",
+      "LO_VOTO": {
+        "v": 10.3,
+        "fila": 2807,
+        "id": "N2-002807"
+      },
+      "PODRIA_VOTARLO": {
+        "v": 17.6,
+        "fila": 2808,
+        "id": "N2-002808"
+      },
+      "NUNCA_LO_VOTARIA": {
+        "v": 72.1,
+        "fila": 2809,
+        "id": "N2-002809"
+      }
+    },
+    {
+      "nombre": "Alejandro Fantino",
+      "LO_VOTO": {
+        "v": 13.7,
+        "fila": 2810,
+        "id": "N2-002810"
+      },
+      "PODRIA_VOTARLO": {
+        "v": 18.9,
+        "fila": 2811,
+        "id": "N2-002811"
+      },
+      "NUNCA_LO_VOTARIA": {
+        "v": 67.4,
+        "fila": 2812,
+        "id": "N2-002812"
+      }
+    }
+  ],
+  "balance_milei_nov": {
+    "v": -3.8,
+    "fila": 2788,
+    "id": "N2-002788"
   },
-  {
-   "nombre": "Axel Kicillof",
-   "v": 3.2,
-   "fila": 1908
+  "gestion_aresco_jul": {
+    "positiva": {
+      "v": 56.5,
+      "fila": 2813,
+      "id": "N2-002813"
+    },
+    "negativa": {
+      "v": 42.9,
+      "fila": 2814,
+      "id": "N2-002814"
+    },
+    "reserva": "Fuente secundaria: Parlamentario y Perfil; discrepancia en denominación imagen/gestión. Original no localizado. No es una serie.",
+    "tecnica": "Mixta: 900 CATI + 1.100 online (Aresco Instant Research Online)"
   },
-  {
-   "nombre": "Horacio Rodríguez Larreta",
-   "v": 3.1,
-   "fila": 1909
+  "explanans_caba_dic": {
+    "mes": "Diciembre 2026",
+    "jurisdiccion": "CABA (apertura territorial de la encuesta nacional)",
+    "universo": "Mayores de 18 residentes en CABA (apertura territorial; cuotas nacionales)",
+    "muestra": "7,0% de la composición muestral nacional (7.936 casos nacionales); casos y margen propios de CABA no informados.",
+    "comparabilidad": "MEDIA",
+    "serie": false,
+    "archivo": "13FnQgf3ccZsNpdITP2wKpGhJ_KKuCEDq",
+    "grupos": [
+      {
+        "titulo": "Valoración de la gestión nacional (escala 1–10)",
+        "lamina": 5,
+        "puntos": [
+          {
+            "v": 62.5,
+            "fila": 2815,
+            "id": "N2-002815",
+            "categoria": "Negativa (1 a 5)",
+            "unidad": "%",
+            "indicador": "GESTION_NACIONAL_VALORACION_NEGATIVA_CABA"
+          },
+          {
+            "v": 37.5,
+            "fila": 2816,
+            "id": "N2-002816",
+            "categoria": "Positiva (6 a 10)",
+            "unidad": "%",
+            "indicador": "GESTION_NACIONAL_VALORACION_POSITIVA_CABA"
+          },
+          {
+            "v": 4.1,
+            "fila": 2817,
+            "id": "N2-002817",
+            "categoria": "Promedio",
+            "unidad": "nota 1-10",
+            "indicador": "GESTION_NACIONAL_NOTA_PROMEDIO_EXPLANANS_CABA"
+          }
+        ]
+      },
+      {
+        "titulo": "Situación del bolsillo",
+        "lamina": 12,
+        "puntos": [
+          {
+            "v": 61.5,
+            "fila": 2818,
+            "id": "N2-002818",
+            "categoria": "Estoy peor que antes",
+            "unidad": "%",
+            "indicador": "ECONOMIA_PERSONAL_PEOR_QUE_ANTES_CABA"
+          },
+          {
+            "v": 20.4,
+            "fila": 2819,
+            "id": "N2-002819",
+            "categoria": "No cambio mi situacion",
+            "unidad": "%",
+            "indicador": "ECONOMIA_PERSONAL_SIN_CAMBIOS_CABA"
+          },
+          {
+            "v": 18.1,
+            "fila": 2820,
+            "id": "N2-002820",
+            "categoria": "Estoy mejor que antes",
+            "unidad": "%",
+            "indicador": "ECONOMIA_PERSONAL_MEJOR_QUE_ANTES_CABA"
+          }
+        ]
+      },
+      {
+        "titulo": "Responsable de la crisis",
+        "lamina": 17,
+        "puntos": [
+          {
+            "v": 54.3,
+            "fila": 2821,
+            "id": "N2-002821",
+            "categoria": "Gobierno de Javier Milei",
+            "unidad": "%",
+            "indicador": "ECONOMIA_RESPONSABLE_CRISIS_MILEI_CABA"
+          },
+          {
+            "v": 25.2,
+            "fila": 2822,
+            "id": "N2-002822",
+            "categoria": "Gobierno de Cristina Kirchner",
+            "unidad": "%",
+            "indicador": "ECONOMIA_RESPONSABLE_CRISIS_CFK_CABA"
+          },
+          {
+            "v": 13.8,
+            "fila": 2823,
+            "id": "N2-002823",
+            "categoria": "Gobierno de Alberto Fernandez",
+            "unidad": "%",
+            "indicador": "ECONOMIA_RESPONSABLE_CRISIS_AF_CABA"
+          },
+          {
+            "v": 3.2,
+            "fila": 2824,
+            "id": "N2-002824",
+            "categoria": "Gobierno de Mauricio Macri",
+            "unidad": "%",
+            "indicador": "ECONOMIA_RESPONSABLE_CRISIS_MACRI_CABA"
+          },
+          {
+            "v": 3.5,
+            "fila": 2825,
+            "id": "N2-002825",
+            "categoria": "No se",
+            "unidad": "%",
+            "indicador": "ECONOMIA_RESPONSABLE_CRISIS_NS_CABA"
+          }
+        ]
+      },
+      {
+        "titulo": "Presidencial 2027 · primera vuelta · escenario 1",
+        "lamina": 23,
+        "puntos": [
+          {
+            "v": 33.3,
+            "fila": 2826,
+            "id": "N2-002826",
+            "categoria": "Javier Milei",
+            "unidad": "%",
+            "indicador": "VOTO_PRESIDENTE_2027_ESCENARIO_EXPLANANS_01_CABA"
+          },
+          {
+            "v": 5.8,
+            "fila": 2827,
+            "id": "N2-002827",
+            "categoria": "Patricia Bullrich",
+            "unidad": "%",
+            "indicador": "VOTO_PRESIDENTE_2027_ESCENARIO_EXPLANANS_01_CABA"
+          },
+          {
+            "v": 30.5,
+            "fila": 2828,
+            "id": "N2-002828",
+            "categoria": "Axel Kicillof",
+            "unidad": "%",
+            "indicador": "VOTO_PRESIDENTE_2027_ESCENARIO_EXPLANANS_01_CABA"
+          },
+          {
+            "v": 4.5,
+            "fila": 2829,
+            "id": "N2-002829",
+            "categoria": "Sergio Massa",
+            "unidad": "%",
+            "indicador": "VOTO_PRESIDENTE_2027_ESCENARIO_EXPLANANS_01_CABA"
+          },
+          {
+            "v": 9.9,
+            "fila": 2830,
+            "id": "N2-002830",
+            "categoria": "Myriam Bregman",
+            "unidad": "%",
+            "indicador": "VOTO_PRESIDENTE_2027_ESCENARIO_EXPLANANS_01_CABA"
+          },
+          {
+            "v": 1.0,
+            "fila": 2831,
+            "id": "N2-002831",
+            "categoria": "Juan Schiaretti",
+            "unidad": "%",
+            "indicador": "VOTO_PRESIDENTE_2027_ESCENARIO_EXPLANANS_01_CABA"
+          },
+          {
+            "v": 7.3,
+            "fila": 2832,
+            "id": "N2-002832",
+            "categoria": "Otro candidato",
+            "unidad": "%",
+            "indicador": "VOTO_PRESIDENTE_2027_ESCENARIO_EXPLANANS_01_CABA"
+          },
+          {
+            "v": 5.0,
+            "fila": 2833,
+            "id": "N2-002833",
+            "categoria": "En blanco",
+            "unidad": "%",
+            "indicador": "VOTO_PRESIDENTE_2027_ESCENARIO_EXPLANANS_01_CABA"
+          },
+          {
+            "v": 2.7,
+            "fila": 2834,
+            "id": "N2-002834",
+            "categoria": "No se",
+            "unidad": "%",
+            "indicador": "VOTO_PRESIDENTE_2027_ESCENARIO_EXPLANANS_01_CABA"
+          }
+        ]
+      },
+      {
+        "titulo": "Presidencial 2027 · primera vuelta · escenario 2",
+        "lamina": 26,
+        "puntos": [
+          {
+            "v": 37.1,
+            "fila": 2835,
+            "id": "N2-002835",
+            "categoria": "Javier Milei",
+            "unidad": "%",
+            "indicador": "VOTO_PRESIDENTE_2027_ESCENARIO_EXPLANANS_02_CABA"
+          },
+          {
+            "v": 34.0,
+            "fila": 2836,
+            "id": "N2-002836",
+            "categoria": "Axel Kicillof",
+            "unidad": "%",
+            "indicador": "VOTO_PRESIDENTE_2027_ESCENARIO_EXPLANANS_02_CABA"
+          },
+          {
+            "v": 11.7,
+            "fila": 2837,
+            "id": "N2-002837",
+            "categoria": "Myriam Bregman",
+            "unidad": "%",
+            "indicador": "VOTO_PRESIDENTE_2027_ESCENARIO_EXPLANANS_02_CABA"
+          },
+          {
+            "v": 1.8,
+            "fila": 2838,
+            "id": "N2-002838",
+            "categoria": "Juan Schiaretti",
+            "unidad": "%",
+            "indicador": "VOTO_PRESIDENTE_2027_ESCENARIO_EXPLANANS_02_CABA"
+          },
+          {
+            "v": 7.9,
+            "fila": 2839,
+            "id": "N2-002839",
+            "categoria": "Otro candidato",
+            "unidad": "%",
+            "indicador": "VOTO_PRESIDENTE_2027_ESCENARIO_EXPLANANS_02_CABA"
+          },
+          {
+            "v": 6.2,
+            "fila": 2840,
+            "id": "N2-002840",
+            "categoria": "En blanco",
+            "unidad": "%",
+            "indicador": "VOTO_PRESIDENTE_2027_ESCENARIO_EXPLANANS_02_CABA"
+          },
+          {
+            "v": 1.3,
+            "fila": 2841,
+            "id": "N2-002841",
+            "categoria": "No se",
+            "unidad": "%",
+            "indicador": "VOTO_PRESIDENTE_2027_ESCENARIO_EXPLANANS_02_CABA"
+          }
+        ]
+      },
+      {
+        "titulo": "Balotaje Milei–Kicillof",
+        "lamina": 31,
+        "puntos": [
+          {
+            "v": 39.4,
+            "fila": 2842,
+            "id": "N2-002842",
+            "categoria": "Javier Milei",
+            "unidad": "%",
+            "indicador": "VOTO_BALOTAJE_MILEI_KICILLOF_EXPLANANS_CABA"
+          },
+          {
+            "v": 45.6,
+            "fila": 2843,
+            "id": "N2-002843",
+            "categoria": "Axel Kicillof",
+            "unidad": "%",
+            "indicador": "VOTO_BALOTAJE_MILEI_KICILLOF_EXPLANANS_CABA"
+          },
+          {
+            "v": 13.6,
+            "fila": 2844,
+            "id": "N2-002844",
+            "categoria": "En blanco",
+            "unidad": "%",
+            "indicador": "VOTO_BALOTAJE_MILEI_KICILLOF_EXPLANANS_CABA"
+          },
+          {
+            "v": 1.4,
+            "fila": 2845,
+            "id": "N2-002845",
+            "categoria": "No se",
+            "unidad": "%",
+            "indicador": "VOTO_BALOTAJE_MILEI_KICILLOF_EXPLANANS_CABA"
+          }
+        ]
+      },
+      {
+        "titulo": "Balotaje Milei–Massa",
+        "lamina": 34,
+        "puntos": [
+          {
+            "v": 39.6,
+            "fila": 2846,
+            "id": "N2-002846",
+            "categoria": "Javier Milei",
+            "unidad": "%",
+            "indicador": "VOTO_BALOTAJE_MILEI_MASSA_EXPLANANS_CABA"
+          },
+          {
+            "v": 41.7,
+            "fila": 2847,
+            "id": "N2-002847",
+            "categoria": "Sergio Massa",
+            "unidad": "%",
+            "indicador": "VOTO_BALOTAJE_MILEI_MASSA_EXPLANANS_CABA"
+          },
+          {
+            "v": 15.3,
+            "fila": 2848,
+            "id": "N2-002848",
+            "categoria": "En blanco",
+            "unidad": "%",
+            "indicador": "VOTO_BALOTAJE_MILEI_MASSA_EXPLANANS_CABA"
+          },
+          {
+            "v": 3.4,
+            "fila": 2849,
+            "id": "N2-002849",
+            "categoria": "No se",
+            "unidad": "%",
+            "indicador": "VOTO_BALOTAJE_MILEI_MASSA_EXPLANANS_CABA"
+          }
+        ]
+      },
+      {
+        "titulo": "Balotaje Bullrich–Kicillof",
+        "lamina": 37,
+        "puntos": [
+          {
+            "v": 41.8,
+            "fila": 2850,
+            "id": "N2-002850",
+            "categoria": "Patricia Bullrich",
+            "unidad": "%",
+            "indicador": "VOTO_BALOTAJE_BULLRICH_KICILLOF_EXPLANANS_CABA"
+          },
+          {
+            "v": 45.8,
+            "fila": 2851,
+            "id": "N2-002851",
+            "categoria": "Axel Kicillof",
+            "unidad": "%",
+            "indicador": "VOTO_BALOTAJE_BULLRICH_KICILLOF_EXPLANANS_CABA"
+          },
+          {
+            "v": 10.1,
+            "fila": 2852,
+            "id": "N2-002852",
+            "categoria": "En blanco",
+            "unidad": "%",
+            "indicador": "VOTO_BALOTAJE_BULLRICH_KICILLOF_EXPLANANS_CABA"
+          },
+          {
+            "v": 2.3,
+            "fila": 2853,
+            "id": "N2-002853",
+            "categoria": "No se",
+            "unidad": "%",
+            "indicador": "VOTO_BALOTAJE_BULLRICH_KICILLOF_EXPLANANS_CABA"
+          }
+        ]
+      }
+    ]
   },
-  {
-   "nombre": "Cristina Kirchner",
-   "v": 3.1,
-   "fila": 1910
+  "survei_nov": {
+    "mes": "Noviembre 2026",
+    "campo": "13–18/11",
+    "muestra": "440 casos",
+    "universo": "No informado",
+    "tecnica": "No informada",
+    "margen": "No informado",
+    "comparabilidad": "MEDIA",
+    "serie": false,
+    "tema": "Política y elecciones",
+    "fuente": "Sección Ciudad · 28/11/2026",
+    "url": "https://seccionciudad.com.ar/encuesta-jefe-gobierno-caba-2027-jorge-macri-santoro/",
+    "grupos": [
+      {
+        "titulo": "Escenario 1 · candidatos individuales",
+        "puntos": [
+          {
+            "v": 29.5,
+            "fila": 2854,
+            "id": "N2-002854",
+            "categoria": "Jorge Macri",
+            "unidad": "%",
+            "indicador": "VOTO_CABA_JEFATURA_GOBIERNO_ESCENARIO_NOV_SURVEI"
+          },
+          {
+            "v": 14.7,
+            "fila": 2855,
+            "id": "N2-002855",
+            "categoria": "Leandro Santoro",
+            "unidad": "%",
+            "indicador": "VOTO_CABA_JEFATURA_GOBIERNO_ESCENARIO_NOV_SURVEI"
+          },
+          {
+            "v": 9.1,
+            "fila": 2856,
+            "id": "N2-002856",
+            "categoria": "Horacio Rodríguez Larreta",
+            "unidad": "%",
+            "indicador": "VOTO_CABA_JEFATURA_GOBIERNO_ESCENARIO_NOV_SURVEI"
+          },
+          {
+            "v": 5.4,
+            "fila": 2857,
+            "id": "N2-002857",
+            "categoria": "Martín Lousteau",
+            "unidad": "%",
+            "indicador": "VOTO_CABA_JEFATURA_GOBIERNO_ESCENARIO_NOV_SURVEI"
+          },
+          {
+            "v": 4.8,
+            "fila": 2858,
+            "id": "N2-002858",
+            "categoria": "Pilar Ramirez",
+            "unidad": "%",
+            "indicador": "VOTO_CABA_JEFATURA_GOBIERNO_ESCENARIO_NOV_SURVEI"
+          },
+          {
+            "v": 4.6,
+            "fila": 2859,
+            "id": "N2-002859",
+            "categoria": "Mariano Recalde",
+            "unidad": "%",
+            "indicador": "VOTO_CABA_JEFATURA_GOBIERNO_ESCENARIO_NOV_SURVEI"
+          },
+          {
+            "v": 4.2,
+            "fila": 2860,
+            "id": "N2-002860",
+            "categoria": "Vanina Biasi",
+            "unidad": "%",
+            "indicador": "VOTO_CABA_JEFATURA_GOBIERNO_ESCENARIO_NOV_SURVEI"
+          },
+          {
+            "v": 2.4,
+            "fila": 2861,
+            "id": "N2-002861",
+            "categoria": "Roberto García Moritán",
+            "unidad": "%",
+            "indicador": "VOTO_CABA_JEFATURA_GOBIERNO_ESCENARIO_NOV_SURVEI"
+          },
+          {
+            "v": 1.1,
+            "fila": 2862,
+            "id": "N2-002862",
+            "categoria": "Fernando De Andreis",
+            "unidad": "%",
+            "indicador": "VOTO_CABA_JEFATURA_GOBIERNO_ESCENARIO_NOV_SURVEI"
+          },
+          {
+            "v": 24.2,
+            "fila": 2863,
+            "id": "N2-002863",
+            "categoria": "Indecisos",
+            "unidad": "%",
+            "indicador": "VOTO_CABA_JEFATURA_GOBIERNO_ESCENARIO_NOV_SURVEI"
+          }
+        ]
+      },
+      {
+        "titulo": "Escenario 2 · espacios políticos",
+        "puntos": [
+          {
+            "v": 35.4,
+            "fila": 2864,
+            "id": "N2-002864",
+            "categoria": "PRO-LLA (J. Macri + P. Ramirez + F. De Andreis)",
+            "unidad": "%",
+            "indicador": "VOTO_CABA_ESPACIO_2027_SURVEI"
+          },
+          {
+            "v": 19.3,
+            "fila": 2865,
+            "id": "N2-002865",
+            "categoria": "PJ (L. Santoro + M. Recalde)",
+            "unidad": "%",
+            "indicador": "VOTO_CABA_ESPACIO_2027_SURVEI"
+          },
+          {
+            "v": 9.1,
+            "fila": 2866,
+            "id": "N2-002866",
+            "categoria": "VOLVAMOS (H. Rodriguez Larreta)",
+            "unidad": "%",
+            "indicador": "VOTO_CABA_ESPACIO_2027_SURVEI"
+          },
+          {
+            "v": 5.4,
+            "fila": 2867,
+            "id": "N2-002867",
+            "categoria": "UCR (M. Lousteau)",
+            "unidad": "%",
+            "indicador": "VOTO_CABA_ESPACIO_2027_SURVEI"
+          },
+          {
+            "v": 4.2,
+            "fila": 2868,
+            "id": "N2-002868",
+            "categoria": "FIT (V. Biasi)",
+            "unidad": "%",
+            "indicador": "VOTO_CABA_ESPACIO_2027_SURVEI"
+          },
+          {
+            "v": 2.4,
+            "fila": 2869,
+            "id": "N2-002869",
+            "categoria": "OTROS (R. Garcia Moritan)",
+            "unidad": "%",
+            "indicador": "VOTO_CABA_ESPACIO_2027_SURVEI"
+          },
+          {
+            "v": 24.2,
+            "fila": 2870,
+            "id": "N2-002870",
+            "categoria": "INDECISOS",
+            "unidad": "%",
+            "indicador": "VOTO_CABA_ESPACIO_2027_SURVEI"
+          }
+        ]
+      }
+    ]
   },
-  {
-   "nombre": "Sandra Pettovello",
-   "v": 2.7,
-   "fila": 1911
-  }
- ]
+  "outsiders_tema": "Política y elecciones",
+  "imagen_elegible_longitudinal": false,
+  "corte_revision": "2026-12-19"
 }
