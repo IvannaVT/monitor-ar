@@ -2390,7 +2390,7 @@ async function renderCaba(){
     const k=f.serie?'serie':c.est;const [ic,tx,col]=IC[k];
     return `<button class="cm-c" data-f="${fi}" data-m="${m}" style="--ic:${col}"><b>${ic}</b><span>${tx}</span></button>`;
   };
-  cobH+=`<div id="cabaCob" class="cb-h"><b>Cobertura por consultora</b><span>qué hay cargado de CABA · tocá una celda para ver campo, muestra y contenido</span></div>`+
+  cobH+=`<div id="cabaCob" class="cb-h"><b>Cobertura por consultora</b><span>Tocá una celda para ver campo, muestra y contenido</span></div>`+
      `<div class="cm-leg">${['informe','parcial','puntual','serie'].map(k=>`<span style="--ic:${IC[k][2]}"><b>${IC[k][0]}</b> ${IC[k][1]}${{informe:' cargado',parcial:' (carga incompleta)',puntual:' (un solo dato)',serie:' mensual propia'}[k]}</span>`).join('')}</div>`+
      `<div class="cm" role="table"><div class="cm-row cm-head" role="row"><div class="cm-n"></div>${MES5.map(m=>`<div class="cm-h">${m}</div>`).join('')}</div>`+
      filasCob.map((f,fi)=>`<div class="cm-row" role="row"><div class="cm-n"><b>${esc(f.nombre)}</b><small>${f.tipo}${f.serie&&f.rango?' · '+f.rango[0].toLowerCase()+' a '+f.rango[1].toLowerCase():''}</small></div>${MES5.map(m=>celdaMat(f,fi,m)).join('')}</div>`).join('')+
