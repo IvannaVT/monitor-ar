@@ -1,4 +1,5 @@
 import json
+import subprocess
 import unittest
 from html.parser import HTMLParser
 from pathlib import Path
@@ -28,7 +29,7 @@ class VotoPresentacion(unittest.TestCase):
         self.assertFalse([x for x,n in Counter(p.ids).items() if n>1])
         for x in ('imagenVariacion','tablaVar'):
             self.assertEqual(p.ubicacion[x],'tab-imagen')
-        for x in ('votoCandidatosCards','votoBalotajeCards','votoEspacioCards','votoHistorico','votoOtrasCards','ofiopoPanel','votoFuentes'):
+        for x in ('votoCandidatosCards','votoBalotajeCards','votoEspacioCards','votoEscenarioCards','votoHistorico','votoOtrasCards','ofiopoPanel','votoFuentes'):
             self.assertEqual(p.ubicacion[x],'tab-voto')
         self.assertIn("if(tab==='voto')renderVotoSecciones()",html)
         self.assertNotIn('LLA · última lectura</div>',html)
@@ -46,3 +47,40 @@ class VotoPresentacion(unittest.TestCase):
         e=next(g for g in grupos if g['titulo']=='Explanans · balotaje Milei–Kicillof')
         self.assertEqual([r['celdas']['Dic-26']['v'] for r in e['filas']],[43.5,44.4])
         self.assertEqual(d['OFIOPO']['mes'],'Nov-26')
+
+
+    def test_render_barras_escala_fija_y_cortes_separados(self):
+        html=(ROOT/'index.html').read_text()
+        d=json.loads((ROOT/'data/radar_data.json').read_text())
+        funciones=(html[html.index('function renderOfiOpo(){'):html.index('function renderCifras(){')]
+                   +html[html.index('function votoEscala(){'):html.index('function renderEvolCharts(tab){')])
+        setup=r"""
+const assert=require('node:assert/strict');
+const ids=Object.fromEntries(['votoCandidatosCards','votoBalotajeCards','votoEspacioCards','votoEscenarioCards','votoOtrasCards','ofiopoPanel','ofiopoMes','votoHistorico'].map(id=>[id,{innerHTML:'',textContent:'',dataset:{},addEventListener:()=>{}}]));
+const document={getElementById:id=>ids[id]};
+const fmt=(v,u)=>v==null?'—':(typeof v==='number'?v.toLocaleString('es-AR',{maximumFractionDigits:2}):v)+(u==='%'?'%':'');
+const esc=t=>String(t??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+"""
+        checks=r"""
+renderVotoSecciones();renderOfiOpo();
+const first=ids.votoCandidatosCards.innerHTML,bal=ids.votoBalotajeCards.innerHTML,esp=ids.votoEspacioCards.innerHTML,escen=ids.votoEscenarioCards.innerHTML,ofi=ids.ofiopoPanel.innerHTML;
+assert.ok(first.includes('Último corte disponible · <b>diciembre de 2026'));
+assert.ok(first.includes('Milei +4 pp'));
+for(const [label,n] of [['Milei',35.5],['Kicillof',31.5],['Myriam Bregman',7.4],['Maximiliano Pullaro',4.9],['En blanco / impugnado',10.3],['No lo sé',10.4]]){
+  assert.ok(first.includes('data-voto-categoria="'+label+'" data-voto-valor="'+n+'"'));
+  assert.ok(first.includes('width:'+n+'%;'));
+}
+assert.ok(first.includes('<details class="det-tab voto-corte-anterior"><summary><b>noviembre de 2026'));
+assert.ok(first.includes('Fuente complementaria'));
+assert.ok(bal.includes('Kicillof +0,9 pp')&&bal.includes('Kicillof +0,2 pp'));
+assert.ok(bal.includes('Sin dato acreditado en este corte: En blanco / impugnado · No lo sé'));
+assert.ok(esp.includes('Último corte disponible · <b>noviembre de 2026')&&!esp.includes('Analogías')&&escen.includes('Analogías'));
+assert.ok(ofi.includes('Suma de categorías: <b>102%')&&ofi.includes('width:61%;')&&!ofi.includes('width:59.8%'));
+assert.equal((first.match(/data-voto-pregunta=/g)||[]).length,3);
+assert.equal((bal.match(/data-voto-pregunta=/g)||[]).length,4);
+assert.equal((esp.match(/data-voto-pregunta=/g)||[]).length,5);
+"""
+        js=(setup+'const EVOL='+json.dumps(d['EVOL'],ensure_ascii=False)+';const OFIOPO='
+            +json.dumps(d['OFIOPO'],ensure_ascii=False)+';'+funciones+checks)
+        r=subprocess.run(['node','-'],input=js,text=True,capture_output=True)
+        self.assertEqual(r.returncode,0,r.stderr)
