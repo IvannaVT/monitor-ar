@@ -1,113 +1,113 @@
-fila	id_informe	campo_ini	campo_fin	id_indicador	categoria	resultado	id_registro
-366	OPSA_UBA_2026_08_NAC	2026-08-25	2026-09-01	GESTION_CABA_CALIFICACION_1A10	Promedio	4.5	N2-000366
-853	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	VOTO_CABA_CONTINUIDAD_CAMBIO_2027	Cambio de rumbo total	41.2	N2-000853
-854	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	CLIMA_CABA_HUMOR_METAFORA_DC	Nublado (tarda en ver el sol + se viene Santa Rosa)	73.4	N2-000854
-855	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	RELACION_JMACRI_LLA_DC	Conviven, pero cada uno duerme en piezas separadas	57.1	N2-000855
-879	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	IMG_JORGE_MACRI_POSITIVA_CABA_DC	Positiva (Muy bueno+bueno)	30.3	N2-000879
-880	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	IMG_JORGE_MACRI_REGULAR_CABA_DC	Regular	37.1	N2-000880
-881	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	IMG_JORGE_MACRI_NEGATIVA_CABA_DC	Negativa (Mala+Muy mala)	32.6	N2-000881
-882	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	IMG_JORGE_MACRI_NOCONOZCO_CABA_DC	No lo conozco	0	N2-000882
-883	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	IMG_HORACIO_LARRETA_POSITIVA_CABA_DC	Positiva (Muy bueno+bueno)	18.9	N2-000883
-884	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	IMG_HORACIO_LARRETA_REGULAR_CABA_DC	Regular	40.4	N2-000884
-885	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	IMG_HORACIO_LARRETA_NEGATIVA_CABA_DC	Negativa (Mala+Muy mala)	40.7	N2-000885
-886	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	IMG_HORACIO_LARRETA_NOCONOZCO_CABA_DC	No lo conozco	0	N2-000886
-887	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	IMG_SANDRA_PETTOVELLO_POSITIVA_CABA_DC	Positiva (Muy bueno+bueno)	39.2	N2-000887
-888	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	IMG_SANDRA_PETTOVELLO_REGULAR_CABA_DC	Regular	17.8	N2-000888
-889	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	IMG_SANDRA_PETTOVELLO_NEGATIVA_CABA_DC	Negativa (Mala+Muy mala)	28.9	N2-000889
-890	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	IMG_SANDRA_PETTOVELLO_NOCONOZCO_CABA_DC	No lo conozco	14.1	N2-000890
-891	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	IMG_PILAR_RAMIREZ_POSITIVA_CABA_DC	Positiva (Muy bueno+bueno)	6.8	N2-000891
-892	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	IMG_PILAR_RAMIREZ_REGULAR_CABA_DC	Regular	11.5	N2-000892
-893	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	IMG_PILAR_RAMIREZ_NEGATIVA_CABA_DC	Negativa (Mala+Muy mala)	15.8	N2-000893
-894	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	IMG_PILAR_RAMIREZ_NOCONOZCO_CABA_DC	No lo conozco	65.9	N2-000894
-895	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	IMG_DANIEL_HADAD_POSITIVA_CABA_DC	Positiva (Muy bueno+bueno)	15.6	N2-000895
-896	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	IMG_DANIEL_HADAD_REGULAR_CABA_DC	Regular	26.7	N2-000896
-897	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	IMG_DANIEL_HADAD_NEGATIVA_CABA_DC	Negativa (Mala+Muy mala)	20.1	N2-000897
-898	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	IMG_DANIEL_HADAD_NOCONOZCO_CABA_DC	No lo conozco	37.6	N2-000898
-899	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	IMG_MAURICIO_MACRI_POSITIVA_CABA_DC	Positiva (Muy bueno+bueno)	28.9	N2-000899
-900	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	IMG_MAURICIO_MACRI_REGULAR_CABA_DC	Regular	39.2	N2-000900
-901	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	IMG_MAURICIO_MACRI_NEGATIVA_CABA_DC	Negativa (Mala+Muy mala)	31.9	N2-000901
-902	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	IMG_MAURICIO_MACRI_NOCONOZCO_CABA_DC	No lo conozco	0	N2-000902
-903	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	IMG_MYRIAM_BREGMAN_POSITIVA_CABA_DC	Positiva (Muy bueno+bueno)	15.6	N2-000903
-904	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	IMG_MYRIAM_BREGMAN_REGULAR_CABA_DC	Regular	20	N2-000904
-905	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	IMG_MYRIAM_BREGMAN_NEGATIVA_CABA_DC	Negativa (Mala+Muy mala)	62.1	N2-000905
-906	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	IMG_MYRIAM_BREGMAN_NOCONOZCO_CABA_DC	No lo conozco	2.3	N2-000906
-907	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	IMG_JAVIER_MILEI_POSITIVA_CABA_DC	Positiva (Muy bueno+bueno)	31.3	N2-000907
-908	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	IMG_JAVIER_MILEI_REGULAR_CABA_DC	Regular	27.1	N2-000908
-909	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	IMG_JAVIER_MILEI_NEGATIVA_CABA_DC	Negativa (Mala+Muy mala)	41.6	N2-000909
-910	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	IMG_JAVIER_MILEI_NOCONOZCO_CABA_DC	No lo conozco	0	N2-000910
-911	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	IMG_VICTORIA_VILLARRUEL_POSITIVA_CABA_DC	Positiva (Muy bueno+bueno)	28.6	N2-000911
-912	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	IMG_VICTORIA_VILLARRUEL_REGULAR_CABA_DC	Regular	28.3	N2-000912
-913	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	IMG_VICTORIA_VILLARRUEL_NEGATIVA_CABA_DC	Negativa (Mala+Muy mala)	38.4	N2-000913
-914	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	IMG_VICTORIA_VILLARRUEL_NOCONOZCO_CABA_DC	No lo conozco	4.7	N2-000914
-915	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	IMG_AXEL_KICILLOF_POSITIVA_CABA_DC	Positiva (Muy bueno+bueno)	20	N2-000915
-916	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	IMG_AXEL_KICILLOF_REGULAR_CABA_DC	Regular	6.7	N2-000916
-917	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	IMG_AXEL_KICILLOF_NEGATIVA_CABA_DC	Negativa (Mala+Muy mala)	71.1	N2-000917
-918	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	IMG_AXEL_KICILLOF_NOCONOZCO_CABA_DC	No lo conozco	2.2	N2-000918
-919	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	IMG_ALEJANDRO_FANTINO_POSITIVA_CABA_DC	Positiva (Muy bueno+bueno)	12.4	N2-000919
-920	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	IMG_ALEJANDRO_FANTINO_REGULAR_CABA_DC	Regular	23.9	N2-000920
-921	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	IMG_ALEJANDRO_FANTINO_NEGATIVA_CABA_DC	Negativa (Mala+Muy mala)	33.5	N2-000921
-922	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	IMG_ALEJANDRO_FANTINO_NOCONOZCO_CABA_DC	No lo conozco	30.2	N2-000922
-923	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	IMG_PATRICIA_BULLRICH_POSITIVA_CABA_DC	Positiva (Muy bueno+bueno)	47.1	N2-000923
-924	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	IMG_PATRICIA_BULLRICH_REGULAR_CABA_DC	Regular	19.4	N2-000924
-925	DCCONSULTORES_2026_09_CABA	2026-09-22	2026-09-27	IMG_PATRICIA_BULLRICH_NEGATIVA_CABA_DC	Negativa (Mala+Muy mala)	28.7	N2-000925
-928	CBGLOBALDATA_2026_09_ALCALDESLATAM_CABA	2026-09-21	2026-09-25	IMG_JEFEGOBIERNO_CABA_POSITIVA_CBGLOBALDATA	Positiva	46.9	N2-000928
-1251	DCCONSULTORES_2026_10_CABA	22/10/2026	26/10/2026	CONV_DCCAB_VOTO_ESPACIO_CABA	La Libertad Avanza	29.9	N2-001251
-1252	DCCONSULTORES_2026_10_CABA	22/10/2026	26/10/2026	CONV_DCCAB_JDEG_CANDIDATOS_CABA	Jorge Macri	33.8	N2-001252
-1659	CBGLOBALDATA_2026_11_FEDERAL	2026-11-08	2026-11-13	IMG_MILEI_POSITIVA_CBGLOBAL_PROV	Positiva	40	N2-001659
-1660	CBGLOBALDATA_2026_11_FEDERAL	2026-11-08	2026-11-13	IMG_BULLRICH_POSITIVA_CBGLOBAL_PROV	Positiva	47.2	N2-001660
-1661	CBGLOBALDATA_2026_11_FEDERAL	2026-11-08	2026-11-13	IMG_KICILLOF_POSITIVA_CBGLOBAL_PROV	Positiva	28.7	N2-001661
-1882	DCCONSULTORES_2026_11_CABA	2026-11-18	2026-11-22	SENSACION_JORGE_MACRI_POSITIVAS_SUMA_CABA_DC	Sensaciones positivas (suma)	25.3	N2-001882
-1883	DCCONSULTORES_2026_11_CABA	2026-11-18	2026-11-22	SENSACION_JORGE_MACRI_NEGATIVAS_SUMA_CABA_DC	Sensaciones negativas (suma)	74.7	N2-001883
-1884	DCCONSULTORES_2026_11_CABA	2026-11-18	2026-11-22	PERONISMO_TRANSFORMACION_DEFIENDE_A_LOS_QUE_MENOS_TIENEN_CABA_DC	Partido que sigue defendiendo a los que menos tienen	26.5	N2-001884
-1885	DCCONSULTORES_2026_11_CABA	2026-11-18	2026-11-22	PERONISMO_TRANSFORMACION_PARTIDO_VICTIMA_CABA_DC	Partido víctima: siempre la culpa es de otro	25.9	N2-001885
-1886	DCCONSULTORES_2026_11_CABA	2026-11-18	2026-11-22	PERONISMO_TRANSFORMACION_TEME_A_LOS_CAMBIOS_CABA_DC	Partido que le teme a los cambios	18.1	N2-001886
-1887	DCCONSULTORES_2026_11_CABA	2026-11-18	2026-11-22	PERONISMO_TRANSFORMACION_PARTIDO_DE_LOS_APELLIDOS_CABA_DC	Partido de los apellidos	13.2	N2-001887
-1888	DCCONSULTORES_2026_11_CABA	2026-11-18	2026-11-22	PERONISMO_TRANSFORMACION_PARTIDO_DE_LA_QUEJA_CABA_DC	Partido de la queja	11.4	N2-001888
-1889	DCCONSULTORES_2026_11_CABA	2026-11-18	2026-11-22	PERONISMO_TRANSFORMACION_PERDIO_EL_OIDO_CABA_DC	Partido que perdió el oído	4.9	N2-001889
-1890	DCCONSULTORES_2026_11_CABA	2026-11-18	2026-11-22	VOTO_CABA_CONTINUIDAD_CAMBIO_2027	Cambio de rumbo total	52.4	N2-001890
-1891	DCCONSULTORES_2026_11_CABA	2026-11-18	2026-11-22	VOTO_CABA_CONTINUIDAD_CAMBIO_2027	Continuidad de Jorge Macri y PRO	28.5	N2-001891
-1892	DCCONSULTORES_2026_11_CABA	2026-11-18	2026-11-22	VOTO_CABA_CONTINUIDAD_CAMBIO_2027	Continuidad pero de la LLA (sin J. Macri)	19.1	N2-001892
-1893	DCCONSULTORES_2026_11_CABA	2026-11-18	2026-11-22	VOTO_CABA_ESPACIO_2027_DC	Otro / indefinidos	26.6	N2-001893
-1894	DCCONSULTORES_2026_11_CABA	2026-11-18	2026-11-22	VOTO_CABA_ESPACIO_2027_DC	La Libertad Avanza	23.5	N2-001894
-1895	DCCONSULTORES_2026_11_CABA	2026-11-18	2026-11-22	VOTO_CABA_ESPACIO_2027_DC	PRO	20.2	N2-001895
-1896	DCCONSULTORES_2026_11_CABA	2026-11-18	2026-11-22	VOTO_CABA_ESPACIO_2027_DC	Peronismo	18.4	N2-001896
-1897	DCCONSULTORES_2026_11_CABA	2026-11-18	2026-11-22	VOTO_CABA_ESPACIO_2027_DC	Kirchnerismo	11.3	N2-001897
-1898	DCCONSULTORES_2026_11_CABA	2026-11-18	2026-11-22	VOTO_CABA_JEFATURA_GOBIERNO_ESCENARIO_NOV_DC	Patricia Bullrich	28.4	N2-001898
-1899	DCCONSULTORES_2026_11_CABA	2026-11-18	2026-11-22	VOTO_CABA_JEFATURA_GOBIERNO_ESCENARIO_NOV_DC	Jorge Macri	25.3	N2-001899
-1900	DCCONSULTORES_2026_11_CABA	2026-11-18	2026-11-22	VOTO_CABA_JEFATURA_GOBIERNO_ESCENARIO_NOV_DC	Leandro Santoro	24.8	N2-001900
-1901	DCCONSULTORES_2026_11_CABA	2026-11-18	2026-11-22	VOTO_CABA_JEFATURA_GOBIERNO_ESCENARIO_NOV_DC	Otro	16.2	N2-001901
-1902	DCCONSULTORES_2026_11_CABA	2026-11-18	2026-11-22	VOTO_CABA_JEFATURA_GOBIERNO_ESCENARIO_NOV_DC	Horacio Rodríguez Larreta	4.7	N2-001902
-1903	DCCONSULTORES_2026_11_CABA	2026-11-18	2026-11-22	VOTO_CABA_JEFATURA_GOBIERNO_ESCENARIO_NOV_DC	Roberto García Moritan	0.6	N2-001903
-1904	DCCONSULTORES_2026_11_CABA	2026-11-18	2026-11-22	PROB_VOTO_MILEI_CABA_DC	Promedio 0–10	4.6	N2-001904
-1905	DCCONSULTORES_2026_11_CABA	2026-11-18	2026-11-22	PROB_VOTO_BULLRICH_CABA_DC	Promedio 0–10	4.2	N2-001905
-1906	DCCONSULTORES_2026_11_CABA	2026-11-18	2026-11-22	PROB_VOTO_SANTORO_CABA_DC	Promedio 0–10	4	N2-001906
-1907	DCCONSULTORES_2026_11_CABA	2026-11-18	2026-11-22	PROB_VOTO_JORGE_MACRI_CABA_DC	Promedio 0–10	3.7	N2-001907
-1908	DCCONSULTORES_2026_11_CABA	2026-11-18	2026-11-22	PROB_VOTO_KICILLOF_CABA_DC	Promedio 0–10	3.2	N2-001908
-1909	DCCONSULTORES_2026_11_CABA	2026-11-18	2026-11-22	PROB_VOTO_LARRETA_CABA_DC	Promedio 0–10	3.1	N2-001909
-1910	DCCONSULTORES_2026_11_CABA	2026-11-18	2026-11-22	PROB_VOTO_CFK_CABA_DC	Promedio 0–10	3.1	N2-001910
-1911	DCCONSULTORES_2026_11_CABA	2026-11-18	2026-11-22	PROB_VOTO_PETTOVELLO_CABA_DC	Promedio 0–10	2.7	N2-001911
-1912	DCCONSULTORES_2026_11_CABA	2026-11-18	2026-11-22	IMG_PATRICIA_BULLRICH_POSITIVA_CABA_DC	Positiva (Muy bueno+bueno)	45.2	N2-001912
-1913	DCCONSULTORES_2026_11_CABA	2026-11-18	2026-11-22	IMG_SANDRA_PETTOVELLO_POSITIVA_CABA_DC	Positiva (Muy bueno+bueno)	40.5	N2-001913
-1914	DCCONSULTORES_2026_11_CABA	2026-11-18	2026-11-22	IMG_JAVIER_MILEI_POSITIVA_CABA_DC	Positiva (Muy bueno+bueno)	37.2	N2-001914
-1915	DCCONSULTORES_2026_11_CABA	2026-11-18	2026-11-22	IMG_VICTORIA_VILLARRUEL_POSITIVA_CABA_DC	Positiva (Muy bueno+bueno)	35.5	N2-001915
-1916	DCCONSULTORES_2026_11_CABA	2026-11-18	2026-11-22	IMG_JORGE_MACRI_POSITIVA_CABA_DC	Positiva (Muy bueno+bueno)	30.8	N2-001916
-1917	DCCONSULTORES_2026_11_CABA	2026-11-18	2026-11-22	IMG_JORGE_MACRI_NEGATIVA_CABA_DC	Negativa (Mala+Muy mala)	39.8	N2-001917
-1918	DCCONSULTORES_2026_11_CABA	2026-11-18	2026-11-22	IMG_JORGE_MACRI_NOCONOZCO_CABA_DC	No lo conozco	0	N2-001918
-1919	DCCONSULTORES_2026_11_CABA	2026-11-18	2026-11-22	IMG_AXEL_KICILLOF_POSITIVA_CABA_DC	Positiva (Muy bueno+bueno)	23.1	N2-001919
-1920	DCCONSULTORES_2026_11_CABA	2026-11-18	2026-11-22	IMG_AXEL_KICILLOF_NEGATIVA_CABA_DC	Negativa (Mala+Muy mala)	55.3	N2-001920
-1921	DCCONSULTORES_2026_11_CABA	2026-11-18	2026-11-22	IMG_PATRICIA_BULLRICH_BALANCE_CABA_DC	Balance	10.9	N2-001921
-1922	DCCONSULTORES_2026_11_CABA	2026-11-18	2026-11-22	IMG_SANDRA_PETTOVELLO_BALANCE_CABA_DC	Balance	3.4	N2-001922
-1923	DCCONSULTORES_2026_11_CABA	2026-11-18	2026-11-22	IMG_VICTORIA_VILLARRUEL_BALANCE_CABA_DC	Balance	1.5	N2-001923
-1924	DCCONSULTORES_2026_11_CABA	2026-11-18	2026-11-22	IMG_JMACRI_BALANCE_CABA	Balance	-9	N2-001924
-2304	DCCONSULTORES_2026_10_CABA	2026-10-22	2026-10-26	CONV_DCCAB_VOTO_ESPACIO_CABA	PRO	28.3	N2-002304
-2305	DCCONSULTORES_2026_10_CABA	2026-10-22	2026-10-26	CONV_DCCAB_JDEG_CANDIDATOS_CABA	Patricia Bullrich	27.6	N2-002305
-2306	DCCONSULTORES_2026_10_CABA	2026-10-22	2026-10-26	CONV_DCCAB_JDEG_CANDIDATOS_CABA	Leandro Santoro	19.2	N2-002306
-2307	DCCONSULTORES_2026_10_CABA	2026-10-22	2026-10-26	CONV_DCCAB_JDEG_CANDIDATOS_CABA	Horacio Rodríguez Larreta	7.9	N2-002307
-2308	DCCONSULTORES_2026_10_CABA	2026-10-22	2026-10-26	CONV_DCCAB_JDEG_CANDIDATOS_CABA	Roberto García Moritán	5.8	N2-002308
-2309	DCCONSULTORES_2026_10_CABA	2026-10-22	2026-10-26	CONV_DCCAB_JDEG_CANDIDATOS_CABA	Otro	5.7	N2-002309
-2310	DCCONSULTORES_2026_10_CABA	2026-10-22	2026-10-26	VOTO_CABA_CONTINUIDAD_CAMBIO_2027	Cambio de rumbo total	39.1	N2-002310
-2311	DCCONSULTORES_2026_10_CABA	2026-10-22	2026-10-26	VOTO_CABA_CONTINUIDAD_CAMBIO_2027	Continuidad de Jorge Macri y PRO	35.6	N2-002311
-2312	DCCONSULTORES_2026_10_CABA	2026-10-22	2026-10-26	VOTO_CABA_CONTINUIDAD_CAMBIO_2027	Continuidad pero de la LLA (sin Jorge Macri)	25.3	N2-002312
-2313	DCCONSULTORES_2026_10_CABA	22/10/2026	26/10/2026	CONV_DCCAB_VOTO_ESPACIO_CABA	Otro	22.9	N2-002313
-2314	DCCONSULTORES_2026_10_CABA	22/10/2026	26/10/2026	CONV_DCCAB_VOTO_ESPACIO_CABA	Kirchnerismo	13.7	N2-002314
-2315	DCCONSULTORES_2026_10_CABA	22/10/2026	26/10/2026	CONV_DCCAB_VOTO_ESPACIO_CABA	Peronismo	5.2	N2-002315
+fila	id_registro	id_informe	anio	mes	consultora	jurisdiccion	id_indicador	dirigente_actor	categoria_respuesta	resultado	unidad	nivel_comparabilidad	estado_fila	tema
+1912	N2-001912	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	IMG_PATRICIA_BULLRICH_POSITIVA_CABA_DC	Patricia BULLRICH	Positiva (Muy bueno+bueno)	45.2	%	MEDIA — misma consultora y serie de ids; el corte anterior (sep-26) es de hace 2 meses y su comparabilidad de escala no se verificó	ok	
+1913	N2-001913	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	IMG_SANDRA_PETTOVELLO_POSITIVA_CABA_DC	Sandra PETTOVELLO	Positiva (Muy bueno+bueno)	40.5	%	MEDIA — misma consultora y serie de ids; el corte anterior (sep-26) es de hace 2 meses y su comparabilidad de escala no se verificó	ok	
+1914	N2-001914	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	IMG_JAVIER_MILEI_POSITIVA_CABA_DC	Javier MILEI	Positiva (Muy bueno+bueno)	37.2	%	MEDIA — misma consultora y serie de ids; el corte anterior (sep-26) es de hace 2 meses y su comparabilidad de escala no se verificó	ok	
+1915	N2-001915	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	IMG_VICTORIA_VILLARRUEL_POSITIVA_CABA_DC	Victoria VILLARRUEL	Positiva (Muy bueno+bueno)	35.5	%	MEDIA — misma consultora y serie de ids; el corte anterior (sep-26) es de hace 2 meses y su comparabilidad de escala no se verificó	ok	
+1916	N2-001916	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	IMG_JORGE_MACRI_POSITIVA_CABA_DC	Jorge MACRI	Positiva (Muy bueno+bueno)	30.8	%	MEDIA — misma consultora y serie de ids; el corte anterior (sep-26) es de hace 2 meses y su comparabilidad de escala no se verificó	ok	
+1917	N2-001917	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	IMG_JORGE_MACRI_NEGATIVA_CABA_DC	Jorge MACRI	Negativa (Mala+Muy mala)	39.8	%	MEDIA — misma consultora y serie de ids; el corte anterior (sep-26) es de hace 2 meses y su comparabilidad de escala no se verificó	ok	
+1918	N2-001918	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	IMG_JORGE_MACRI_NOCONOZCO_CABA_DC	Jorge MACRI	No lo conozco	0	%	MEDIA — misma consultora y serie de ids; el corte anterior (sep-26) es de hace 2 meses	ok	
+1919	N2-001919	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	IMG_AXEL_KICILLOF_POSITIVA_CABA_DC	Axel KICILLOF	Positiva (Muy bueno+bueno)	23.1	%	MEDIA — misma consultora y serie de ids; el corte anterior (sep-26) es de hace 2 meses y su comparabilidad de escala no se verificó	ok	
+1920	N2-001920	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	IMG_AXEL_KICILLOF_NEGATIVA_CABA_DC	Axel KICILLOF	Negativa (Mala+Muy mala)	55.3	%	MEDIA — misma consultora y serie de ids; el corte anterior (sep-26) es de hace 2 meses y su comparabilidad de escala no se verificó	ok	
+1921	N2-001921	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	IMG_PATRICIA_BULLRICH_BALANCE_CABA_DC	Patricia BULLRICH	Balance	10.9	pp	BAJA — indicador derivado por la consultora; sin corte anterior	ok	
+1922	N2-001922	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	IMG_SANDRA_PETTOVELLO_BALANCE_CABA_DC	Sandra PETTOVELLO	Balance	3.4	pp	BAJA — indicador derivado por la consultora; sin corte anterior	ok	
+1923	N2-001923	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	IMG_VICTORIA_VILLARRUEL_BALANCE_CABA_DC	Victoria VILLARRUEL	Balance	1.5	pp	BAJA — indicador derivado por la consultora; sin corte anterior	ok	
+1924	N2-001924	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	IMG_JMACRI_BALANCE_CABA	Jorge MACRI	Balance	-9	pp	BAJA — indicador derivado por la consultora; sin corte anterior	ok	
+2772	N2-002772	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	IMG_PATRICIA_BULLRICH_NEGATIVA_CABA_DC	Patricia BULLRICH	Negativa (Mala+Muy mala)	34.3	%	BAJA — sin corte anterior vinculado en esta carga	ok	
+2773	N2-002773	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	IMG_SANDRA_PETTOVELLO_NEGATIVA_CABA_DC	Sandra PETTOVELLO	Negativa (Mala+Muy mala)	37.1	%	BAJA — sin corte anterior vinculado en esta carga	ok	
+2774	N2-002774	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	IMG_JAVIER_MILEI_NEGATIVA_CABA_DC	Javier MILEI	Negativa (Mala+Muy mala)	41	%	BAJA — sin corte anterior vinculado en esta carga	ok	
+2775	N2-002775	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	IMG_VICTORIA_VILLARRUEL_NEGATIVA_CABA_DC	Victoria VILLARRUEL	Negativa (Mala+Muy mala)	34.1	%	BAJA — sin corte anterior vinculado en esta carga	ok	
+2776	N2-002776	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	IMG_MAURICIO_MACRI_POSITIVA_CABA_DC	Mauricio MACRI	Positiva (Muy bueno+bueno)	27.6	%	BAJA — sin corte anterior vinculado en esta carga	ok	
+2777	N2-002777	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	IMG_DANIEL_HADAD_POSITIVA_CABA_DC	Daniel HADAD	Positiva (Muy bueno+bueno)	22.3	%	BAJA — sin corte anterior vinculado en esta carga	ok	
+2778	N2-002778	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	IMG_MYRIAM_BREGMAN_POSITIVA_CABA_DC	Myriam BREGMAN	Positiva (Muy bueno+bueno)	20.3	%	BAJA — sin corte anterior vinculado en esta carga	ok	
+2779	N2-002779	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	IMG_HORACIO_R_LARRETA_POSITIVA_CABA_DC	Horacio R. LARRETA	Positiva (Muy bueno+bueno)	17	%	BAJA — sin corte anterior vinculado en esta carga	ok	
+2780	N2-002780	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	IMG_PILAR_RAMIREZ_POSITIVA_CABA_DC	Pilar RAMIREZ	Positiva (Muy bueno+bueno)	8.9	%	BAJA — sin corte anterior vinculado en esta carga	ok	
+2781	N2-002781	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	IMG_LEONARDO_COSITORTO_POSITIVA_CABA_DC	Leonardo COSITORTO	Positiva (Muy bueno+bueno)	7.4	%	BAJA — sin corte anterior vinculado en esta carga	ok	
+2782	N2-002782	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	IMG_MAURICIO_MACRI_NEGATIVA_CABA_DC	Mauricio MACRI	Negativa (Mala+Muy mala)	45.9	%	BAJA — sin corte anterior vinculado en esta carga	ok	
+2783	N2-002783	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	IMG_DANIEL_HADAD_NEGATIVA_CABA_DC	Daniel HADAD	Negativa (Mala+Muy mala)	26.8	%	BAJA — sin corte anterior vinculado en esta carga	ok	
+2784	N2-002784	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	IMG_MYRIAM_BREGMAN_NEGATIVA_CABA_DC	Myriam BREGMAN	Negativa (Mala+Muy mala)	54.5	%	BAJA — sin corte anterior vinculado en esta carga	ok	
+2785	N2-002785	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	IMG_HORACIO_R_LARRETA_NEGATIVA_CABA_DC	Horacio R. LARRETA	Negativa (Mala+Muy mala)	46.7	%	BAJA — sin corte anterior vinculado en esta carga	ok	
+2786	N2-002786	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	IMG_PILAR_RAMIREZ_NEGATIVA_CABA_DC	Pilar RAMIREZ	Negativa (Mala+Muy mala)	24.7	%	BAJA — sin corte anterior vinculado en esta carga	ok	
+2787	N2-002787	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	IMG_LEONARDO_COSITORTO_NEGATIVA_CABA_DC	Leonardo COSITORTO	Negativa (Mala+Muy mala)	59.2	%	BAJA — sin corte anterior vinculado en esta carga	ok	
+2788	N2-002788	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	IMG_JAVIER_MILEI_BALANCE_CABA_DC	Javier MILEI	Balance	-3.8	pp	BAJA — indicador derivado por la consultora; sin corte anterior	ok	
+2789	N2-002789	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	POTENCIAL_OUTSIDER_DANIEL_ANGELICI_LO_VOTO_CABA_DC	Daniel ANGELICI	Lo voto	9.8	%	BAJA — pregunta hipotética de potencial; no comparable con intención de voto; sin corte anterior	ok	Política y elecciones
+2790	N2-002790	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	POTENCIAL_OUTSIDER_DANIEL_ANGELICI_PODRIA_VOTARLO_CABA_DC	Daniel ANGELICI	Podría votarlo	13.9	%	BAJA — pregunta hipotética de potencial; no comparable con intención de voto; sin corte anterior	ok	Política y elecciones
+2791	N2-002791	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	POTENCIAL_OUTSIDER_DANIEL_ANGELICI_NUNCA_LO_VOTARIA_CABA_DC	Daniel ANGELICI	Nunca lo votaría	76.3	%	BAJA — pregunta hipotética de potencial; no comparable con intención de voto; sin corte anterior	ok	Política y elecciones
+2792	N2-002792	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	POTENCIAL_OUTSIDER_DANIEL_HADAD_LO_VOTO_CABA_DC	Daniel HADAD	Lo voto	15.6	%	BAJA — pregunta hipotética de potencial; no comparable con intención de voto; sin corte anterior	ok	Política y elecciones
+2793	N2-002793	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	POTENCIAL_OUTSIDER_DANIEL_HADAD_PODRIA_VOTARLO_CABA_DC	Daniel HADAD	Podría votarlo	29.3	%	BAJA — pregunta hipotética de potencial; no comparable con intención de voto; sin corte anterior	ok	Política y elecciones
+2794	N2-002794	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	POTENCIAL_OUTSIDER_DANIEL_HADAD_NUNCA_LO_VOTARIA_CABA_DC	Daniel HADAD	Nunca lo votaría	55.1	%	BAJA — pregunta hipotética de potencial; no comparable con intención de voto; sin corte anterior	ok	Política y elecciones
+2795	N2-002795	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	POTENCIAL_OUTSIDER_DANTE_GEBEL_LO_VOTO_CABA_DC	Dante GEBEL	Lo voto	2.1	%	BAJA — pregunta hipotética de potencial; no comparable con intención de voto; sin corte anterior	ok	Política y elecciones
+2796	N2-002796	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	POTENCIAL_OUTSIDER_DANTE_GEBEL_PODRIA_VOTARLO_CABA_DC	Dante GEBEL	Podría votarlo	8.5	%	BAJA — pregunta hipotética de potencial; no comparable con intención de voto; sin corte anterior	ok	Política y elecciones
+2797	N2-002797	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	POTENCIAL_OUTSIDER_DANTE_GEBEL_NUNCA_LO_VOTARIA_CABA_DC	Dante GEBEL	Nunca lo votaría	89.4	%	BAJA — pregunta hipotética de potencial; no comparable con intención de voto; sin corte anterior	ok	Política y elecciones
+2798	N2-002798	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	POTENCIAL_OUTSIDER_LEONARDO_COSITORTO_LO_VOTO_CABA_DC	Leonardo COSITORTO	Lo voto	5.6	%	BAJA — pregunta hipotética de potencial; no comparable con intención de voto; sin corte anterior	ok	Política y elecciones
+2799	N2-002799	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	POTENCIAL_OUTSIDER_LEONARDO_COSITORTO_PODRIA_VOTARLO_CABA_DC	Leonardo COSITORTO	Podría votarlo	10.1	%	BAJA — pregunta hipotética de potencial; no comparable con intención de voto; sin corte anterior	ok	Política y elecciones
+2800	N2-002800	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	POTENCIAL_OUTSIDER_LEONARDO_COSITORTO_NUNCA_LO_VOTARIA_CABA_DC	Leonardo COSITORTO	Nunca lo votaría	84.3	%	BAJA — pregunta hipotética de potencial; no comparable con intención de voto; sin corte anterior	ok	Política y elecciones
+2801	N2-002801	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	POTENCIAL_OUTSIDER_JORGE_BRITO_LO_VOTO_CABA_DC	Jorge BRITO	Lo voto	8.2	%	BAJA — pregunta hipotética de potencial; no comparable con intención de voto; sin corte anterior	ok	Política y elecciones
+2802	N2-002802	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	POTENCIAL_OUTSIDER_JORGE_BRITO_PODRIA_VOTARLO_CABA_DC	Jorge BRITO	Podría votarlo	25.4	%	BAJA — pregunta hipotética de potencial; no comparable con intención de voto; sin corte anterior	ok	Política y elecciones
+2803	N2-002803	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	POTENCIAL_OUTSIDER_JORGE_BRITO_NUNCA_LO_VOTARIA_CABA_DC	Jorge BRITO	Nunca lo votaría	66.4	%	BAJA — pregunta hipotética de potencial; no comparable con intención de voto; sin corte anterior	ok	Política y elecciones
+2804	N2-002804	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	POTENCIAL_OUTSIDER_MARIO_PERGOLINI_LO_VOTO_CABA_DC	Mario PERGOLINI	Lo voto	18.5	%	BAJA — pregunta hipotética de potencial; no comparable con intención de voto; sin corte anterior	ok	Política y elecciones
+2805	N2-002805	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	POTENCIAL_OUTSIDER_MARIO_PERGOLINI_PODRIA_VOTARLO_CABA_DC	Mario PERGOLINI	Podría votarlo	26.7	%	BAJA — pregunta hipotética de potencial; no comparable con intención de voto; sin corte anterior	ok	Política y elecciones
+2806	N2-002806	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	POTENCIAL_OUTSIDER_MARIO_PERGOLINI_NUNCA_LO_VOTARIA_CABA_DC	Mario PERGOLINI	Nunca lo votaría	54.8	%	BAJA — pregunta hipotética de potencial; no comparable con intención de voto; sin corte anterior	ok	Política y elecciones
+2807	N2-002807	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	POTENCIAL_OUTSIDER_DIEGO_RECALDE_LO_VOTO_CABA_DC	Diego RECALDE	Lo voto	10.3	%	BAJA — pregunta hipotética de potencial; no comparable con intención de voto; sin corte anterior	ok	Política y elecciones
+2808	N2-002808	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	POTENCIAL_OUTSIDER_DIEGO_RECALDE_PODRIA_VOTARLO_CABA_DC	Diego RECALDE	Podría votarlo	17.6	%	BAJA — pregunta hipotética de potencial; no comparable con intención de voto; sin corte anterior	ok	Política y elecciones
+2809	N2-002809	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	POTENCIAL_OUTSIDER_DIEGO_RECALDE_NUNCA_LO_VOTARIA_CABA_DC	Diego RECALDE	Nunca lo votaría	72.1	%	BAJA — pregunta hipotética de potencial; no comparable con intención de voto; sin corte anterior	ok	Política y elecciones
+2810	N2-002810	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	POTENCIAL_OUTSIDER_ALEJANDRO_FANTINO_LO_VOTO_CABA_DC	Alejandro FANTINO	Lo voto	13.7	%	BAJA — pregunta hipotética de potencial; no comparable con intención de voto; sin corte anterior	ok	Política y elecciones
+2811	N2-002811	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	POTENCIAL_OUTSIDER_ALEJANDRO_FANTINO_PODRIA_VOTARLO_CABA_DC	Alejandro FANTINO	Podría votarlo	18.9	%	BAJA — pregunta hipotética de potencial; no comparable con intención de voto; sin corte anterior	ok	Política y elecciones
+2812	N2-002812	DCCONSULTORES_2026_11_CABA	2026	11	DC Consultores	CABA	POTENCIAL_OUTSIDER_ALEJANDRO_FANTINO_NUNCA_LO_VOTARIA_CABA_DC	Alejandro FANTINO	Nunca lo votaría	67.4	%	BAJA — pregunta hipotética de potencial; no comparable con intención de voto; sin corte anterior	ok	Política y elecciones
+2813	N2-002813	ARESCO_2026_07_CABA	2026	7	Aresco (Julio Aurelio - Aresco)	CABA	GESTION_JORGE_MACRI_POSITIVA_CABA_ARESCO	Jorge MACRI	Aprobación / valoración positiva de la gestión	56.5	%	MEDIA — fuente secundaria (prensa identificable); sin informe original ni corte anterior comparable acreditado	ok	
+2814	N2-002814	ARESCO_2026_07_CABA	2026	7	Aresco (Julio Aurelio - Aresco)	CABA	GESTION_JORGE_MACRI_NEGATIVA_CABA_ARESCO	Jorge MACRI	Valoración negativa de la gestión	42.9	%	MEDIA — fuente secundaria (prensa identificable); sin informe original ni corte anterior comparable acreditado	ok	
+2815	N2-002815	EXPLANANS_2026_12_NAC	2026	12	Explanans	CABA (apertura territorial de la encuesta nacional)	GESTION_NACIONAL_VALORACION_NEGATIVA_CABA		Negativa (1 a 5)	62,5	%	MEDIA - apertura territorial; sin corte anterior CABA	ok	
+2816	N2-002816	EXPLANANS_2026_12_NAC	2026	12	Explanans	CABA (apertura territorial de la encuesta nacional)	GESTION_NACIONAL_VALORACION_POSITIVA_CABA		Positiva (6 a 10)	37,5	%	MEDIA - apertura territorial; sin corte anterior CABA	ok	
+2817	N2-002817	EXPLANANS_2026_12_NAC	2026	12	Explanans	CABA (apertura territorial de la encuesta nacional)	GESTION_NACIONAL_NOTA_PROMEDIO_EXPLANANS_CABA		Promedio	4,1	nota 1-10	MEDIA - apertura territorial; sin corte anterior CABA	ok	
+2818	N2-002818	EXPLANANS_2026_12_NAC	2026	12	Explanans	CABA (apertura territorial de la encuesta nacional)	ECONOMIA_PERSONAL_PEOR_QUE_ANTES_CABA		Estoy peor que antes	61,5	%	MEDIA - apertura territorial; sin corte anterior CABA	ok	
+2819	N2-002819	EXPLANANS_2026_12_NAC	2026	12	Explanans	CABA (apertura territorial de la encuesta nacional)	ECONOMIA_PERSONAL_SIN_CAMBIOS_CABA		No cambio mi situacion	20,4	%	MEDIA - apertura territorial; sin corte anterior CABA	ok	
+2820	N2-002820	EXPLANANS_2026_12_NAC	2026	12	Explanans	CABA (apertura territorial de la encuesta nacional)	ECONOMIA_PERSONAL_MEJOR_QUE_ANTES_CABA		Estoy mejor que antes	18,1	%	MEDIA - apertura territorial; sin corte anterior CABA	ok	
+2821	N2-002821	EXPLANANS_2026_12_NAC	2026	12	Explanans	CABA (apertura territorial de la encuesta nacional)	ECONOMIA_RESPONSABLE_CRISIS_MILEI_CABA		Gobierno de Javier Milei	54,3	%	MEDIA - apertura territorial; sin corte anterior CABA	ok	
+2822	N2-002822	EXPLANANS_2026_12_NAC	2026	12	Explanans	CABA (apertura territorial de la encuesta nacional)	ECONOMIA_RESPONSABLE_CRISIS_CFK_CABA		Gobierno de Cristina Kirchner	25,2	%	MEDIA - apertura territorial; sin corte anterior CABA	ok	
+2823	N2-002823	EXPLANANS_2026_12_NAC	2026	12	Explanans	CABA (apertura territorial de la encuesta nacional)	ECONOMIA_RESPONSABLE_CRISIS_AF_CABA		Gobierno de Alberto Fernandez	13,8	%	MEDIA - apertura territorial; sin corte anterior CABA	ok	
+2824	N2-002824	EXPLANANS_2026_12_NAC	2026	12	Explanans	CABA (apertura territorial de la encuesta nacional)	ECONOMIA_RESPONSABLE_CRISIS_MACRI_CABA		Gobierno de Mauricio Macri	3,2	%	MEDIA - apertura territorial; sin corte anterior CABA	ok	
+2825	N2-002825	EXPLANANS_2026_12_NAC	2026	12	Explanans	CABA (apertura territorial de la encuesta nacional)	ECONOMIA_RESPONSABLE_CRISIS_NS_CABA		No se	3,5	%	MEDIA - apertura territorial; sin corte anterior CABA	ok	
+2826	N2-002826	EXPLANANS_2026_12_NAC	2026	12	Explanans	CABA (apertura territorial de la encuesta nacional)	VOTO_PRESIDENTE_2027_ESCENARIO_EXPLANANS_01_CABA	Javier Milei	Javier Milei	33,3	%	MEDIA - apertura territorial; sin corte anterior CABA	ok	
+2827	N2-002827	EXPLANANS_2026_12_NAC	2026	12	Explanans	CABA (apertura territorial de la encuesta nacional)	VOTO_PRESIDENTE_2027_ESCENARIO_EXPLANANS_01_CABA	Patricia Bullrich	Patricia Bullrich	5,8	%	MEDIA - apertura territorial; sin corte anterior CABA	ok	
+2828	N2-002828	EXPLANANS_2026_12_NAC	2026	12	Explanans	CABA (apertura territorial de la encuesta nacional)	VOTO_PRESIDENTE_2027_ESCENARIO_EXPLANANS_01_CABA	Axel Kicillof	Axel Kicillof	30,5	%	MEDIA - apertura territorial; sin corte anterior CABA	ok	
+2829	N2-002829	EXPLANANS_2026_12_NAC	2026	12	Explanans	CABA (apertura territorial de la encuesta nacional)	VOTO_PRESIDENTE_2027_ESCENARIO_EXPLANANS_01_CABA	Sergio Massa	Sergio Massa	4,5	%	MEDIA - apertura territorial; sin corte anterior CABA	ok	
+2830	N2-002830	EXPLANANS_2026_12_NAC	2026	12	Explanans	CABA (apertura territorial de la encuesta nacional)	VOTO_PRESIDENTE_2027_ESCENARIO_EXPLANANS_01_CABA	Myriam Bregman	Myriam Bregman	9,9	%	MEDIA - apertura territorial; sin corte anterior CABA	ok	
+2831	N2-002831	EXPLANANS_2026_12_NAC	2026	12	Explanans	CABA (apertura territorial de la encuesta nacional)	VOTO_PRESIDENTE_2027_ESCENARIO_EXPLANANS_01_CABA	Juan Schiaretti	Juan Schiaretti	1,0	%	MEDIA - apertura territorial; sin corte anterior CABA	ok	
+2832	N2-002832	EXPLANANS_2026_12_NAC	2026	12	Explanans	CABA (apertura territorial de la encuesta nacional)	VOTO_PRESIDENTE_2027_ESCENARIO_EXPLANANS_01_CABA	Otro candidato	Otro candidato	7,3	%	MEDIA - apertura territorial; sin corte anterior CABA	ok	
+2833	N2-002833	EXPLANANS_2026_12_NAC	2026	12	Explanans	CABA (apertura territorial de la encuesta nacional)	VOTO_PRESIDENTE_2027_ESCENARIO_EXPLANANS_01_CABA	En blanco	En blanco	5,0	%	MEDIA - apertura territorial; sin corte anterior CABA	ok	
+2834	N2-002834	EXPLANANS_2026_12_NAC	2026	12	Explanans	CABA (apertura territorial de la encuesta nacional)	VOTO_PRESIDENTE_2027_ESCENARIO_EXPLANANS_01_CABA	No se	No se	2,7	%	MEDIA - apertura territorial; sin corte anterior CABA	ok	
+2835	N2-002835	EXPLANANS_2026_12_NAC	2026	12	Explanans	CABA (apertura territorial de la encuesta nacional)	VOTO_PRESIDENTE_2027_ESCENARIO_EXPLANANS_02_CABA	Javier Milei	Javier Milei	37,1	%	MEDIA - apertura territorial; sin corte anterior CABA	ok	
+2836	N2-002836	EXPLANANS_2026_12_NAC	2026	12	Explanans	CABA (apertura territorial de la encuesta nacional)	VOTO_PRESIDENTE_2027_ESCENARIO_EXPLANANS_02_CABA	Axel Kicillof	Axel Kicillof	34,0	%	MEDIA - apertura territorial; sin corte anterior CABA	ok	
+2837	N2-002837	EXPLANANS_2026_12_NAC	2026	12	Explanans	CABA (apertura territorial de la encuesta nacional)	VOTO_PRESIDENTE_2027_ESCENARIO_EXPLANANS_02_CABA	Myriam Bregman	Myriam Bregman	11,7	%	MEDIA - apertura territorial; sin corte anterior CABA	ok	
+2838	N2-002838	EXPLANANS_2026_12_NAC	2026	12	Explanans	CABA (apertura territorial de la encuesta nacional)	VOTO_PRESIDENTE_2027_ESCENARIO_EXPLANANS_02_CABA	Juan Schiaretti	Juan Schiaretti	1,8	%	MEDIA - apertura territorial; sin corte anterior CABA	ok	
+2839	N2-002839	EXPLANANS_2026_12_NAC	2026	12	Explanans	CABA (apertura territorial de la encuesta nacional)	VOTO_PRESIDENTE_2027_ESCENARIO_EXPLANANS_02_CABA	Otro candidato	Otro candidato	7,9	%	MEDIA - apertura territorial; sin corte anterior CABA	ok	
+2840	N2-002840	EXPLANANS_2026_12_NAC	2026	12	Explanans	CABA (apertura territorial de la encuesta nacional)	VOTO_PRESIDENTE_2027_ESCENARIO_EXPLANANS_02_CABA	En blanco	En blanco	6,2	%	MEDIA - apertura territorial; sin corte anterior CABA	ok	
+2841	N2-002841	EXPLANANS_2026_12_NAC	2026	12	Explanans	CABA (apertura territorial de la encuesta nacional)	VOTO_PRESIDENTE_2027_ESCENARIO_EXPLANANS_02_CABA	No se	No se	1,3	%	MEDIA - apertura territorial; sin corte anterior CABA	ok	
+2842	N2-002842	EXPLANANS_2026_12_NAC	2026	12	Explanans	CABA (apertura territorial de la encuesta nacional)	VOTO_BALOTAJE_MILEI_KICILLOF_EXPLANANS_CABA	Javier Milei	Javier Milei	39,4	%	MEDIA - apertura territorial; sin corte anterior CABA	ok	
+2843	N2-002843	EXPLANANS_2026_12_NAC	2026	12	Explanans	CABA (apertura territorial de la encuesta nacional)	VOTO_BALOTAJE_MILEI_KICILLOF_EXPLANANS_CABA	Axel Kicillof	Axel Kicillof	45,6	%	MEDIA - apertura territorial; sin corte anterior CABA	ok	
+2844	N2-002844	EXPLANANS_2026_12_NAC	2026	12	Explanans	CABA (apertura territorial de la encuesta nacional)	VOTO_BALOTAJE_MILEI_KICILLOF_EXPLANANS_CABA		En blanco	13,6	%	MEDIA - apertura territorial; sin corte anterior CABA	ok	
+2845	N2-002845	EXPLANANS_2026_12_NAC	2026	12	Explanans	CABA (apertura territorial de la encuesta nacional)	VOTO_BALOTAJE_MILEI_KICILLOF_EXPLANANS_CABA		No se	1,4	%	MEDIA - apertura territorial; sin corte anterior CABA	ok	
+2846	N2-002846	EXPLANANS_2026_12_NAC	2026	12	Explanans	CABA (apertura territorial de la encuesta nacional)	VOTO_BALOTAJE_MILEI_MASSA_EXPLANANS_CABA	Javier Milei	Javier Milei	39,6	%	MEDIA - apertura territorial; sin corte anterior CABA	ok	
+2847	N2-002847	EXPLANANS_2026_12_NAC	2026	12	Explanans	CABA (apertura territorial de la encuesta nacional)	VOTO_BALOTAJE_MILEI_MASSA_EXPLANANS_CABA	Sergio Massa	Sergio Massa	41,7	%	MEDIA - apertura territorial; sin corte anterior CABA	ok	
+2848	N2-002848	EXPLANANS_2026_12_NAC	2026	12	Explanans	CABA (apertura territorial de la encuesta nacional)	VOTO_BALOTAJE_MILEI_MASSA_EXPLANANS_CABA		En blanco	15,3	%	MEDIA - apertura territorial; sin corte anterior CABA	ok	
+2849	N2-002849	EXPLANANS_2026_12_NAC	2026	12	Explanans	CABA (apertura territorial de la encuesta nacional)	VOTO_BALOTAJE_MILEI_MASSA_EXPLANANS_CABA		No se	3,4	%	MEDIA - apertura territorial; sin corte anterior CABA	ok	
+2850	N2-002850	EXPLANANS_2026_12_NAC	2026	12	Explanans	CABA (apertura territorial de la encuesta nacional)	VOTO_BALOTAJE_BULLRICH_KICILLOF_EXPLANANS_CABA	Patricia Bullrich	Patricia Bullrich	41,8	%	MEDIA - apertura territorial; sin corte anterior CABA	ok	
+2851	N2-002851	EXPLANANS_2026_12_NAC	2026	12	Explanans	CABA (apertura territorial de la encuesta nacional)	VOTO_BALOTAJE_BULLRICH_KICILLOF_EXPLANANS_CABA	Axel Kicillof	Axel Kicillof	45,8	%	MEDIA - apertura territorial; sin corte anterior CABA	ok	
+2852	N2-002852	EXPLANANS_2026_12_NAC	2026	12	Explanans	CABA (apertura territorial de la encuesta nacional)	VOTO_BALOTAJE_BULLRICH_KICILLOF_EXPLANANS_CABA		En blanco	10,1	%	MEDIA - apertura territorial; sin corte anterior CABA	ok	
+2853	N2-002853	EXPLANANS_2026_12_NAC	2026	12	Explanans	CABA (apertura territorial de la encuesta nacional)	VOTO_BALOTAJE_BULLRICH_KICILLOF_EXPLANANS_CABA		No se	2,3	%	MEDIA - apertura territorial; sin corte anterior CABA	ok	
+2854	N2-002854	SURVEI_2026_11_CABA	2026	11	Survei Consultores	CABA	VOTO_CABA_JEFATURA_GOBIERNO_ESCENARIO_NOV_SURVEI	Jorge Macri	Jorge Macri	29.5	%	MEDIA — fuente secundaria (prensa identificable); sin informe original; sin corte anterior de Survei	ok	Política y elecciones
+2855	N2-002855	SURVEI_2026_11_CABA	2026	11	Survei Consultores	CABA	VOTO_CABA_JEFATURA_GOBIERNO_ESCENARIO_NOV_SURVEI	Leandro Santoro	Leandro Santoro	14.7	%	MEDIA — fuente secundaria (prensa identificable); sin informe original; sin corte anterior de Survei	ok	Política y elecciones
+2856	N2-002856	SURVEI_2026_11_CABA	2026	11	Survei Consultores	CABA	VOTO_CABA_JEFATURA_GOBIERNO_ESCENARIO_NOV_SURVEI	Horacio Rodríguez Larreta	Horacio Rodríguez Larreta	9.1	%	MEDIA — fuente secundaria (prensa identificable); sin informe original; sin corte anterior de Survei	ok	Política y elecciones
+2857	N2-002857	SURVEI_2026_11_CABA	2026	11	Survei Consultores	CABA	VOTO_CABA_JEFATURA_GOBIERNO_ESCENARIO_NOV_SURVEI	Martín Lousteau	Martín Lousteau	5.4	%	MEDIA — fuente secundaria (prensa identificable); sin informe original; sin corte anterior de Survei	ok	Política y elecciones
+2858	N2-002858	SURVEI_2026_11_CABA	2026	11	Survei Consultores	CABA	VOTO_CABA_JEFATURA_GOBIERNO_ESCENARIO_NOV_SURVEI	Pilar Ramirez	Pilar Ramirez	4.8	%	MEDIA — fuente secundaria (prensa identificable); sin informe original; sin corte anterior de Survei	ok	Política y elecciones
+2859	N2-002859	SURVEI_2026_11_CABA	2026	11	Survei Consultores	CABA	VOTO_CABA_JEFATURA_GOBIERNO_ESCENARIO_NOV_SURVEI	Mariano Recalde	Mariano Recalde	4.6	%	MEDIA — fuente secundaria (prensa identificable); sin informe original; sin corte anterior de Survei	ok	Política y elecciones
+2860	N2-002860	SURVEI_2026_11_CABA	2026	11	Survei Consultores	CABA	VOTO_CABA_JEFATURA_GOBIERNO_ESCENARIO_NOV_SURVEI	Vanina Biasi	Vanina Biasi	4.2	%	MEDIA — fuente secundaria (prensa identificable); sin informe original; sin corte anterior de Survei	ok	Política y elecciones
+2861	N2-002861	SURVEI_2026_11_CABA	2026	11	Survei Consultores	CABA	VOTO_CABA_JEFATURA_GOBIERNO_ESCENARIO_NOV_SURVEI	Roberto García Moritán	Roberto García Moritán	2.4	%	MEDIA — fuente secundaria (prensa identificable); sin informe original; sin corte anterior de Survei	ok	Política y elecciones
+2862	N2-002862	SURVEI_2026_11_CABA	2026	11	Survei Consultores	CABA	VOTO_CABA_JEFATURA_GOBIERNO_ESCENARIO_NOV_SURVEI	Fernando De Andreis	Fernando De Andreis	1.1	%	MEDIA — fuente secundaria (prensa identificable); sin informe original; sin corte anterior de Survei	ok	Política y elecciones
+2863	N2-002863	SURVEI_2026_11_CABA	2026	11	Survei Consultores	CABA	VOTO_CABA_JEFATURA_GOBIERNO_ESCENARIO_NOV_SURVEI		Indecisos	24.2	%	MEDIA — fuente secundaria (prensa identificable); sin informe original; sin corte anterior de Survei	ok	Política y elecciones
+2864	N2-002864	SURVEI_2026_11_CABA	2026	11	Survei Consultores	CABA	VOTO_CABA_ESPACIO_2027_SURVEI		PRO-LLA (J. Macri + P. Ramirez + F. De Andreis)	35.4	%	MEDIA — fuente secundaria (prensa identificable); sin informe original; sin corte anterior de Survei	ok	Política y elecciones
+2865	N2-002865	SURVEI_2026_11_CABA	2026	11	Survei Consultores	CABA	VOTO_CABA_ESPACIO_2027_SURVEI		PJ (L. Santoro + M. Recalde)	19.3	%	MEDIA — fuente secundaria (prensa identificable); sin informe original; sin corte anterior de Survei	ok	Política y elecciones
+2866	N2-002866	SURVEI_2026_11_CABA	2026	11	Survei Consultores	CABA	VOTO_CABA_ESPACIO_2027_SURVEI		VOLVAMOS (H. Rodriguez Larreta)	9.1	%	MEDIA — fuente secundaria (prensa identificable); sin informe original; sin corte anterior de Survei	ok	Política y elecciones
+2867	N2-002867	SURVEI_2026_11_CABA	2026	11	Survei Consultores	CABA	VOTO_CABA_ESPACIO_2027_SURVEI		UCR (M. Lousteau)	5.4	%	MEDIA — fuente secundaria (prensa identificable); sin informe original; sin corte anterior de Survei	ok	Política y elecciones
+2868	N2-002868	SURVEI_2026_11_CABA	2026	11	Survei Consultores	CABA	VOTO_CABA_ESPACIO_2027_SURVEI		FIT (V. Biasi)	4.2	%	MEDIA — fuente secundaria (prensa identificable); sin informe original; sin corte anterior de Survei	ok	Política y elecciones
+2869	N2-002869	SURVEI_2026_11_CABA	2026	11	Survei Consultores	CABA	VOTO_CABA_ESPACIO_2027_SURVEI		OTROS (R. Garcia Moritan)	2.4	%	MEDIA — fuente secundaria (prensa identificable); sin informe original; sin corte anterior de Survei	ok	Política y elecciones
+2870	N2-002870	SURVEI_2026_11_CABA	2026	11	Survei Consultores	CABA	VOTO_CABA_ESPACIO_2027_SURVEI		INDECISOS	24.2	%	MEDIA — fuente secundaria (prensa identificable); sin informe original; sin corte anterior de Survei	ok	Política y elecciones

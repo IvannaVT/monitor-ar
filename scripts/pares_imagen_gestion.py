@@ -103,7 +103,9 @@ def cargar(path=None, registro=None):
         return (registro or EstadoN2.cargar()).sin_confirmados(csv.DictReader(f, delimiter='\t'))
 
 
-def construir_pares(filas, meses_eje):
+def construir_pares(filas, meses_eje, excepciones=None, primarias=None):
+    excepciones = {frozenset(x['filas']):x['nota'] for x in (excepciones or [])}
+    primarias = primarias or {}
     obs = []
     for r in filas:
         if r.get('estado_duplicado') == CONFIRMADO:
@@ -149,7 +151,7 @@ def construir_pares(filas, meses_eje):
             ola['medidas'][rol] = dict(val=p['val'], fila=p['fila'], cat=p['cat'], preg=p['preg'], univ=p['univ'],
                                        file=p['file'], link=p['link'], titulo=p['titulo'], idinf=p['idinf'],
                                        muestra=p['muestra'], reserva=p['reserva'] or ('Posible duplicado en la ola: identidad pendiente' if any(o['estado_duplicado'] == POSIBLE for o in num) else ''), filas_dup=[o['fila'] for o in num[1:] if o['estado_duplicado'] != POSIBLE],
-                                       secundaria=p['file'].startswith('No aplica'), filas_posibles=[o['fila'] for o in num if o['estado_duplicado'] == POSIBLE])
+                                       secundaria=p['file'].startswith('No aplica') and str(p['fila']) not in primarias, filas_posibles=[o['fila'] for o in num if o['estado_duplicado'] == POSIBLE])
         res_olas.append(ola)
     fechadas = defaultdict(list)
     for a in res_olas:
@@ -194,6 +196,10 @@ def construir_pares(filas, meses_eje):
                 if reserva:
                     ent['estado'] = 'excluido'
                     ent['motivo'] = reserva
+                elif frozenset((m[ri]['fila'], m[rg]['fila'])) in excepciones:
+                    ent['estado'] = 'incluido'
+                    ent['motivo'] = excepciones[frozenset((m[ri]['fila'], m[rg]['fila']))]
+                    ent['gap'] = round(m[rg]['val'] - m[ri]['val'], 1)
                 elif any(not u or 'no informado' in u or 'pendiente' in u or 'no consta' in u for u in (ui, ug)):
                     ent['estado'] = 'excluido'
                     ent['motivo'] = 'universo no acreditado en una o ambas medidas; no se equiparan universos vacíos'
@@ -279,7 +285,8 @@ def _cambio(cons, panel, x, y, ri, rg):
     return dict(cons=cons, panel=panel, desde=_etq(x), hasta=_etq(y), mes0=x['mes'], mes1=y['mes'],
                 ci0=x['ci'], cf0=x['cf'], ci1=y['ci'], cf1=y['cf'], dias=dias, meses=y['mes'] - x['mes'],
                 img0=mi0['val'], img1=mi1['val'], ges0=mg0['val'], ges1=mg1['val'], d_img=d_img, d_ges=d_ges,
-                tipo=tipo, fila_img0=mi0['fila'], fila_img1=mi1['fila'], fila_ges0=mg0['fila'], fila_ges1=mg1['fila'],
+                tipo=tipo, brecha0=round(mg0['val']-mi0['val'],1), brecha1=round(mg1['val']-mi1['val'],1),
+                convergencia=('converge' if abs(round(mg1['val']-mi1['val'],1)) < abs(round(mg0['val']-mi0['val'],1)) else 'diverge' if abs(round(mg1['val']-mi1['val'],1)) > abs(round(mg0['val']-mi0['val'],1)) else 'estable'), fila_img0=mi0['fila'], fila_img1=mi1['fila'], fila_ges0=mg0['fila'], fila_ges1=mg1['fila'],
                 link0=mi0['link'] or mg0['link'], link1=mi1['link'] or mg1['link'])
 
 
@@ -331,8 +338,8 @@ def _lectura(panel, cambios, pares, umbral_cambios=12, umbral_cons=5):
     return [l1, l2, l3]
 
 
-def bloque(filas, meses_eje):
-    R = construir_pares(filas, meses_eje)
+def bloque(filas, meses_eje, excepciones=None, primarias=None):
+    R = construir_pares(filas, meses_eje, excepciones, primarias)
     audit = []
     for e in R['audit']:
         im, ge = e['imagen'], e['gestion']
@@ -382,7 +389,7 @@ def bloque(filas, meses_eje):
                 reglas=['Ola = misma consultora, mismo mes enunciado y mismas fechas de campo; sin fecha de campo solo se agrupa dentro del mismo archivo fuente.',
                         'Par favorable = imagen positiva + aprobación; par desfavorable = imagen negativa + desaprobación; se evalúan por separado.',
                         'Se usa la desaprobación publicada; si no figura, el par queda incompleto (no se completa por diferencia).',
-                        'Universo no acreditado, vacío o con redacción distinta: el par se excluye hasta acreditar equivalencia. Las excepciones de continuidad no habilitan pares.',
+                        'Universo no acreditado, vacío o con redacción distinta: se excluye, salvo excepción de par expresa documentada por Ivanna (Isasi mayo y septiembre, 19/12). Las excepciones de continuidad por sí solas no habilitan pares.',
                         'Cambio = diferencia entre dos olas consecutivas de la misma consultora con par completo; si entre ellas hay una ola con alguna medida sin par, se excluye.',
                         'Brecha = gestión − imagen en puntos porcentuales (favorable: aprobación − positiva; desfavorable: desaprobación − negativa).'],
                 fuente='data/bases/nivel2_extracto_pares.tsv')

@@ -1,0 +1,2972 @@
+{
+  "corte": "2026-12-19",
+  "origen": {
+    "diputados": "https://api.argentinadatos.com/v1/diputados/diputados",
+    "senadores": "https://api.argentinadatos.com/v1/senado/senadores"
+  },
+  "diputados": [
+    {
+      "id": "HCDN-GEN-matzkin|martin|lapampa-2026",
+      "nombre": "Matzkin, Martin",
+      "provincia": "La Pampa",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN0022",
+      "nombre": "Pichetto, Miguel Angel",
+      "provincia": "Buenos Aires",
+      "bloque": "Encuentro Federal",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN0633",
+      "nombre": "Osuna, Blanca Ines",
+      "provincia": "Entre Ríos",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN0646",
+      "nombre": "Schiaretti, Juan",
+      "provincia": "Córdoba",
+      "bloque": "Provincias Unidas",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN0732",
+      "nombre": "De la Rosa, Maria Graciela",
+      "provincia": "Formosa",
+      "bloque": "Unión por la Patria",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN0788",
+      "nombre": "Ritondo, Cristian A.",
+      "provincia": "Buenos Aires",
+      "bloque": "Pro",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN0841",
+      "nombre": "Taiana, Jorge",
+      "provincia": "Buenos Aires",
+      "bloque": "Unión por la Patria",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN0885",
+      "nombre": "Garcia, Maria Teresa",
+      "provincia": "Buenos Aires",
+      "bloque": "Unión por la Patria",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN0912",
+      "nombre": "Rossi, Agustin Oscar",
+      "provincia": "Santa Fe",
+      "bloque": "Unión por la Patria",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN0972",
+      "nombre": "Aguirre, Hilda",
+      "provincia": "La Rioja",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN1043",
+      "nombre": "Lousteau, Martin",
+      "provincia": "CABA",
+      "bloque": "Provincias Unidas",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN1240",
+      "nombre": "Basterra, Luis Eugenio",
+      "provincia": "Formosa",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN1272",
+      "nombre": "Ianni, Ana Maria",
+      "provincia": "Santa Cruz",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN1290",
+      "nombre": "Pietragalla Corti, Horacio",
+      "provincia": "Buenos Aires",
+      "bloque": "Unión por la Patria",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN1383",
+      "nombre": "Del Caño, Nicolas",
+      "provincia": "Buenos Aires",
+      "bloque": "Pts-Frente de Izquierda y de Trabajadores Unidad",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN1385",
+      "nombre": "Petri, Luis",
+      "provincia": "Mendoza",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN1404",
+      "nombre": "Scaglia, Gisela",
+      "provincia": "Santa Fe",
+      "bloque": "Provincias Unidas",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN1435",
+      "nombre": "Bregman, Myriam",
+      "provincia": "CABA",
+      "bloque": "Pts-Frente de Izquierda y de Trabajadores Unidad",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN1447",
+      "nombre": "Banfi, Karina",
+      "provincia": "Buenos Aires",
+      "bloque": "Adelante Buenos Aires",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN1454",
+      "nombre": "Castagneto, Carlos Daniel",
+      "provincia": "Buenos Aires",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN1455",
+      "nombre": "Tailhade, Rodolfo",
+      "provincia": "Buenos Aires",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN1456",
+      "nombre": "Volnovich, Luana",
+      "provincia": "Buenos Aires",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN1463",
+      "nombre": "Moreau, Cecilia",
+      "provincia": "Buenos Aires",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN1466",
+      "nombre": "Gonzalez, Alvaro",
+      "provincia": "CABA",
+      "bloque": "Pro",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN1489",
+      "nombre": "Kirchner, Maximo Carlos",
+      "provincia": "Buenos Aires",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN1500",
+      "nombre": "Nuñez, Jose",
+      "provincia": "Santa Fe",
+      "bloque": "Provincias Unidas",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN1512",
+      "nombre": "Massot, Nicolas",
+      "provincia": "Buenos Aires",
+      "bloque": "Encuentro Federal",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN1514",
+      "nombre": "Estevez, Gabriela Beatriz",
+      "provincia": "Córdoba",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN1524",
+      "nombre": "Snopek, Guillermo",
+      "provincia": "Jujuy",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN1548",
+      "nombre": "Rodriguez Machado, Laura Elena",
+      "provincia": "Córdoba",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN1555",
+      "nombre": "Verasay, Pamela Fernanda",
+      "provincia": "Mendoza",
+      "bloque": "Ucr - Unión Cívica Radical",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN1577",
+      "nombre": "Brügge, Juan Fernando",
+      "provincia": "Córdoba",
+      "bloque": "Provincias Unidas",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN2278",
+      "nombre": "Giordano, Juan Carlos",
+      "provincia": "Buenos Aires",
+      "bloque": "Izquierda Socialista - Frente de Izquierda Unidad",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN2340",
+      "nombre": "Neder, Estela Mary",
+      "provincia": "Santiago del Estero",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN2354",
+      "nombre": "Ansaloni, Pablo",
+      "provincia": "Buenos Aires",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN2373",
+      "nombre": "Del Pla, Romina",
+      "provincia": "Buenos Aires",
+      "bloque": "Partido Obrero en el Frente de Izquierda y de Trabajadores-Unidad",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN2379",
+      "nombre": "Fregonese, Alicia",
+      "provincia": "Entre Ríos",
+      "bloque": "Pro",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN2392",
+      "nombre": "Medina, Gladys",
+      "provincia": "Tucumán",
+      "bloque": "Independencia",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN2408",
+      "nombre": "Rauschenberger, Ariel",
+      "provincia": "La Pampa",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN2421",
+      "nombre": "Siley, Vanesa Raquel",
+      "provincia": "Buenos Aires",
+      "bloque": "Unión por la Patria",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN2429",
+      "nombre": "Yasky, Hugo",
+      "provincia": "Buenos Aires",
+      "bloque": "Unión por la Patria",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN2431",
+      "nombre": "Yedlin, Pablo Raul",
+      "provincia": "Tucumán",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN2754",
+      "nombre": "Rizzotti, Jorge",
+      "provincia": "Jujuy",
+      "bloque": "Provincias Unidas",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN2765",
+      "nombre": "Cisneros, Carlos",
+      "provincia": "Tucumán",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN2768",
+      "nombre": "Gutierrez, Carlos",
+      "provincia": "Córdoba",
+      "bloque": "Provincias Unidas",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN2775",
+      "nombre": "Gutierrez, Ramiro",
+      "provincia": "Buenos Aires",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN2780",
+      "nombre": "Casas, Sergio Guillermo",
+      "provincia": "La Rioja",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN2784",
+      "nombre": "Parola, Maria Graciela",
+      "provincia": "Formosa",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN2787",
+      "nombre": "Ferraro, Maximiliano",
+      "provincia": "CABA",
+      "bloque": "Coalicion Civica",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN2789",
+      "nombre": "Martinez, German Pedro",
+      "provincia": "Santa Fe",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN2799",
+      "nombre": "Leiva, Aldo",
+      "provincia": "Chaco",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN2803",
+      "nombre": "Cipolini, Gerardo",
+      "provincia": "Chaco",
+      "bloque": "Ucr - Unión Cívica Radical",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN2804",
+      "nombre": "Hagman, Itai",
+      "provincia": "CABA",
+      "bloque": "Unión por la Patria",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN2810",
+      "nombre": "Frade, Monica",
+      "provincia": "Buenos Aires",
+      "bloque": "Coalicion Civica",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN2817",
+      "nombre": "Sand, Nancy",
+      "provincia": "Corrientes",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN2821",
+      "nombre": "Penacca, Paula Andrea",
+      "provincia": "CABA",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN2822",
+      "nombre": "Daives, Ricardo",
+      "provincia": "Santiago del Estero",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN2825",
+      "nombre": "Valdes, Eduardo Felix",
+      "provincia": "CABA",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN2831",
+      "nombre": "Cafiero, Santiago",
+      "provincia": "Buenos Aires",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN2851",
+      "nombre": "Lopez, Jimena",
+      "provincia": "Buenos Aires",
+      "bloque": "Unión por la Patria",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN2896",
+      "nombre": "Tolosa Paz, Victoria",
+      "provincia": "Buenos Aires",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN2900",
+      "nombre": "Zapata, Carlos Raul",
+      "provincia": "Salta",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN2902",
+      "nombre": "Pedrali, Gabriela",
+      "provincia": "La Rioja",
+      "bloque": "Unión por la Patria",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN2904",
+      "nombre": "Palazzo, Sergio Omar",
+      "provincia": "Buenos Aires",
+      "bloque": "Unión por la Patria",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN2905",
+      "nombre": "Propato, Agustina Lucrecia",
+      "provincia": "Buenos Aires",
+      "bloque": "Unión por la Patria",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN2910",
+      "nombre": "Garcia Aresca, Ignacio",
+      "provincia": "Córdoba",
+      "bloque": "Provincias Unidas",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN2916",
+      "nombre": "Ajmechet, Sabrina",
+      "provincia": "CABA",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN2924",
+      "nombre": "Tortoriello, Anibal",
+      "provincia": "Río Negro",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN2928",
+      "nombre": "De la Sota, Natalia",
+      "provincia": "Córdoba",
+      "bloque": "Defendamos Córdoba",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN2938",
+      "nombre": "Martinez, Alvaro",
+      "provincia": "Mendoza",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN2944",
+      "nombre": "Marin, Varinia Lis",
+      "provincia": "La Pampa",
+      "bloque": "Unión por la Patria",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN2955",
+      "nombre": "Finocchiaro, Alejandro",
+      "provincia": "Buenos Aires",
+      "bloque": "Pro",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN2976",
+      "nombre": "Zaracho, Natalia",
+      "provincia": "Buenos Aires",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN2983",
+      "nombre": "Nieri, Lisandro",
+      "provincia": "Mendoza",
+      "bloque": "Ucr - Unión Cívica Radical",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3007",
+      "nombre": "Marino, Juan",
+      "provincia": "Buenos Aires",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3012",
+      "nombre": "Olmos, Kelly",
+      "provincia": "CABA",
+      "bloque": "Unión por la Patria",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3020",
+      "nombre": "Fernandez, Elia Marina",
+      "provincia": "Tucumán",
+      "bloque": "Independencia",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3024",
+      "nombre": "Emma, Nicolas",
+      "provincia": "CABA",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3028",
+      "nombre": "Aveiro, Martin",
+      "provincia": "Mendoza",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3029",
+      "nombre": "Almiron, Lisandro",
+      "provincia": "Corrientes",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3030",
+      "nombre": "Arrua, Alberto",
+      "provincia": "Misiones",
+      "bloque": "Argentina Federal",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3031",
+      "nombre": "Vancsik, Daniel",
+      "provincia": "Misiones",
+      "bloque": "Argentina Federal",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3032",
+      "nombre": "Arabia, Damian",
+      "provincia": "CABA",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3033",
+      "nombre": "Strada, Julia",
+      "provincia": "Buenos Aires",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3034",
+      "nombre": "Coletta, Mariela",
+      "provincia": "CABA",
+      "bloque": "Provincias Unidas",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3035",
+      "nombre": "Bordet, Gustavo",
+      "provincia": "Entre Ríos",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3036",
+      "nombre": "Ruiz, Yamila",
+      "provincia": "Misiones",
+      "bloque": "Argentina Federal",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3037",
+      "nombre": "Vasquez, Patricia",
+      "provincia": "Buenos Aires",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3038",
+      "nombre": "Vega, Yolanda",
+      "provincia": "Salta",
+      "bloque": "Argentina Federal",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3039",
+      "nombre": "Santillan Juarez Brahim, Juliana",
+      "provincia": "Buenos Aires",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3040",
+      "nombre": "Peluc, Jose",
+      "provincia": "San Juan",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3041",
+      "nombre": "Diez, Romina",
+      "provincia": "Santa Fe",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3042",
+      "nombre": "Bornoroni, Gabriel",
+      "provincia": "Córdoba",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3043",
+      "nombre": "Giudici, Silvana",
+      "provincia": "CABA",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3044",
+      "nombre": "Campero, Mariano",
+      "provincia": "Tucumán",
+      "bloque": "Cambia Tucumán",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3045",
+      "nombre": "Monzon, Roxana",
+      "provincia": "Buenos Aires",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3046",
+      "nombre": "Morchio, Francisco",
+      "provincia": "Entre Ríos",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3047",
+      "nombre": "Araujo Hernandez, Jorge Neri",
+      "provincia": "Tierra del Fuego",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3048",
+      "nombre": "Bongiovanni, Alejandro",
+      "provincia": "Santa Fe",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3049",
+      "nombre": "Ardohain, Martin",
+      "provincia": "La Pampa",
+      "bloque": "Pro",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3050",
+      "nombre": "Picon Martinez, Nancy Viviana",
+      "provincia": "San Juan",
+      "bloque": "Produccion y Trabajo",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3051",
+      "nombre": "Picat, Luis Albino",
+      "provincia": "Córdoba",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3052",
+      "nombre": "Avila, Fernanda",
+      "provincia": "Catamarca",
+      "bloque": "Elijo Catamarca",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3053",
+      "nombre": "Glinski, Jose",
+      "provincia": "Chubut",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3054",
+      "nombre": "Selva, Sabrina",
+      "provincia": "Buenos Aires",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3055",
+      "nombre": "Gonzalez, Gerardo Gustavo",
+      "provincia": "Formosa",
+      "bloque": "Argentina Federal",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3056",
+      "nombre": "Molle, Matias",
+      "provincia": "Buenos Aires",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3057",
+      "nombre": "Fernandez Molero, Daiana",
+      "provincia": "CABA",
+      "bloque": "Pro",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3058",
+      "nombre": "Avico, Belen",
+      "provincia": "Córdoba",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3059",
+      "nombre": "Arrieta, Lourdes Micaela",
+      "provincia": "Mendoza",
+      "bloque": "Provincias Unidas",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3061",
+      "nombre": "Pagano, Marcela Marina",
+      "provincia": "Buenos Aires",
+      "bloque": "Coherencia",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3062",
+      "nombre": "Gomez, Jose",
+      "provincia": "Santiago del Estero",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3064",
+      "nombre": "Benegas Lynch, Bertie",
+      "provincia": "Buenos Aires",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3065",
+      "nombre": "Santurio, Santiago",
+      "provincia": "Buenos Aires",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3068",
+      "nombre": "Juliano, Pablo",
+      "provincia": "Buenos Aires",
+      "bloque": "Provincias Unidas",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3069",
+      "nombre": "Ponce, Maria Celeste",
+      "provincia": "Córdoba",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3070",
+      "nombre": "Llano, Mercedes",
+      "provincia": "Mendoza",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3071",
+      "nombre": "Mayoraz, Nicolas",
+      "provincia": "Santa Fe",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3072",
+      "nombre": "Correa Llano, Facundo",
+      "provincia": "Mendoza",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3073",
+      "nombre": "Zago, Oscar",
+      "provincia": "CABA",
+      "bloque": "Mid - Movimiento de Integración y Desarrollo",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3074",
+      "nombre": "Giuliano, Diego A.",
+      "provincia": "Santa Fe",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3075",
+      "nombre": "Macyszyn, Lorena",
+      "provincia": "Buenos Aires",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3076",
+      "nombre": "Noblega, Sebastian",
+      "provincia": "Catamarca",
+      "bloque": "Elijo Catamarca",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3077",
+      "nombre": "Zulli, Christian Alejandro",
+      "provincia": "Corrientes",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3078",
+      "nombre": "Potenza, Luciana",
+      "provincia": "Buenos Aires",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3079",
+      "nombre": "Bianchetti, Emmanuel",
+      "provincia": "Misiones",
+      "bloque": "Pro",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3080",
+      "nombre": "Capozzi, Sergio Eduardo",
+      "provincia": "Río Negro",
+      "bloque": "Provincias Unidas",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3081",
+      "nombre": "Manrique, Mario",
+      "provincia": "Buenos Aires",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3082",
+      "nombre": "Pokoik, Lorena",
+      "provincia": "CABA",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3083",
+      "nombre": "Todero, Pablo",
+      "provincia": "Neuquén",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3084",
+      "nombre": "Lemoine, Lilia",
+      "provincia": "Buenos Aires",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3085",
+      "nombre": "Chica, Jorge",
+      "provincia": "San Juan",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3086",
+      "nombre": "Yeza, Martin",
+      "provincia": "Buenos Aires",
+      "bloque": "Pro",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3087",
+      "nombre": "Freites, Andrea",
+      "provincia": "Tierra del Fuego",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3088",
+      "nombre": "Bonacci, Rocio",
+      "provincia": "Santa Fe",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3089",
+      "nombre": "Falcone, Eduardo",
+      "provincia": "Buenos Aires",
+      "bloque": "Mid - Movimiento de Integración y Desarrollo",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3090",
+      "nombre": "Carignano, Florencia",
+      "provincia": "Santa Fe",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3091",
+      "nombre": "Villaverde, Lorena",
+      "provincia": "Río Negro",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3092",
+      "nombre": "Ibañez, Maria Cecilia",
+      "provincia": "Córdoba",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3093",
+      "nombre": "Campitelli, Celia",
+      "provincia": "Santiago del Estero",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3094",
+      "nombre": "Avila, Jorge Antonio",
+      "provincia": "Chubut",
+      "bloque": "Provincias Unidas",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3095",
+      "nombre": "Montenegro, Guillermo",
+      "provincia": "Buenos Aires",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3097",
+      "nombre": "Quintar, Manuel",
+      "provincia": "Jujuy",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3098",
+      "nombre": "Huesen, Gerardo",
+      "provincia": "Tucumán",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3099",
+      "nombre": "Garrido, Jose Luis",
+      "provincia": "Santa Cruz",
+      "bloque": "Por Santa Cruz",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3100",
+      "nombre": "Outes, Pablo",
+      "provincia": "Salta",
+      "bloque": "Argentina Federal",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3101",
+      "nombre": "De Sensi, Maria Florencia",
+      "provincia": "Buenos Aires",
+      "bloque": "Pro",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3102",
+      "nombre": "Treffinger, Cesar",
+      "provincia": "Chubut",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3103",
+      "nombre": "Moreno Ovalle, Julio",
+      "provincia": "Salta",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3105",
+      "nombre": "Pauli, Santiago",
+      "provincia": "Tierra del Fuego",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3106",
+      "nombre": "Garcia, Carlos",
+      "provincia": "Chaco",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3107",
+      "nombre": "Menem, Martin",
+      "provincia": "La Rioja",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3108",
+      "nombre": "Paulon, Esteban",
+      "provincia": "Santa Fe",
+      "bloque": "Provincias Unidas",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3109",
+      "nombre": "Torres, Alejandra",
+      "provincia": "Córdoba",
+      "bloque": "Provincias Unidas",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3110",
+      "nombre": "Razzini, Veronica",
+      "provincia": "Santa Fe",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3111",
+      "nombre": "Benedit, Beltran",
+      "provincia": "Entre Ríos",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3139",
+      "nombre": "Ferreyra, Alida",
+      "provincia": "CABA",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3140",
+      "nombre": "Ali, Ernesto Pipi",
+      "provincia": "San Luis",
+      "bloque": "Primero San Luis",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3142",
+      "nombre": "Tournier, Jose Federico",
+      "provincia": "Corrientes",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3148",
+      "nombre": "Sanchez Wrba, Javier",
+      "provincia": "Buenos Aires",
+      "bloque": "Pro",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3157",
+      "nombre": "Andreussi, Barbara",
+      "provincia": "Jujuy",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3158",
+      "nombre": "Palladino, Claudia Maria",
+      "provincia": "Catamarca",
+      "bloque": "Unión por la Patria",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3159",
+      "nombre": "Ravera, Valentina",
+      "provincia": "Santa Fe",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3160",
+      "nombre": "Pellegrini, Agustin",
+      "provincia": "Santa Fe",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3161",
+      "nombre": "Longo, Johanna Sabrina",
+      "provincia": "Buenos Aires",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3162",
+      "nombre": "Molinuevo, Soledad",
+      "provincia": "Tucumán",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3163",
+      "nombre": "Soldano, Laura",
+      "provincia": "Córdoba",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3164",
+      "nombre": "Carrancio, Alejandro",
+      "provincia": "Buenos Aires",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3165",
+      "nombre": "Humenuk, Gladys",
+      "provincia": "Buenos Aires",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3166",
+      "nombre": "Aguero, Guillermo Cesar",
+      "provincia": "Chaco",
+      "bloque": "Ucr",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3167",
+      "nombre": "Roberto, Santiago Luis",
+      "provincia": "CABA",
+      "bloque": "Unión por la Patria",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3168",
+      "nombre": "Lopez Pasquali, Cecilia",
+      "provincia": "Santiago del Estero",
+      "bloque": "Unión por la Patria",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3169",
+      "nombre": "Giampieri, Antonela",
+      "provincia": "CABA",
+      "bloque": "Pro",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3170",
+      "nombre": "Gonzalez Estevarena, Maria Luisa",
+      "provincia": "Buenos Aires",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3171",
+      "nombre": "Almena, Carlos Alberto",
+      "provincia": "San Luis",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3172",
+      "nombre": "Lluch, Enrique",
+      "provincia": "Córdoba",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3173",
+      "nombre": "Velazquez, M. Elena",
+      "provincia": "Buenos Aires",
+      "bloque": "Unión por la Patria",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3174",
+      "nombre": "Campora, Lucia",
+      "provincia": "CABA",
+      "bloque": "Unión por la Patria",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3175",
+      "nombre": "Reichardt, Karen",
+      "provincia": "Buenos Aires",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3176",
+      "nombre": "Ferran, Abelardo",
+      "provincia": "La Pampa",
+      "bloque": "Unión por la Patria",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3177",
+      "nombre": "Niveyro, Miriam",
+      "provincia": "Buenos Aires",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3178",
+      "nombre": "Alvarez, Claudio",
+      "provincia": "San Luis",
+      "bloque": "Argentina Federal",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3179",
+      "nombre": "Vera, Andrea Fernanda",
+      "provincia": "Buenos Aires",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3180",
+      "nombre": "Trotta, Nicolas Alfredo",
+      "provincia": "Buenos Aires",
+      "bloque": "Unión por la Patria",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3181",
+      "nombre": "Pareja, Sebastian",
+      "provincia": "Buenos Aires",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3182",
+      "nombre": "Zigaran, Maria Ines",
+      "provincia": "Jujuy",
+      "bloque": "Provincias Unidas",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3183",
+      "nombre": "Borgatta, Alejandrina",
+      "provincia": "Santa Fe",
+      "bloque": "Unión por la Patria",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3184",
+      "nombre": "Torres, Ruben Dario",
+      "provincia": "Buenos Aires",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3185",
+      "nombre": "Andino, Cristian",
+      "provincia": "San Juan",
+      "bloque": "Unión por la Patria",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3186",
+      "nombre": "Gonzalez, Diogenes Ignacio",
+      "provincia": "Corrientes",
+      "bloque": "Ucr",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3187",
+      "nombre": "Montenegro, Juan Pablo",
+      "provincia": "Santa Fe",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3188",
+      "nombre": "Flores, Maria Gabriela",
+      "provincia": "Salta",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3189",
+      "nombre": "Leone, Andres",
+      "provincia": "CABA",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3190",
+      "nombre": "Bruno, Eliana",
+      "provincia": "Salta",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3191",
+      "nombre": "Mukdise, Jorge",
+      "provincia": "Santiago del Estero",
+      "bloque": "Unión por la Patria",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3192",
+      "nombre": "Grabois, Juan",
+      "provincia": "Buenos Aires",
+      "bloque": "Unión por la Patria",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3193",
+      "nombre": "Dolce, Sergio",
+      "provincia": "Chaco",
+      "bloque": "Unión por la Patria",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3194",
+      "nombre": "Diaz, Fernanda",
+      "provincia": "Buenos Aires",
+      "bloque": "Unión por la Patria",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3195",
+      "nombre": "Schneider, Dario",
+      "provincia": "Entre Ríos",
+      "bloque": "Ucr",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3196",
+      "nombre": "Maureira, Karina",
+      "provincia": "Neuquén",
+      "bloque": "La Neuquinidad",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3197",
+      "nombre": "Noguera, Javier",
+      "provincia": "Tucumán",
+      "bloque": "Independencia",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3198",
+      "nombre": "Campo, Julieta Marisol",
+      "provincia": "Chaco",
+      "bloque": "Unión por la Patria",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3199",
+      "nombre": "Galmarini, Sebastian",
+      "provincia": "Buenos Aires",
+      "bloque": "Unión por la Patria",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3200",
+      "nombre": "Gonzales, Alfredo",
+      "provincia": "Jujuy",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3201",
+      "nombre": "Becerra, Monica",
+      "provincia": "San Luis",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3202",
+      "nombre": "Brizuela, Adrian",
+      "provincia": "Catamarca",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3203",
+      "nombre": "Ojeda, Joaquin",
+      "provincia": "Buenos Aires",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3204",
+      "nombre": "Herrera Ahuad, Oscar A.",
+      "provincia": "Misiones",
+      "bloque": "Argentina Federal",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3205",
+      "nombre": "Lanesan Sancho, Moira",
+      "provincia": "Santa Cruz",
+      "bloque": "Unión por la Patria",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3206",
+      "nombre": "Mango, Marcelo",
+      "provincia": "Río Negro",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3207",
+      "nombre": "Gruber, Maura",
+      "provincia": "Misiones",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3208",
+      "nombre": "Fernandez, Jorge",
+      "provincia": "San Luis",
+      "bloque": "Primero San Luis",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3209",
+      "nombre": "Basualdo, Carolina",
+      "provincia": "Córdoba",
+      "bloque": "Provincias Unidas",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3210",
+      "nombre": "Hartfield, Diego",
+      "provincia": "Misiones",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3211",
+      "nombre": "Goitia, Rosario",
+      "provincia": "Chaco",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3212",
+      "nombre": "Felix, Emir",
+      "provincia": "Mendoza",
+      "bloque": "Unión por la Patria",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3213",
+      "nombre": "Tomassoni, Yamile",
+      "provincia": "Santa Fe",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3214",
+      "nombre": "Visconti, Gino",
+      "provincia": "La Rioja",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3215",
+      "nombre": "Frias, Maira",
+      "provincia": "Chubut",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3216",
+      "nombre": "Serquis, Adriana Cristina",
+      "provincia": "Río Negro",
+      "bloque": "Unión por la Patria",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3217",
+      "nombre": "Gallardo, Maria Virginia",
+      "provincia": "Corrientes",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3218",
+      "nombre": "Michel, Guillermo",
+      "provincia": "Entre Ríos",
+      "bloque": "Unión por la Patria",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3219",
+      "nombre": "Farias, Pablo",
+      "provincia": "Santa Fe",
+      "bloque": "Provincias Unidas",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3220",
+      "nombre": "Miño, Fernanda",
+      "provincia": "Buenos Aires",
+      "bloque": "Unión por la Patria",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3221",
+      "nombre": "Luque, Juan Pablo",
+      "provincia": "Chubut",
+      "bloque": "Unión por la Patria",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3222",
+      "nombre": "Tepp, Caren",
+      "provincia": "Santa Fe",
+      "bloque": "Unión por la Patria",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3223",
+      "nombre": "Barbur, Marcelo",
+      "provincia": "Santiago del Estero",
+      "bloque": "Unión por la Patria",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3224",
+      "nombre": "Marclay, Marianela",
+      "provincia": "Entre Ríos",
+      "bloque": "Unión por la Patria",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3225",
+      "nombre": "Castelnuovo, Giselle",
+      "provincia": "Buenos Aires",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3226",
+      "nombre": "Andrade, Javier",
+      "provincia": "CABA",
+      "bloque": "Unión por la Patria",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3227",
+      "nombre": "Tita, Paulo Agustin",
+      "provincia": "Tierra del Fuego",
+      "bloque": "Unión por la Patria",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3228",
+      "nombre": "Petrovich, Maria Lorena",
+      "provincia": "Buenos Aires",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3229",
+      "nombre": "Riesco, Gaston",
+      "provincia": "Neuquén",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3230",
+      "nombre": "Figliuolo, Sergio",
+      "provincia": "Buenos Aires",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3231",
+      "nombre": "Laumann, Andres Ariel",
+      "provincia": "Entre Ríos",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3232",
+      "nombre": "Holzman, Patricia",
+      "provincia": "CABA",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3233",
+      "nombre": "Rodriguez, Miguel",
+      "provincia": "Tierra del Fuego",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3235",
+      "nombre": "Roca, Gonzalo",
+      "provincia": "Córdoba",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3236",
+      "nombre": "Monguillot, Fernando",
+      "provincia": "Catamarca",
+      "bloque": "Elijo Catamarca",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3237",
+      "nombre": "Hadad, Raul",
+      "provincia": "Corrientes",
+      "bloque": "Unión por la Patria",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3238",
+      "nombre": "Salzmann, Marina Dorotea",
+      "provincia": "Buenos Aires",
+      "bloque": "Unión por la Patria",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3239",
+      "nombre": "Urien, Hernan",
+      "provincia": "Buenos Aires",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3240",
+      "nombre": "Biella, Bernardo",
+      "provincia": "Salta",
+      "bloque": "Argentina Federal",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3241",
+      "nombre": "Moyano, Hugo Antonio",
+      "provincia": "Buenos Aires",
+      "bloque": "Unión por la Patria",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3243",
+      "nombre": "Jaime Quiroga, Carlos Gustavo",
+      "provincia": "San Juan",
+      "bloque": "Produccion y Trabajo",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3244",
+      "nombre": "Molina, Juan Carlos",
+      "provincia": "Santa Cruz",
+      "bloque": "Unión por la Patria",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3245",
+      "nombre": "Mondaca, Soledad",
+      "provincia": "Neuquén",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3246",
+      "nombre": "Metral Asensio, Julieta",
+      "provincia": "Mendoza",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3247",
+      "nombre": "Guzman, Jairo",
+      "provincia": "Santa Cruz",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3248",
+      "nombre": "Garcia, Alvaro",
+      "provincia": "Buenos Aires",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3249",
+      "nombre": "Pelli, Federico Agustin",
+      "provincia": "Tucumán",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3250",
+      "nombre": "Patiño Brizuela, Marcos",
+      "provincia": "Córdoba",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3251",
+      "nombre": "Muñoz, Gabriela Luciana",
+      "provincia": "Neuquén",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3252",
+      "nombre": "Fargosi, Alejandro",
+      "provincia": "CABA",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3253",
+      "nombre": "De Andreis, Fernando",
+      "provincia": "CABA",
+      "bloque": "Pro",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3254",
+      "nombre": "Chiconi, Abel",
+      "provincia": "San Juan",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "HCDN3268",
+      "nombre": "Basualdo, Atilio",
+      "provincia": "Formosa",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    }
+  ],
+  "senadores": [
+    {
+      "id": "546",
+      "nombre": "Abad, Maximiliano",
+      "provincia": "Buenos Aires",
+      "bloque": "UCR - Unión Cívica Radical",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "564",
+      "nombre": "Abdala, Bartolomé Esteban",
+      "provincia": "San Luis",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "583",
+      "nombre": "Almeida, Romina María",
+      "provincia": "Entre Ríos",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2031-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "522",
+      "nombre": "Alvarez Rivero, Carmen",
+      "provincia": "Córdoba",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "519",
+      "nombre": "Andrada, Guillermo Eduardo",
+      "provincia": "Catamarca",
+      "bloque": "Convicción Federal",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "558",
+      "nombre": "Arce, Carlos Omar",
+      "provincia": "Misiones",
+      "bloque": "Movimiento por Misiones",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "565",
+      "nombre": "Arrascaeta, Ivanna Marcela",
+      "provincia": "San Luis",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "552",
+      "nombre": "Atauche, Ezequiel",
+      "provincia": "Jujuy",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "541",
+      "nombre": "Avila, Beatriz Luisa",
+      "provincia": "Tucumán",
+      "bloque": "Independencia",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "584",
+      "nombre": "Bahl, Adán Humberto",
+      "provincia": "Entre Ríos",
+      "bloque": "Justicialista",
+      "finApi": "2031-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "553",
+      "nombre": "Bedia, Vilma Facunda",
+      "provincia": "Jujuy",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "582",
+      "nombre": "Benegas Lynch, Joaquín Alberto",
+      "provincia": "Entre Ríos",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2031-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "532",
+      "nombre": "Bensusán, Daniel Pablo",
+      "provincia": "La Pampa",
+      "bloque": "Justicialista",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "580",
+      "nombre": "Bullrich, Patricia",
+      "provincia": "CABA",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2031-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "285",
+      "nombre": "Capitanich, Jorge Milton",
+      "provincia": "Chaco",
+      "bloque": "Justicialista",
+      "finApi": "2031-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "567",
+      "nombre": "Carambia, José María",
+      "provincia": "Santa Cruz",
+      "bloque": "Movere Santa Cruz",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "586",
+      "nombre": "Cervi, Mario Pablo",
+      "provincia": "Neuquén",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2031-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "398",
+      "nombre": "Corpacci, Lucía Benigna",
+      "provincia": "Catamarca",
+      "bloque": "Justicialista",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "587",
+      "nombre": "Corroza, Julieta",
+      "provincia": "Neuquén",
+      "bloque": "La Neuquinidad",
+      "finApi": "2031-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "595",
+      "nombre": "Coto, Agustín Pedro",
+      "provincia": "Tierra del Fuego",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2031-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "570",
+      "nombre": "Cristina, Andrea Marcela",
+      "provincia": "Chubut",
+      "bloque": "Frente Pro",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "545",
+      "nombre": "De Pedro, Eduardo Enrique",
+      "provincia": "Buenos Aires",
+      "bloque": "Justicialista",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "517",
+      "nombre": "Di Tullio, Juliana",
+      "provincia": "Buenos Aires",
+      "bloque": "Justicialista",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "461",
+      "nombre": "Espínola, Carlos Mauricio",
+      "provincia": "Corrientes",
+      "bloque": "Provincias Unidas",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "520",
+      "nombre": "Fama, Flavio Sergio",
+      "provincia": "Catamarca",
+      "bloque": "UCR - Unión Cívica Radical",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "468",
+      "nombre": "Fernández Sagasti, Anabel",
+      "provincia": "Mendoza",
+      "bloque": "Justicialista",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "590",
+      "nombre": "Fullone, Enzo Paolo",
+      "provincia": "Río Negro",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2031-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "568",
+      "nombre": "Gadano, Natalia Elena",
+      "provincia": "Santa Cruz",
+      "bloque": "Movere Santa Cruz",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "573",
+      "nombre": "Galaretto, Eduardo Horacio",
+      "provincia": "Santa Fe",
+      "bloque": "UCR - Unión Cívica Radical",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "562",
+      "nombre": "Giménez Navarro, María Celeste",
+      "provincia": "San Juan",
+      "bloque": "Justicialista",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "578",
+      "nombre": "Godoy, Juan Cruz",
+      "provincia": "Chaco",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2031-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "560",
+      "nombre": "Goerling Lara, Enrique Martín",
+      "provincia": "Misiones",
+      "bloque": "Frente Pro",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "477",
+      "nombre": "González, María Teresa Margarita",
+      "provincia": "Formosa",
+      "bloque": "Justicialista",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "592",
+      "nombre": "Guzmán Coraita, Gonzalo",
+      "provincia": "Salta",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2031-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "531",
+      "nombre": "Huala, María Victoria",
+      "provincia": "La Pampa",
+      "bloque": "Frente Pro",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "400",
+      "nombre": "Juez, Luis Alfredo",
+      "provincia": "Córdoba",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "534",
+      "nombre": "Juri, Mariana",
+      "provincia": "Mendoza",
+      "bloque": "UCR - Unión Cívica Radical",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "366",
+      "nombre": "Kirchner, Alicia Margarita Antonia",
+      "provincia": "Santa Cruz",
+      "bloque": "Justicialista",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "530",
+      "nombre": "Kroneberger, Daniel Ricardo",
+      "provincia": "La Pampa",
+      "bloque": "UCR - Unión Cívica Radical",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "538",
+      "nombre": "Lewandowski, Marcelo Néstor",
+      "provincia": "Santa Fe",
+      "bloque": "Justicialista",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "529",
+      "nombre": "Linares, Carlos Alberto",
+      "provincia": "Chubut",
+      "bloque": "Justicialista",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "536",
+      "nombre": "Losada, Carolina",
+      "provincia": "Santa Fe",
+      "bloque": "UCR - Unión Cívica Radical",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "574",
+      "nombre": "López, Cándida Cristina",
+      "provincia": "Tierra del Fuego",
+      "bloque": "Justicialista",
+      "finApi": "2031-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "555",
+      "nombre": "López, María Florencia",
+      "provincia": "La Rioja",
+      "bloque": "Justicialista",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "576",
+      "nombre": "Manzur, Juan Luis",
+      "provincia": "Tucumán",
+      "bloque": "Justicialista",
+      "finApi": "2029-12-09",
+      "renueva": true,
+      "discrepancia": true
+    },
+    {
+      "id": "589",
+      "nombre": "Marks, Ana Inés",
+      "provincia": "Río Negro",
+      "bloque": "Justicialista",
+      "finApi": "2031-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "294",
+      "nombre": "Mayans, José Miguel Ángel",
+      "provincia": "Formosa",
+      "bloque": "Justicialista",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "540",
+      "nombre": "Mendoza, Sandra Mariela",
+      "provincia": "Tucumán",
+      "bloque": "Convicción Federal",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "554",
+      "nombre": "Moises, María Carolina",
+      "provincia": "Jujuy",
+      "bloque": "Convicción Federal",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "596",
+      "nombre": "Monte de Oca, María Belén",
+      "provincia": "Tierra del Fuego",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2031-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "581",
+      "nombre": "Monteverde, Agustín Aníbal",
+      "provincia": "CABA",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2031-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "594",
+      "nombre": "Moreno, Elia Esther del Carmen",
+      "provincia": "Santiago del Estero",
+      "bloque": "Frente Cívico por Santiago",
+      "finApi": "2031-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "585",
+      "nombre": "Márquez, Nadia Judith",
+      "provincia": "Neuquén",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2031-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "510",
+      "nombre": "Neder, José Emilio",
+      "provincia": "Santiago del Estero",
+      "bloque": "Justicialista",
+      "finApi": "2031-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "563",
+      "nombre": "Olivera Lucero, Bruno Antonio",
+      "provincia": "San Juan",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "591",
+      "nombre": "Orozco, María Emilia",
+      "provincia": "Salta",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2031-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "551",
+      "nombre": "Paoltroni, Francisco Manuel",
+      "provincia": "Formosa",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "498",
+      "nombre": "Recalde, Mariano",
+      "provincia": "CABA",
+      "bloque": "Justicialista",
+      "finApi": "2031-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "556",
+      "nombre": "Rejal, Jesús Fernando",
+      "provincia": "La Rioja",
+      "bloque": "Justicia Social Federal",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "559",
+      "nombre": "Rojas Decut, Sonia Elizabeth",
+      "provincia": "Misiones",
+      "bloque": "Movimiento por Misiones",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "593",
+      "nombre": "Royon, Flavia Gabriela",
+      "provincia": "Salta",
+      "bloque": "Primero los Salteños",
+      "finApi": "2031-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "566",
+      "nombre": "Salino, Fernando Aldo",
+      "provincia": "San Luis",
+      "bloque": "Justicia Social Federal",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "579",
+      "nombre": "Schneider, Silvana Lorena",
+      "provincia": "Chaco",
+      "bloque": "UCR - Unión Cívica Radical",
+      "finApi": "2031-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "588",
+      "nombre": "Soria, Martin Ignacio",
+      "provincia": "Río Negro",
+      "bloque": "Justicialista",
+      "finApi": "2031-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "571",
+      "nombre": "Suárez, Rodolfo Alejandro",
+      "provincia": "Mendoza",
+      "bloque": "UCR - Unión Cívica Radical",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "528",
+      "nombre": "Terenzi, Edith Elizabeth",
+      "provincia": "Chubut",
+      "bloque": "Despierta Chubut",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "561",
+      "nombre": "Uñac, Sergio Mauricio",
+      "provincia": "San Juan",
+      "bloque": "Justicialista",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "525",
+      "nombre": "Valenzuela, Mercedes Gabriela",
+      "provincia": "Corrientes",
+      "bloque": "UCR - Unión Cívica Radical",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "523",
+      "nombre": "Vigo, Alejandra María",
+      "provincia": "Córdoba",
+      "bloque": "Provincias Unidas",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "524",
+      "nombre": "Vischi, Eduardo Alejandro",
+      "provincia": "Corrientes",
+      "bloque": "UCR - Unión Cívica Radical",
+      "finApi": "2027-12-09",
+      "renueva": true,
+      "discrepancia": false
+    },
+    {
+      "id": "450",
+      "nombre": "Zamora, Gerardo",
+      "provincia": "Santiago del Estero",
+      "bloque": "Frente Cívico por Santiago",
+      "finApi": "2031-12-09",
+      "renueva": false,
+      "discrepancia": false
+    },
+    {
+      "id": "597",
+      "nombre": "López, Claudia Cecilia",
+      "provincia": "La Rioja",
+      "bloque": "La Libertad Avanza",
+      "finApi": "2029-12-09",
+      "renueva": false,
+      "discrepancia": false
+    }
+  ]
+}

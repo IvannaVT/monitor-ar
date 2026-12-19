@@ -132,14 +132,14 @@ img{max-width:100%}
 .sem-det .k{color:var(--fg-dim);font-size:10px;text-transform:uppercase;letter-spacing:.4px;margin-right:4px}
 .cm-leg{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:11.5px;margin:2px 0 8px}.cm-leg span{color:var(--fg)}.cm-leg b,.cm-c b{color:var(--ic)}
 .cm{display:grid;gap:0;border:1px solid var(--border);border-radius:8px;overflow:hidden;overflow-x:auto}
-.cm-row{display:grid;grid-template-columns:minmax(104px,1.3fr) repeat(5,minmax(54px,1fr));border-bottom:1px solid var(--border)}.cm-row:last-child{border-bottom:0}
+.cm-row{display:grid;grid-template-columns:minmax(104px,1.3fr) repeat(6,minmax(54px,1fr));border-bottom:1px solid var(--border)}.cm-row:last-child{border-bottom:0}
 .cm-head{background:color-mix(in srgb,var(--fg-dim) 10%,transparent)}.cm-h{font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:.4px;color:var(--fg-dim);padding:6px 4px;text-align:center}
 .cm-n{padding:8px 8px;display:flex;flex-direction:column;gap:1px;justify-content:center;min-width:0}.cm-n b{font-size:12.5px;line-height:1.2;overflow-wrap:anywhere}.cm-n small{font-size:10px;color:var(--fg-dim)}
 .cm-c{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;padding:7px 2px;border:0;border-left:1px solid var(--border);background:none;color:var(--fg);font:inherit;font-size:10.5px;cursor:pointer;min-height:44px}
 .cm-c b{font-size:14px;line-height:1}.cm-c:hover,.cm-c.on{background:color-mix(in srgb,var(--ic) 16%,transparent)}.cm-c.on{box-shadow:inset 0 0 0 2px var(--ic)}
 .cm-v{border-left:1px solid var(--border);color:var(--fg-dim);cursor:default;align-items:center;justify-content:center;display:flex;font-size:12px}
 .cm-det{margin:8px 0 6px;padding:10px 12px;border:1px solid var(--border);border-radius:8px;font-size:12px;line-height:1.55;color:var(--fg)}
-@media(max-width:700px){.cm-row{grid-template-columns:minmax(96px,1.4fr) repeat(5,minmax(48px,1fr))}.cm-c{font-size:10px}}
+@media(max-width:700px){.cm-row{grid-template-columns:minmax(96px,1.4fr) repeat(6,minmax(48px,1fr))}.cm-c{font-size:10px}}
 .cb-ax{display:grid;grid-template-columns:minmax(150px,230px) 1fr;gap:0 14px;margin:0}.cb-ax:before{content:''}.cb-axt{position:relative;height:16px;margin-left:42px;margin-right:82px}.cb-axt i{position:absolute;transform:translateX(-50%);font-style:normal;font-size:10px;color:var(--fg-dim);white-space:nowrap}.cb-axt i:first-child{transform:none}
 .cb-sub{font-size:12px;font-weight:700;margin:10px 0 2px}.cb-lnk{background:none;border:0;color:var(--accent);font:inherit;font-size:12.5px;cursor:pointer;padding:6px 0;min-height:36px}
 .cb-tabs{display:inline-flex;border:1px solid var(--border);border-radius:8px;overflow:hidden;margin:2px 0 6px}.cb-tabs button{background:none;border:0;color:var(--fg-dim);font:inherit;font-size:13px;font-weight:600;padding:9px 18px;min-height:44px;cursor:pointer}.cb-tabs button[aria-selected=true]{background:color-mix(in srgb,var(--accent) 22%,transparent);color:var(--fg)}.cb-tabs button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
@@ -343,14 +343,64 @@ footer a{color:var(--accent)}
 .lk-nota{margin-bottom:14px}
 .det-txt{margin:4px 0 14px}
 .det-txt>summary::-webkit-details-marker{display:none}
+.imagen-nav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}.imagen-nav button,.imagen-volver{font:inherit;font-size:12px;color:var(--accent);background:var(--surface);border:1px solid var(--border);border-radius:7px;padding:8px 11px;cursor:pointer;min-height:44px}.imagen-nav button:hover,.imagen-volver:hover{border-color:var(--accent)}.imagen-nav button:focus-visible,.imagen-volver:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 #tab-imagen .notas-horizontales{display:flex;flex-wrap:wrap;align-items:flex-start;gap:6px 24px;margin:4px 0 14px}
 #tab-imagen .notas-horizontales>.det-txt{margin:0;min-width:0;max-width:100%;flex:0 1 auto}
 #tab-imagen .notas-horizontales>.det-txt[open]{flex:1 1 280px}
 #tab-imagen .notas-horizontales>.det-txt>summary{max-width:100%;white-space:normal}
 #tab-imagen .notas-horizontales>.det-txt .source{margin:6px 0 0!important}
+
+#nav2027{font-weight:700;color:var(--accent)}
+.e27-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.e27-grid>.chart-wrap{min-width:0}
+.e27-numbers{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.e27-numbers .kpi{padding:10px}.e27-numbers .kpi-num{font-size:25px}
+.e27-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.e27-top h2{font-size:23px;line-height:1.3}.e27-status{font-size:12px;color:var(--fg-dim);margin:0 0 10px}
+.e27-nav{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:12px}
+.e27-nav button,.e27-district{font:inherit;font-size:12px;color:var(--fg);background:var(--surface);border:1px solid var(--border);border-radius:7px;padding:8px 11px;min-height:44px;cursor:pointer}
+.e27-nav button[aria-pressed=true],.e27-district.selected{border-color:var(--accent);color:var(--accent)}
+.e27-key{display:flex;gap:14px;flex-wrap:wrap;font-size:11px;color:var(--fg-dim);margin:8px 0 12px}
+.e27-key span:first-child{color:var(--accent)}.e27-key span:last-child{color:var(--c4)}
+.e27-row{display:grid;grid-template-columns:minmax(100px,1.2fr) minmax(40px,1fr) auto;align-items:center;gap:7px;margin:7px 0;font-size:11px}
+.e27-label{overflow-wrap:anywhere}.e27-count{white-space:nowrap;font-variant-numeric:tabular-nums}
+.e27-track{height:12px;background:var(--bg);display:flex;border-radius:3px;overflow:hidden;border:1px solid var(--border)}
+.e27-keep{background:var(--accent)}.e27-renew{background:repeating-linear-gradient(135deg,var(--c4) 0 4px,var(--surface) 4px 6px)}
+.e27-territory{display:grid;grid-template-columns:repeat(auto-fit,minmax(136px,1fr));gap:6px;margin-top:12px}
+.e27-district{text-align:left;display:flex;flex-direction:column;justify-content:center}.e27-district span{color:var(--fg-dim)}
+.e27-map{height:310px;width:100%;display:block;margin:8px auto}.e27-map [role=button]{cursor:pointer;outline:none}.e27-map [role=button]:focus{stroke:var(--fg);stroke-width:2}
+@media(max-width:700px){.e27-grid{grid-template-columns:1fr}.e27-row{grid-template-columns:minmax(110px,1.2fr) minmax(40px,1fr) auto}}
+@media(max-width:420px){.header-tools{gap:2px}.site-header .site-nav-link{padding:0 4px;font-size:11px}.logo small{display:none}}
+.api-refresh{display:inline-flex;align-items:center;gap:5px;align-self:flex-start;flex:0 0 auto;min-height:32px;padding:4px 9px;border:1px solid var(--border);border-radius:5px;background:transparent;color:var(--fg-dim);font:500 11px 'IBM Plex Mono',monospace;cursor:pointer;white-space:nowrap}
+.api-refresh:hover,.api-refresh:focus-visible{border-color:var(--accent);color:var(--accent)}
+.api-refresh:disabled{opacity:.58;cursor:wait}
+.api-refresh[aria-busy=true] .api-icon{animation:api-spin 1s linear infinite}
+.api-icon{font-size:15px;line-height:1;display:inline-block}
+@keyframes api-spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.api-refresh[aria-busy=true] .api-icon{animation:none}}
+.api-header{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}
+.api-header>div{min-width:0;flex:1 1 200px}
+.api-status{font:11px 'IBM Plex Mono',monospace;color:var(--fg-dim);margin:4px 0 10px;overflow-wrap:anywhere}
+.api-modes{display:flex;gap:6px;flex-wrap:wrap;margin:4px 0 12px}
+.api-modes button{font:500 12px 'IBM Plex Sans',sans-serif;color:var(--fg-dim);border:1px solid var(--border);background:transparent;border-radius:6px;min-height:36px;padding:5px 10px;cursor:pointer}
+.api-modes button[aria-pressed=true]{color:var(--accent);border-color:var(--accent)}
+.api-mandates{display:flex;flex-wrap:wrap;gap:5px 15px;color:var(--fg-dim);font-size:11px;margin:8px 0}
+.api-mandates span{display:inline-flex;align-items:center;gap:5px}.api-mandates i{width:9px;height:9px;border-radius:2px;display:inline-block}
+.panel-end{display:flex;justify-content:flex-end;border-top:1px solid var(--border);margin:22px 0 4px;padding-top:6px}
+.back-top-ar{border:0;background:transparent;color:var(--accent);font:500 12px 'IBM Plex Sans',sans-serif;padding:8px 0 8px 12px;min-height:36px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.back-top-ar:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+/* Acceso persistente durante la lectura, sin ocupar espacio al inicio. */
+.back-top-float{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:max(20px,calc(env(safe-area-inset-bottom,0px) + 12px));z-index:90;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 12px;border:1px solid var(--border);border-radius:8px;background:var(--surface);color:var(--accent);font:500 12px 'IBM Plex Sans',sans-serif;box-shadow:0 3px 14px rgb(0 0 0 / 16%);cursor:pointer}
+.back-top-float[hidden]{display:none}
+.back-top-float:hover,.back-top-float:focus-visible{border-color:var(--accent)}
+.back-top-float:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.back-top-float .arrow{font-size:18px;line-height:1}
+@media(max-width:620px){.back-top-float{right:max(10px,env(safe-area-inset-right,0px));min-width:44px;padding:0 10px;font-size:11px}}
+
+
 </style>
 
-<header class="site-header">
+<header class="site-header" id="monitorTop" tabindex="-1">
   <div class="header-inner">
     <div class="logo">Monitor<span>AR</span><small id="corteGeneral">Cargando fecha de corte…</small></div>
     <div class="header-tools">
@@ -358,6 +408,7 @@ footer a{color:var(--accent)}
         <a class="site-nav-link" href="#caba" id="navCaba"><svg class="nav-lupa" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>CABA</a>
         <a class="site-nav-link" href="./monitor_leg.html"><span class="nl-l">Legis porteña</span><span class="nl-s">Legis</span></a>
         <a class="site-nav-link" href="./g20.html">G20</a>
+        <a class="site-nav-link" href="#2027" id="nav2027">2027</a>
 
       </nav>
       <button class="theme-btn" onclick="toggleTheme()" aria-label="Cambiar entre modo claro y oscuro" title="Claro / oscuro">◐</button>
@@ -373,7 +424,7 @@ footer a{color:var(--accent)}
 <nav class="nav-tabs">
   <div class="nav-inner">
     <button class="tab-btn active" data-tab="indicadores">Economía y confianza</button>
-    <button class="tab-btn" data-tab="imagen">Imagen y aprobación</button>
+    <button class="tab-btn" data-tab="imagen">Imagen y gestión</button>
     <button class="tab-btn" data-tab="sl">Conversación digital</button>
     <button class="tab-btn" data-tab="agenda">Preocupaciones</button>
     <button class="tab-btn" data-tab="semaforo">Señales clave</button>
@@ -384,6 +435,22 @@ footer a{color:var(--accent)}
 
 
 <main class="main-content">
+
+<section class="panel" id="tab-2027">
+  <div class="e27-top"><div><p class="sec">Elecciones nacionales</p><h2>2027 · Congreso y renovación de bancas</h2></div><button id="elec2027Refresh" type="button" class="api-refresh" title="Consultar las API de Diputados y Senado"><span class="api-icon" aria-hidden="true">↻</span> Actualizar API</button></div>
+  <p class="e27-status api-status" id="elec2027Status" role="status" aria-live="polite">Cargando composición de ambas cámaras…</p>
+  <nav class="e27-nav" id="elec2027Nav" aria-label="Elecciones 2027">
+    <button data-mode="panorama" aria-pressed="true">Panorama</button><button data-mode="diputados" aria-pressed="false">Diputados</button><button data-mode="senadores" aria-pressed="false">Senado</button><button data-mode="territorio" aria-pressed="false">Territorio</button><button onclick="abrirTab('voto')">Intención de voto ↗</button>
+  </nav>
+  <div id="elec2027Content"></div>
+  <details class="det-txt"><summary>Fuentes, calendario y metodología</summary>
+    <p class="source">Composición vigente: <a href="https://api.argentinadatos.com/v1/diputados/diputados" target="_blank" rel="noopener">API Diputados</a> · <a href="https://api.argentinadatos.com/v1/senado/senadores" target="_blank" rel="noopener">API Senado</a>. Fuente secundaria, contrastar con <a href="https://www.hcdn.gob.ar/diputados/" target="_blank" rel="noopener">HCDN</a> y <a href="https://www.senado.gob.ar/" target="_blank" rel="noopener">Senado</a>. Renovación legislativa de 2027, no pronóstico ni resultado. Consulta al abrir el módulo; actualización manual sin despliegue.</p>
+    <p class="source">† Juan Luis Manzur: la API registra fin 2029, pero <a href="https://www.senado.gob.ar/bundles/senadoadministrativo/pdf/informes/2023/1%20INFORME%20COMPLETO%202023.pdf#page=8" target="_blank" rel="noopener">el Senado acredita el reemplazo de Pablo Yedlin</a> y Tucumán renueva sus tres bancas en 2027. Se clasifica por distrito; se conserva el dato API sin modificación.</p>
+    <p class="source">Mapa IGN/Georef, vista recortada para lectura electoral; no representa la extensión territorial completa. <a href="https://apis.datos.gob.ar/georef/api/v2.0/provincias.geojson" target="_blank" rel="noopener">Geometrías oficiales</a>. Cronograma y resultados: ver <a href="https://www.electoral.gob.ar/" target="_blank" rel="noopener">Cámara Nacional Electoral</a>; aún no integrados como datos.</p>
+  </details>
+  <div class="panel-end"><button type="button" class="back-top-ar" onclick="volverArriba()">↑ Volver arriba</button></div>
+</section>
+
 
 <!-- ── TAB 1: INDICADORES ───────────────────── -->
 <section class="panel active" id="tab-indicadores">
@@ -418,6 +485,12 @@ footer a{color:var(--accent)}
       <p class="source" id="fuenteIPCBAacum"></p>
     </div>
   </div>
+  <div class="chart-wrap" id="resultadoFiscal">
+    <div class="chart-head api-header"><div><h3>Resultado fiscal nacional · base caja</h3><p>Sector Público Nacional No Financiero · desde diciembre 2023 · valores nominales</p></div><button type="button" class="api-refresh" id="fiscalApiRefresh" title="Actualizar resultado fiscal desde datos.gob.ar"><span class="api-icon" aria-hidden="true">↻</span> Actualizar API</button></div>
+    <p class="api-status" id="fiscalApiStatus" role="status" aria-live="polite">Cargando último corte validado…</p>
+    <div class="chart-box med"><canvas id="fiscalApiCanvas" role="img" aria-label="Resultado primario y financiero mensual del Sector Público Nacional No Financiero"></canvas></div>
+    <p class="source">Fuente: Secretaría de Hacienda, IMIG · <a href="https://datos.gob.ar/es/dataset/sspm-informe-mensual-ingresos-gastos-sector-publico-nacional-no-financiero-imig" target="_blank" rel="noopener">serie oficial</a> · <a href="https://dashboard.argentinadatos.com/gobierno" target="_blank" rel="noopener">referencia Gobierno</a>. API en millones de pesos corrientes; eje en billones (un millón de millones). No es ejecución CABA ni variación real.</p>
+  </div>
   <div class="chart-wrap">
     <div class="chart-head"><div><h3>Confianza del consumidor y en el Gobierno · Univ. Di Tella</h3><p><span id="rangoConfianza"></span> · ICC nacional y regional · ICG nacional</p></div></div>
     <p class="source" style="margin:8px 0 4px">Confianza del consumidor (ICC) · escala 0–100</p>
@@ -439,36 +512,99 @@ footer a{color:var(--accent)}
     <div class="upd-box" data-upd="indicadores"></div>
     <div class="evol-box" data-evol="indicadores"></div>
   </details>
+  <div class="chart-wrap" id="presidenciaHistorica">
+    <div class="chart-head api-header"><div><h3>Presidencia · ICG histórico por mandato</h3><p>Universidad Torcuato Di Tella · serie mensual nacional · escala 0–5</p></div><button type="button" class="api-refresh" id="icgApiRefresh" title="Actualizar serie y mandatos desde ArgentinaDatos"><span class="api-icon" aria-hidden="true">↻</span> Actualizar API</button></div>
+    <p class="api-status" id="icgApiStatus" role="status" aria-live="polite">Cargando último corte validado…</p>
+    <div class="api-modes" id="icgApiModes" role="group" aria-label="Lectura del ICG histórico"><button type="button" data-icg-mode="chrono" aria-pressed="true">Cronológico</button><button type="button" data-icg-mode="aligned" aria-pressed="false">Mandatos alineados</button></div>
+    <div class="chart-box tall"><canvas id="icgHistoricCanvas" role="img" aria-label="Índice de Confianza en el Gobierno histórico en escala de cero a cinco"></canvas></div>
+    <div id="icgMandateLegend" class="api-mandates"></div>
+    <p class="source">UTDT vía <a href="https://argentinadatos.com/docs/operations/get-politica-indices-confianza-gobierno" target="_blank" rel="noopener">API ICG</a> · <a href="https://argentinadatos.com/docs/operations/get-presidentes" target="_blank" rel="noopener">API mandatos</a> · <a href="https://dashboard.argentinadatos.com/gobierno/presidencia" target="_blank" rel="noopener">referencia Presidencia</a>. Complemento histórico separado del radar; no modifica las cifras de las bases. Las bandas asignan meses calendario completos, no fechas de campo; los meses de transición siguen visibles en la serie cronológica y no se alinean. Primer mes completo = 1; sin promedios ni imputaciones. Los tramos consecutivos de Néstor Kirchner de 2003 se representan como una gestión.</p>
+  </div>
+  <div class="panel-end"><button type="button" class="back-top-ar" onclick="volverArriba()">↑ Volver arriba</button></div>
 </section>
 
 <!-- ── TAB 2: VOTO ──────────────────────────── -->
 <section class="panel" id="tab-voto">
-  <p class="sec">Intención de voto presidencial, por consultora</p>
-
-  <!-- KPIs con Δ numérico -->
-  <div class="kpi-grid" style="grid-template-columns:repeat(auto-fit,minmax(160px,1fr))">
-    <div class="kpi">
-      <div class="kpi-label">LLA · última lectura</div>
-      <div class="kpi-num">33,6%</div>
-      <div class="kpi-meta"><span class="kpi-delta up">+2,1</span><span class="kpi-sub">vs lectura ant. · Synopsis</span></div>
+  <h2 class="sec" id="votoInicio" tabindex="-1">Intención de voto presidencial 2027</h2>
+  <nav class="imagen-nav" aria-label="Navegación de intención de voto">
+    <button type="button" onclick="irImagen('votoCandidatos')">Por candidato</button>
+    <button type="button" onclick="irImagen('votoBalotaje')">Balotaje</button>
+    <button type="button" onclick="irImagen('votoEspacio')">Por espacio</button>
+    <button type="button" onclick="irImagen('votoHistorico')">Histórico</button>
+    <button type="button" onclick="irImagen('votoContexto')">PASO y otras preguntas</button>
+    <button type="button" onclick="irImagen('votoFuentes')">Fuentes</button>
+  </nav>
+  <div class="notice">Cada cuadro identifica su consultora, pregunta y mes nominal del informe. Voto por espacio, primera vuelta y balotaje son preguntas distintas. No se promedian ni se completan categorías faltantes. Se muestran las categorías disponibles de cada pregunta.</div>
+  <h2 class="sec" id="votoCandidatos" tabindex="-1">Primera vuelta · voto por candidato</h2>
+  <div class="mosaic" id="votoCandidatosCards"></div>
+  <h2 class="sec" id="votoBalotaje" tabindex="-1">Segunda vuelta · Milei–Kicillof</h2>
+  <div class="mosaic" id="votoBalotajeCards"></div>
+  <h2 class="sec" id="votoEspacio" tabindex="-1">Voto por espacio político</h2>
+  <p class="source">Últimas mediciones disponibles de cada pregunta. El escenario por candidato de diciembre no reemplaza el voto por espacio de noviembre.</p>
+  <div class="mosaic" id="votoEspacioCards"></div>
+  <div class="chart-wrap"><div class="chart-head"><div><h3>Oficialismo y oposición · <span id="ofiopoMes"></span></h3><p>Suma de categorías publicadas; no equivale a una pregunta directa.</p></div></div><div id="ofiopoPanel"></div></div>
+  <details class="det-fin" id="votoHistorico" tabindex="-1"><summary>Series históricas de espacios y escenarios · febrero–noviembre 2026</summary>
+  <p class="source">Conservadas como antecedentes. Las categorías peronistas y los escenarios con nombres de candidatos no son equivalentes entre consultoras; no interpretar el conjunto como una serie común.</p>
+    <div class="mosaic">
+  <div class="chart-wrap">
+    <div class="chart-head">
+      <div><h3>LLA y candidaturas asociadas</h3><p><span data-rango="CONS.lla"></span> · por consultora · clic en leyenda para filtrar</p></div>
+      <span class="signal mix" data-nconsult="CONS.lla"></span>
     </div>
-    <div class="kpi">
-      <div class="kpi-label">PJ · última lectura</div>
-      <div class="kpi-num">32,7%</div>
-      <div class="kpi-meta"><span class="kpi-delta down">−3,0</span><span class="kpi-sub">vs lectura ant. · Synopsis</span></div>
-    </div>
-    <div class="kpi">
-      <div class="kpi-label">Consultoras activas</div>
-      <div class="kpi-num">5</div>
-      <div class="kpi-meta"><span class="kpi-sub">Series verificadas</span></div>
-    </div>
-    <div class="kpi">
-      <div class="kpi-label">Brecha LLA–PJ</div>
-      <div class="kpi-num">+0,9</div>
-      <div class="kpi-meta"><span class="kpi-sub">p.p. · Synopsis sep-26</span></div>
-    </div>
+    <div class="chart-box tall"><canvas id="chartLLA"></canvas></div>
+    <div class="legend" id="legendLLA"></div>
+    <p class="source">Series intra-consultora · no se promedian</p>
   </div>
-  <div id="pasoActores" class="chart-wrap" style="border-color:var(--accent)">
+  <div class="chart-wrap">
+    <div class="chart-head">
+      <div><h3>Categorías peronistas publicadas</h3><p><span data-rango="CONS.pj"></span> · por consultora · clic en leyenda para filtrar</p></div>
+      <span class="signal mix" data-nconsult="CONS.pj"></span>
+    </div>
+    <div class="chart-box tall"><canvas id="chartPJ"></canvas></div>
+    <div class="legend" id="legendPJ"></div>
+  </div>
+  <div class="chart-wrap">
+    <details class="det-tab"><summary><b>Última lectura histórica por consultora</b></summary>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Consultora</th><th>Período</th><th>LLA %</th><th>Categoría peronista %</th><th>Δ LLA entre cortes</th><th>Muestra</th><th>Método</th></tr></thead>
+        <tbody id="tableVoto"></tbody>
+      </table>
+    </div>
+  </details>
+  </div>
+
+</div>    <div class="hallazgo">
+      <div class="hallazgo-head">
+        <span class="hallazgo-dir h-mix">HALLAZGO HISTÓRICO</span>
+        <span class="hallazgo-src">Zuban Córdoba · Escenario I · oct-26</span>
+      </div>
+      <div class="hallazgo-txt">LLA <span data-cifra="voto_zuban_lla_oct">31,5%</span> / PJ <span data-cifra="voto_zuban_pj_oct">36,6%</span> en el Escenario I de Zuban (oct-26, n≈1.800, Mixto). PJ supera a LLA por <span data-cifra="voto_zuban_difer_oct">+5,1 pp</span> — diferencial mayor que en mediciones anteriores de la misma consultora (sep: LLA <span data-cifra="voto_zuban_lla_sep">30,1%</span> / PJ <span data-cifra="voto_zuban_pj_sep">34%</span>, brecha PJ <span data-cifra="voto_zuban_difer_sep">+3,9 pp</span>; variación mensual LLA <span data-cifra="voto_zuban_lla_delta">+1,4 pp vs Sep-26</span>; ago: LLA <span data-cifra="voto_zuban_lla_ago">28%</span> / PJ <span data-cifra="voto_zuban_pj_ago">31,3%</span>). Ambos espacios muestran crecimiento. Lectura intra-consultora; no generalizar al conjunto de encuestas.</div>
+    </div>
+</details>
+    <div class="chart-wrap">
+    <details class="det-tab"><summary><b>Isasi-Burdman ago-26 · Escenario presidencial 2027</b></summary>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Candidato</th><th>Esc. 1 %</th><th>Esc. 2 %</th></tr></thead>
+        <tbody>
+          <tr><td>Kicillof–De la Sota</td><td class="num">23</td><td class="num">23</td></tr>
+          <tr><td>Bregman–Del Caño</td><td class="num">8</td><td class="num">8</td></tr>
+          <tr><td>Villarruel–Pichetto</td><td class="num">4</td><td class="num">5</td></tr>
+          <tr><td>Schiaretti–Valdez</td><td class="num">3</td><td class="num">4</td></tr>
+          <tr><td>Peronismo no K</td><td class="num">5</td><td class="num">5</td></tr>
+          <tr><td>Otro / NS-NC</td><td class="num">17</td><td class="num">21</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </details>
+    <p class="source">n=2055 · campo 12–21/08/2026 · LLA no publicado desagregado</p>
+  </div>
+
+  <h2 class="sec" id="votoContexto" tabindex="-1">Otras preguntas electorales</h2>
+  <div class="mosaic" id="votoOtrasCards"></div>
+  <details class="det-fin"><summary>Escenarios de las PASO · análisis y encuestas</summary>
+    <div id="pasoActores" class="chart-wrap" style="border-color:var(--accent)">
     <p class="sec">PASO sí o PASO no: ¿quién gana y quién arriesga?</p>
     <style>#pasoActores .pi-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-width:420px;margin:12px 0}#pasoActores .pi-tabs button{min-height:44px;border:1px solid var(--border);border-radius:var(--r);background:var(--surface);color:var(--fg);font:600 13px inherit;cursor:pointer}#pasoActores .pi-tabs button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}#pasoActores .pi-actor{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:12px 14px;font-size:13px;align-self:start}#pasoActores .pi-actor strong{display:block}#pasoActores summary{cursor:pointer;display:flex;justify-content:space-between;gap:10px;list-style:none}#pasoActores summary::after{content:"+";font-size:18px}#pasoActores details[open] summary::after{content:"−"}#pasoActores details p{margin-top:8px}#pasoActores .pi-g{color:var(--pos)}#pasoActores .pi-r{color:var(--warn)}#pasoActores ul{list-style:none;padding:0;margin:8px 0 0;font-size:13px}#pasoActores li{border-left:3px solid var(--accent);padding:0 0 10px 10px}#pasoActores [hidden]{display:none}</style>
     <p style="font-size:14px;margin:0">Lo que parece una regla electoral define quién elige a los candidatos.</p>
@@ -484,105 +620,25 @@ footer a{color:var(--accent)}
     </div>
   </div>
 
-  <div class="notice">Series mostradas solo donde existe dato propio verificado. Cada serie es intra-consultora — no se promedian. Los cambios en la vista pueden reflejar entrada/salida de consultoras, no solo movimientos de opinión.</div>
-
-  <div class="mosaic">
-  <div class="chart-wrap">
-    <div class="chart-head">
-      <div><h3>LLA</h3><p><span data-rango="CONS.lla"></span> · por consultora · clic en leyenda para filtrar</p></div>
-      <span class="signal mix" data-nconsult="CONS.lla"></span>
-    </div>
-    <div class="chart-box tall"><canvas id="chartLLA"></canvas></div>
-    <div class="legend" id="legendLLA"></div>
-    <p class="source">Series intra-consultora · no se promedian</p>
+  <div class="chart-wrap" id="pasoEliminacion">
+    <div class="chart-head"><div><h3>¿Eliminar las PASO?</h3><p>Acuerdo y desacuerdo por consultora · preguntas distintas, no se comparan entre sí ni forman tendencia</p></div></div>
+    <div class="table-wrap"><table><thead><tr><th>Consultora</th><th>Mes</th><th class="num">Acuerdo</th><th class="num">Desacuerdo</th><th class="num">Ns/Nc</th><th>Fuente</th></tr></thead><tbody><tr><td>Isasi-Burdman</td><td>Jun-26</td><td class="num">65%</td><td class="num">25%</td><td class="num">10%</td><td><a href="https://drive.google.com/file/d/13SpEgyOeV4bf2WqDQ6IMmcTjRIMvCTtc/view" target="_blank" rel="noopener" style="color:var(--accent)">informe ↗</a></td></tr><tr><td>Isasi-Burdman</td><td>Jul-26</td><td class="num">63%</td><td class="num">24%</td><td class="num">13%</td><td><a href="https://drive.google.com/file/d/12jdgGaFF7k4O6l4hfhSgVsVMPqJdKZam/view" target="_blank" rel="noopener" style="color:var(--accent)">cambió la pregunta ↗</a></td></tr><tr><td>Trends</td><td>Sep-26</td><td class="num">49%</td><td class="num">40%</td><td class="num">—</td><td><a href="https://drive.google.com/file/d/1WUmt6H6_0WwOEBVZduydtZJVeqGTEon2/view" target="_blank" rel="noopener" style="color:var(--accent)">«suspendan o eliminen» ↗</a></td></tr><tr><td>Pulso Research</td><td>Nov-26</td><td class="num">45,4%</td><td class="num">37,1%</td><td class="num">17,5%</td><td><a href="https://drive.google.com/file/d/1eoMG0IJq0ArLCUXPemLwyvuS1EDbP-C5/view" target="_blank" rel="noopener" style="color:var(--accent)">informe ↗</a></td></tr></tbody></table></div>
   </div>
-  <div class="chart-wrap">
-    <div class="chart-head">
-      <div><h3>PJ / Unión por la Patria</h3><p><span data-rango="CONS.pj"></span> · por consultora · clic en leyenda para filtrar</p></div>
-      <span class="signal mix" data-nconsult="CONS.pj"></span>
-    </div>
-    <div class="chart-box tall"><canvas id="chartPJ"></canvas></div>
-    <div class="legend" id="legendPJ"></div>
-  </div>
-  <div class="chart-wrap">
-    <details class="det-tab"><summary><b>Última lectura disponible por consultora</b></summary>
-    <div class="table-wrap">
-      <table>
-        <thead><tr><th>Consultora</th><th>Período</th><th>LLA %</th><th>PJ %</th><th>Δ LLA</th><th>Muestra</th><th>Método</th></tr></thead>
-        <tbody id="tableVoto"></tbody>
-      </table>
-    </div>
-  </details>
-  </div>
-
-  <!-- HALLAZGOS OCTUBRE 2026 -->
-  <div class="chart-wrap mos-full">
-    <div class="mes-titulo">
-      <span>OCTUBRE 2026</span>
-      <span class="mes-badge">ÚLTIMO MES COMPLETO</span>
-    </div>
-    <div class="kpi-grid" style="grid-template-columns:repeat(auto-fit,minmax(160px,1fr));margin-bottom:12px">
-      <div class="kpi" style="border-top:3px solid var(--c1)">
-        <div class="kpi-label">LLA · Zuban (I)</div>
-        <div class="kpi-num"><span data-cifra="voto_zuban_lla_oct">31,5%</span></div>
-        <div class="kpi-meta"><span class="kpi-sub"><span data-cifra="voto_zuban_lla_delta">+1,4 pp vs Sep-26</span></span></div>
-      </div>
-      <div class="kpi" style="border-top:3px solid var(--c2)">
-        <div class="kpi-label">PJ · Zuban (I)</div>
-        <div class="kpi-num"><span data-cifra="voto_zuban_pj_oct">36,6%</span></div>
-        <div class="kpi-meta"><span class="kpi-sub"><span data-cifra="voto_zuban_pj_delta">+2,6 pp vs Sep-26</span></span></div>
-      </div>
-      <div class="kpi" style="border-top:3px solid var(--neg)">
-        <div class="kpi-label">Diferencial PJ–LLA</div>
-        <div class="kpi-num"><span data-cifra="voto_zuban_difer_oct">+5,1 pp</span></div>
-        <div class="kpi-meta"><span class="kpi-sub">PJ por encima · oct-26</span></div>
-      </div>
-      <div class="kpi">
-        <div class="kpi-label">Muestra / método</div>
-        <div class="kpi-num">~1.800</div>
-        <div class="kpi-meta"><span class="kpi-sub">Mixto · Zuban Córdoba</span></div>
-      </div>
-    </div>
-    <div class="hallazgo">
-      <div class="hallazgo-head">
-        <span class="hallazgo-dir h-mix">SEÑAL — DATO ÚNICO</span>
-        <span class="hallazgo-src">Zuban Córdoba · Escenario I · oct-26</span>
-      </div>
-      <div class="hallazgo-txt">LLA <span data-cifra="voto_zuban_lla_oct">31,5%</span> / PJ <span data-cifra="voto_zuban_pj_oct">36,6%</span> en el Escenario I de Zuban (oct-26, n≈1.800, Mixto). PJ supera a LLA por <span data-cifra="voto_zuban_difer_oct">+5,1 pp</span> — diferencial mayor que en mediciones anteriores de la misma consultora (sep: LLA <span data-cifra="voto_zuban_lla_sep">30,1%</span> / PJ <span data-cifra="voto_zuban_pj_sep">34%</span>, brecha PJ <span data-cifra="voto_zuban_difer_sep">+3,9 pp</span>; variación mensual LLA <span data-cifra="voto_zuban_lla_delta">+1,4 pp vs Sep-26</span>; ago: LLA <span data-cifra="voto_zuban_lla_ago">28%</span> / PJ <span data-cifra="voto_zuban_pj_ago">31,3%</span>). Ambos espacios muestran crecimiento. Evidencia BAJA: dato único de una sola consultora. No clasificar como tendencia hasta confirmar con otras fuentes.</div>
-    </div>
-    <button class="btn-ver-anteriores" data-toggle="voto-oct-ant" onclick="toggleMesAnterior('voto-oct-ant')">▾ Ver meses anteriores (feb–sep)</button>
-    <div id="voto-oct-ant" class="mes-contenido-anterior">
-      <div class="mes-titulo"><span>SEPTIEMBRE 2026</span></div>
-      <div class="hallazgo-txt" style="font-size:11px;color:var(--fg-dim);padding:6px 0 10px">Synopsis sep-26: LLA 35,5% / PJ 35,7% (N2). La lectura 33,6% / 32,7% de Synopsis corresponde a su informe de octubre, con campo del 8 al 15 de septiembre: en la base va en oct-26, según el mes que enuncia la consultora. Zuban sep-26: LLA 30,1% / PJ 34,0%. Proyección sep-26: LLA 35,0% / PJ 31,9%. Ver gráficos LLA/PJ para las series completas.</div>
-      <div class="mes-titulo"><span>MAY–AGO 2026</span></div>
-      <div class="hallazgo-txt" style="font-size:11px;color:var(--fg-dim);padding:6px 0 10px">Series disponibles en gráficos, con fila en Nivel 2: Zuban (may, ago, sep, oct), Synopsis (may, jul, sep, oct), Proyección (feb, abr–nov), Isasi (abr–ago) y Equipo Mide (may, jul, oct). Ver leyenda interactiva para filtrar por consultora.</div>
-    </div>
-    <p class="source" style="margin-top:10px">Escenario I: LLA vs. PJ · Zuban Córdoba · oct-26 · comparabilidad ALTA intra-serie · noviembre (corte parcial al 17/11): Proyección LLA 35,0% / PJ 35,0% y QMonitor LLA 32% / PJ 25%</p>
-
-    <div class="chart-wrap" style="margin-top:20px">
-      <div class="chart-head"><div><h3>Oficialismo vs. oposición · <span id="ofiopoMes"></span></h3>
-      <p>indicador derivado · una fila por consultora · no se promedian ni se comparan niveles</p></div></div>
-      <div id="ofiopoPanel"></div>
-    </div>
-  </div>
-
-  
-  </div>
-
-  <!-- PROXY SL -->
+</details>
+    <!-- PROXY SL -->
   <div style="margin-top:28px">
     <div style="display:flex;align-items:baseline;gap:10px;margin-bottom:10px">
       <p class="sec" style="margin:0">Señales de redes (no miden voto)</p>
       <span style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.4px;padding:2px 8px;border-radius:10px;background:color-mix(in srgb,var(--fg-dim) 12%,transparent);color:var(--fg-dim);font-weight:600">SL NO MIDE VOTO DIRECTO</span>
     </div>
-    <div class="notice" style="margin-bottom:14px">La capa SL no releva intención de voto explícita. Los indicadores de sentimiento y menciones sobre LLA y Milei actúan como <strong>señales complementarias</strong> — no sustituyen la encuesta CONV. Divergencias CONV–SL se registran en la pestaña <a href="#gap" onclick="try{history.replaceState(null,'','#gap');}catch(e){}" style="color:var(--accent)">GAP ↗</a>.</div>
+    <div class="notice" style="margin-bottom:14px">La capa SL no releva intención de voto explícita. Los indicadores de sentimiento y menciones sobre LLA y Milei actúan como <strong>señales complementarias</strong> — no sustituyen la encuesta CONV. Divergencias CONV–SL se registran en la pestaña <a href="#gap" onclick="try{history.replaceState(null,'','#gap');}catch(e){}" style="color:var(--accent)">Encuestas y redes ↗</a>.</div>
     <div class="mosaic mos-sm">
 
       <div class="chart-wrap" style="margin-bottom:0;padding:14px 16px">
         <div style="font-size:11px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:var(--fg-dim);margin-bottom:6px">Sentimiento neto · Milei</div>
         <div style="font-size:26px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1">−33<span style="font-size:14px;font-weight:400"> ISN</span></div>
-        <div style="font-size:11px;color:var(--fg-dim);margin-top:4px">Reputación Digital · 1–7 sep 2026 · menciones de personas · último ISN disponible</div>
-        <div style="margin-top:8px"><span class="gap-delta-badge dn" style="font-size:10px">sin ISN mensual para oct ni nov</span></div>
+        <div style="font-size:11px;color:var(--fg-dim);margin-top:4px">Reputación Digital · 1–7 sep 2026 · menciones de personas · último ISN disponible en la base</div>
+        <div style="margin-top:8px"><span class="gap-delta-badge dn" style="font-size:10px">sin ISN mensual para oct–dic</span></div>
       </div>
 
       <div class="chart-wrap" style="margin-bottom:0;padding:14px 16px">
@@ -592,60 +648,62 @@ footer a{color:var(--accent)}
         <div style="margin-top:8px"><span class="gap-delta-badge dn" style="font-size:10px">medición única · sin serie</span></div>
       </div>
 
-      <div class="chart-wrap" style="margin-bottom:0;padding:14px 16px">
-        <div style="font-size:11px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:var(--fg-dim);margin-bottom:6px">Escenario 2027 · SL</div>
-        <div style="font-size:26px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1">—<span style="font-size:14px;font-weight:400"> s/d</span></div>
-        <div style="font-size:11px;color:var(--fg-dim);margin-top:4px">El 52% atribuido a Monitor Digital no tiene fila en la base: retirado el 17/11</div>
-      </div>
-
-      <div class="chart-wrap" style="margin-bottom:0;padding:14px 16px">
-        <div style="font-size:11px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:var(--fg-dim);margin-bottom:6px">Encuestas y redes · voto LLA</div>
-        <div style="font-size:26px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1">—<span style="font-size:14px;font-weight:400"> s/d</span></div>
-        <div style="font-size:11px;color:var(--fg-dim);margin-top:4px">SL no tiene par directo · brecha no calculable</div>
-        <div style="margin-top:8px"><span class="gap-delta-badge dn" style="font-size:10px">sin dato SL</span></div>
-      </div>
-
     </div>
     <p class="source" style="margin-top:10px">SL = Social Listening · ISN = Índice de Sentimiento Neto · Proxy: señal complementaria, no equivalente a CONV · Ver metodología completa en la pestaña «Encuestas y redes»</p>
   </div>
-  <div class="chart-wrap" id="pasoEliminacion">
-    <div class="chart-head"><div><h3>¿Eliminar las PASO?</h3><p>Acuerdo y desacuerdo por consultora · preguntas distintas, no se comparan entre sí ni forman tendencia</p></div></div>
-    <div class="table-wrap"><table><thead><tr><th>Consultora</th><th>Mes</th><th class="num">Acuerdo</th><th class="num">Desacuerdo</th><th class="num">Ns/Nc</th><th>Fuente</th></tr></thead><tbody><tr><td>Isasi-Burdman</td><td>Jun-26</td><td class="num">65%</td><td class="num">25%</td><td class="num">10%</td><td><a href="https://drive.google.com/file/d/13SpEgyOeV4bf2WqDQ6IMmcTjRIMvCTtc/view" target="_blank" rel="noopener" style="color:var(--accent)">informe ↗</a></td></tr><tr><td>Isasi-Burdman</td><td>Jul-26</td><td class="num">63%</td><td class="num">24%</td><td class="num">13%</td><td><a href="https://drive.google.com/file/d/12jdgGaFF7k4O6l4hfhSgVsVMPqJdKZam/view" target="_blank" rel="noopener" style="color:var(--accent)">cambió la pregunta ↗</a></td></tr><tr><td>Trends</td><td>Sep-26</td><td class="num">49%</td><td class="num">40%</td><td class="num">—</td><td><a href="https://drive.google.com/file/d/1WUmt6H6_0WwOEBVZduydtZJVeqGTEon2/view" target="_blank" rel="noopener" style="color:var(--accent)">«suspendan o eliminen» ↗</a></td></tr><tr><td>Pulso Research</td><td>Nov-26</td><td class="num">45,4%</td><td class="num">37,1%</td><td class="num">17,5%</td><td><a href="https://drive.google.com/file/d/1eoMG0IJq0ArLCUXPemLwyvuS1EDbP-C5/view" target="_blank" rel="noopener" style="color:var(--accent)">informe ↗</a></td></tr></tbody></table></div>
-  </div>
-  <div class="evolc-box" data-evolc="voto"></div>
-  <details class="det-fin" data-fin="voto"><summary>Fuentes y origen de los datos · <span class="det-fin-n" data-finn="voto"></span></summary>
+  <details class="det-fin" data-fin="voto" id="votoFuentes" tabindex="-1"><summary>Fuentes y origen de los datos · <span class="det-fin-n" data-finn="voto"></span></summary>
     <div class="upd-box" data-upd="voto"></div>
     <div class="evol-box" data-evol="voto"></div>
   </details>
+
+  <button type="button" class="imagen-volver" onclick="irImagen('votoInicio')">Volver al inicio de Intención de voto</button>
+  <div class="panel-end"><button type="button" class="back-top-ar" onclick="volverArriba()">↑ Volver arriba</button></div>
 </section>
 
 <!-- ── TAB 3: IMAGEN + GESTIÓN ──────────────── -->
 <section class="panel" id="tab-imagen">
-  <p class="sec">Imagen de Milei y evaluación de su Gobierno</p>
+  <p class="sec" id="imagenInicio" tabindex="-1">Imagen de Milei y evaluación de su Gobierno</p>
+  <nav class="imagen-nav" aria-label="Navegación de Imagen y gestión">
+    <button type="button" onclick="irImagen('imagenPositiva')">Imagen positiva</button>
+    <button type="button" onclick="irImagen('imagenNegativa')">Imagen negativa</button>
+    <button type="button" onclick="irImagen('imagenGestion')">Gestión nacional</button>
+    <button type="button" onclick="irImagen('parModulo')">Comparar imagen y gestión</button>
+    <button type="button" onclick="irImagen('imagenVariacion')">Variaciones</button>
+    <button type="button" onclick="irImagen('imagenHallazgos')">Hallazgos</button>
+    <button type="button" onclick="irImagen('imagenFuentes')">Fuentes</button>
+  </nav>
+  <div class="imagen-nav" style="align-items:center;margin:0 0 18px">
+    <label for="imagenFiltro" style="font-size:12px;font-weight:600">Consultora</label>
+    <select id="imagenFiltro" style="font:inherit;font-size:12px;padding:6px 9px;background:var(--surface);color:var(--fg);border:1px solid var(--border);border-radius:6px"></select>
+    <span class="source" id="imagenFiltroNota" aria-live="polite" style="margin:0">El filtro se aplica a los cuatro gráficos.</span>
+    <button type="button" onclick="irImagen('imagenIsasi')">Detalle de Isasi-Burdman</button>
+  </div>
+  <h2 class="sec" id="imagenPersonal" tabindex="-1">Imagen personal de Javier Milei</h2>
   <div class="mosaic">
-    <div class="chart-wrap">
-      <div class="chart-head">
-        <div><h3>Imagen negativa · Milei</h3><p><span data-rango="IMG.neg"></span> · por consultora · clic en leyenda para filtrar</p></div>
-        <span class="signal mix">~ mixta</span>
-      </div>
-      <div class="chart-box"><canvas id="chartNeg"></canvas></div>
-      <div class="legend" id="legendNeg"></div>
-    </div>
-    <div class="chart-wrap">
+    <div class="chart-wrap" id="imagenPositiva" tabindex="-1">
       <div class="chart-head">
         <div><h3>Imagen positiva · Milei</h3><p><span data-rango="IMG.pos"></span> · por consultora · clic en leyenda para filtrar</p></div>
-        <span class="signal mix">~ mixta</span>
+        
       </div>
       <div class="chart-box"><canvas id="chartPos"></canvas></div>
       <div class="legend" id="legendPos"></div>
     </div>
+    <div class="chart-wrap" id="imagenNegativa" tabindex="-1">
+      <div class="chart-head">
+        <div><h3>Imagen negativa · Milei</h3><p><span data-rango="IMG.neg"></span> · por consultora · clic en leyenda para filtrar</p></div>
+        
+      </div>
+      <div class="chart-box"><canvas id="chartNeg"></canvas></div>
+      <div class="legend" id="legendNeg"></div>
+    </div>
   </div>
-  <p class="source" style="margin:-6px 0 16px">Las dos caras de la misma pregunta, al mismo nivel y en la misma escala de lectura: positiva y negativa de Milei cubren las mismas consultoras en el período. No se promedian entre sí ni con aprobación de gestión. Giacobbe sep–nov: universo específico no informado en los informes; continuidad de imagen, sin habilitar pares.</p>
+  <p class="source" style="margin:-6px 0 16px">Series disponibles de imagen positiva y negativa, por consultora. No se promedian entre sí ni con la gestión nacional. Giacobbe sep–nov: universo específico no informado en los informes; continuidad de imagen, sin habilitar pares.</p>
+  <h2 class="sec" id="imagenGestion" tabindex="-1">Evaluación de la gestión nacional</h2>
   <div class="mosaic">
     <div class="chart-wrap">
       <div class="chart-head">
-        <div><h3>Aprobación gestión nacional · por consultora</h3><p><span data-rango="GESTION.aprob"></span> · <span data-consultoras="GESTION"></span> · clic en leyenda para filtrar</p></div>
-        <span class="signal conv">▲ conv.</span>
+        <div><h3>Gestión favorable · por consultora</h3><p><span data-rango="GESTION.aprob"></span> · <span data-consultoras="GESTION"></span> · clic en leyenda para filtrar</p></div>
+        
       </div>
       <div class="chart-box"><canvas id="chartGestion"></canvas></div>
       <div class="legend" id="legendGestion"></div>
@@ -653,46 +711,42 @@ footer a{color:var(--accent)}
     </div>
     <div class="chart-wrap">
       <div class="chart-head">
-        <div><h3>Aprobación de gestión nacional · tendencia</h3><p id="subGestionFull"></p></div>
-        <span class="signal conv">▲ mejora</span>
+        <div><h3>Gestión desfavorable · por consultora</h3><p><span data-rango="GESTION.desaprob"></span> · clic en leyenda para filtrar</p></div>
       </div>
-      <div class="chart-box"><canvas id="chartGestionFull"></canvas></div>
-      <div class="legend" id="legendGestionFull"></div>
-      <p class="source">Proyección: campo 1–10 de cada mes · Isasi-Burdman: campo en torno al 20 de cada mes · preguntas distintas entre consultoras</p>
+      <div class="chart-box"><canvas id="chartGestionNeg"></canvas></div>
+      <div class="legend" id="legendGestionNeg"></div>
+      <p class="source">Desaprobación o valoración negativa según el instrumento original.</p>
     </div>
   </div>
-  <p class="source" style="margin:-6px 0 16px">Dos lecturas de la misma variable, al mismo nivel: a la izquierda el corte por consultora, a la derecha la evolución de las series con más de un registro. Gestión ≠ imagen personal · preguntas distintas · no comparar niveles entre consultoras.</p>
   <!-- ── CRUCE IMAGEN–GESTIÓN ─────────────────── -->
-  <div style="margin:24px 0 8px"><p class="sec">Imagen y aprobación, lado a lado</p></div>
+  <details class="det-fin" id="imagenIsasi" tabindex="-1"><summary>Isasi-Burdman · comparación de mayo a septiembre de 2026</summary>
   <div class="info-box" style="margin-bottom:12px">
-    <strong>Lectura:</strong> Isasi-Burdman agosto: gestión de Javier Milei, <strong>42% aprueba, 48% desaprueba y 10% no sabe</strong>. Jun→Ago: aprobación <strong>−3 pp</strong> (45→42); imagen positiva <strong>−4 pp</strong> (42→38). Son preguntas distintas: no se promedian. <a href="https://drive.google.com/file/d/1Phw7mb5Dy9q7of8G-5wbfxUqy2lwxKgT/view" target="_blank" rel="noopener">Informe de agosto, p. 3</a>.
+    <strong>Lectura mayo–septiembre:</strong> imagen positiva 42% → 38%; aprobación 46% → 43%. Imagen negativa 43% → 46%; desaprobación 45% → 49%. En agosto, 42% aprueba, 48% desaprueba y 10% no sabe.
+    <p class="source">Mayo y septiembre: fuentes secundarias y excepciones autorizadas el 19/12. Junio–agosto: PDF originales. Las cuatro mediciones se conservan por separado.</p>
   </div>
   <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px" class="cross-grid">
     <div class="chart-wrap" style="margin-bottom:0">
       <div class="chart-head">
-        <div><h3>Positiva vs. aprobación gestión</h3><p>Isasi-Burdman · Jun–Ago 2026</p></div>
-        <span class="signal div">↓ bajan juntas</span>
+        <div><h3>Imagen positiva y aprobación de gestión</h3><p>Isasi-Burdman · May–Sep 2026</p></div>
+        <span class="signal div">May–sep: ambas bajan</span>
       </div>
       <div class="chart-box med"><canvas id="chartCrossPos"></canvas></div>
       <div class="legend" id="legendCrossPos"></div>
     </div>
     <div class="chart-wrap" style="margin-bottom:0">
       <div class="chart-head">
-        <div><h3>Negativa vs. desaprobación gestión</h3><p>Isasi-Burdman · Jun–Ago 2026</p></div>
-        <span class="signal div">↑ suben jul–ago</span>
+        <div><h3>Imagen negativa y desaprobación de gestión</h3><p>Isasi-Burdman · May–Sep 2026</p></div>
+        <span class="signal div">May–sep: ambas suben</span>
       </div>
       <div class="chart-box med"><canvas id="chartCrossNeg"></canvas></div>
       <div class="legend" id="legendCrossNeg"></div>
     </div>
   </div>
-  <div id="tablaVar" style="margin-bottom:16px"></div>
-  <p class="source" style="margin:-8px 0 16px">CELAG oct: valoración negativa (incluye regular mal). Ver notas metodológicas.</p>
-  <p class="source" style="margin-top:-8px;margin-bottom:16px">Tabla por variable desplegable · filas = consultoras · Δ = última medición vs. la anterior de la misma consultora · gestión ≠ imagen personal · preguntas distintas: no comparar niveles entre consultoras · * valor del Radar publicado sin fila en la base (pendiente de cargar)</p>
-
+  </details>
   <!-- ── CO-MOVIMIENTO IMAGEN–GESTIÓN (pares comparables, generado desde PARES) ── -->
-  <div id="parModulo" style="margin:28px 0 8px"><p class="sec">Imagen y evaluación: ¿se mueven igual?</p></div>
+  <div id="parModulo" tabindex="-1" style="margin:28px 0 8px"><h2 class="sec">Comparación de imagen y gestión: ¿se mueven igual?</h2></div>
   <div class="info-box" style="margin-bottom:12px">
-    <strong>Qué responde:</strong> cuando cambia la imagen de Milei, ¿se mueve en el mismo sentido, en el opuesto o de forma mixta la valoración de la gestión nacional? Solo se emparejan mediciones de <strong>la misma consultora, misma ola</strong> (mismo mes enunciado y mismas fechas de campo) y mismo universo. Dos comparaciones independientes: imagen positiva ↔ aprobación, imagen negativa ↔ desaprobación publicada. <strong>Brecha = gestión − imagen</strong> (p.p.). Sin promedios entre consultoras; la lectura es sobre porcentajes agregados por encuesta.
+    <strong>Qué responde:</strong> cuando cambia la imagen de Milei, ¿se mueve en el mismo sentido, en el opuesto o de forma mixta la valoración de la gestión nacional? Solo se emparejan mediciones de <strong>la misma consultora, misma ola</strong> (mismo mes enunciado y mismas fechas de campo) y mismo universo, salvo excepciones expresas documentadas. Dos comparaciones independientes: imagen positiva ↔ aprobación, imagen negativa ↔ desaprobación publicada. <strong>Brecha = gestión − imagen</strong> (p.p.). Convergencia: se reduce su magnitud; divergencia: aumenta. Sin promedios entre consultoras; la lectura es sobre porcentajes agregados por encuesta.
   </div>
   <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:12px">
     <label style="font-size:12px;color:var(--fg-dim)">Consultora <select id="parSel" style="margin-left:6px;background:var(--bg-card,transparent);color:var(--fg);border:1px solid var(--border);border-radius:6px;padding:4px 8px;font-size:12px"></select></label>
@@ -756,8 +810,15 @@ footer a{color:var(--accent)}
     <div id="parReglas" class="source"></div>
   </details>
 
-  <!-- HALLAZGOS OCTUBRE 2026 -->
+  <h2 class="sec" id="imagenVariacion" tabindex="-1">Variaciones por consultora</h2>
+  <div id="tablaVar" style="margin-bottom:16px"></div>
+  <p class="source" style="margin:-8px 0 16px">CELAG oct: valoración negativa (incluye regular mal). Ver notas metodológicas.</p>
+  <p class="source" style="margin-top:-8px;margin-bottom:16px">Tabla por variable desplegable · filas = consultoras · Δ = última medición vs. la anterior de la misma consultora · gestión ≠ imagen personal · preguntas distintas: no comparar niveles entre consultoras · * valor del Radar publicado sin fila en la base (pendiente de cargar)</p>
+
+
+  <!-- HALLAZGOS ACTUALES E HISTÓRICOS -->
   <div class="chart-wrap" style="margin-top:20px">
+    <h2 class="sec" id="imagenHallazgos" tabindex="-1">Hallazgos</h2>
     <div id="destacadosImagen"></div>
 
     <button class="btn-ver-anteriores" data-toggle="img-oct-ant" onclick="toggleMesAnterior('img-oct-ant')">▾ Ver meses anteriores (may–sep)</button>
@@ -771,29 +832,13 @@ footer a{color:var(--accent)}
     </div>
   </div>
 
-  <div class="chart-wrap">
-    <details class="det-tab"><summary><b>Isasi-Burdman ago-26 · Escenario presidencial 2027</b></summary>
-    <div class="table-wrap">
-      <table>
-        <thead><tr><th>Candidato</th><th>Esc. 1 %</th><th>Esc. 2 %</th></tr></thead>
-        <tbody>
-          <tr><td>Kicillof–De la Sota</td><td class="num">23</td><td class="num">23</td></tr>
-          <tr><td>Bregman–Del Caño</td><td class="num">8</td><td class="num">8</td></tr>
-          <tr><td>Villarruel–Pichetto</td><td class="num">4</td><td class="num">5</td></tr>
-          <tr><td>Schiaretti–Valdez</td><td class="num">3</td><td class="num">4</td></tr>
-          <tr><td>Peronismo no K</td><td class="num">5</td><td class="num">5</td></tr>
-          <tr><td>Otro / NS-NC</td><td class="num">17</td><td class="num">21</td></tr>
-        </tbody>
-      </table>
-    </div>
-  </details>
-    <p class="source">n=2055 · campo 12–21/08/2026 · LLA no publicado desagregado</p>
-  </div>
   <div class="evolc-box" data-evolc="imagen"></div>
-  <details class="det-fin" data-fin="imagen"><summary>Fuentes y origen de los datos · <span class="det-fin-n" data-finn="imagen"></span></summary>
+  <details class="det-fin" data-fin="imagen" id="imagenFuentes" tabindex="-1"><summary>Fuentes y origen de los datos · <span class="det-fin-n" data-finn="imagen"></span></summary>
     <div class="upd-box" data-upd="imagen"></div>
     <div class="evol-box" data-evol="imagen"></div>
   </details>
+  <button type="button" class="imagen-volver" onclick="irImagen('imagenInicio')">Volver al inicio de Imagen y gestión</button>
+  <div class="panel-end"><button type="button" class="back-top-ar" onclick="volverArriba()">↑ Volver arriba</button></div>
 </section>
 
 
@@ -915,8 +960,8 @@ footer a{color:var(--accent)}
   <div class="kpi-grid">
     <div class="kpi">
       <div class="kpi-label">Informes SL</div>
-      <div class="kpi-num">32</div>
-      <div class="kpi-meta"><span class="kpi-sub">registrados · base maestra</span></div>
+      <div class="kpi-num" id="slTotalInformes">—</div>
+      <div class="kpi-meta"><span class="kpi-sub">registrados hasta noviembre · base maestra</span></div>
     </div>
     <div class="kpi">
       <div class="kpi-label">IDN Q2-26</div>
@@ -1062,6 +1107,7 @@ footer a{color:var(--accent)}
     <div class="upd-box" data-upd="sl"></div>
     <div class="evol-box" data-evol="sl"></div>
   </details>
+  <div class="panel-end"><button type="button" class="back-top-ar" onclick="volverArriba()">↑ Volver arriba</button></div>
 </section>
 
 <!-- ── TAB 6: GAP CONV–SL ────────────────────── -->
@@ -1089,20 +1135,22 @@ footer a{color:var(--accent)}
     <div class="upd-box" data-upd="gap"></div>
     <div class="evol-box" data-evol="gap"></div>
   </details>
+  <div class="panel-end"><button type="button" class="back-top-ar" onclick="volverArriba()">↑ Volver arriba</button></div>
 </section>
 
 <!-- ── TAB 7: SEMÁFORO ───────────────────────── -->
 <section class="panel" id="tab-caba">
-  <p class="sec">CABA · últimos informes · corte al 27/11</p>
-  <div class="cb-n" style="margin-top:0">DC Consultores · septiembre, octubre y noviembre · lecturas entre cortes, no tendencia.</div>
+  <p class="sec">CABA · actualización al 19/12/2026</p>
+  <div class="cb-n" style="margin-top:0">DC Consultores · último corte electoral noviembre · imagen puntual y antecedentes separados.</div>
   <p class="cb-n" style="margin:-4px 0 6px"><button type="button" id="lnkCob" class="cb-lnk">Ver cobertura por consultora ↓</button></p>
   <div id="cabaCont"><p class="cb-n">Cargando…</p></div>
+  <div class="panel-end"><button type="button" class="back-top-ar" onclick="volverArriba()">↑ Volver arriba</button></div>
 </section>
 
 <section class="panel" id="tab-semaforo">
-  <div class="sec-row"><p class="sec">Semáforo ejecutivo · may–nov 2026 · corte al 27/11</p><button type="button" class="lk-nota" aria-controls="notaSemaforo" aria-expanded="false" onclick="const n=document.getElementById('notaSemaforo');n.hidden=!n.hidden;this.setAttribute('aria-expanded',!n.hidden)">Cómo leerlo</button></div>
+  <div class="sec-row"><p class="sec">Señales clave · diciembre 2026 (avance al 19/12)</p><button type="button" class="lk-nota" aria-controls="notaSemaforo" aria-expanded="false" onclick="const n=document.getElementById('notaSemaforo');n.hidden=!n.hidden;this.setAttribute('aria-expanded',!n.hidden)">Cómo leerlo</button></div>
   <div class="info-box" id="notaSemaforo" hidden style="margin-bottom:18px;font-size:11px;line-height:1.6">
-    Estado de cada indicador según la evidencia acumulada may–nov 2026. <strong>Última medición</strong> y <strong>tendencia</strong> son dos lecturas distintas y llevan su propio período: la primera es el corte más reciente con fila en la base, la segunda es el recorrido que sostiene el color. Noviembre es un corte parcial al 27/11.
+    <strong>Última medición</strong> y <strong>tendencia</strong> tienen su propio período. El avance de diciembre se muestra donde ya existe una medición acreditada; noviembre sigue como referencia en ausencia de un corte equivalente. El recorrido acreditado sostiene la lectura, no un único corte.
 <strong>Cobertura, comparabilidad y dirección son tres cosas distintas</strong> y van en columnas separadas: cuántas fuentes miden, si son comparables entre sí, y si se mueven en el mismo sentido. Que nueve consultoras midan un indicador acredita cobertura, no una tendencia. Cuando las series se mueven en sentidos distintos se declara <strong>sin dirección común</strong>, que no es lo mismo que estabilidad.
     El color no se asigna a partir de una medición única: con una sola lectura el estado es ⚪. Las consultoras no se promedian, y los rangos no cruzan composiciones distintas de la misma pregunta.
   </div>
@@ -1110,11 +1158,13 @@ footer a{color:var(--accent)}
   <!-- Leyenda de colores -->
   <div style="display:flex;flex-wrap:wrap;gap:8px 16px;margin-bottom:20px">
     <span style="font-size:11px;color:var(--fg-dim)">🟢 Mejora</span>
-    <span style="font-size:11px;color:var(--fg-dim)">🟡 Estabilidad · atención</span>
+    <span style="font-size:11px;color:var(--fg-dim)">🟡 Atención · estabilidad o sin dirección común</span>
     <span style="font-size:11px;color:var(--fg-dim)">🔴 Deterioro</span>
     <span style="font-size:11px;color:var(--fg-dim)">⚪ Evidencia insuficiente</span>
   </div>
 
+  <h2 class="sec">Hallazgos de las últimas mediciones</h2>
+  <div class="mosaic" id="alertasActuales"></div>
   <div id="semaforoTablas"></div>
 
   <p class="sec" style="margin-top:22px">Diferencias entre consultoras, tema por tema</p>
@@ -1155,8 +1205,9 @@ footer a{color:var(--accent)}
     <p class="source">Pulso Social, «Municipalización de crisis y construcción de legitimidad» (láminas 2–6 y 20–22; trayectorias según el texto del estudio) · municipios anonimizados · sin fechas de campo informadas · base maestra filas 372–373 · <a href="https://drive.google.com/file/d/1gxt2w4KZpz-TUBZh1R__mncgAPDWRY_q/view" target="_blank" rel="noopener">informe ↗</a></p>
   </div>
 
+  <details class="det-fin"><summary>Antecedentes de alertas y correcciones históricas · octubre–noviembre</summary>
   <!-- BLOQUE ALERTAS -->
-  <p class="sec">Alertas activas</p>
+  
   <div class="hallazgo">
     <div class="hallazgo-head">
       <span class="hallazgo-src">Rumbo y expectativas</span>
@@ -1166,19 +1217,20 @@ footer a{color:var(--accent)}
   </div>
   <div class="hallazgo">
     <div class="hallazgo-head">
-      <span class="hallazgo-src">Imagen Milei · Zuban</span>
-    </div>
-    <div class="hallazgo-txt">De Zuban lo verificable es el tramo <strong>sep→oct</strong>: la imagen positiva de Milei baja <strong>1,1 p.p.</strong> y la negativa sube <strong>2,3 p.p.</strong> Son dos cortes: dan variación, no tendencia.</div>
-    <div class="hallazgo-traza">↳ Retirado el 18/11: el «−13,5 p.p. de imagen diferencial abr→sep» no es trazable, porque la serie de Zuban en la base empieza en julio (positiva: jul 33,4 · sep 36 · oct 34,9). No hay medición de abril contra la cual calcular esa variación.</div>
-  </div>
-  <div class="hallazgo">
-    <div class="hallazgo-head">
       <span class="hallazgo-src">Agenda desempleo</span>
     </div>
     <div class="hallazgo-txt">El desempleo entre las principales preocupaciones lo mide Proyección: <strong>23,5% en oct-26</strong> y <strong>28,8% en nov-26</strong>. No hay indicador SL de agenda en la base, de modo que no corresponde calcular ninguna brecha CONV–SL.</div>
     <div class="hallazgo-traza">↳ Retirado el 17/11: la brecha de 11 p.p. comparaba un 29% CONV y un 18% SL que no tienen fila en ninguna base. N2 1137 y 1472.</div>
   </div>
+  <div class="hallazgo">
+    <div class="hallazgo-head">
+      <span class="hallazgo-src">Imagen Milei · Zuban</span>
+    </div>
+    <div class="hallazgo-txt">De Zuban lo verificable es el tramo <strong>sep→oct</strong>: la imagen positiva de Milei baja <strong>1,1 p.p.</strong> y la negativa sube <strong>2,3 p.p.</strong> Son dos cortes: dan variación, no tendencia.</div>
+    <div class="hallazgo-traza">↳ Retirado el 18/11: el «−13,5 p.p. de imagen diferencial abr→sep» no es trazable, porque la serie de Zuban en la base empieza en julio (positiva: jul 33,4 · sep 36 · oct 34,9). No hay medición de abril contra la cual calcular esa variación.</div>
+  </div>
 
+  </details>
   <details class="det-txt" id="notaOrigenSemaforo" style="margin-top:16px"><summary>Ver fuentes y notas del semáforo</summary>
   <p class="source" style="margin:4px 0">Semáforo generado desde data/radar_data.json: cada fila toma su última medición de la base y declara aparte el período de la tendencia. Reemplaza la versión anterior, cuyo texto era estático y databa de may–oct. Las filas de Kicillof en PBA, Milei en Córdoba y retención del voto 2023 (PRAXIS) se retiraron el 17/11 por falta de fila en Nivel 1 y Nivel 2; quedan listadas como pendientes en el detalle de trazabilidad.</p>
   </details>
@@ -1187,39 +1239,15 @@ footer a{color:var(--accent)}
     <div class="upd-box" data-upd="semaforo"></div>
     <div class="evol-box" data-evol="semaforo"></div>
   </details>
+  <div class="panel-end"><button type="button" class="back-top-ar" onclick="volverArriba()">↑ Volver arriba</button></div>
 </section>
 
 <!-- ── TAB 8: AGENDA PÚBLICA ─────────────────── -->
 <section class="panel" id="tab-agenda">
   <p class="sec">Agenda pública · principales problemas</p>
 
-  <div class="info-box" style="margin-bottom:16px;font-size:11px;line-height:1.6">
-    <strong>Hallazgo con respaldo en la base</strong>: <strong>los bajos ingresos</strong> encabezan el ranking por encima de la inflación en las dos mediciones de Proyección cargadas (oct-26 y nov-26). Proyección ubica <em>bajos ingresos</em> #1 (51,3 %) e inflación #3 (29,2 %); CELAG, <em>economía del día a día</em> #1 (45,4 %). No es unánime entre consultoras. Nov-26: Proyección vuelve a ubicar los bajos ingresos en primer lugar (51,9 %).
-  </div>
-
-  <!-- KPIs ranking actual -->
-  <div class="kpi-grid" style="grid-template-columns:repeat(auto-fit,minmax(140px,1fr));margin-bottom:20px">
-    <div class="kpi" style="border-top:3px solid var(--neg)">
-      <div class="kpi-label">#1 · oct-26</div>
-      <div class="kpi-num" style="font-size:18px;line-height:1.3">Ingresos bajos</div>
-      <div class="kpi-meta"><span class="kpi-sub">oct-26: Proyección 51,3 % · CELAG economía cotidiana 45,4 % · nov-26: Proyección 51,9 %</span></div>
-    </div>
-    <div class="kpi" style="border-top:3px solid var(--warn)">
-      <div class="kpi-label">#2 · oct-26</div>
-      <div class="kpi-num" style="font-size:18px;line-height:1.3">Inseguridad</div>
-      <div class="kpi-meta"><span class="kpi-sub">oct-26: Proyección 40,5 % · CELAG 22,2 % · nov-26: Proyección 33,6 %</span></div>
-    </div>
-    <div class="kpi" style="border-top:3px solid var(--fg-dim)">
-      <div class="kpi-label">#3 · oct-26</div>
-      <div class="kpi-num" style="font-size:18px;line-height:1.3">Inflación</div>
-      <div class="kpi-meta"><span class="kpi-sub">oct-26: Proyección 29,2 % · nov-26: 28,3 %</span></div>
-    </div>
-    <div class="kpi" style="border-top:3px solid var(--c2)">
-      <div class="kpi-label">Fuentes oct–nov</div>
-      <div class="kpi-num">7</div>
-      <div class="kpi-meta"><span class="kpi-sub">ingresos o economía cotidiana primero en Proyección (oct, nov) y CELAG (oct) · no todas coinciden</span></div>
-    </div>
-  </div>
+  <div class="info-box">Proyección · diciembre 2026: tres resultados disponibles de la misma ola. No constituyen un ranking exhaustivo. Los resultados históricos de cada consultora se conservan en la evolución y en las fuentes.</div>
+  <div class="kpi-grid" id="agendaActualKpis"></div>
 
   <!-- Gráfico: agenda pública comparativa -->
   
@@ -1237,21 +1265,24 @@ footer a{color:var(--accent)}
   <div class="mosaic mos-par">
   <div class="chart-wrap">
     <div class="chart-head">
-      <div><h3>Qué problemas preocupan más</h3><p>% que lo menciona entre sus principales preocupaciones · no se promedian fuentes</p></div>
+      <div><h3>Preocupaciones · Proyección · diciembre 2026</h3><p>Porcentaje que menciona cada problema · tres resultados disponibles</p></div>
     </div>
     <div class="chart-box" style="height:260px"><canvas id="chartAgenda"></canvas></div>
     <p class="source" id="agendaRankTit"></p>
-    <p class="source">Reemplaza el ranking anterior, que promediaba varias consultoras de sep-26 (52 / 44 / 38 / 24 / 19 / 16) sin fila en ninguna base. Promediar consultoras no está permitido y esos valores se retiraron el 17/11.</p>
+    <p class="source" id="agendaRankFuente"></p>
   </div>
   <div class="hallazgo" style="border-left-color:var(--warn)">
     <div class="hallazgo-head">
       <span class="hallazgo-dir h-mix">CAMBIO DE AGENDA</span>
-      <span class="hallazgo-src">Fuentes con datos en la base · oct–nov</span>
+      <span class="hallazgo-src">Fuentes con datos en la base · oct–dic</span>
     </div>
     <div class="hallazgo-txt">
-      En octubre y noviembre, Proyección ubica los <strong>bajos ingresos</strong> como primera preocupación (51,3 % y 51,9 %), por encima de la inflación (29,2 % y 28,3 %); CELAG (oct) pone primero la economía del día a día (45,4 %). <strong>No es unánime</strong>: ESPOP (oct), Opinaia y AtlasIntel (nov) ubican primero la falta de trabajo o el desempleo, y Pulso Research, la economía en general. Cada consultora usa su propia lista y no se promedian. En octubre, el IPC nacional subió de 1,9% a 2,2% mensual (INDEC, publicado el 12/11/2026).
+      En diciembre, entre los tres resultados recuperados de Proyección, los <strong>bajos ingresos</strong> (53,1 %) se ubican por encima de la inflación (38,1 %) y la inseguridad (35,8 %). En noviembre y octubre, los bajos ingresos también fueron la primera preocupación de Proyección (51,9 % y 51,3 %), por encima de la inflación (28,3 % y 29,2 %). CELAG (oct) pone primero la economía del día a día (45,4 %). <strong>No es unánime</strong>: ESPOP (oct), Opinaia y AtlasIntel (nov) ubican primero la falta de trabajo o el desempleo, y Pulso Research, la economía en general. Cada consultora usa su propia lista y no se promedian. En octubre, el IPC nacional subió de 1,9% a 2,2% mensual (INDEC, publicado el 12/11/2026).
     </div>
   </div>
+  </div>
+  <div class="evolc-box" data-evolc="agenda"></div>
+  <div class="mosaic mos-par">
   <details class="det-tab mos-full"><summary><b>Detalle por consultora · oct-26</b> · 2 fuentes · N2 1133–1137, 1145–1147</summary>
   <div class="table-wrap">
   <table>
@@ -1304,19 +1335,21 @@ footer a{color:var(--accent)}
   </div>
   </details>
   </div>
-  <div class="evolc-box" data-evolc="agenda"></div>
 
   <p class="source" style="margin-top:16px">Fuentes: Realle Dalla Torre, M&amp;F, Isasi-Burdman, UDESA, Explanans, OPSA · may–sep 2026 · Proyección, CELAG · oct-26 · respuesta espontánea y guiada: no comparar porcentajes como equivalentes</p>
   <details class="det-fin" data-fin="agenda"><summary>Fuentes y origen de los datos · <span class="det-fin-n" data-finn="agenda"></span></summary>
     <div class="upd-box" data-upd="agenda"></div>
     <div class="evol-box" data-evol="agenda"></div>
   </details>
+  <div class="panel-end"><button type="button" class="back-top-ar" onclick="volverArriba()">↑ Volver arriba</button></div>
 </section>
 
   <details class="nota-metod" id="notaUniversos"><summary>Nota metodológica · universos</summary><table><thead><tr><th>Universo</th><th>Fuente</th></tr></thead><tbody><tr><td>16+ en condiciones o habilitados para votar</td><td>CELAG (universo urbano; alguna edición 18+), Pulso Research, Vozna (con internet)</td></tr><tr><td>16+</td><td>Analogías (24 provincias), Isasi-Burdman, Proyección, Reale Dalla Torre, Zuban Córdoba (según corte), INNOVA (ciudades de Santa Fe y Rosario), OPSA (según edición, 16+ o 18+)</td></tr><tr><td>16+ con internet</td><td>Zentrix</td></tr><tr><td>16 a 75 años</td><td>Management &amp; Fit (cuotas, no probabilística)</td></tr><tr><td>18+</td><td>D’Alessio IROL/Berensztein, Explanans, Synopsis, CB Global Data (por jurisdicción)</td></tr><tr><td>18+ en condiciones de votar</td><td>QMonitor</td></tr><tr><td>18+ con internet</td><td>ESPOP (UdeSA)</td></tr><tr><td>18+ en centros urbanos</td><td>UTDT: ICG (ciudades de más de 10.000 hab.) e ICC (grandes centros urbanos)</td></tr><tr><td>En condiciones de votar</td><td>DC Consultores (país y CABA), Trends</td></tr><tr><td>Población adulta</td><td>AtlasIntel</td></tr><tr><td>Público o población general, sin edad</td><td>Opinaia, Giacobbe (según edición)</td></tr><tr><td>Hogares de CABA</td><td>IDECBA</td></tr><tr><td>No informado en el documento</td><td>Equipo Mide, Tendencias (UNLP) y algunas ediciones de Analogías, DC, ESPOP, Giacobbe, M&amp;F, Synopsis y Zuban</td></tr><tr><td>No es encuesta (menciones o publicaciones)</td><td>Reputación Digital, Ad Hoc, Radar Público, Sustantiva</td></tr><tr><td>No es encuesta (series económicas oficiales)</td><td>C-P Consultora</td></tr></tbody></table></details>
   <details class="nota-metod"><summary>Nota metodológica · mediciones</summary><p id="metodoCp">C-P Consultora es una consultora económica; informe propio sobre series oficiales de empleo e ingresos · medición única por serie (sin corte anterior comparable) · miles de puestos · no se promedian ni se comparan entre consultoras. En los demás indicadores se conserva la unidad original.</p><p>CELAG, octubre 2026: 60,7% es valoración negativa (incluye regular mal), no una desaprobación binaria.</p><p>CELAG, octubre 2026: el 38,7% de aprobación incluye regular bien.</p><p>Equipo Mide: octubre 2026 es fuente secundaria (Perfil, Infoplatense); no se identificó edición de noviembre.</p><p>Diciembre es parcial (Equipo Mide y Pulso Research) y no reemplaza la comparación de noviembre. Pulso, imagen: pregunta literal no disponible. Sin serie comparable en los gráficos: Explanans (escala 1 a 10) y QSocial (solo serie interna; universo y campo no informados).</p></details>
   <details class="nota-metod" id="notaSecundaria"><summary>Nota metodológica · uso de fuentes secundarias</summary><div id="notaSecBody"></div></details>
 </main>
+
+<button type="button" id="backTopFloat" class="back-top-float" aria-label="Volver arriba" hidden onclick="volverArriba()"><span class="arrow" aria-hidden="true">↑</span>Volver arriba</button>
 
 <footer>
   Monitor AR · <span id="cortePie">corte pendiente de carga</span> · datos: data/radar_data.json generado desde las bases · uso interno ·
@@ -1365,6 +1398,8 @@ footer a{color:var(--accent)}
 .dirigentes-valor { font-family: 'IBM Plex Mono',monospace; font-size: 21px; margin-top: 4px; }
 .dirigentes-valor .evol-pdf { margin-left: 4px; }
 </style>
+<script src="./scripts/elecciones_2027.js"></script>
+<script src="./scripts/indicadores_api.js"></script>
 <script>
 /* ── THEME ─────────────────────────────────── */
 const chartRegistry={};
@@ -1378,32 +1413,48 @@ function toggleTheme(){
   Object.keys(tabInited).forEach(k=>{tabInited[k]=false;});
   const at=document.querySelector('.tab-btn.active')?.dataset.tab;
   if(at)initTab(at);
+  if(at==='indicadores')window.IndicadoresAPI?.redraw();
 }
 
 /* ── TABS ──────────────────────────────────── */
 const tabInited={};
-document.querySelectorAll('.tab-btn').forEach(btn=>{
-  btn.addEventListener('click',()=>{
-    document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
-    document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));
-    btn.classList.add('active');
-    document.getElementById('tab-'+btn.dataset.tab).classList.add('active');
-    try{history.replaceState(null,'','#'+btn.dataset.tab);}catch(e){}
-    initTab(btn.dataset.tab);
-  });
-});
+let datosMonitorListos=false;
+document.querySelectorAll('.tab-btn').forEach(btn=>btn.addEventListener('click',()=>abrirTab(btn.dataset.tab)));
 function abrirTab(t){
+  const panel=document.getElementById('tab-'+t);if(!panel?.classList.contains('panel'))return false;
   document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
   document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));
   const b=document.querySelector(`.tab-btn[data-tab="${t}"]`);if(b)b.classList.add('active');
-  document.getElementById('tab-'+t).classList.add('active');
+  panel.classList.add('active');
   document.getElementById('navCaba').classList.toggle('on',t==='caba');
+  document.getElementById('nav2027').classList.toggle('on',t==='2027');
   try{history.replaceState(null,'','#'+t);}catch(e){}
-  initTab(t);window.scrollTo(0,0);
+  initTab(t);window.scrollTo(0,0);return true;
 }
 document.getElementById('navCaba').addEventListener('click',e=>{e.preventDefault();abrirTab('caba');});
-document.querySelectorAll('.tab-btn').forEach(b=>b.addEventListener('click',()=>document.getElementById('navCaba').classList.remove('on')));
-function applyHash(){const h=location.hash.replace('#','');if(h==='caba'){abrirTab('caba');return;}if(h){const b=document.querySelector(`[data-tab="${h}"]`);if(b)b.click();}}
+document.getElementById('nav2027').addEventListener('click',e=>{e.preventDefault();abrirTab('2027');});
+function volverArriba(){
+  document.getElementById("monitorTop")?.focus({preventScroll:true});
+  window.scrollTo({top:0,behavior:window.matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
+}
+// Disponible durante el recorrido de cualquier sección, incluida Indicadores.
+(function(){
+  const control=document.getElementById('backTopFloat');
+  const actualizar=()=>{control.hidden=window.scrollY<360;};
+  window.addEventListener('scroll',actualizar,{passive:true});
+  window.addEventListener('pageshow',actualizar);
+  actualizar();
+})();
+function irImagen(id){
+  const target=document.getElementById(id);if(!target)return;
+  if(target.tagName==='DETAILS')target.open=true;
+  target.focus({preventScroll:true});
+  const header=document.querySelector('.site-header');
+  const offset=(header?.getBoundingClientRect().height||0)+12;
+  window.scrollTo({top:window.scrollY+target.getBoundingClientRect().top-offset,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+}
+function applyHash(){const h=location.hash.slice(1);if(!h)return false;return abrirTab(h);}
+window.addEventListener('hashchange',applyHash);
 
 /* ── MES ACCORDION ─────────────────────────── */
 function toggleMesAnterior(id){
@@ -1449,7 +1500,22 @@ function baseOpts(){
     }
   };
 }
-function mkLine(id,labels,datasets){
+// Etiquetas de presentación: las claves históricas de los datos no cambian.
+const nombreImagen=n=>({'Isasi':'Isasi-Burdman','M&F':'Management & Fit','Zuban':'Zuban Córdoba','RDT':'Reale Dalla Torre','ESPOP':'ESPOP (UdeSA)'}[n]||n);
+function renderImagenPrincipales(consultora=''){
+  const defs=[['chartPos','legendPos',MI,IMG,'pos'],['chartNeg','legendNeg',MI,IMG,'neg'],
+              ['chartGestion','legendGestion',MG,GESTION,'aprob'],['chartGestionNeg','legendGestionNeg',MG,GESTION,'desaprob']];
+  for(const [id,leg,eje,grupo,campo] of defs){
+    const series=Object.entries(grupo).filter(([n,s])=>(!consultora||nombreImagen(n)===consultora)&&(s[campo]||[]).some(v=>v!=null))
+      .map(([n,s])=>({label:nombreImagen(n),data:s[campo],color:s.color}));
+    mkLine(id,eje,series,{min:0,max:100});
+    buildLegend(leg,id,series.map(s=>s.label),series.map(s=>s.color));
+    if(!series.length){const el=document.getElementById(leg);if(el)el.innerHTML='<span class="source">Sin medición disponible para este indicador.</span>';}
+  }
+  const nota=document.getElementById('imagenFiltroNota');
+  if(nota)nota.textContent=consultora?'Mostrando '+consultora+' en los cuatro gráficos.':'Todas las consultoras · sin promediar.';
+}
+function mkLine(id,labels,datasets,yRange=null){
   const ctx=document.getElementById(id);if(!ctx)return;
   if(chartRegistry[id])try{chartRegistry[id].destroy();}catch(e){}
   chartRegistry[id]=new Chart(ctx,{
@@ -1459,7 +1525,7 @@ function mkLine(id,labels,datasets){
       borderColor:cv(d.color),backgroundColor:'transparent',
       borderWidth:2,pointRadius:3,pointHoverRadius:5,tension:0.3,spanGaps:false
     }))},
-    options:{...baseOpts()}
+    options:(()=>{const o=baseOpts();if(yRange)Object.assign(o.scales.y,yRange,{ticks:{...o.scales.y.ticks,callback:v=>v+'%'}});return o;})()
   });
 }
 function mkBar(id,labels,datasets,opts={}){
@@ -1512,7 +1578,14 @@ function parPaneles(cons){
     if(cons===PAR_TODAS){el.innerHTML='<details class="det-txt"><summary>Ver notas</summary><p class="source" style="margin:4px 0">Todas las consultoras con al menos un par comparable, sin promediar. Elegí una consultora para ver el detalle por ola, la brecha y los huecos.</p></details>';}
     else{const au=PARES.auditoria.filter(a=>a.cons===cons&&a.panel===panel).sort((a,b)=>MI.indexOf(a.mes)-MI.indexOf(b.mes)||(a.campo_ini||'').localeCompare(b.campo_ini||''));
       el.innerHTML=au.length?`<table><thead><tr><th>Mes</th><th>Campo</th><th>${ni} %</th><th>${ng} %</th><th>Brecha pp</th><th>Estado</th></tr></thead><tbody>`+au.map(a=>`<tr><td class="num">${esc(a.mes)}</td><td class="num">${esc(a.campo_ini?a.campo_ini.slice(5)+'→'+a.campo_fin.slice(5):'sin fecha de campo')}</td><td class="num">${parN(a.img_valor)}</td><td class="num">${parN(a.ges_valor)}</td><td class="num">${a.gap!=null?parS(a.gap):'—'}</td><td>${a.estado==='incluido'?'<span class="signal conv">par</span>':`<span class="badge-pend">${esc(a.estado)}</span> <span style="color:var(--fg-dim);font-size:11px">${esc(a.motivo)}</span>`}</td></tr>`).join('')+'</tbody></table>':'<p class="source">Esta consultora no tiene mediciones de imagen ni de gestión nacional con estos indicadores en la base.</p>';}
-    document.getElementById('parLec'+K).innerHTML=PARES.resumen[panel].lectura.map(t=>`<p style="margin:0 0 4px">${esc(t)}</p>`).join('');
+    const lec=document.getElementById('parLec'+K);
+    if(cons===PAR_TODAS)lec.innerHTML=PARES.resumen[panel].lectura.map(t=>`<p style="margin:0 0 4px">${esc(t)}</p>`).join('');
+    else{
+      const cambios=PARES.cambios.filter(c=>c.cons===cons&&c.panel===panel);
+      const dir=c=>c.tipo==='misma_direccion'?'Mismo sentido':c.tipo==='opuesta'?'Sentido opuesto':c.d_img===0&&c.d_ges===0?'Ambas estables':'Una estable';
+      const brecha=c=>({converge:'Converge',diverge:'Diverge',estable:'Sin cambio'}[c.convergencia]||'—');
+      lec.innerHTML=cambios.length?`<div class="table-wrap"><table><thead><tr><th>Entre olas</th><th>Δ imagen (pp)</th><th>Δ gestión (pp)</th><th>Co-movimiento</th><th>Brecha (pp)</th><th>Comportamiento</th></tr></thead><tbody>${cambios.map(c=>`<tr><td>${esc(c.desde+' → '+c.hasta)}</td><td class="num">${parS(c.d_img)}</td><td class="num">${parS(c.d_ges)}</td><td>${dir(c)}</td><td class="num">${parS(c.brecha0)} → ${parS(c.brecha1)}</td><td>${brecha(c)}</td></tr>`).join('')}</tbody></table></div>`:'<p class="source">Sin dos olas consecutivas comparables para calcular cambios.</p>';
+    }
   });
 }
 function parScatter(){
@@ -1594,7 +1667,7 @@ function renderStaticTables(){
     tb.innerHTML+=`<tr>
       <td>${r.name}</td><td class="num">${r.p}</td>
       <td class="num">${r.lla}</td><td class="num">${r.pj}</td>
-      <td class="num ${cl}">${r.d>0?'+':''}${r.d}</td>
+      <td class="num ${cl}">${r.d==null?"—":(r.d>0?"+":"")+fmt(r.d)}</td>
       <td class="num">${r.n}</td><td>${r.met}</td>
     </tr>`;
   });
@@ -1631,9 +1704,11 @@ function brechaColor(v){
 
 /* ── INIT TAB ────────────────────────────────── */
 function initTab(tab){
-  if(tabInited[tab])return;
+  if(tab==='indicadores')window.IndicadoresAPI?.init();
+  if(tab==='2027'){window.Elecciones2027?.init();return;}
+  if(!datosMonitorListos||tabInited[tab])return;
   tabInited[tab]=true;
-  try{renderEvolCharts(tab);}catch(e){console.error(e);}
+  try{if(tab==='voto')renderVotoSecciones();else renderEvolCharts(tab);}catch(e){console.error(e);}
 
   if(tab==='indicadores'){
     // ── Inflación mensual bar+MM3 combo ─
@@ -1818,22 +1893,28 @@ function initTab(tab){
   }
 
   if(tab==='voto'){
-    const ns=Object.keys(CONS),cs=ns.map(n=>CONS[n].color);
-    mkLine('chartLLA',MV,ns.map(n=>({label:n,data:CONS[n].lla,color:CONS[n].color})));
-    mkLine('chartPJ', MV,ns.map(n=>({label:n,data:CONS[n].pj, color:CONS[n].color})));
-    buildLegend('legendLLA','chartLLA',ns,cs);
-    buildLegend('legendPJ', 'chartPJ', ns,cs);
+    const hist=document.getElementById('votoHistorico');
+    const graficar=()=>{
+      if(!hist?.open||chartRegistry.chartLLA)return;
+      const ns=Object.keys(CONS),cs=ns.map(n=>CONS[n].color);
+      mkLine('chartLLA',MV,ns.map(n=>({label:n,data:CONS[n].lla,color:CONS[n].color})));
+      mkLine('chartPJ',MV,ns.map(n=>({label:n,data:CONS[n].pj,color:CONS[n].color})));
+      buildLegend('legendLLA','chartLLA',ns,cs);
+      buildLegend('legendPJ','chartPJ',ns,cs);
+    };
+    hist?.addEventListener('toggle',graficar);
+    graficar();
   }
 
   if(tab==='imagen'){
-    const ns=Object.keys(IMG),cs=ns.map(n=>IMG[n].color);
-    mkLine('chartNeg',MI,ns.map(n=>({label:n,data:IMG[n].neg,color:IMG[n].color})));
-    mkLine('chartPos',MI,ns.map(n=>({label:n,data:IMG[n].pos,color:IMG[n].color})));
-    buildLegend('legendNeg','chartNeg',ns,cs);
-    buildLegend('legendPos','chartPos',ns,cs);
-    const gns=Object.keys(GESTION),gcs=gns.map(n=>GESTION[n].color);
-    mkLine('chartGestion',MG,gns.map(n=>({label:n,data:GESTION[n].aprob,color:GESTION[n].color})));
-    buildLegend('legendGestion','chartGestion',gns,gcs);
+    const sel=document.getElementById('imagenFiltro');
+    if(sel&&!sel.options.length){
+      const nombres=[...new Set([...Object.keys(IMG),...Object.keys(GESTION)].map(nombreImagen))].sort((a,b)=>a.localeCompare(b,'es'));
+      const todas=document.createElement('option');todas.value='';todas.textContent='Todas las consultoras';sel.appendChild(todas);
+      nombres.forEach(n=>{const opt=document.createElement('option');opt.value=n;opt.textContent=n;sel.appendChild(opt);});
+      sel.onchange=()=>renderImagenPrincipales(sel.value);
+    }
+    renderImagenPrincipales(sel?.value||'');
     // Cross charts
     mkLine('chartCrossPos',CROSS_MES,[
       {label:CROSS.imgPos.label,    data:CROSS.imgPos.data,    color:CROSS.imgPos.color},
@@ -1849,23 +1930,6 @@ function initTab(tab){
     buildLegend('legendCrossNeg','chartCrossNeg',
       [CROSS.imgNeg.label,CROSS.gestDesaprob.label],
       [CROSS.imgNeg.color,CROSS.gestDesaprob.color]);
-    // Full gestión trend
-    var defsGF=[
-      {label:'Proyección · aprobación',data:GESTION.Proyección.aprob,color:'var(--c2)'},
-      {label:'Isasi-Burdman · aprobación',data:GESTION.Isasi.aprob,color:'var(--c4)'},
-      {label:'Isasi-Burdman · imagen positiva',data:IMG.Isasi.pos,color:'var(--warn)'},
-      {label:'Zuban Córdoba · aprobación',data:GESTION.Zuban.aprob,color:'var(--c3)'}
-    ];
-    mkLine('chartGestionFull',MG,defsGF);
-    var subGF=document.getElementById('subGestionFull');
-    if(subGF) subGF.textContent=defsGF.map(function(d){
-      var ms=MG.filter(function(m,i){return d.data&&d.data[i]!=null;});
-      var corto=function(m){return m.toLowerCase().replace('-26','');};
-      return d.label+' ('+(ms.length?(ms.length>1?corto(ms[0])+'–'+corto(ms[ms.length-1]):corto(ms[0])):'sin dato')+')';
-    }).join(' · ');
-    buildLegend('legendGestionFull','chartGestionFull',
-      ['Proyección · aprobación','Isasi-Burdman · aprobación','Isasi-Burdman · imagen positiva','Zuban Córdoba · aprobación'],
-      ['var(--c2)','var(--c4)','var(--warn)','var(--c3)']);
     renderPares();
   }
 
@@ -1902,7 +1966,11 @@ function initTab(tab){
     const AGENDA_LABELS=AGENDA_RANKING.items.map(i=>i.categoria);
     const AGENDA_DATA=AGENDA_RANKING.items.map(i=>i.valor);
     const elAgT=document.getElementById('agendaRankTit');
+    const kAg=document.getElementById('agendaActualKpis');
+    if(kAg)kAg.innerHTML=AGENDA_RANKING.items.map(x=>`<div class="kpi"><div class="kpi-label">${esc(x.categoria)}</div><div class="kpi-num">${fmt(x.valor,'%')}</div><div class="kpi-meta"><span class="kpi-sub">${esc(x.mes)} · ${esc(x.consultora)} · secundaria</span></div></div>`).join('');
     if(elAgT)elAgT.textContent=`${AGENDA_RANKING.titulo} · ${AGENDA_RANKING.nota} · N2 filas ${AGENDA_RANKING.items.map(i=>i.fila).join(', ')}`;
+    const srcAg=document.getElementById('agendaRankFuente');
+    if(srcAg){const src=AGENDA_RANKING.items.find(i=>i.url_fuente);srcAg.innerHTML=src?`Fuente secundaria · <a href="${esc(src.url_fuente)}" target="_blank" rel="noopener">ver publicación</a>`:'';}
     mkBar('chartAgenda',AGENDA_LABELS,[{label:'%',data:AGENDA_DATA,color:'var(--c4)'}],{
       indexAxis:'y',
       plugins:{legend:{display:false}},
@@ -2012,7 +2080,7 @@ function refFila(l){
 }
 function citaRef(r){
   if(!r||!r.fila)return '';
-  return `<span class="upd-ref">N2 fila ${r.fila}${r.campo?' · campo '+esc(r.campo):''}${driveLink(r.file_id)}</span>`;
+  return `<span class="upd-ref">N2 fila ${r.fila}${r.campo?' · campo '+esc(r.campo):''}${driveLink(r.file_id)}${r.url_fuente?` · <a href="${esc(r.url_fuente)}" target="_blank" rel="noopener">${r.secundaria?'fuente secundaria':'fuente'}</a>`:''}</span>`;
 }
 function htmlLectura(l,modo){
   if(!l)return 's/d';
@@ -2032,7 +2100,7 @@ function htmlLectura(l,modo){
   }
   if(l.tipo==='simple') return traza ? '' : fmt(l.valor)+esc(l.unidad||'')+' · '+esc(l.mes)+(l.fuente?' · '+esc(l.fuente):'');
   return traza ? citaRef(l)
-    : '<strong>'+fmt(l.valor)+(l.unidad==='%'?'%':' '+esc(l.unidad||''))+'</strong> · '+esc(l.consultora)+' · '+esc(l.mes);
+    : '<strong>'+fmt(l.valor)+(l.unidad==='%'?'%':' '+esc(l.unidad||''))+'</strong> · '+esc(l.consultora)+' · '+esc(l.mes)+(l.secundaria?' · secundaria':'');
 }
 function textoLectura(l){
   if(!l)return 's/d';
@@ -2043,6 +2111,7 @@ function textoLectura(l){
 function valorDestacado(l){
   if(!l)return '—';
   if(l.tipo==='rango'){
+    if(l.lecturas_separadas)return 'Por consultora';
     if(l.grupos.length>1)return 'varias composiciones';
     const g=l.grupos[0];
     return g.rango_valido?`${fmt(g.min)}–${fmt(g.max)}%`:fmt(g.min)+'%';
@@ -2082,7 +2151,7 @@ function renderEjes(){
     const rango=g=>g.rango_valido?`${fmt(g.min)}–${fmt(g.max)}%`:`${fmt(g.min)}%`;
     const etq=g=>String(g.campo).replace(/\s*·.*$/,'')+(g.composicion&&g.composicion!=='estandar'?' · '+g.composicion.replace(/^pj · /,''):'');
     const cuenta='';
-    const resumen=conVal.length?conVal.map(g=>`<span><strong style="color:var(--fg)">${esc(etq(g))}</strong> ${rango(g)}</span>`).join(''):`<span>${!e.grupos.length?'sin series en este corte':'sin rango entre fuentes'}</span>`;
+    const resumen=e.nombre==='Voto por espacio'?'<span>Lecturas individuales por consultora</span>':conVal.length?conVal.map(g=>`<span><strong style="color:var(--fg)">${esc(etq(g))}</strong> ${rango(g)}</span>`).join(''):`<span>${!e.grupos.length?'sin series en este corte':'sin rango entre fuentes'}</span>`;
     const mes=conVal.length?conVal[0].mes:'';
     const det=conVal.map(g=>`<div><span class="k">${esc(etq(g))}</span>${g.rango_valido?`<strong>${rango(g)}</strong> · ${esc(g.mes)}`:`${rango(g)} · una sola fuente: no se arma rango`}<div style="color:var(--fg-dim)">${esc(Object.keys(g.consultoras).join(' · '))}</div></div>`).join('');
     return `<details class="sem-it ej"><summary>
@@ -2139,24 +2208,76 @@ function renderCifras(){
     if(v!=null) e.textContent=v;
   });
 }
+// Orden de lectura: mes nominal más reciente primero, sin alterar ejes de tiempo.
+function claveMesMonitor(mes){
+  const m=String(mes||'').match(/^([A-Za-z]{3})-(\d{2}|\d{4})(?:\b|$)/);
+  if(!m)return -1;
+  const ix=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'].indexOf(m[1].toLowerCase());
+  return ix<0?-1:(Number(m[2])+(m[2].length===2?2000:0))*12+ix;
+}
+function renderHallazgosActuales(){
+  const c=document.getElementById('alertasActuales');if(!c)return;
+  const cards=[];
+  const card=(titulo,periodo,texto)=>({periodo,html:'<article class="hallazgo"><div class="hallazgo-head"><strong>'+esc(titulo)+'</strong><span class="hallazgo-src">'+esc(periodo)+'</span></div><div class="hallazgo-txt">'+texto+'</div></article>'});
+  const pct=x=>fmt(x,'%');
+  const signed=x=>(x>0?'+':x<0?'−':'')+fmt(Math.abs(x));
+  const i=KPI.ICG,k=KPI.ICC;
+  if(i?.var_oficial&&k?.var_oficial){
+    cards.push(card('Confianza en el gobierno y del consumidor',i.mes+' · UTDT',
+      'ICG <strong>'+fmt(i.valor)+' / 5</strong> ('+signed(i.var_oficial.valor)+'% mensual oficial) e ICC <strong>'+fmt(k.valor)+'</strong> ('+signed(k.var_oficial.valor)+'% mensual oficial, '+esc(k.mes)+'). Son índices distintos; no hay una relación causal acreditada.'));
+  }
+  const ag=AGENDA_RANKING.items||[];
+  if(ag.length){
+    cards.push(card('Preocupaciones · Proyección',ag[0].mes+' · fuente secundaria',
+      ag.map(x=>esc(x.categoria)+' <strong>'+pct(x.valor)+'</strong>').join(' · ')+'. Tres resultados disponibles; no es un ranking exhaustivo.'));
+  }
+  const cambios=(PARES?.cambios||[]).filter(x=>x.hasta===MI.at(-1)&&x.panel==='fav'&&x.d_img<0&&x.d_ges>0);
+  if(cambios.length){
+    cards.push(card('Imagen personal y gestión en sentidos opuestos',MI.at(-1)+' · pares acreditados',
+      cambios.map(x=>esc(x.cons)+': imagen '+signed(x.d_img)+' pp / aprobación '+signed(x.d_ges)+' pp').join(' · ')+'. Son variaciones dentro de cada consultora, no una tendencia general. <a href="#imagen" onclick="abrirTab(\'imagen\');irImagen(\'imagenHallazgos\');return false">Ver comparación</a>.'));
+  }
+  const bal=(EVOL.voto||[]).filter(g=>g.titulo.includes('balotaje')&&g.filas.some(f=>f.celdas[MI.at(-1)]));
+  if(bal.length){
+    const texto=bal.map(g=>esc(g.titulo.split(' · ')[0])+': '+g.filas.filter(f=>f.celdas[MI.at(-1)]).map(f=>esc(f.etiqueta.split(' · ').at(-1))+' '+pct(f.celdas[MI.at(-1)].v)).join(' / ')).join(' · ');
+    cards.push(card('Balotaje · Milei–Kicillof',MI.at(-1),texto+'. Proyección es fuente secundaria MEDIA; Explanans conserva evidencia BAJA. Sin inferencia de significación.'));
+  }
+  c.innerHTML=cards.sort((a,b)=>claveMesMonitor(b.periodo)-claveMesMonitor(a.periodo)).map(x=>x.html).join('');
+}
 function renderDestacados(){
-  var c=document.getElementById('destacadosImagen'); if(!c) return;
-  c.innerHTML=(DESTACADOS||[]).map(function(b){
-    return '<div class="mes-titulo"><span>'+b.titulo+'</span><span class="mes-badge">'+b.subtitulo+'</span></div>'+
-      '<div class="kpi-grid" style="margin-bottom:12px">'+b.kpis.map(function(k){
-        return '<div class="kpi"><div class="kpi-val" style="color:var(--'+k.color+')">'+k.valor+'</div>'+
-               '<div class="kpi-label">'+k.label+'</div><div class="kpi-sub">'+k.sub+'</div></div>';}).join('')+'</div>'+
-      b.hallazgos.map(function(h,i){
-        return '<div class="hallazgo"'+(i?' style="margin-top:8px"':'')+'><strong>'+h.titulo+'</strong><br>'+h.texto+'</div>';}).join('');
+  const c=document.getElementById('destacadosImagen');if(!c)return;
+  const fmtpp=x=>(x>0?'+':x<0?'−':'')+fmt(Math.abs(x))+' pp';
+  const mediante=MI.at(-1);
+  const pares=(PARES?.pares||[]).filter(x=>x.mes===mediante);
+  const nombres=[...new Set(pares.map(x=>x.cons))];
+  const cards=nombres.map(n=>{
+    const fav=pares.find(x=>x.cons===n&&x.panel==='fav'),des=pares.find(x=>x.cons===n&&x.panel==='des');
+    const cambios=(PARES.cambios||[]).filter(x=>x.cons===n&&x.hasta===mediante);
+    const evidencia=[fav,des].filter(Boolean).map(x=>x.nota).filter(Boolean);
+    const etiquetas=(p,neg)=>p?'<div class="dirigentes-tarjeta"><strong>Imagen '+(neg?'negativa':'positiva')+'</strong><div class="dirigentes-valor">'+fmt(p.imagen,'%')+'</div></div><div class="dirigentes-tarjeta"><strong>'+(neg?'Desaprobación':'Aprobación')+'</strong><div class="dirigentes-valor">'+fmt(p.gestion,'%')+'</div></div>':'';
+    const txt=cambios.map(x=>{
+      const dimension=x.panel==='fav'?'Favorable':'Desfavorable';
+      const lectura=x.convergencia==='converge'?'se reduce la distancia':x.convergencia==='diverge'?'aumenta la distancia':'distancia sin cambio';
+      return dimension+': imagen '+fmtpp(x.d_img)+' · gestión '+fmtpp(x.d_ges)+' · '+lectura+' ('+fmt(Math.abs(x.brecha0))+' → '+fmt(Math.abs(x.brecha1))+' pp).';
+    }).join(' ');
+    const nota=n==='Zuban Córdoba'?'Imagen de diciembre disponible solo en el par de la misma ola, no en la serie longitudinal. No hay cambio mensual noviembre–diciembre acreditado.':(!cambios.length?'Sin cambio mensual de pares acreditado.':'');
+    const links=[...new Set([fav,des].filter(Boolean).map(x=>x.link).filter(x=>x&&x.startsWith('https://')))];
+    return '<article class="chart-wrap"><div class="chart-head"><div><h3>'+esc(n)+'</h3><p>'+esc(mediante)+' · misma ola</p></div></div><div class="dirigentes-mosaico">'+etiquetas(fav,false)+etiquetas(des,true)+'</div><p class="source">'+esc(txt||nota)+'</p>'+(txt&&nota?'<p class="source">'+esc(nota)+'</p>':'')+(evidencia.length?'<p class="source">'+esc([...new Set(evidencia)].join(' · '))+'</p>':'')+(links.length?'<p class="source">'+links.map((x,i)=>'<a href="'+esc(x)+'" target="_blank" rel="noopener">Fuente'+(links.length>1?' '+(i+1):'')+' ↗</a>').join(' · ')+'</p>':'')+'</article>';
   }).join('');
+  const isasi=(PARES?.pares||[]).filter(x=>x.cons==='Isasi-Burdman');
+  const may=isasi.find(x=>x.mes==='May-26'&&x.panel==='fav'),sep=isasi.find(x=>x.mes==='Sep-26'&&x.panel==='fav');
+  const isasiTxt=may&&sep?'<div class="hallazgo" style="margin-top:12px"><strong>Isasi-Burdman · mayo–septiembre</strong><br>En los extremos del tramo recuperado, imagen positiva '+fmt(may.imagen,'%')+' → '+fmt(sep.imagen,'%')+' y aprobación '+fmt(may.gestion,'%')+' → '+fmt(sep.gestion,'%')+'. Brecha favorable '+fmtpp(may.gap)+' → '+fmtpp(sep.gap)+'. El recorrido mensual no es uniforme; ver las variaciones acreditadas. Mayo y septiembre conservan las excepciones de par autorizadas.</div>':'';
+  const historico=(DESTACADOS||[]).map(b=>'<div class="mes-titulo"><span>'+esc(b.titulo)+'</span><span class="mes-badge">'+esc(b.subtitulo)+'</span></div><div class="kpi-grid" style="margin-bottom:12px">'+b.kpis.map(k=>'<div class="kpi"><div class="kpi-val">'+esc(k.valor)+'</div><div class="kpi-label">'+esc(k.label)+'</div><div class="kpi-sub">'+esc(k.sub)+'</div></div>').join('')+'</div>'+b.hallazgos.map(h=>'<div class="hallazgo"><strong>'+esc(h.titulo)+'</strong><br>'+esc(h.texto)+'</div>').join('')).join('');
+  c.innerHTML='<div class="mes-titulo"><span>'+esc(mediante)+'</span><span class="mes-badge">AVANCE DEL MES</span></div><p class="source">Pares completos acreditados; las brechas son gestión menos imagen. Una distancia menor no significa que ambas dimensiones mejoren ni prueba equivalencia estadística.</p><div class="mosaic">'+cards+'</div>'+isasiTxt+'<details class="det-fin"><summary>Hallazgos históricos de octubre</summary>'+historico+'</details>';
+  renderHallazgosActuales();
 }
 function renderSemaforo(){
   const cont=document.getElementById('semaforoTablas');if(!cont)return;
-  const bloques=[...new Set(SEMAFORO.map(r=>r.bloque))];
+  const lecturaMes=r=>(r.avance||r.ultima)?.mes||'Sin fecha';
+  const bloques=[...new Set(SEMAFORO.map(lecturaMes))].sort((a,b)=>claveMesMonitor(b)-claveMesMonitor(a));
   const limpiar=t=>String(t||'').replace(/\s*\((?:filas? )?N2 [^)]*\)/g,'').replace(/\s*N2 \d[\d–, y-]*/g,'').trim();
   const corto=(t,n)=>{t=String(t||'').split(/[;:]/)[0].replace(/ entre consultoras$/,'').trim();return t.length>n?t.slice(0,n-1)+'…':t};
   cont.innerHTML=bloques.map((b,i)=>{
-    const rs=SEMAFORO.filter(r=>r.bloque===b);
+    const rs=SEMAFORO.filter(r=>lecturaMes(r)===b);
     const cuenta=['🟢','🟡','🔴','⚪'].map(e=>[e,rs.filter(r=>r.estado===e).length]).filter(x=>x[1]).map(x=>x[0]+' '+x[1]).join(' · ');
     const items=rs.map(r=>{
       const cp=(r.comparabilidad||'').split('—')[0].trim();
@@ -2164,16 +2285,17 @@ function renderSemaforo(){
       const motivo=(r.comparabilidad||'').split('—').slice(1).join('—').trim();
       const sinDir=/sin dirección|insuficiente/i.test(r.direccion||'');
       return `<details class="sem-it"><summary>
-        <span class="sem-e">${r.estado}</span><span class="sem-n">${esc(r.indicador)}</span><span class="sem-v${valorDestacado(r.ultima).length>14?' sem-vl':''}">${valorDestacado(r.ultima)}</span>
-        <span class="sem-m"><span>${esc(r.tendencia)}</span><span class="signal ${ev}">${esc(cp)}</span><span style="color:${sinDir?'var(--warn)':'inherit'}">${esc(corto(r.direccion,40))}</span></span>
+        <span class="sem-e">${r.estado}</span><span class="sem-n">${esc(r.indicador)} <small style="color:var(--fg-dim);font-weight:400">· ${esc(r.bloque)}</small></span><span class="sem-v${valorDestacado(r.avance||r.ultima).length>14?' sem-vl':''}">${valorDestacado(r.avance||r.ultima)}</span>
+        <span class="sem-m"><span>${esc(r.tendencia)}</span>${r.avance?`<span>${esc(r.avance.mes)} parcial · ref. ${esc(r.ultima.mes)}: ${valorDestacado(r.ultima)}</span>`:""}<span class="signal ${ev}">${esc(cp)}</span><span style="color:${sinDir?'var(--warn)':'inherit'}">${esc(corto(r.direccion,40))}</span></span>
       </summary><div class="sem-det">
-        <div><span class="k">última</span>${htmlLectura(r.ultima)}</div>
+        <div><span class="k">${r.avance?"último mes de referencia":"última"}</span>${htmlLectura(r.ultima)}</div>
+        ${r.avance?`<div><span class="k">avance del mes parcial</span>${htmlLectura(r.avance)}</div>`:''}
         <div><span class="k">dirección</span><strong style="color:${sinDir?'var(--warn)':'inherit'}">${esc(r.direccion)}</strong></div>
         ${r.nota?`<div><span class="k">lectura</span>${esc(limpiar(r.nota))}</div>`:''}
         <div><span class="k">comparabilidad</span><span class="signal ${ev}">${esc(cp)}</span>${motivo?' '+esc(motivo):''}</div>
         <div><span class="k">cobertura</span>${esc(r.cobertura)}</div>
       </div></details>`;}).join('');
-    return `<details class="det-tab" style="padding:2px 10px;margin-bottom:6px"${i===0?' open':''}><summary style="padding:2px 0"><b>${esc(b)}</b> <span class="sem-res">${rs.length} · ${cuenta}</span></summary><div class="sem-lista">${items}</div></details>`;
+    return `<details class="det-tab" style="padding:2px 10px;margin-bottom:6px"${i===0?' open':''}><summary style="padding:2px 0"><b>${esc(b)}</b> <span class="sem-res">${rs.length} señales · ${cuenta}</span></summary><div class="sem-lista">${items}</div></details>`;
   }).join('');
 }
 function itemHTML(it){
@@ -2188,7 +2310,7 @@ function itemHTML(it){
 function renderUpd(){
   document.querySelectorAll('.upd-box').forEach(box=>{
     const tabX=box.dataset.upd;let html='';
-    const meses=tabX==='imagen'?['Dic-26','Nov-26','Oct-26','Sep-26']:['Nov-26','Oct-26','Sep-26'];
+    const meses=['Dic-26','Nov-26','Oct-26','Sep-26'];
     meses.forEach(M=>{MES_SEL=M;html+=updHTML(box,tabX);});
     box.innerHTML=html;
   });
@@ -2196,7 +2318,7 @@ function renderUpd(){
 function updHTML(box,tabX){
     if(MES_SEL==='Nov-26'&&tabX!=='imagen'){const tab=box.dataset.upd,it=((UPD[tab]||{})['Nov-26']||[]).filter(i=>i.tipo!=='pendiente');
       const tabla=(EVOL[tab]||[]).reduce((a,g)=>a+g.filas.filter(f=>f.n===1&&f.celdas['Nov-26']).length,0);
-      return (it.length||tabla)?`<p class="upd-nov">Noviembre 2026 · corte al 27/11: ${it.length} valor${it.length===1?'':'es'} ya en los gráficos de la sección${tabla?` · ${tabla} medición${tabla===1?'':'es'} única${tabla===1?'':'s'} en la tabla de abajo`:''} · publicaciones pendientes en el encabezado.</p>`:'';}
+      return (it.length||tabla)?`<p class="upd-nov">Noviembre 2026: ${it.length} valor${it.length===1?'':'es'} ya en los gráficos de la sección${tabla?` · ${tabla} medición${tabla===1?'':'es'} única${tabla===1?'':'s'} en la tabla de abajo`:''} · publicaciones pendientes en el encabezado.</p>`:'';}
     const tab=box.dataset.upd,porMes=(UPD[tab]||{}),items=(porMes[MES_SEL]||[]);
     if(!items.length)return '';
     const titulo=MES_SEL==='Dic-26'?'Diciembre 2026':MES_SEL==='Nov-26'?'Noviembre 2026':MES_SEL==='Oct-26'?'Octubre 2026':'Septiembre 2026 · valores cargados o corregidos en esta corrida';
@@ -2225,7 +2347,7 @@ function renderRangos(){
   const ejes={IMG:MI,CONS:MV,GESTION:MG},grp={IMG,CONS,GESTION};
   document.querySelectorAll('[data-rango]').forEach(el=>{const [g,c]=el.dataset.rango.split('.');const ax=ejes[g];let lo=null,hi=null;
     Object.values(grp[g]||{}).forEach(s=>(s[c]||[]).forEach((v,i)=>{if(v!=null){lo=lo==null?i:Math.min(lo,i);hi=hi==null?i:Math.max(hi,i);}}));
-    if(lo!=null)el.textContent=ax[lo]+' → '+ax[hi]+(ax[hi]==='Nov-26'?' (nov: corte al 27/11)':'');});
+    if(lo!=null)el.textContent=ax[lo]+' → '+ax[hi];});
   document.querySelectorAll('[data-nconsult]').forEach(el=>{const [g,c]=el.dataset.nconsult.split('.'),grp={IMG,CONS,GESTION}[g],ax=ejes[g];
     for(let i=ax.length-1;i>=0;i--){const q=Object.values(grp||{}).filter(x=>(x[c]||[])[i]!=null).length;
       if(q){el.textContent=`${q} consultora${q===1?'':'s'} · ${ax[i]}`;break;}}});
@@ -2237,7 +2359,7 @@ async function renderCaba(){
   if(!CABA){try{CABA=await (await fetch('./data/caba_data.json')).json();}catch(e){cont.innerHTML='<p class="cb-n">No se pudo cargar data/caba_data.json.</p>';return;}}
   const f1=v=>v==null?'—':String(v).replace('.',',');
   const dl=(a,b)=>{if(a==null||b==null)return['Sin dato',''];const d=Math.round((b-a)*10)/10;return[(d>0?'+':'')+String(d).replace('.',',')+' pp',d>0?'up':d<0?'dn':'d'];};
-  const cel=(p)=>p?`<td>${f1(p.v)}${p.sec?'<sup>s</sup>':''}${p.ver?'<sup>v</sup>':''}</td>`:'<td class="d">Sin dato</td>';
+  const cel=(p)=>p?`<td>${f1(p.v)}${(p.sec||p.ver)?'<sup title="Fuente secundaria">s</sup>':''}</td>`:'<td class="d">Sin dato</td>';
   const tabla=(series,meses,ult)=>{
     const [m0,m1]=ult;
     return `<table class="cb-t"><thead><tr><th></th>${meses.map(m=>`<th>${m}</th>`).join('')}<th>${meses.length>2?'Variación entre cortes':'Diferencia'} ${m0.toLowerCase()}–${m1.toLowerCase()}</th></tr></thead><tbody>`+
@@ -2247,7 +2369,7 @@ async function renderCaba(){
   const trz=(txt)=>`<details class="det-tab" style="margin:0 0 10px"><summary style="font-size:10.5px;color:var(--fg-dim)">Trazabilidad</summary><div class="cb-n">${txt}</div></details>`;
   let h='',cobH='';
   // ── Matriz de cobertura ──
-  const MES5=['Jul','Ago','Sep','Oct','Nov'],MESL={Jul:'Julio',Ago:'Agosto',Sep:'Septiembre',Oct:'Octubre',Nov:'Noviembre'};
+  const MES5=['Jul','Ago','Sep','Oct','Nov','Dic'],MESL={Jul:'Julio',Ago:'Agosto',Sep:'Septiembre',Oct:'Octubre',Nov:'Noviembre',Dic:'Diciembre'};
   const last=(arr,labs)=>{const ix=arr.map((v,i)=>v==null?-1:i).filter(i=>i>=0);return ix.length?[labs[ix[0]],labs[ix[ix.length-1]]]:null;};
   const mk=(lab)=>{const [m,y]=lab.split('-');return m;};
   const serieTEM=(arr,labs,fmt)=>{const out={};MES5.forEach(m=>{const i=labs.findIndex(l=>l.startsWith(m+'-26'));if(i>=0&&arr[i]!=null)out[m]=fmt(arr[i]);});return out;};
@@ -2271,12 +2393,12 @@ async function renderCaba(){
     const k=f.serie?'serie':c.est;const [ic,tx,col]=IC[k];
     return `<button class="cm-c" data-f="${fi}" data-m="${m}" style="--ic:${col}"><b>${ic}</b><span>${tx}</span></button>`;
   };
-  cobH+=`<div id="cabaCob" class="cb-h"><b>Cobertura por consultora</b><span>qué hay cargado de CABA · tocá una celda para ver campo, muestra y contenido</span></div>`+
+  cobH+=`<div id="cabaCob" class="cb-h"><b>Cobertura por consultora</b><span>Tocá una celda para ver campo, muestra y contenido</span></div>`+
      `<div class="cm-leg">${['informe','parcial','puntual','serie'].map(k=>`<span style="--ic:${IC[k][2]}"><b>${IC[k][0]}</b> ${IC[k][1]}${{informe:' cargado',parcial:' (carga incompleta)',puntual:' (un solo dato)',serie:' mensual propia'}[k]}</span>`).join('')}</div>`+
      `<div class="cm" role="table"><div class="cm-row cm-head" role="row"><div class="cm-n"></div>${MES5.map(m=>`<div class="cm-h">${m}</div>`).join('')}</div>`+
      filasCob.map((f,fi)=>`<div class="cm-row" role="row"><div class="cm-n"><b>${esc(f.nombre)}</b><small>${f.tipo}${f.serie&&f.rango?' · '+f.rango[0].toLowerCase()+' a '+f.rango[1].toLowerCase():''}</small></div>${MES5.map(m=>celdaMat(f,fi,m)).join('')}</div>`).join('')+
      `</div><div class="cm-det" id="cmDet">Seleccioná una celda para ver fecha de campo, muestra y contenido.</div>`+
-     `<div class="cb-n">Series armables hoy, todas de DC: continuidad/cambio (sep–nov, ALTA), imagen positiva (sep–nov, ALTA) y voto por espacio y Jefatura (oct–nov, MEDIA). Las demás consultoras tienen un solo corte o series propias; no se mezclan con DC. CIF/UTDT e IDECBA son series mensuales propias y no se cruzan con opinión.</div>`;
+     `<div class="cb-n">DC: continuidad/cambio (sep–nov; septiembre parcial), voto por espacio y Jefatura (oct–nov, dos cortes). Imagen DC no elegible longitudinalmente: falta octubre. Las demás consultoras tienen mediciones puntuales o series propias; no se mezclan con DC. CIF/UTDT e IDECBA son series mensuales propias y no se cruzan con opinión.</div>`;
   const cobInit=()=>{
     const det=document.getElementById('cmDet');
     document.querySelectorAll('.cm-c[data-f]').forEach(b=>b.addEventListener('click',()=>{
@@ -2291,9 +2413,9 @@ async function renderCaba(){
   };
   const MC={Sep:'#f2c744',Oct:'#8fc7e8',Nov:'#1fd6c1'};
   const CT=CABA.cortes;
-  const marks=p=>(p.sec?'<sup title="Fuente secundaria">s</sup>':'')+(p.ver?'<sup title="Cifra a verificar">v</sup>':'');
+  const marks=p=>((p.sec||p.ver)?'<sup title="Fuente secundaria">s</sup>':'');
   const MN={Sep:'Septiembre',Oct:'Octubre',Nov:'Noviembre'};
-  const leg=ms=>`<div class="cb-leg">${ms.map(m=>`<span><i style="background:${MC[m]}"></i>${MN[m]}</span>`).join('')}<span style="color:var(--fg-dim)"><sup style="color:var(--warn)">s</sup> fuente secundaria · <sup style="color:var(--warn)">v</sup> cifra a verificar</span></div>`;
+  const leg=ms=>`<div class="cb-leg">${ms.map(m=>`<span><i style="background:${MC[m]}"></i>${MN[m]}</span>`).join('')}<span style="color:var(--fg-dim)"><sup style="color:var(--warn)">s</sup> fuente secundaria</span></div>`;
   const ML={Sep:'sep',Oct:'oct',Nov:'nov'};
   const pc=v=>v.toFixed(1).replace('.',',');
   // escala visible desde cero: max, paso, unidad
@@ -2309,12 +2431,24 @@ async function renderCaba(){
       else if(x.puntos[m0]&&x.puntos[m1]){d=`${rot} ${ML[m0]}–${ML[m1]}: ${dl(x.puntos[m0].v,x.puntos[m1].v)[0]}`;}
       return `<div class="cb-r"><div class="cb-nm">${esc(x.nombre)}</div><div class="cb-bs">${meses.map(m=>barra(m,x.puntos[m],sc,unit)).join('')}${d?`<div class="cb-d">${d}</div>`:''}</div></div>`;}).join('');
   };
-  const trzCortes=(ms,ps)=>`<div class="cb-tz">${ms.map(m=>`<b style="color:${MC[m]}">${m}</b> · ${esc(CT[m].consultora)} · campo ${esc(CT[m].campo)} · ${esc(CT[m].muestra)}`).join('<br>')}<br>Filas de Nivel 2: ${filas(ps)}.${ps.some(p=>p.sec)?'<br><sup style="color:var(--warn)">s</sup> FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/provincias/ · consultado 2026-11-27 · fuente original: DC Consultores (filas 2307–2309, evidencia máxima MEDIA).':''}${ps.some(p=>p.ver)?'<br><sup style="color:var(--warn)">v</sup> Cifra tomada de la ficha de Nivel 1 (fila 335); verificar contra el PDF original.':''}</div>`;
+  const trzCortes=(ms,ps)=>`<div class="cb-tz">${ms.map(m=>`<b style="color:${MC[m]}">${m}</b> · ${esc(CT[m].consultora)} · campo ${esc(CT[m].campo)} · ${esc(CT[m].muestra)}`).join('<br>')}<br>Filas de Nivel 2: ${filas(ps)}.${ps.some(p=>p.sec)?'<br><sup style="color:var(--warn)">s</sup> FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/provincias/ · consultado 2026-11-27 · fuente original: DC Consultores (filas 2307–2309, evidencia máxima MEDIA).':''}${ps.some(p=>p.ver)?'<br><sup style="color:var(--warn)">s</sup> FUENTE SECUNDARIA · ficha de Nivel 1 (fila 335); PDF original pendiente de incorporación.':''}</div>`;
   const vd=(tbl,ms,ps)=>`<details class="cb-vd"><summary>Ver datos y fuentes</summary>${tbl}${trzCortes(ms,ps)}</details>`;
   const allp=sr=>sr.flatMap(x=>Object.values(x.puntos));
+  // Apertura territorial: no integra las series CONV nacionales ni las encuestas independientes de CABA.
+  const ex=CABA.explanans_caba_dic;
+  if(ex){
+    const tablaEx=g=>`<table class="cb-t"><thead><tr><th>Categoría</th><th>Resultado</th></tr></thead><tbody>${g.puntos.map(p=>`<tr><td>${esc(p.categoria)}</td><td>${pc(p.v)}${p.unidad==='%'?'%':' / 10'}</td></tr>`).join('')}</tbody></table>`+
+      trz(`PDF original · lámina ${g.lamina} · filas N2 ${filas(g.puntos)} · <a href="https://drive.google.com/open?id=${encodeURIComponent(ex.archivo)}" target="_blank" rel="noopener noreferrer">Fuente</a>`);
+    const bloqueEx=(g,open=false)=>`<details class="cb-vd"${open?' open':''}><summary>${esc(g.titulo)}</summary>${tablaEx(g)}</details>`;
+    h+=`<div class="cb-h"><b>Explanans · CABA, apertura de la encuesta nacional</b><span>Diciembre 2026 · medición puntual · comparabilidad MEDIA</span></div>
+      <p class="cb-n">${esc(ex.universo)}. ${esc(ex.muestra)} No es una encuesta independiente de CABA ni una medición de gestión porteña.</p>`+
+      '<div class="ps-grid">'+ex.grupos.slice(0,2).map(g=>bloqueEx(g,true)).join('')+'</div>'+
+      bloqueEx(ex.grupos[2])+
+      `<details class="cb-vd"><summary>Presidencial 2027 · primera vuelta y balotajes en CABA</summary><p class="cb-n">Escenarios nacionales, respuestas del corte territorial porteño. No son escenarios de Jefatura de Gobierno ni proyecciones electorales.</p>${ex.grupos.slice(3).map(g=>bloqueEx(g)).join('')}</details>`;
+  }
   // 1 Jefatura · eje común desde cero, orden por noviembre, «Otro» al final
   const jefR=CABA.jefatura.series.map(x=>({...x,incomp:x.nombre==='Otro'})).sort((a,b)=>(a.nombre==='Otro')-(b.nombre==='Otro')||b.puntos.Nov.v-a.puntos.Nov.v);
-  h+=`<div class="cb-h"><b>Jefatura de Gobierno 2027 · escenario</b><span>% de votos · octubre y noviembre · ordenado por noviembre</span></div>`+
+  h+=`<div class="cb-h"><b>Jefatura de Gobierno 2027 · DC Consultores</b><span>% de votos · octubre y noviembre · ordenado por noviembre</span></div>`+
      grafico(jefR,['Oct','Nov'],{max:40,step:10},'Diferencia')+
      `<div class="cb-n"><b>Comparabilidad media · cambió la proporción de «Otro»</b>. Dos cortes: no es tendencia.</div>`+
      vd(tabla(CABA.jefatura.series,['Oct','Nov'],['Oct','Nov']),['Oct','Nov'],allp(CABA.jefatura.series));
@@ -2328,30 +2462,50 @@ async function renderCaba(){
   const nocomp=CABA.espacio.series.filter(x=>!comp.includes(x));
   const grupo=m=>nocomp.filter(x=>x.puntos[m]).map(x=>({nombre:x.nombre,puntos:{[m]:x.puntos[m]}}));
   const grupoH=m=>`<div class="cb-sub">${MN[m]}</div>`+eje(40,10,'%')+grupo(m).map(x=>`<div class="cb-r"><div class="cb-nm">${esc(x.nombre)}</div><div class="cb-bs">${barra(m,x.puntos[m],{max:40,step:10},'%')}</div></div>`).join('');
-  h+=`<div class="cb-h"><b>Intención de voto por espacio · CABA</b><span>% · comparabilidad MEDIA: solo LLA y PRO son comparables entre cortes</span></div>`+
+  h+=`<div class="cb-h"><b>Intención de voto por espacio · DC Consultores</b><span>% · comparabilidad MEDIA: solo LLA y PRO son comparables entre cortes</span></div>`+
      grafico(comp,['Oct','Nov'],{max:40,step:10},'Diferencia')+
      `<div class="cb-h" style="margin-top:12px"><b>Categorías no comparables entre cortes</b><span>sin diferencias en puntos · cada mes por separado</span></div>`+
      leg(['Oct','Nov'])+grupoH('Oct')+grupoH('Nov')+
      vd(tabla(CABA.espacio.series,['Oct','Nov'],['Oct','Nov']),['Oct','Nov'],allp(CABA.espacio.series));
-  // 4 Imagen: un bloque con selector Positiva / Negativa (mismo orden y escala)
-  const imgS=k=>CABA.imagen.map(x=>({nombre:x.nombre,puntos:x[k]}));
+  // Survei: escenarios publicados por separado; no combinar ni cruzar con DC.
+  const sv=CABA.survei_nov;
+  if(sv){
+    const graficoSurvei=g=>`<div class="ps-box"><div class="cb-h"><b>${esc(g.titulo)}</b></div>`+
+      eje(40,10,'%')+g.puntos.map(p=>`<div class="cb-r"><div class="cb-nm">${esc(p.categoria)}</div><div class="cb-bs">${barra('Nov',p,{max:40,step:10},'%')}</div></div>`).join('')+
+      trz(`Filas N2: ${filas(g.puntos)}. Fuente secundaria: <a href="${esc(sv.url)}" target="_blank" rel="noopener noreferrer">${esc(sv.fuente)}</a>. Lámina ${esc(g.titulo)}.`)+'</div>';
+    h+=`<div class="cb-h"><b>Jefatura de Gobierno 2027 · Survei Consultores</b><span>Noviembre 2026 · corte puntual · comparabilidad MEDIA</span></div>
+      <p class="cb-n">440 casos · campo 13–18/11 · universo, técnica y margen no informados. Dos escenarios de una misma medición; no se suman, no se derivan entre sí ni se comparan con DC.</p>
+      <div class="ps-grid">${sv.grupos.map(graficoSurvei).join('')}</div>`;
+  }
+  // 4 Imagen: último corte puntual, sin saltar octubre.
+  const imgS=k=>CABA.imagen_nov.map(x=>({nombre:x.nombre,puntos:{Nov:x[k]}}));
   const imgP=allp(imgS('pos')).concat(allp(imgS('neg')));
-  h+=`<div class="cb-h"><b>Imagen de dirigentes en CABA</b><span>% · septiembre y noviembre · comparabilidad ALTA · misma escala en ambas lecturas</span></div>`+
+  h+=`<div class="cb-h"><b>Imagen de dirigentes en CABA · DC Consultores</b><span>noviembre 2026 · porcentaje · medición puntual</span></div>`+
      `<div class="cb-tabs" role="tablist" aria-label="Imagen positiva o negativa"><button role="tab" id="imgT-pos" aria-selected="true" aria-controls="imgPanel" tabindex="0">Positiva</button><button role="tab" id="imgT-neg" aria-selected="false" aria-controls="imgPanel" tabindex="-1">Negativa</button></div>`+
      `<div id="imgPanel" role="tabpanel" aria-labelledby="imgT-pos"></div>`+
-     `<div class="cb-n">Imagen personal, no aprobación de gestión. La negativa de noviembre solo está cargada para Jorge Macri y Axel Kicillof.</div>`+
-     vd(`<table class="cb-t"><thead><tr><th></th><th>Pos sep</th><th>Pos nov</th><th>Diferencia</th><th>Neg sep</th><th>Neg nov</th><th>Diferencia</th></tr></thead><tbody>`+
-        CABA.imagen.map(x=>{const [tp]=dl(x.pos.Sep&&x.pos.Sep.v,x.pos.Nov&&x.pos.Nov.v);const [tn]=dl(x.neg.Sep&&x.neg.Sep.v,x.neg.Nov&&x.neg.Nov.v);
-          return `<tr><td>${esc(x.nombre)}</td>${cel(x.pos.Sep)}${cel(x.pos.Nov)}<td class="d">${tp}</td>${cel(x.neg.Sep)}${cel(x.neg.Nov)}<td class="d">${tn}</td></tr>`;}).join('')+'</tbody></table>',['Sep','Nov'],imgP);
+     `<div class="cb-n">Imagen personal, no gestión. Comparabilidad longitudinal no acreditada: octubre no tiene imagen; no se calcula una variación septiembre–noviembre. Balance de Milei publicado por DC: ${f1(CABA.balance_milei_nov.v)} pp.</div>`+
+     vd(`<table class="cb-t"><thead><tr><th>Dirigente</th><th>Positiva</th><th>Negativa</th></tr></thead><tbody>`+
+        CABA.imagen_nov.map(x=>`<tr><td>${esc(x.nombre)}</td>${cel(x.pos)}${cel(x.neg)}</tr>`).join('')+'</tbody></table>',['Nov'],imgP.concat([CABA.balance_milei_nov]))+
+     `<details class="cb-vd"><summary>Antecedente: imagen septiembre (sin continuidad acreditada)</summary><table class="cb-t"><thead><tr><th>Dirigente</th><th>Positiva</th><th>Negativa</th></tr></thead><tbody>`+
+        CABA.imagen.map(x=>`<tr><td>${esc(x.nombre)}</td>${cel(x.pos.Sep)}${cel(x.neg.Sep)}</tr>`).join('')+'</tbody></table>'+trzCortes(['Sep'],CABA.imagen.flatMap(x=>[x.pos.Sep,x.neg.Sep].filter(Boolean)))+'</details>';
+  const a=CABA.gestion_aresco_jul;
+  h+=`<div class="cb-h"><b>Gestión de Jorge Macri · Aresco</b><span>julio 2026 · medición puntual · fuente secundaria</span></div>
+    <table class="cb-t"><thead><tr><th>Positiva</th><th>Negativa</th></tr></thead><tbody><tr>${cel(a.positiva)}${cel(a.negativa)}</tr></tbody></table>
+    <p class="cb-n">${esc(a.reserva)} Campo 13–16/7 · 2.000 casos · ${esc(a.tecnica)} · margen no informado. N2 ${a.positiva.fila}, ${a.negativa.fila}.</p>`;
+  h+=`<details class="cb-vd"><summary>Potencial electoral de outsiders · DC noviembre</summary>
+    <p class="cb-n">Escenario hipotético de legisladores nacionales; no es intención de voto a Jefatura de Gobierno. Medición única, comparabilidad BAJA.</p>
+    <table class="cb-t"><thead><tr><th>Persona</th><th>Lo voto</th><th>Podría votarlo</th><th>Nunca lo votaría</th></tr></thead><tbody>`+
+    CABA.outsiders_nov.map(x=>`<tr><td>${esc(x.nombre)}</td>${cel(x.LO_VOTO)}${cel(x.PODRIA_VOTARLO)}${cel(x.NUNCA_LO_VOTARIA)}</tr>`).join('')+
+    '</tbody></table>'+trzCortes(['Nov'],CABA.outsiders_nov.flatMap(x=>[x.LO_VOTO,x.PODRIA_VOTARLO,x.NUNCA_LO_VOTARIA]))+'</details>';
   // 5 Probabilidad de voto
   h+=`<div class="cb-h"><b>Probabilidad de voto · promedio 0–10</b><span>noviembre · un solo corte</span></div>`+
      `<div class="cb-leg"><span><i style="background:${MC.Nov}"></i>Noviembre</span></div>`+eje(10,5,'')+
      CABA.prob_voto.map(x=>`<div class="cb-r"><div class="cb-nm">${esc(x.nombre)}</div><div class="cb-bs">${barra('Nov',{v:x.v},{max:10,step:5},'')}</div></div>`).join('')+
      vd(`<table class="cb-t"><tbody>${CABA.prob_voto.map(x=>`<tr><td>${esc(x.nombre)}</td><td>${f1(x.v)}</td></tr>`).join('')}</tbody></table>`,['Nov'],CABA.prob_voto.map(x=>({fila:x.fila})));
   h+=cobH;
-  h+=`<div class="cb-n">DC Consultores (sep, oct y nov, mismo universo y técnica: residentes en CABA en condiciones de votar, online) es la única consultora de CABA con más de un corte; las lecturas son variación entre dos o tres cortes, no tendencia. Sin promedios ni cruces con series nacionales. Octubre: Larreta, García Moritán y «Otro» vienen de encuestas-argentinas.com (fuente original DC; evidencia máxima MEDIA, marcados <sup style="color:var(--warn)">s</sup>); <sup style="color:var(--warn)">v</sup> = cifra de la ficha de Nivel 1, a verificar contra el PDF).</div>`;
+  h+=`<div class="cb-n">DC Consultores (sep, oct y nov, mismo universo y técnica: residentes en CABA en condiciones de votar, online) tiene cortes sucesivos para algunos indicadores; imagen queda como medición puntual. Las demás lecturas son diferencias entre cortes, no tendencias. Sin promedios ni cruces con series nacionales. Octubre: Larreta, García Moritán y «Otro» vienen de encuestas-argentinas.com (fuente original DC; evidencia máxima MEDIA, marcados <sup style="color:var(--warn)">s</sup>); el mismo indicador identifica las cifras de intención de voto por espacio tomadas de la ficha de Nivel 1 (fila 335; PDF original pendiente de incorporación).</div>`;
   h+=`<div class="cb-h"><b>Contexto TEM</b><span>no se cruza con las series de opinión</span></div>`+
-     `<table class="cb-t"><tbody><tr><td>IPCBA · variación mensual (IDECBA)</td><td>sep ${f1(IPCBA_FULL[MIPC.indexOf('Sep-26')])}%</td><td>oct ${f1(IPCBA_FULL[MIPC.indexOf('Oct-26')])}%</td></tr>`+
+     `<table class="cb-t"><tbody><tr><td>IPCBA · variación mensual (IDECBA)</td><td>oct ${f1(IPCBA_FULL[MIPC.indexOf('Oct-26')])}%</td><td>nov ${f1(IPCBA_FULL[MIPC.indexOf('Nov-26')])}%</td></tr>`+
      `<tr><td>ICC CABA (UTDT)</td><td>oct ${f1(ICC_CABA_13[MESI.indexOf('Oct-26')])}</td><td>nov ${f1(ICC_CABA_13[MESI.indexOf('Nov-26')])}</td></tr></tbody></table>`;
   cont.innerHTML=h;
   cobInit();
@@ -2360,7 +2514,7 @@ async function renderCaba(){
   const drawImg=k=>{
     ['pos','neg'].forEach(t=>{const b=document.getElementById('imgT-'+t);b.setAttribute('aria-selected',t===k);b.tabIndex=t===k?0:-1;});
     imgPanel.setAttribute('aria-labelledby','imgT-'+k);
-    imgPanel.innerHTML=grafico(imgS(k),['Sep','Nov'],{max:80,step:20},'Diferencia');
+    imgPanel.innerHTML=grafico(imgS(k),['Nov'],{max:100,step:20},'');
   };
   drawImg('pos');
   ['pos','neg'].forEach(k=>{
@@ -2387,12 +2541,13 @@ function renderTablaVar(){
     const body=filas.map(r=>{const idx=r.v.map((x,i)=>x!=null?i:-1).filter(i=>i>=0);
       let d='⚪',cl='';if(idx.length>1&&idx[idx.length-1]-idx[idx.length-2]===1){const dv=r.v[idx[idx.length-1]]-r.v[idx[idx.length-2]];const good=dv*sg>0;
         d=(dv>0?'+':dv<0?'−':'')+fmt(Math.abs(dv))+(dv===0?'':good?' 🟢':' 🔴');cl=dv===0?'':good?'up':'down';}
-      return `<tr><td>${esc(r.c)}</td>${r.v.map((x,i)=>`<td class="num">${f1(x)}${r.st[i]?'*':''}</td>`).join('')}<td class="num ${cl}">${d}</td></tr>`}).join('');
+      return `<tr><td>${esc(nombreImagen(r.c))}</td>${r.v.map((x,i)=>`<td class="num">${f1(x)}${r.st[i]?'*':''}</td>`).join('')}<td class="num ${cl}">${d}</td></tr>`}).join('');
     const mesesRec=M.slice(M.includes('Dic-26')?-3:-2);const ult=filas.filter(r=>mesesRec.some(m=>r.v[M.indexOf(m)]!=null)).length;
     return `<details class="det-var"${di===0?' open':''}><summary><b>${tit}</b> · ${filas.length} consultoras · ${ult} con dato ${esc(mesesRec[0].slice(0,3).toLowerCase())}–${esc(mesesRec.at(-1).slice(0,3).toLowerCase())}</summary>
       <div class="table-wrap"><table><thead><tr><th>Consultora</th>${M.map(m=>`<th>${m.slice(0,3)}</th>`).join('')}<th>Δ</th></tr></thead><tbody>${body}</tbody></table></div></details>`}).join('');
 }
 function renderSLEstudios(){
+  const total=document.getElementById('slTotalInformes');if(total)total.textContent=SL_INFORMES.length;
   const g=document.getElementById('slEstudios');if(!g||!SL_ESTUDIOS)return;
   const fv=(m)=>m.fmt==='millones'?fmt(m.valor/1e6)+' M':m.fmt==='miles'?Number(m.valor).toLocaleString('es-AR'):fmt(m.valor)+(m.suf||'');
   g.insertAdjacentHTML('afterbegin',SL_ESTUDIOS.map(c=>`<div class="hallazgo" style="border-left-color:var(--${c.dir==='neg'?'neg':'warn'})">
@@ -2429,11 +2584,67 @@ function renderDirigentesMosaico(box, meses, series) {
   box.insertAdjacentHTML('beforeend', `<div class="chart-wrap evolc-full"><div class="chart-head"><div>
     <h3>Imagen de otros dirigentes · evolución</h3><p>Mediciones por mes</p></div></div>${html}</div>`);
 }
+function renderVotoSecciones(){
+  const gs=EVOL.voto||[], principal=gs.find(g=>g.titulo.startsWith('Intención de voto · series por consultora'));
+  if(!principal)return;
+  const destinos={candidato:'votoCandidatosCards',balotaje:'votoBalotajeCards',espacio:'votoEspacioCards',otro:'votoOtrasCards'};
+  const grupos=new Map();
+  const agregar=(tipo,titulo,f,nota='')=>{
+    const key=tipo+'|'+titulo;
+    if(!grupos.has(key))grupos.set(key,{tipo,titulo,filas:[],nota});
+    grupos.get(key).filas.push(f);
+  };
+  for(const f of principal.filas){
+    const part=f.etiqueta.split(' · '), c=part[0], q=part[1];
+    if(['candidato','voto presidencial por candidato','primera vuelta','voto presidencial'].includes(q))
+      agregar('candidato',c+' · primera vuelta',f);
+    else if(['voto por espacio','espacio'].includes(q))
+      agregar('espacio',c+' · voto por espacio',f,c==='QMonitor'?'La composición peronista cambia: octubre agrupa; noviembre separa Peronismo y Kirchnerismo. No calcular variaciones entre ambas composiciones.':'');
+    else if(q==='escenario I')
+      agregar('espacio',c+' · escenario I (candidatura/espacio)',f,'Escenario propio, no equivale a la pregunta de voto por espacio.');
+    else if(q==='voto potencial')
+      agregar('otro',c+' · voto potencial · '+part[2],f,'No equivale a intención de voto en primera vuelta.');
+    else if(q==='cambio o continuidad')
+      agregar('otro',c+' · cambio o continuidad',f,'Preferencia de gobierno, no intención de voto.');
+    else agregar('otro',c+' · '+q,f);
+  }
+  for(const g of gs.filter(g=>g!==principal)){
+    const tipo=g.titulo.includes('balotaje')?'balotaje':g.titulo.includes('voto por espacio')?'espacio':'otro';
+    for(const f of g.filas)agregar(tipo,g.titulo,f,g.nota||'');
+  }
+  const rangoMes=m=>Number(m.slice(4))*12+['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'].indexOf(m.slice(0,3));
+  const nombreMes=m=>new Intl.DateTimeFormat('es-AR',{month:'long',year:'numeric',timeZone:'UTC'}).format(new Date(Date.UTC(2000+Number(m.slice(4)),rangoMes(m)%12,1)));
+  const etiqueta=f=>f.etiqueta.split(' · ').at(-1);
+  const fuente=c=>{
+    const url=c.url_fuente?.startsWith('https://')?c.url_fuente:c.file_id&&!c.file_id.startsWith('No aplica')?'https://drive.google.com/file/d/'+c.file_id+'/view':'';
+    return url?'<a href="'+esc(url)+'" target="_blank" rel="noopener">'+(c.secundaria?'Fuente secundaria':'Informe fuente')+' ↗</a>':'';
+  };
+  const ordenados=[...grupos.values()].map(g=>{
+    g.meses=[...new Set(g.filas.flatMap(f=>Object.keys(f.celdas).filter(m=>f.celdas[m]?.v!=null)))].sort((a,b)=>rangoMes(a)-rangoMes(b));
+    return g;
+  }).filter(g=>g.meses.length).sort((a,b)=>rangoMes(b.meses.at(-1))-rangoMes(a.meses.at(-1))||a.titulo.localeCompare(b.titulo,'es'));
+  for(const [tipo,id] of Object.entries(destinos)){
+    const cont=document.getElementById(id);if(!cont)continue;
+    cont.innerHTML=ordenados.filter(g=>g.tipo===tipo).map(g=>{
+      const mes=g.meses.at(-1), ult=g.filas.filter(f=>f.celdas[mes]?.v!=null), notas=[...new Set(g.filas.map(f=>f.nota).filter(Boolean))];
+      const secundaria=ult.some(f=>f.celdas[mes].secundaria), evidencia=[...new Set(ult.map(f=>f.evidencia))];
+      const tarjetas=ult.map(f=>{
+        const c=f.celdas[mes];
+        return '<div class="dirigentes-tarjeta"><strong>'+esc(etiqueta(f))+'</strong><div class="dirigentes-valor" title="'+esc('N2 fila '+c.fila)+'">'+fmt(c.v,'%')+'</div></div>';
+      }).join('');
+      const hist=g.meses.length>1?'<details class="det-txt"><summary>Ver evolución por mes</summary><div class="table-wrap"><table><thead><tr><th>Categoría</th>'+g.meses.map(m=>'<th class="num">'+esc(m)+'</th>').join('')+'</tr></thead><tbody>'+g.filas.map(f=>'<tr><td>'+esc(etiqueta(f))+'</td>'+g.meses.map(m=>'<td class="num">'+(f.celdas[m]?.v==null?'—':fmt(f.celdas[m].v,'%'))+'</td>').join('')+'</tr>').join('')+'</tbody></table></div><p class="source">— sin valor acreditado en ese mes. No se completa por diferencia.</p></details>':'';
+      const fuentes=[...new Set(ult.map(f=>fuente(f.celdas[mes])).filter(Boolean))].join(' · ');
+      return '<article class="chart-wrap" data-voto-pregunta="'+esc(tipo)+'" data-voto-mes="'+esc(mes)+'"><div class="chart-head"><div><h3>'+esc(g.titulo)+'</h3><p>'+esc(nombreMes(mes))+' · '+(secundaria?'fuente secundaria · ':'')+'evidencia '+esc(evidencia.join(' / '))+'</p></div></div><div class="dirigentes-mosaico">'+tarjetas+'</div>'+(g.nota?'<p class="source">'+esc(g.nota)+'</p>':'')+(fuentes?'<p class="source">'+fuentes+'</p>':'')+hist+(notas.length?'<details class="det-txt"><summary>Notas metodológicas</summary><p class="source">'+esc(notas.join(' · '))+'</p></details>':'')+'</article>';
+    }).join('');
+  }
+}
+
 function renderEvolCharts(tab){
   const box=document.querySelector(`[data-evolc="${tab}"]`);if(!box)return;
   const pal=['var(--c1)','var(--c2)','var(--c3)','var(--c4)','var(--c5)','var(--c6)','var(--c7)','var(--c8)','var(--c9)'];
-  const cpResto=[];
-  (EVOL[tab]||[]).forEach((g,gi)=>{
+  // Las series económicas de C-P quedan en Fuentes y nota metodológica.
+  const grupos=(EVOL[tab]||[]);
+  grupos.filter(g=>!g.titulo.includes(' · C-P Consultora · ')).forEach((g,gi)=>{
     const dirigentes = g.modulo === 'Imagen otros dirigentes';
     const conDatos = f => g.meses.filter(m => f.celdas[m]?.v != null).length;
     const ser = dirigentes ? g.filas.filter(f => conDatos(f) >= 3) : g.filas.filter(f => f.n > 1);
@@ -2443,11 +2654,9 @@ function renderEvolCharts(tab){
     }
     if(!ser.length){ // sin series de 2+ cortes: barras del último corte con 3+ mediciones de la misma unidad
       const mes=[...g.meses].reverse().find(m=>g.filas.filter(f=>f.celdas[m]).length>=3);
-      const cp=g.titulo.includes(' · C-P Consultora · ');
-      const guardarCp=()=>{if(cp)g.filas.forEach(f=>{const m=[...g.meses].reverse().find(x=>f.celdas[x]);if(m)cpResto.push({f,c:f.celdas[m],tema:g.titulo.split(' · C-P Consultora · ')[1]})})};
-      if(!mes){guardarCp();return;}
+      if(!mes)return;
       const fs0=g.filas.filter(f=>f.celdas[mes]);const cnt={};fs0.forEach(f=>{const u=f.celdas[mes].unidad||'';cnt[u]=(cnt[u]||0)+1});
-      const uni=Object.keys(cnt).sort((a,b)=>cnt[b]-cnt[a])[0];const fs=fs0.filter(f=>(f.celdas[mes].unidad||'')===uni).sort((a,b)=>(b.celdas[mes].v??-Infinity)-(a.celdas[mes].v??-Infinity));if(fs.length<3){guardarCp();return;}
+      const uni=Object.keys(cnt).sort((a,b)=>cnt[b]-cnt[a])[0];const fs=fs0.filter(f=>(f.celdas[mes].unidad||'')===uni).sort((a,b)=>(b.celdas[mes].v??-Infinity)-(a.celdas[mes].v??-Infinity));if(fs.length<3)return;
       // las etiquetas repiten fuente y variable en cada barra; eso va al subtítulo
       const parts=fs.map(f=>f.etiqueta.split(' · '));
       let pre=0,suf=0;
@@ -2456,7 +2665,10 @@ function renderEvolCharts(tab){
       const comun=parts[0].slice(0,pre).concat(parts[0].slice(parts[0].length-suf)).join(' · ');
       const etiq=parts.map(x=>x.slice(pre,x.length-suf).join(' · ').replace('Provincia de Buenos Aires','PBA').replace(' Capital)',' Cap.)'));
       const id=`evolc_${tab}_${gi}`;
-      box.insertAdjacentHTML('beforeend',`<div class="chart-wrap"><div class="chart-head"><div><h3>${esc(g.titulo.includes(' · C-P Consultora · ')?'C-P Consultora · '+g.titulo.split(' · C-P Consultora · ')[1]:(comun||g.titulo.split(' · ')[0])+' · '+mes.toLowerCase())}</h3>${cp?'':`<p>${g.glosa?esc(g.glosa)+' · ':''}medición única por serie (sin corte anterior comparable) · ${esc(uni||'valor')} · no se promedian ni se comparan entre consultoras</p>`}</div></div>
+      const periodoPublicacion=new Intl.DateTimeFormat('es-AR',{month:'long',year:'numeric',timeZone:'UTC'}).format(new Date(Date.UTC(2000+Number(mes.slice(4)),['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'].indexOf(mes.slice(0,3)),1)));
+      const esExplanans=g.titulo==='Explanans · impacto de las medidas en el bolsillo';
+      const tituloCuadro=esExplanans?'Impacto percibido de las medidas en el bolsillo · Explanans · '+periodoPublicacion:(comun||g.titulo.split(' · ')[0])+' · '+mes.toLowerCase();
+      box.insertAdjacentHTML('beforeend',`<div class="chart-wrap"><div class="chart-head"><div><h3>${esc(tituloCuadro)}</h3>${esExplanans?'<p>Encuesta nacional · porcentaje de personas encuestadas</p>':`<p>${g.glosa?esc(g.glosa)+' · ':''}medición única por serie (sin corte anterior comparable) · ${esc(uni||'valor')} · no se promedian ni se comparan entre consultoras</p>`}</div></div>
         <div class="chart-box" style="height:${Math.max(180,fs.length*30+40)}px"><canvas id="${id}"></canvas></div></div>`);
       chartRegistry[id]=new Chart(document.getElementById(id),{type:'bar',
         data:{labels:etiq,datasets:[{label:mes,data:fs.map(f=>f.celdas[mes].v),backgroundColor:fs.map((_,i)=>cv(pal[i%pal.length])+'99'),borderColor:fs.map((_,i)=>cv(pal[i%pal.length])),borderWidth:1,borderRadius:3}]},
@@ -2489,12 +2701,6 @@ function renderEvolCharts(tab){
                 y:{ticks:{font:{size:10},color:tok('--fg-dim')},grid:{color:tok('--border')}}}}});
     buildLegend(id+'_lg',id,ser.map(f=>f.etiqueta+(f.evidencia==='BAJA'?' (línea punteada: comparabilidad baja)':'')),cols);
   });
-  if(cpResto.length){
-    const tarjetas=cpResto.map(({f,c,tema})=>`<article class="dirigentes-tarjeta"><strong>${esc(f.etiqueta.split(' · ').slice(1).join(' · ')||f.etiqueta)}</strong>
-      <div class="dirigentes-valor" title="${esc('N2 fila '+c.fila)}">${fmt(c.v,c.unidad)}${c.file_id?`<a class="evol-pdf" href="https://drive.google.com/file/d/${esc(c.file_id)}/view" target="_blank" rel="noopener" aria-label="Informe de C-P Consultora">↗</a>`:''}</div>
-      <div class="evol-nota">${esc(tema)}${c.unidad&&c.unidad!=='%'&&!tema.includes(c.unidad)&&!f.etiqueta.includes(c.unidad)?' · '+esc(c.unidad):''}</div></article>`).join('');
-    box.insertAdjacentHTML('beforeend',`<div class="chart-wrap evolc-full"><div class="chart-head"><div><h3>C-P Consultora · otros indicadores de empleo e ingresos</h3></div></div><div class="dirigentes-mosaico">${tarjetas}</div></div>`);
-  }
   cerrarMosaico(box);
 }
 // un gráfico que quedaría solo en su fila ocupa todo el ancho
@@ -2563,9 +2769,10 @@ document.querySelectorAll('.mes-btn').forEach(b=>b.addEventListener('click',()=>
   document.querySelectorAll('.mes-btn').forEach(x=>{x.classList.remove('active');x.setAttribute('aria-pressed','false')});
   b.classList.add('active');b.setAttribute('aria-pressed','true');MES_SEL=b.dataset.mes;renderUpd();
 }));
+applyHash();
 fetch('./data/radar_data.json',{cache:'no-store'})
   .then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json();})
-  .then(D=>{applyData(D);window.__ipcNucleo=D.IPC_NUCLEO||[];window.__ipcRegulados=D.IPC_REGULADOS||[];renderOficiales();renderStaticTables();renderKPIs();renderEncabezado();renderRangos();renderTablaVar();renderSLEstudios();renderEvol();renderUpd();renderSec();renderNotaSec();renderCobertura();renderDestacados();renderCifras();renderOfiOpo();initTab('indicadores');applyHash();})
+  .then(D=>{applyData(D);window.__ipcNucleo=D.IPC_NUCLEO||[];window.__ipcRegulados=D.IPC_REGULADOS||[];renderOficiales();renderStaticTables();renderKPIs();renderEncabezado();renderRangos();renderTablaVar();renderSLEstudios();renderEvol();renderUpd();renderSec();renderNotaSec();renderCobertura();renderDestacados();renderCifras();renderOfiOpo();datosMonitorListos=true;initTab(document.querySelector('.panel.active')?.id.slice(4)||'indicadores');})
   .catch(err=>{console.error('Error cargando radar_data.json:',err);
     document.querySelector('.main-content').insertAdjacentHTML('afterbegin',`<p class="notice" style="color:var(--neg)">No se pudieron cargar los datos (data/radar_data.json): ${esc(err.message)}. Abrir el sitio desde un servidor (no como archivo local).</p>`);});
 
