@@ -69,14 +69,14 @@ async function get(url){
 }
 async function refresh(){
  if(state.loading)return;state.loading=true;
- const b=document.getElementById("elec2027Refresh");if(b)b.disabled=true;
+ const b=document.getElementById("elec2027Refresh");if(b){b.disabled=true;b.setAttribute('aria-busy','true');}
  note(state.data?"Consultando API · se conserva el último corte validado…":"Consultando ambas cámaras…");
  try{
   const t=today(),[rd,rs]=await Promise.all([get(API.diputados),get(API.senadores)]);
   state.data={corte:t,diputados:parse(rd,"diputados",t),senadores:parse(rs,"senadores",t)};
-  render();note("API consultada el "+pretty(t)+" · composición al corte de consulta (no calendario de publicación).");
+  render();note("API consultada el "+pretty(t)+" · "+new Intl.DateTimeFormat("es-AR",{hour:"2-digit",minute:"2-digit",timeZone:"America/Argentina/Buenos_Aires"}).format(new Date())+" ART · composición al corte de consulta.");
  }catch(e){note((state.data?"Último corte validado: "+pretty(state.data.corte)+". ":"Sin datos válidos. ")+"No se pudo actualizar: "+e.message+".");}
- finally{state.loading=false;if(b)b.disabled=false;}
+ finally{state.loading=false;if(b){b.disabled=false;b.removeAttribute('aria-busy');}}
 }
 async function init(){
  if(state.loaded){render();return;}state.loaded=true;

@@ -46,10 +46,10 @@ header .kicker{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color
 header h1{font-size:1.3rem;color:var(--accent);font-weight:700}
 header .meta{font-size:11px;color:var(--muted);margin-top:4px}
 .header-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:8px}
-.theme-switch{display:flex;gap:4px;padding:4px;background:var(--surface);border:1px solid var(--border);border-radius:28px}
-.theme-switch button{font:inherit;font-size:.85rem;font-weight:600;min-height:44px;padding:8px 14px;border:1px solid transparent;border-radius:22px;background:transparent;color:var(--muted);cursor:pointer}
-.theme-switch button[aria-pressed="true"]{background:var(--accent);color:var(--on-accent)}
-.theme-switch button:hover{border-color:var(--accent)}
+.theme-btn{background:none;border:1px solid var(--border);border-radius:20px;padding:4px 12px;font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--muted);cursor:pointer}
+.theme-btn:hover{border-color:var(--accent);color:var(--accent)}
+.theme-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 .header-top{align-items:flex-start}
 .header-tools{display:flex;flex-direction:column;align-items:flex-end;gap:8px;margin-left:auto}
 .header-links{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:16px}
@@ -198,7 +198,7 @@ header{padding-top:12px;margin-bottom:10px}
 .header-tools{flex-direction:row;align-items:center;flex-wrap:wrap;gap:8px 16px}
 .header-top{align-items:center;margin-bottom:4px}
 .header-links{gap:12px}
-.theme-switch{padding:2px}
+
 .nav-interna{margin-bottom:10px;padding:6px 0}
 section{margin-bottom:12px}
 .section-heading{margin-bottom:8px;align-items:center}
@@ -223,7 +223,7 @@ footer{margin-top:16px}
  body{padding:0 12px 28px}
  .header-top{gap:4px}.header-tools{width:100%;gap:4px 12px;justify-content:space-between}
  .header-links{gap:10px}.header-links a{font-size:.85rem}
- .theme-switch button{padding:6px 10px;font-size:.8rem}
+ .theme-btn{min-height:44px;min-width:44px;padding:0 12px}
  header .meta{margin-top:6px;line-height:1.45}
  .aviso-top{padding:8px 10px;margin:8px 0;line-height:1.45}
  .mosaico,.mosaico-3,.mosaico-par{gap:8px}
@@ -277,9 +277,11 @@ footer{margin-top:16px}
 function setTheme(theme){
  const selected = theme === 'light' ? 'light' : 'dark';
  document.documentElement.dataset.theme = selected;
- document.querySelectorAll('[data-theme-choice]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.themeChoice === selected)));
+ const button=document.querySelector('.theme-btn');
+ if(button)button.setAttribute('aria-pressed',String(selected==='light'));
  try { localStorage.setItem('mar-theme',selected); localStorage.setItem('monitor-leg-theme',selected); } catch (_) { /* The switch still works without storage. */ }
 }
+function toggleTheme(){setTheme(document.documentElement.dataset.theme==='light'?'dark':'light');}
 setTheme(document.documentElement.dataset.theme);
 function abrirPanel(id,event){
  const panel=document.getElementById(id);

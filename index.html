@@ -358,7 +358,7 @@ footer a{color:var(--accent)}
 .e27-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}
 .e27-top h2{font-size:23px;line-height:1.3}.e27-status{font-size:12px;color:var(--fg-dim);margin:0 0 10px}
 .e27-nav{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:12px}
-.e27-nav button,.e27-top button,.e27-district{font:inherit;font-size:12px;color:var(--fg);background:var(--surface);border:1px solid var(--border);border-radius:7px;padding:8px 11px;min-height:44px;cursor:pointer}
+.e27-nav button,.e27-district{font:inherit;font-size:12px;color:var(--fg);background:var(--surface);border:1px solid var(--border);border-radius:7px;padding:8px 11px;min-height:44px;cursor:pointer}
 .e27-nav button[aria-pressed=true],.e27-district.selected{border-color:var(--accent);color:var(--accent)}
 .e27-key{display:flex;gap:14px;flex-wrap:wrap;font-size:11px;color:var(--fg-dim);margin:8px 0 12px}
 .e27-key span:first-child{color:var(--accent)}.e27-key span:last-child{color:var(--c4)}
@@ -371,9 +371,28 @@ footer a{color:var(--accent)}
 .e27-map{height:310px;width:100%;display:block;margin:8px auto}.e27-map [role=button]{cursor:pointer;outline:none}.e27-map [role=button]:focus{stroke:var(--fg);stroke-width:2}
 @media(max-width:700px){.e27-grid{grid-template-columns:1fr}.e27-row{grid-template-columns:minmax(110px,1.2fr) minmax(40px,1fr) auto}}
 @media(max-width:420px){.header-tools{gap:2px}.site-header .site-nav-link{padding:0 4px;font-size:11px}.logo small{display:none}}
+.api-refresh{display:inline-flex;align-items:center;gap:5px;align-self:flex-start;flex:0 0 auto;min-height:32px;padding:4px 9px;border:1px solid var(--border);border-radius:5px;background:transparent;color:var(--fg-dim);font:500 11px 'IBM Plex Mono',monospace;cursor:pointer;white-space:nowrap}
+.api-refresh:hover,.api-refresh:focus-visible{border-color:var(--accent);color:var(--accent)}
+.api-refresh:disabled{opacity:.58;cursor:wait}
+.api-refresh[aria-busy=true] .api-icon{animation:api-spin 1s linear infinite}
+.api-icon{font-size:15px;line-height:1;display:inline-block}
+@keyframes api-spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.api-refresh[aria-busy=true] .api-icon{animation:none}}
+.api-header{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}
+.api-header>div{min-width:0;flex:1 1 200px}
+.api-status{font:11px 'IBM Plex Mono',monospace;color:var(--fg-dim);margin:4px 0 10px;overflow-wrap:anywhere}
+.api-modes{display:flex;gap:6px;flex-wrap:wrap;margin:4px 0 12px}
+.api-modes button{font:500 12px 'IBM Plex Sans',sans-serif;color:var(--fg-dim);border:1px solid var(--border);background:transparent;border-radius:6px;min-height:36px;padding:5px 10px;cursor:pointer}
+.api-modes button[aria-pressed=true]{color:var(--accent);border-color:var(--accent)}
+.api-mandates{display:flex;flex-wrap:wrap;gap:5px 15px;color:var(--fg-dim);font-size:11px;margin:8px 0}
+.api-mandates span{display:inline-flex;align-items:center;gap:5px}.api-mandates i{width:9px;height:9px;border-radius:2px;display:inline-block}
+.panel-end{display:flex;justify-content:flex-end;border-top:1px solid var(--border);margin:22px 0 4px;padding-top:6px}
+.back-top-ar{border:0;background:transparent;color:var(--accent);font:500 12px 'IBM Plex Sans',sans-serif;padding:8px 0 8px 12px;min-height:36px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.back-top-ar:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
 </style>
 
-<header class="site-header">
+<header class="site-header" id="monitorTop" tabindex="-1">
   <div class="header-inner">
     <div class="logo">Monitor<span>AR</span><small id="corteGeneral">Cargando fecha de corte…</small></div>
     <div class="header-tools">
@@ -410,8 +429,8 @@ footer a{color:var(--accent)}
 <main class="main-content">
 
 <section class="panel" id="tab-2027">
-  <div class="e27-top"><div><p class="sec">Elecciones nacionales</p><h2>2027 · Congreso y renovación de bancas</h2></div><button id="elec2027Refresh">Actualizar API</button></div>
-  <p class="e27-status" id="elec2027Status" role="status" aria-live="polite">Cargando composición de ambas cámaras…</p>
+  <div class="e27-top"><div><p class="sec">Elecciones nacionales</p><h2>2027 · Congreso y renovación de bancas</h2></div><button id="elec2027Refresh" type="button" class="api-refresh" title="Consultar las API de Diputados y Senado"><span class="api-icon" aria-hidden="true">↻</span> Actualizar API</button></div>
+  <p class="e27-status api-status" id="elec2027Status" role="status" aria-live="polite">Cargando composición de ambas cámaras…</p>
   <nav class="e27-nav" id="elec2027Nav" aria-label="Elecciones 2027">
     <button data-mode="panorama" aria-pressed="true">Panorama</button><button data-mode="diputados" aria-pressed="false">Diputados</button><button data-mode="senadores" aria-pressed="false">Senado</button><button data-mode="territorio" aria-pressed="false">Territorio</button><button onclick="abrirTab('voto')">Intención de voto ↗</button>
   </nav>
@@ -421,6 +440,7 @@ footer a{color:var(--accent)}
     <p class="source">† Juan Luis Manzur: la API registra fin 2029, pero <a href="https://www.senado.gob.ar/bundles/senadoadministrativo/pdf/informes/2023/1%20INFORME%20COMPLETO%202023.pdf#page=8" target="_blank" rel="noopener">el Senado acredita el reemplazo de Pablo Yedlin</a> y Tucumán renueva sus tres bancas en 2027. Se clasifica por distrito; se conserva el dato API sin modificación.</p>
     <p class="source">Mapa IGN/Georef, vista recortada para lectura electoral; no representa la extensión territorial completa. <a href="https://apis.datos.gob.ar/georef/api/v2.0/provincias.geojson" target="_blank" rel="noopener">Geometrías oficiales</a>. Cronograma y resultados: ver <a href="https://www.electoral.gob.ar/" target="_blank" rel="noopener">Cámara Nacional Electoral</a>; aún no integrados como datos.</p>
   </details>
+  <div class="panel-end"><button type="button" class="back-top-ar" onclick="volverArriba()">↑ Volver arriba</button></div>
 </section>
 
 
@@ -457,6 +477,12 @@ footer a{color:var(--accent)}
       <p class="source" id="fuenteIPCBAacum"></p>
     </div>
   </div>
+  <div class="chart-wrap" id="resultadoFiscal">
+    <div class="chart-head api-header"><div><h3>Resultado fiscal nacional · base caja</h3><p>Sector Público Nacional No Financiero · desde diciembre 2023 · valores nominales</p></div><button type="button" class="api-refresh" id="fiscalApiRefresh" title="Actualizar resultado fiscal desde datos.gob.ar"><span class="api-icon" aria-hidden="true">↻</span> Actualizar API</button></div>
+    <p class="api-status" id="fiscalApiStatus" role="status" aria-live="polite">Cargando último corte validado…</p>
+    <div class="chart-box med"><canvas id="fiscalApiCanvas" role="img" aria-label="Resultado primario y financiero mensual del Sector Público Nacional No Financiero"></canvas></div>
+    <p class="source">Fuente: Secretaría de Hacienda, IMIG · <a href="https://datos.gob.ar/es/dataset/sspm-informe-mensual-ingresos-gastos-sector-publico-nacional-no-financiero-imig" target="_blank" rel="noopener">serie oficial</a> · <a href="https://dashboard.argentinadatos.com/gobierno" target="_blank" rel="noopener">referencia Gobierno</a>. API en millones de pesos corrientes; eje en billones (un millón de millones). No es ejecución CABA ni variación real.</p>
+  </div>
   <div class="chart-wrap">
     <div class="chart-head"><div><h3>Confianza del consumidor y en el Gobierno · Univ. Di Tella</h3><p><span id="rangoConfianza"></span> · ICC nacional y regional · ICG nacional</p></div></div>
     <p class="source" style="margin:8px 0 4px">Confianza del consumidor (ICC) · escala 0–100</p>
@@ -478,6 +504,15 @@ footer a{color:var(--accent)}
     <div class="upd-box" data-upd="indicadores"></div>
     <div class="evol-box" data-evol="indicadores"></div>
   </details>
+  <div class="chart-wrap" id="presidenciaHistorica">
+    <div class="chart-head api-header"><div><h3>Presidencia · ICG histórico por mandato</h3><p>Universidad Torcuato Di Tella · serie mensual nacional · escala 0–5</p></div><button type="button" class="api-refresh" id="icgApiRefresh" title="Actualizar serie y mandatos desde ArgentinaDatos"><span class="api-icon" aria-hidden="true">↻</span> Actualizar API</button></div>
+    <p class="api-status" id="icgApiStatus" role="status" aria-live="polite">Cargando último corte validado…</p>
+    <div class="api-modes" id="icgApiModes" role="group" aria-label="Lectura del ICG histórico"><button type="button" data-icg-mode="chrono" aria-pressed="true">Cronológico</button><button type="button" data-icg-mode="aligned" aria-pressed="false">Mandatos alineados</button></div>
+    <div class="chart-box tall"><canvas id="icgHistoricCanvas" role="img" aria-label="Índice de Confianza en el Gobierno histórico en escala de cero a cinco"></canvas></div>
+    <div id="icgMandateLegend" class="api-mandates"></div>
+    <p class="source">UTDT vía <a href="https://argentinadatos.com/docs/operations/get-politica-indices-confianza-gobierno" target="_blank" rel="noopener">API ICG</a> · <a href="https://argentinadatos.com/docs/operations/get-presidentes" target="_blank" rel="noopener">API mandatos</a> · <a href="https://dashboard.argentinadatos.com/gobierno/presidencia" target="_blank" rel="noopener">referencia Presidencia</a>. Complemento histórico separado del radar; no modifica las cifras de las bases. Las bandas asignan meses calendario completos, no fechas de campo; los meses de transición siguen visibles en la serie cronológica y no se alinean. Primer mes completo = 1; sin promedios ni imputaciones. Los tramos consecutivos de Néstor Kirchner de 2003 se representan como una gestión.</p>
+  </div>
+  <div class="panel-end"><button type="button" class="back-top-ar" onclick="volverArriba()">↑ Volver arriba</button></div>
 </section>
 
 <!-- ── TAB 2: VOTO ──────────────────────────── -->
@@ -614,6 +649,7 @@ footer a{color:var(--accent)}
   </details>
 
   <button type="button" class="imagen-volver" onclick="irImagen('votoInicio')">Volver al inicio de Intención de voto</button>
+  <div class="panel-end"><button type="button" class="back-top-ar" onclick="volverArriba()">↑ Volver arriba</button></div>
 </section>
 
 <!-- ── TAB 3: IMAGEN + GESTIÓN ──────────────── -->
@@ -794,6 +830,7 @@ footer a{color:var(--accent)}
     <div class="evol-box" data-evol="imagen"></div>
   </details>
   <button type="button" class="imagen-volver" onclick="irImagen('imagenInicio')">Volver al inicio de Imagen y gestión</button>
+  <div class="panel-end"><button type="button" class="back-top-ar" onclick="volverArriba()">↑ Volver arriba</button></div>
 </section>
 
 
@@ -1062,6 +1099,7 @@ footer a{color:var(--accent)}
     <div class="upd-box" data-upd="sl"></div>
     <div class="evol-box" data-evol="sl"></div>
   </details>
+  <div class="panel-end"><button type="button" class="back-top-ar" onclick="volverArriba()">↑ Volver arriba</button></div>
 </section>
 
 <!-- ── TAB 6: GAP CONV–SL ────────────────────── -->
@@ -1089,6 +1127,7 @@ footer a{color:var(--accent)}
     <div class="upd-box" data-upd="gap"></div>
     <div class="evol-box" data-evol="gap"></div>
   </details>
+  <div class="panel-end"><button type="button" class="back-top-ar" onclick="volverArriba()">↑ Volver arriba</button></div>
 </section>
 
 <!-- ── TAB 7: SEMÁFORO ───────────────────────── -->
@@ -1097,6 +1136,7 @@ footer a{color:var(--accent)}
   <div class="cb-n" style="margin-top:0">DC Consultores · último corte electoral noviembre · imagen puntual y antecedentes separados.</div>
   <p class="cb-n" style="margin:-4px 0 6px"><button type="button" id="lnkCob" class="cb-lnk">Ver cobertura por consultora ↓</button></p>
   <div id="cabaCont"><p class="cb-n">Cargando…</p></div>
+  <div class="panel-end"><button type="button" class="back-top-ar" onclick="volverArriba()">↑ Volver arriba</button></div>
 </section>
 
 <section class="panel" id="tab-semaforo">
@@ -1191,6 +1231,7 @@ footer a{color:var(--accent)}
     <div class="upd-box" data-upd="semaforo"></div>
     <div class="evol-box" data-evol="semaforo"></div>
   </details>
+  <div class="panel-end"><button type="button" class="back-top-ar" onclick="volverArriba()">↑ Volver arriba</button></div>
 </section>
 
 <!-- ── TAB 8: AGENDA PÚBLICA ─────────────────── -->
@@ -1290,6 +1331,7 @@ footer a{color:var(--accent)}
     <div class="upd-box" data-upd="agenda"></div>
     <div class="evol-box" data-evol="agenda"></div>
   </details>
+  <div class="panel-end"><button type="button" class="back-top-ar" onclick="volverArriba()">↑ Volver arriba</button></div>
 </section>
 
   <details class="nota-metod" id="notaUniversos"><summary>Nota metodológica · universos</summary><table><thead><tr><th>Universo</th><th>Fuente</th></tr></thead><tbody><tr><td>16+ en condiciones o habilitados para votar</td><td>CELAG (universo urbano; alguna edición 18+), Pulso Research, Vozna (con internet)</td></tr><tr><td>16+</td><td>Analogías (24 provincias), Isasi-Burdman, Proyección, Reale Dalla Torre, Zuban Córdoba (según corte), INNOVA (ciudades de Santa Fe y Rosario), OPSA (según edición, 16+ o 18+)</td></tr><tr><td>16+ con internet</td><td>Zentrix</td></tr><tr><td>16 a 75 años</td><td>Management &amp; Fit (cuotas, no probabilística)</td></tr><tr><td>18+</td><td>D’Alessio IROL/Berensztein, Explanans, Synopsis, CB Global Data (por jurisdicción)</td></tr><tr><td>18+ en condiciones de votar</td><td>QMonitor</td></tr><tr><td>18+ con internet</td><td>ESPOP (UdeSA)</td></tr><tr><td>18+ en centros urbanos</td><td>UTDT: ICG (ciudades de más de 10.000 hab.) e ICC (grandes centros urbanos)</td></tr><tr><td>En condiciones de votar</td><td>DC Consultores (país y CABA), Trends</td></tr><tr><td>Población adulta</td><td>AtlasIntel</td></tr><tr><td>Público o población general, sin edad</td><td>Opinaia, Giacobbe (según edición)</td></tr><tr><td>Hogares de CABA</td><td>IDECBA</td></tr><tr><td>No informado en el documento</td><td>Equipo Mide, Tendencias (UNLP) y algunas ediciones de Analogías, DC, ESPOP, Giacobbe, M&amp;F, Synopsis y Zuban</td></tr><tr><td>No es encuesta (menciones o publicaciones)</td><td>Reputación Digital, Ad Hoc, Radar Público, Sustantiva</td></tr><tr><td>No es encuesta (series económicas oficiales)</td><td>C-P Consultora</td></tr></tbody></table></details>
@@ -1345,6 +1387,7 @@ footer a{color:var(--accent)}
 .dirigentes-valor .evol-pdf { margin-left: 4px; }
 </style>
 <script src="./scripts/elecciones_2027.js"></script>
+<script src="./scripts/indicadores_api.js"></script>
 <script>
 /* ── THEME ─────────────────────────────────── */
 const chartRegistry={};
@@ -1358,6 +1401,7 @@ function toggleTheme(){
   Object.keys(tabInited).forEach(k=>{tabInited[k]=false;});
   const at=document.querySelector('.tab-btn.active')?.dataset.tab;
   if(at)initTab(at);
+  if(at==='indicadores')window.IndicadoresAPI?.redraw();
 }
 
 /* ── TABS ──────────────────────────────────── */
@@ -1385,6 +1429,10 @@ function abrirTab(t){
 document.getElementById('navCaba').addEventListener('click',e=>{e.preventDefault();abrirTab('caba');});
 document.getElementById('nav2027').addEventListener('click',e=>{e.preventDefault();abrirTab('2027');});
 document.querySelectorAll('.tab-btn').forEach(b=>b.addEventListener('click',()=>{document.getElementById('navCaba').classList.remove('on');document.getElementById('nav2027').classList.remove('on');}));
+function volverArriba(){
+  document.getElementById("monitorTop")?.focus({preventScroll:true});
+  window.scrollTo({top:0,behavior:window.matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
+}
 function irImagen(id){
   const target=document.getElementById(id);if(!target)return;
   if(target.tagName==='DETAILS')target.open=true;
@@ -1643,6 +1691,7 @@ function brechaColor(v){
 
 /* ── INIT TAB ────────────────────────────────── */
 function initTab(tab){
+  if(tab==='indicadores')window.IndicadoresAPI?.init();
   if(tab==='2027'){window.Elecciones2027?.init();return;}
   if(tabInited[tab])return;
   tabInited[tab]=true;
