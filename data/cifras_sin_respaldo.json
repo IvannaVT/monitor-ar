@@ -72,6 +72,36 @@
       "seccion": "voto · PASO",
       "motivo": "La Sastrería, «¿PASO sí o PASO no?» (dic-26), lámina 2, verificada en el PDF. Sin ficha técnica y sin fila en Nivel 2.",
       "pendiente": "cargar filas N2 La Sastrería PASO"
+    },
+    {
+      "valor": "70,2",
+      "seccion": "sl · novedades documentales",
+      "motivo": "Usuarios comunes que expresaron una postura sobre la reelección: favor. Fuente secundaria: Reputación Digital (Sapiens), informe diciembre 2026, Periodata 17/12/2026 https://periodata.com.ar/nota/12695/estabilidad-o-plata-en-el-bolsillo-que-muestra-la-conversacion-digital-sobre-inflacion-y-reeleccion-en-2026/. Corpus 1/1–7/12, redes; no es encuesta, no integra series N2.",
+      "pendiente": "Incorporar informe y extraer indicadores en N1/N2"
+    },
+    {
+      "valor": "5,5",
+      "seccion": "sl · novedades documentales",
+      "motivo": "Usuarios comunes que expresaron una postura sobre la reelección: dudas o condiciones. Fuente secundaria: Reputación Digital (Sapiens), informe diciembre 2026, Periodata 17/12/2026 https://periodata.com.ar/nota/12695/estabilidad-o-plata-en-el-bolsillo-que-muestra-la-conversacion-digital-sobre-inflacion-y-reeleccion-en-2026/. Corpus 1/1–7/12, redes; no es encuesta, no integra series N2.",
+      "pendiente": "Incorporar informe y extraer indicadores en N1/N2"
+    },
+    {
+      "valor": "74,1",
+      "seccion": "sl · novedades documentales",
+      "motivo": "Mensajes sobre los dos temas del estudio provenientes de cuentas automatizadas o de campaña. Fuente secundaria: Reputación Digital (Sapiens), informe diciembre 2026, Periodata 17/12/2026 https://periodata.com.ar/nota/12695/estabilidad-o-plata-en-el-bolsillo-que-muestra-la-conversacion-digital-sobre-inflacion-y-reeleccion-en-2026/. Corpus 1/1–7/12, redes; no es encuesta, no integra series N2.",
+      "pendiente": "Incorporar informe y extraer indicadores en N1/N2"
+    },
+    {
+      "valor": "16,2",
+      "seccion": "sl · novedades documentales",
+      "motivo": "Participación de política en conversación sobre el Estado. Fuente secundaria: Monitor Digital, conversación sobre gestión del Estado de noviembre 2026, La Tecla 29/11/2026 https://www.latecla.info/171503-economia-y-politica-coparon-la-conversacion-digital-en-un-clima-de-hartazgo. No es encuesta; lectura documental separada de N2.",
+      "pendiente": "Incorporar y relevar informe Monitor Digital noviembre"
+    },
+    {
+      "valor": "16,1",
+      "seccion": "sl · novedades documentales",
+      "motivo": "Participación de economía en conversación sobre el Estado. Fuente secundaria: Monitor Digital, conversación sobre gestión del Estado de noviembre 2026, La Tecla 29/11/2026 https://www.latecla.info/171503-economia-y-politica-coparon-la-conversacion-digital-en-un-clima-de-hartazgo. No es encuesta; lectura documental separada de N2.",
+      "pendiente": "Incorporar y relevar informe Monitor Digital noviembre"
     }
   ]
 }
