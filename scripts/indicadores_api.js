@@ -112,7 +112,7 @@ function updateStatus(k,extra=''){
   const d=state[k];if(!d){showStatus(k,'Datos no disponibles. '+extra);return;}
   const last=k==='icg'?d.at(-1).fecha:d.at(-1)[0];
   const c=state.checked[k];
-  showStatus(k,'Último dato: '+period(last)+' · '+(c?(c.length===10?'Corte de respaldo '+c.split('-').reverse().join('/'):'Consulta '+consultation.format(new Date(c))+' ART'):'Corte de respaldo')+(extra?' · '+extra:''));
+  showStatus(k,'Último dato: '+period(last)+' · '+(c?(c.length===10?'Corte de respaldo al '+c.split('-').reverse().join('/'):'Corte al '+consultation.format(new Date(c))+' ART'):'Corte de respaldo')+(extra?' · '+extra:''));
 }
 function localColors(){
   const s=getComputedStyle(document.documentElement);
@@ -185,7 +185,7 @@ function redraw(){draw('fiscal');draw('icg');}
 async function refresh(k){
   if(state.busy[k])return;
   state.busy[k]=true;const b=$(k==='icg'?'icgApiRefresh':'fiscalApiRefresh');b.disabled=true;b.setAttribute('aria-busy','true');
-  showStatus(k,'Consultando API…'+(state[k]?' se conserva el último corte validado.':''));
+  showStatus(k,'Actualizando datos…'+(state[k]?' se conserva el último corte validado.':''));
   try{
     if(k==='icg'){
       const [i,m]=await Promise.all([get(API.icg),get(API.mandatos)]);
