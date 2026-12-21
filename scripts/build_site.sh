@@ -26,6 +26,7 @@ python3 -m unittest discover -s tests -p 'test_*19dic*.py'
 node tests/test_elecciones_2027.js
 node tests/test_indicadores_api.js
 node tests/test_caba_render.js
+node tests/test_titulares.js
 python3 -m unittest discover -s tests -p 'test_indicadores_incrementales.py'
 
 echo "── Sitio público ──"
