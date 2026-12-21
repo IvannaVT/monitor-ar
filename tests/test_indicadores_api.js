@@ -36,6 +36,14 @@ for(const id of ['elec2027Refresh','icgApiRefresh','fiscalApiRefresh']){
  const match=html.match(new RegExp('<button[^>]+id="'+id+'"[^>]*>'));
  assert(match&&match[0].includes('api-refresh'),id);
 }
+// Rotulación editorial: mantener conexiones técnicas, quitar jerga de la interfaz.
+assert.equal((html.match(/Actualizar datos<\/button>/g)||[]).length,3);
+assert(!/Actualizar API|API consultada el|>API (?:Diputados|Senado|ICG|mandatos)</.test(html));
+const congresoJs=fs.readFileSync('scripts/elecciones_2027.js','utf8');
+const indicadoresJs=fs.readFileSync('scripts/indicadores_api.js','utf8');
+assert(congresoJs.includes('note("Corte al "+pretty(t)'));
+assert(indicadoresJs.includes("'Corte al '+consultation.format"));
+assert(!/Consultando API|API consultada el/.test(congresoJs+indicadoresJs));
 const leg=fs.readFileSync('monitor_leg.html','utf8');
 assert(leg.includes('class="theme-btn"')&&leg.includes('◐</button>'));
 assert(!leg.includes('data-theme-choice='));
