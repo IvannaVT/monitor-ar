@@ -425,6 +425,25 @@ footer a{color:var(--accent)}
 @media(max-width:620px){.back-top-float{right:max(10px,env(safe-area-inset-right,0px));min-width:44px;padding:0 10px;font-size:11px}}
 
 
+
+/* Cinta de titulares, independiente del radar de encuestas. */
+.news-strip{background:var(--surface);border-bottom:1px solid var(--border);padding:0 20px}
+.news-inner{max-width:920px;margin:auto;display:flex;align-items:center;gap:10px;height:39px;min-width:0}
+.news-label{display:flex;align-items:center;gap:6px;flex:none;color:var(--fg);font:600 11px 'IBM Plex Mono',monospace;letter-spacing:.5px;text-transform:uppercase}
+.news-label::before{content:'';width:6px;height:6px;background:var(--accent);border-radius:50%}
+.news-viewport{min-width:0;flex:1;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;overscroll-behavior-x:contain}
+.news-viewport::-webkit-scrollbar{display:none}
+.news-items{display:flex;align-items:center;gap:20px;width:max-content;white-space:nowrap;min-height:35px;padding-right:16px}
+.news-item{display:inline-flex;align-items:baseline;gap:8px;color:var(--fg);font-size:12px;text-decoration:none;white-space:nowrap}
+.news-item:hover{text-decoration:underline;color:var(--accent)}
+.news-item:focus-visible,.news-pause:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.news-item b{font:600 10px 'IBM Plex Mono',monospace;text-transform:uppercase;color:var(--accent)}
+.news-item time{font:400 10px 'IBM Plex Mono',monospace;color:var(--fg-dim)}
+.news-state{font:400 11px 'IBM Plex Sans',sans-serif;color:var(--fg-dim);white-space:nowrap}
+.news-updated{font:400 10px 'IBM Plex Mono',monospace;color:var(--fg-dim);white-space:nowrap;flex:none}
+.news-pause{flex:none;background:none;color:var(--fg-dim);border:1px solid var(--border);width:29px;height:29px;border-radius:5px;font:500 13px system-ui;cursor:pointer}
+.news-pause:hover{border-color:var(--accent);color:var(--accent)}
+@media(max-width:600px){.news-strip{padding:0 10px}.news-inner{gap:7px;height:42px}.news-updated{display:none}.news-pause{width:33px;height:33px}}
 </style>
 
 <header class="site-header" id="monitorTop" tabindex="-1">
@@ -442,6 +461,105 @@ footer a{color:var(--accent)}
     </div>
   </div>
 </header>
+
+<section class="news-strip" id="newsStrip" aria-label="Titulares de actualidad">
+  <div class="news-inner">
+    <span class="news-label">Titulares</span>
+    <div class="news-viewport" id="newsViewport" tabindex="0" aria-label="Titulares; deslice para recorrerlos">
+      <div class="news-items" id="newsItems"><span class="news-state">Consultando fuentes…</span></div>
+    </div>
+    <span class="news-updated" id="newsUpdated" role="status" aria-live="polite"></span>
+    <button class="news-pause" type="button" id="newsPause" aria-label="Pausar desplazamiento de titulares" title="Pausar desplazamiento" aria-pressed="false" hidden>Ⅱ</button>
+  </div>
+</section>
+<script>
+(function(){
+  'use strict';
+  const bar=document.getElementById('newsStrip'), viewport=document.getElementById('newsViewport'), list=document.getElementById('newsItems'), status=document.getElementById('newsUpdated'), pause=document.getElementById('newsPause');
+  if(location.hostname.endsWith('.github.io')){bar.hidden=true;return;}
+  const key='monitorar-titulares-v1';
+  const dateFmt=new Intl.DateTimeFormat('es-AR',{timeZone:'America/Argentina/Buenos_Aires',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit',hour12:false});
+  const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
+  let data=null,userPaused=reduced.matches,hover=false,focus=false,last=null,lastRequest=0,busy=false,stale=false,hasItems=false,x=0;
+  function showState(message){list.replaceChildren();const s=document.createElement('span');s.className='news-state';s.textContent=message;list.append(s);pause.hidden=true;hasItems=false;x=0;viewport.scrollLeft=0;}
+  function labelPause(){
+    pause.textContent=userPaused?'▶':'Ⅱ';
+    pause.setAttribute('aria-pressed',String(userPaused));
+    pause.setAttribute('aria-label',userPaused?'Reanudar desplazamiento de titulares':'Pausar desplazamiento de titulares');
+    pause.title=userPaused?'Reanudar desplazamiento':'Pausar desplazamiento';
+  }
+  function validItem(row){
+    try{
+      const u=new URL(row.url);
+      const stamp=Date.parse(row.publishedAt);
+      return row.title&&typeof row.title==='string'&&typeof row.source==='string'&&u.protocol==='https:'&&['clarin.com','www.clarin.com','ambito.com','www.ambito.com'].includes(u.hostname)&&Number.isFinite(stamp)&&Date.now()-stamp<=72*3600000&&stamp<=Date.now()+300000;
+    }catch{return false;}
+  }
+  function render(payload, cached){
+    data=payload;stale=cached;
+    const rows=Array.isArray(payload.items)?payload.items.filter(validItem).sort((a,b)=>b.publishedAt.localeCompare(a.publishedAt)).slice(0,16):[];
+    if(!rows.length)showState(cached?'Titulares no disponibles':'Sin titulares recientes en los canales consultados');
+    else{
+      list.replaceChildren();
+      for(const row of rows){
+        const a=document.createElement('a');a.className='news-item';a.href=row.url;a.target='_blank';a.rel='noopener noreferrer';a.title=row.title;
+        const source=document.createElement('b');source.textContent=row.source;
+        const title=document.createElement('span');title.textContent=row.title;
+        const time=document.createElement('time');time.dateTime=row.publishedAt;time.textContent=dateFmt.format(new Date(row.publishedAt));
+        a.append(source,title,time);list.append(a);
+      }
+      hasItems=true;pause.hidden=false;labelPause();viewport.scrollLeft=0;x=0;
+    }
+    const stamp=Date.parse(payload.fetchedAt);
+    const detail=Number.isFinite(stamp)?dateFmt.format(new Date(stamp)):'';
+    status.textContent=(cached?'Copia · ':payload.feedsOk<payload.feedsTotal?'Parcial · ':'Actualizado · ')+detail;
+    status.title=cached?'Última consulta válida; no se pudo actualizar':'Consulta RSS: '+payload.feedsOk+'/'+payload.feedsTotal+' canales. Horario de Argentina.';
+  }
+  async function refresh(){
+    if(busy)return;
+    busy=true;lastRequest=Date.now();
+    try{
+      const response=await fetch('/.netlify/functions/titulares',{signal:AbortSignal.timeout(12000)});
+      if(!response.ok)throw Error('RSS no disponible');
+      const payload=await response.json();
+      if(!Array.isArray(payload.items)||!Number.isFinite(Date.parse(payload.fetchedAt))||!(payload.feedsOk>0))throw Error('Respuesta inválida');
+      render(payload,false);
+      try{localStorage.setItem(key,JSON.stringify(payload));}catch{}
+    }catch{
+      if(data&&Date.now()-Date.parse(data.fetchedAt)<72*3600000)render(data,true);
+      else{showState('Titulares temporalmente no disponibles');status.textContent='Sin conexión';status.title='No se pudo consultar los canales RSS.';}
+    }finally{busy=false;}
+  }
+  try{
+    const prior=JSON.parse(localStorage.getItem(key)||'null');
+    if(prior&&Number.isFinite(Date.parse(prior.fetchedAt))&&Date.now()-Date.parse(prior.fetchedAt)<72*3600000&&Array.isArray(prior.items))render(prior,true);
+  }catch{}
+  pause.addEventListener('click',()=>{userPaused=!userPaused;labelPause();last=null;});
+  viewport.addEventListener('mouseenter',()=>{hover=true;});
+  viewport.addEventListener('mouseleave',()=>{hover=false;x=viewport.scrollLeft;});
+  viewport.addEventListener('focusin',()=>{focus=true;});
+  viewport.addEventListener('focusout',e=>{if(!viewport.contains(e.relatedTarget)){focus=false;x=viewport.scrollLeft;}});
+  viewport.addEventListener('touchstart',()=>{userPaused=true;labelPause();},{passive:true});
+  viewport.addEventListener('scroll',()=>{if(hover||focus||userPaused)x=viewport.scrollLeft;},{passive:true});
+  reduced.addEventListener('change',e=>{if(e.matches){userPaused=true;labelPause();}});
+  function tick(t){
+    if(last===null)last=t;
+    const elapsed=Math.min(t-last,50);last=t;
+    const max=viewport.scrollWidth-viewport.clientWidth;
+    if(hasItems&&!hover&&!focus&&!userPaused&&!document.hidden&&max>1){
+      x+=elapsed*.038;
+      if(x>=max)x=0;
+      viewport.scrollLeft=x;
+    }
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+  refresh();
+  setInterval(()=>{if(!document.hidden)refresh();},900000);
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-lastRequest>=900000)refresh();});
+})();
+</script>
+
 
 <!-- ── TIMELINE "ÚLTIMOS DATOS Y LO QUE VIENE" ── -->
 <div class="timeline-strip" title="Últimos datos publicados y próximas publicaciones">
