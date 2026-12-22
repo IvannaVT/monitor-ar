@@ -56,6 +56,10 @@ class Caba19Dic(unittest.TestCase):
   self.assertTrue(all(rows[f'N2-{i:06d}']['tema']=='Política y elecciones' for i in range(2789,2813)))
  def test_identidades_ampliadas(self):
   with (ROOT/'data/bases/nivel2_identidades.tsv').open() as f:rows=list(csv.DictReader(f,delimiter='\t'))
-  self.assertEqual(len(rows),2869)
-  self.assertEqual(rows[-1]['id_registro'],'N2-002870')
+  # Preservar el corte CABA 19/12 como prefijo y verificar el registro íntegro actualizado.
+  self.assertEqual(len(rows[:2869]),2869)
+  self.assertEqual(rows[2868]['id_registro'],'N2-002870')
+  with (ROOT/'data/bases/nivel2_estado_filas.tsv').open() as f: estado=list(csv.DictReader(f,delimiter='\t'))
+  self.assertEqual([(r['fila'],r['id_registro']) for r in rows],[(r['fila'],r['id_registro']) for r in estado])
+  self.assertEqual(len({r['id_registro'] for r in rows}),len(rows))
 if __name__=='__main__':unittest.main()

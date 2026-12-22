@@ -29,7 +29,7 @@ class VotoPresentacion(unittest.TestCase):
         self.assertFalse([x for x,n in Counter(p.ids).items() if n>1])
         for x in ('imagenVariacion','tablaVar'):
             self.assertEqual(p.ubicacion[x],'tab-imagen')
-        for x in ('votoCandidatosCards','votoBalotajeCards','votoEspacioCards','votoEscenarioCards','votoHistorico','votoOtrasCards','ofiopoPanel','votoFuentes'):
+        for x in ('votoCandidatosCards','votoBalotajeCards','votoEspacioCards','votoEscenarioCards','votoHistorico','votoOtrasCards','ofiopoPanel','votoPBA','votoPBACards','votoFuentes'):
             self.assertEqual(p.ubicacion[x],'tab-voto')
         self.assertIn("if(tab==='voto')renderVotoSecciones()",html)
         self.assertNotIn('LLA · última lectura</div>',html)
@@ -56,13 +56,13 @@ class VotoPresentacion(unittest.TestCase):
                    +html[html.index('function votoEscala(){'):html.index('function renderEvolCharts(tab){')])
         setup=r"""
 const assert=require('node:assert/strict');
-const ids=Object.fromEntries(['votoCandidatosCards','votoBalotajeCards','votoEspacioCards','votoEscenarioCards','votoOtrasCards','ofiopoPanel','ofiopoMes','votoHistorico'].map(id=>[id,{innerHTML:'',textContent:'',dataset:{},addEventListener:()=>{}}]));
+const ids=Object.fromEntries(['votoCandidatosCards','votoBalotajeCards','votoEspacioCards','votoEscenarioCards','votoOtrasCards','ofiopoPanel','ofiopoMes','votoHistorico','votoPBA','votoPBACards'].map(id=>[id,{innerHTML:'',textContent:'',dataset:{},addEventListener:()=>{}}]));
 const document={getElementById:id=>ids[id]};
 const fmt=(v,u)=>v==null?'—':(typeof v==='number'?v.toLocaleString('es-AR',{maximumFractionDigits:2}):v)+(u==='%'?'%':'');
 const esc=t=>String(t??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 """
         checks=r"""
-renderVotoSecciones();renderOfiOpo();
+renderVotoSecciones();renderOfiOpo();renderPBA(PBA);
 const first=ids.votoCandidatosCards.innerHTML,bal=ids.votoBalotajeCards.innerHTML,esp=ids.votoEspacioCards.innerHTML,escen=ids.votoEscenarioCards.innerHTML,ofi=ids.ofiopoPanel.innerHTML;
 assert.ok(first.includes('Último corte disponible · <b>diciembre de 2026'));
 assert.ok(first.includes('Milei +4 pp'));
@@ -79,8 +79,15 @@ assert.ok(ofi.includes('Suma de categorías: <b>102%')&&ofi.includes('width:61%;
 assert.equal((first.match(/data-voto-pregunta=/g)||[]).length,3);
 assert.equal((bal.match(/data-voto-pregunta=/g)||[]).length,4);
 assert.equal((esp.match(/data-voto-pregunta=/g)||[]).length,5);
+const pba=ids.votoPBACards.innerHTML;
+assert.equal(ids.votoPBA.hidden,false);
+assert.equal((pba.match(/data-voto-valor=/g)||[]).length,21);
+assert.ok(pba.includes('Voto a gobernador 2027 · por espacio')&&pba.includes('Imagen personal · Javier Milei')&&pba.includes('Gestión provincial · Axel Kicillof'));
+assert.ok(pba.includes('data-voto-categoria="Peronismo" data-voto-valor="43"')&&pba.includes('data-voto-categoria="La Libertad Avanza" data-voto-valor="29.6"'));
+assert.ok(!first.includes('Voto a gobernador 2027')&&!esp.includes('Voto a gobernador 2027'));
+assert.ok(pba.includes('https://drive.google.com/file/d/12MDyW_2l7hDFTJP5Z_kpYLSwGMc1IpQP/view'));
 """
         js=(setup+'const EVOL='+json.dumps(d['EVOL'],ensure_ascii=False)+';const OFIOPO='
-            +json.dumps(d['OFIOPO'],ensure_ascii=False)+';'+funciones+checks)
+            +json.dumps(d['OFIOPO'],ensure_ascii=False)+';const PBA='+json.dumps(d['PBA_PUNTUAL'],ensure_ascii=False)+';'+funciones+checks)
         r=subprocess.run(['node','-'],input=js,text=True,capture_output=True)
         self.assertEqual(r.returncode,0,r.stderr)
