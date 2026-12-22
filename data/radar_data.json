@@ -2408,7 +2408,9 @@
                   "campo": "2026-12-01→2026-12-05",
                   "categoria": "Aprueba",
                   "composicion": "estandar",
-                  "secundaria": ""
+                  "secundaria": "",
+                  "url_fuente": "https://sinfiltro.ar/wp-content/uploads/2026/12/Zuban-Cordoba-dic-2026.pdf",
+                  "primaria": true
                 }
               },
               "ESPOP": {

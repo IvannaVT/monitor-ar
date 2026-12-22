@@ -501,6 +501,13 @@ def construir():
             raise BuildError(f"GAP «{g['label']}»: sin lectura CONV")
         if g['estado'] in ('nd_conv', 'ncomp') and not sl:
             raise BuildError(f"GAP «{g['label']}»: sin lectura SL")
+        # Enlace a la fuente primaria ya acreditada en el mapping (solo en esta sección).
+        if conv and conv['tipo'] == 'rango':
+            for bloque in conv['grupos']:
+                for x in bloque['consultoras'].values():
+                    url = cfg.get('fuentes_primarias_19dic', {}).get(str((x['ref'] or {}).get('fila')))
+                    if url:
+                        x['ref'] = {**x['ref'], 'url_fuente': url, 'primaria': True}
         GAP.append({'grupo': g['grupo'], 'label': g['label'], 'estado': g['estado'],
                     'motivo': g['motivo'], 'conv': conv, 'sl': sl})
         for capa, lec in (('CONV', conv), ('SL', sl)):

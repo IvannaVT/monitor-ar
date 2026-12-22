@@ -775,7 +775,7 @@ footer a{color:var(--accent)}
 </details>
     <!-- PROXY SL -->
   <details class="det-fin" style="margin-top:18px"><summary>Señales de redes · antecedentes, no miden voto</summary>
-    <div class="notice" style="margin-bottom:14px">La capa SL no releva intención de voto explícita. Los indicadores de sentimiento y menciones sobre LLA y Milei actúan como <strong>señales complementarias</strong> — no sustituyen la encuesta CONV. Divergencias CONV–SL se registran en la pestaña <a href="#gap" onclick="try{history.replaceState(null,'','#gap');}catch(e){}" style="color:var(--accent)">Encuestas y redes ↗</a>.</div>
+    <div class="notice" style="margin-bottom:14px">La conversación digital no releva intención de voto explícita. El sentimiento y las menciones sobre LLA y Milei son <strong>señales complementarias</strong> y no sustituyen a las encuestas. Ambas miradas se presentan por separado en <a href="#gap" onclick="try{history.replaceState(null,'','#gap');}catch(e){}" style="color:var(--accent)">Encuestas y redes ↗</a>.</div>
     <div class="mosaic mos-sm">
 
       <div class="chart-wrap" style="margin-bottom:0;padding:14px 16px">
@@ -2321,10 +2321,10 @@ function ogLecturas(l){
   if(l.tipo==='rango')return l.grupos.flatMap(g=>Object.entries(g.consultoras).map(([n,x])=>({...(x.ref||{}),consultora:n,valor:x.valor,unidad:l.unidad,mes:l.mes,composicion:g.composicion})));
   return [{...l,consultora:l.consultora||l.fuente||''}];
 }
-const ogSecundaria=r=>!!r.secundaria||/fuente secundaria/i.test(r.file_id||'');
+const ogSecundaria=r=>!r.primaria&&(!!r.secundaria||/fuente secundaria/i.test(r.file_id||''));
 function ogEnlace(r){
   const url=r.url_fuente||(String(r.secundaria||'').match(/https?:\/\/[^\s·)]+/)||[''])[0];
-  if(url)return '<a href="'+esc(url)+'" target="_blank" rel="noopener">'+(ogSecundaria(r)?'nota periodística':'fuente')+' ↗</a>';
+  if(url)return '<a href="'+esc(url)+'" target="_blank" rel="noopener">'+(r.primaria?'informe original':ogSecundaria(r)?'nota periodística':'fuente')+' ↗</a>';
   if(driveUrl(r.file_id))return '<a href="'+esc(driveUrl(r.file_id))+'" target="_blank" rel="noopener">informe ↗</a>';
   return '<span class="og-sin">enlace no registrado</span>';
 }
