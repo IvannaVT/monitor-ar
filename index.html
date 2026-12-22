@@ -454,8 +454,8 @@ footer a{color:var(--accent)}
     <div class="header-tools">
       <nav class="site-nav" aria-label="Monitores del sitio">
         <a class="site-nav-link" href="#caba" id="navCaba"><svg class="nav-lupa" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>CABA</a>
-        <a class="site-nav-link" href="./monitor_leg.html"><span class="nl-l">Legis porteña</span><span class="nl-s">Legis</span></a>
-        <a class="site-nav-link" href="./g20.html">G20</a>
+        <a class="site-nav-link" href="./monitor_leg.html">Legis</a>
+        <a class="site-nav-link" href="./g20.html">G20&nbsp;|&nbsp;WEF</a>
         <a class="site-nav-link" href="#2027" id="nav2027">2027</a>
 
       </nav>
@@ -515,7 +515,7 @@ footer a{color:var(--accent)}
     const stamp=Date.parse(payload.fetchedAt);
     const detail=Number.isFinite(stamp)?dateFmt.format(new Date(stamp)):'';
     status.textContent=(cached?'Copia · ':payload.feedsOk<payload.feedsTotal?'Parcial · ':'Actualizado · ')+detail;
-    status.title=cached?'Última consulta válida; no se pudo actualizar':'Consulta RSS: '+payload.feedsOk+'/'+payload.feedsTotal+' canales. Horario de Argentina.';
+    status.title=cached?'Última consulta válida; no se pudo actualizar':'Consulta RSS: '+payload.feedsOk+'/'+payload.feedsTotal+' canales. Horario de Argentina.'+(Array.isArray(payload.channels)?' '+payload.channels.map(c=>c.source+' · '+c.topic+': '+(c.status==='ok'?c.recent+' recientes':c.status==='empty'?'sin titulares recientes':'sin respuesta')).join(' | '):'');
   }
   async function refresh(){
     if(busy)return;
