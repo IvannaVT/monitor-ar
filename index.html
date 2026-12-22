@@ -204,14 +204,7 @@ tr:hover td{background:color-mix(in srgb,var(--accent) 5%,transparent)}
 .h-pos{background:color-mix(in srgb,var(--pos) 14%,transparent);color:var(--pos)}
 .hallazgo-txt{font-size:12px;color:var(--fg);line-height:1.5}
 .hallazgo-traza{font-size:11px;color:var(--fg-dim);line-height:1.45;margin-top:6px;padding-left:12px;border-left:2px solid var(--border)}
-.gap-lect{font-size:11px;line-height:1.45;margin-bottom:4px;display:flex;gap:6px;align-items:baseline;flex-wrap:wrap}
-.gap-capa{font-size:9px;font-weight:700;letter-spacing:.5px;flex-shrink:0}
-.c-conv{color:var(--c1)}.c-sl{color:var(--c4)}
 .gap-par{white-space:nowrap;margin-right:8px}
-.gap-motivo{font-size:11px;color:var(--fg-dim);line-height:1.45;margin-top:8px}
-.gap-traza{margin-top:8px}
-.gap-traza>summary{font-size:10px;color:var(--fg-dim);cursor:pointer;min-height:24px;display:flex;align-items:center}
-.gap-traza .upd-ref{font-size:10px}
 #slEstudios>.hallazgo,#slEstudios>.hallazgo *{min-width:0;overflow-wrap:break-word}
 #slEstudios>.hallazgo [style*="uppercase"]{letter-spacing:0!important}
 #slEstudios>.hallazgo [style*="grid-template-columns"]{grid-template-columns:repeat(2,minmax(0,1fr))!important}
@@ -219,32 +212,43 @@ tr:hover td{background:color-mix(in srgb,var(--accent) 5%,transparent)}
 .brecha-pos{color:var(--neg)}.brecha-neg{color:var(--pos)}.brecha-zero{color:var(--fg-dim)}
 
 /* ── GAP ZONA DE ACUERDO ───────────────────── */
-.gap-zone-group{margin-bottom:18px}
-.gap-zone-title{font-size:10px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--fg-dim);margin-bottom:8px;padding-left:2px}
-.gap-zone-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(174px,1fr));gap:8px}
-.gap-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:13px 12px;position:relative;transition:opacity .2s}
-.gap-card.zc{opacity:1}
-.gap-card.zd{opacity:.5;border-style:dashed}
-.gap-card.zn{opacity:.32}
-.gap-card.best-conv{border-color:var(--pos);background:color-mix(in srgb,var(--pos) 6%,var(--surface))}
-.gap-card.worst-div{border-color:var(--neg);background:color-mix(in srgb,var(--neg) 6%,var(--surface))}
-.gap-card.explore{border-color:var(--warn);background:color-mix(in srgb,var(--warn) 6%,var(--surface))}
-.gap-card-badge{position:absolute;top:8px;right:9px;font-size:13px;line-height:1}
-.gap-card-label{font-size:11px;font-weight:500;color:var(--fg-dim);margin-bottom:6px;padding-right:20px;line-height:1.3}
-.gap-card-avg{font-family:'IBM Plex Mono',monospace;font-size:22px;font-weight:500;color:var(--fg);line-height:1;margin-bottom:4px}
-.gap-card-avg.sm{font-size:15px;color:var(--fg-dim)}
-.gap-card-sources{display:flex;gap:5px;font-size:10px;font-family:'IBM Plex Mono',monospace;flex-wrap:wrap}
-.gap-card-ev{margin-top:5px}
-.gap-delta-badge{display:inline-flex;align-items:center;font-family:'IBM Plex Mono',monospace;font-size:10px;font-weight:600;padding:1px 7px;border-radius:10px}
-.gap-delta-badge.dc{background:color-mix(in srgb,var(--pos) 15%,transparent);color:var(--pos)}
-.gap-delta-badge.dd{background:color-mix(in srgb,var(--neg) 15%,transparent);color:var(--neg)}
-.gap-delta-badge.dw{background:color-mix(in srgb,var(--warn) 15%,transparent);color:var(--warn)}
-.gap-delta-badge.dn{background:color-mix(in srgb,var(--fg-dim) 12%,transparent);color:var(--fg-dim)}
 .explore-box{background:var(--surface);border:1px solid color-mix(in srgb,var(--warn) 35%,transparent);border-left:3px solid var(--warn);border-radius:var(--r);padding:13px 15px;margin-bottom:8px}
 .explore-box-head{display:flex;align-items:center;gap:8px;margin-bottom:5px;flex-wrap:wrap}
 .explore-title{font-size:12px;font-weight:600;color:var(--fg)}
 .explore-tag{font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.4px;padding:2px 8px;border-radius:10px;background:color-mix(in srgb,var(--warn) 15%,transparent);color:var(--warn)}
 .explore-body{font-size:12px;color:var(--fg);line-height:1.6}
+
+/* ── ENCUESTAS Y REDES ─────────────────────── */
+.og-titulo{font-size:18px;font-weight:600;margin:0 0 12px}
+.og-h{font-size:13px;font-weight:600;margin:24px 0 10px}
+.og-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:12px;align-items:start}
+.og-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:14px;min-width:0;overflow-wrap:anywhere}
+.og-card header{display:flex;justify-content:space-between;gap:4px 12px;flex-wrap:wrap;margin-bottom:10px;font-size:12px;color:var(--fg-dim)}
+.og-card h4{font-size:12px;font-weight:600;color:var(--fg)}
+.og-fuente p{font-size:12px;color:var(--fg-dim);margin:2px 0 8px}
+.og-fuente strong{font:500 16px 'IBM Plex Mono',monospace}
+.og-nota{font-size:12px;color:var(--fg-dim);margin-top:8px}
+.og-barra{display:grid;grid-template-columns:minmax(0,9em) 1fr 4em;gap:8px;align-items:center;font-size:12px;margin:8px 0}
+.og-pista{height:8px;border-radius:4px;background:var(--border);overflow:hidden}
+.og-pista i{display:block;height:100%;background:var(--c1)}
+.og-barra strong{font-family:'IBM Plex Mono',monospace;text-align:right}
+.og-cifras{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.og-cifra{display:flex;flex-direction:column;gap:2px;min-width:0}
+.og-k,.og-n{font-size:11px;color:var(--fg-dim)}
+.og-cifra strong,.og-grande{font:500 22px 'IBM Plex Mono',monospace}
+.og-lista{list-style:none;margin:0;padding:0}
+.og-lista li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;align-items:baseline;padding:8px 0;border-top:1px solid var(--border);font-size:12px}
+.og-lista li>strong{text-align:right;font-family:'IBM Plex Mono',monospace}
+.og-traza{grid-column:1/-1;font-size:11px;color:var(--fg-dim)}
+.og-card a{color:var(--accent)}
+.og-sec{display:inline-block;font-size:10px;color:var(--warn)}
+.og-grande small{font-size:12px}
+.og-meta{font-size:12px;color:var(--fg-dim);margin:0 0 6px}
+.og-det{margin-top:10px}
+.og-det>summary{font-size:12px;color:var(--accent);cursor:pointer;min-height:44px;display:flex;align-items:center}
+.og-det h5{font-size:11px;font-weight:600;margin:8px 0 2px}
+.og-metodo{margin:20px 0 12px}
+.og-metodo ul{font-size:12px;line-height:1.55;padding:6px 0 6px 18px}
 
 footer{text-align:center;padding:20px;font-size:10px;color:var(--fg-dim);border-top:1px solid var(--border)}
 footer a{color:var(--accent)}
@@ -278,7 +282,7 @@ footer a{color:var(--accent)}
 .kpi.highlight{border-color:color-mix(in srgb,var(--accent) 40%,transparent)}
 .kpi-compare{font-size:9px;color:var(--fg-dim);margin-top:2px;font-style:italic}
 
-@media(max-width:500px){.gap-zone-cards{grid-template-columns:1fr 1fr}.kpi-num{font-size:22px}}
+@media(max-width:500px){.kpi-num{font-size:22px}}
 @media(max-width:620px){.cross-grid{grid-template-columns:1fr!important}}
 .cross-grid>*{min-width:0}
 .chart-box{min-width:0;overflow:hidden}.chart-box canvas{max-width:100%}
@@ -295,7 +299,6 @@ footer a{color:var(--accent)}
 /* ── MOBILE ─────────────────────────────────── */
 @media(max-width:640px){
   .esp-btn{display:none}
-  .gap-legend-grid{grid-template-columns:1fr!important}
   .main-content{padding:16px 14px 60px}
   .header-inner{height:46px}
   .logo{font-size:15px}
@@ -307,7 +310,6 @@ footer a{color:var(--accent)}
   .gap-row{grid-template-columns:1fr 1fr;gap:6px}
   .gap-row .gap-val:nth-child(n+4){display:none}
   .gap-row.header-row .gap-val:nth-child(n+4){display:none}
-  .gap-zone-cards{grid-template-columns:1fr 1fr}
   .hallazgo-head{gap:5px}
   .hallazgo-src{display:block;width:100%}
   .explore-box{padding:10px 12px}
@@ -1305,28 +1307,12 @@ footer a{color:var(--accent)}
   <div class="panel-end"><button type="button" class="back-top-ar" onclick="volverArriba()">↑ Volver arriba</button></div>
 </section>
 
-<!-- ── TAB 6: GAP CONV–SL ────────────────────── -->
+<!-- ── TAB 6: ENCUESTAS Y REDES ─────────────── -->
 <section class="panel" id="tab-gap">
-  <p class="sec">Encuestas y redes, por separado</p>
-  <div class="notice">Las lecturas CONV y SL se muestran por separado. La capa SL no es comparable ni promediable con una encuesta (Parte XIII): en este tablero no se calcula ninguna brecha numérica entre capas ni se promedian ambas lecturas.</div>
-
-  <div style="display:grid;grid-template-columns:1fr minmax(0,190px);gap:14px;margin-bottom:20px;align-items:start" class="gap-legend-grid">
-    <div class="info-box" style="margin-bottom:0;font-size:11px;line-height:1.55">
-      <strong>Cómo leer estas tarjetas</strong> — cada indicador muestra su lectura CONV (encuesta) y su lectura SL (conversación digital) con la fila de Nivel 2 que la respalda. Cuando una de las dos capas no tiene un par equivalente en la base, la tarjeta lo dice y <strong>no corresponde calcular una brecha</strong>.<br>
-      <span style="color:var(--fg-dim);font-weight:600">sin par SL</span> · <span style="color:var(--fg-dim);font-weight:600">sin par CONV</span> · <span style="color:var(--warn);font-weight:600">no comparable</span> — ambas capas miden, pero con universo y métrica distintos.
-    </div>
-    <div class="chart-wrap" style="margin-bottom:0">
-      <div class="chart-head"><div><h3>Distribución</h3></div></div>
-      <div class="chart-box" style="height:120px"><canvas id="chartGAPDist"></canvas></div>
-      <div class="legend" id="legendGAPDist" style="justify-content:center;margin-top:8px;flex-direction:column;gap:4px"></div>
-    </div>
-  </div>
-
   <div id="gapCards"></div>
-
-  <p class="source" style="margin-top:12px">Cada lectura remite a su fila de Nivel 2 y a su informe de origen. CONV y SL no se promedian ni se restan entre sí. Las clasificaciones de convergencia y divergencia se retiraron: exigen acreditar comparabilidad entre capas, que en ningún indicador del corte está acreditada.</p>
   <div class="evolc-box" data-evolc="gap"></div>
   <details class="det-fin" data-fin="gap"><summary>Fuentes y origen de los datos · <span class="det-fin-n" data-finn="gap"></span></summary>
+    <p class="source" id="gapInventario"></p>
     <div class="upd-box" data-upd="gap"></div>
     <div class="evol-box" data-evol="gap"></div>
   </details>
@@ -2154,23 +2140,6 @@ function initTab(tab){
 
   if(tab==='gap'){
     renderGAP();
-    const counts=[
-      GAP_STATUS.filter(x=>x==='nd_sl').length,
-      GAP_STATUS.filter(x=>x==='ncomp').length,
-      GAP_STATUS.filter(x=>x==='nd_conv').length
-    ];
-    const labs=[`Sin par SL (${counts[0]})`,`No comparable (${counts[1]})`,`Sin par CONV (${counts[2]})`];
-    const cols=['var(--fg-dim)','var(--warn)','var(--c4)'];
-    const ctx2=document.getElementById('chartGAPDist');
-    if(ctx2&&!chartRegistry['chartGAPDist']){
-      chartRegistry['chartGAPDist']=new Chart(ctx2,{
-        type:'doughnut',
-        data:{labels:labs,datasets:[{data:counts,backgroundColor:cols.map(cv),borderWidth:0,hoverOffset:4}]},
-        options:{responsive:true,maintainAspectRatio:false,cutout:'68%',
-          plugins:{legend:{display:false},tooltip:{callbacks:{label:(c)=>`${c.label}`}}}}
-      });
-    }
-    buildLegend('legendGAPDist','chartGAPDist',labs,cols);
   }
 
   if(tab==='caba'){renderCaba();}
@@ -2246,7 +2215,8 @@ function initTab(tab){
 /* ── ARRANQUE: datos desde data/radar_data.json ─────────────── */
 const fmt=(v,u)=>v==null?'s/d':(typeof v==='number'?v.toLocaleString('es-AR',{maximumFractionDigits:2}):v)+(u==='%'?'%':(u&&u!=='%'&&!/puntos|publicaciones|menciones|pp/.test(u)?'':''));
 const esc=t=>String(t??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const driveLink=id=>id?` · <a href="https://drive.google.com/file/d/${esc(id)}/view" target="_blank" rel="noopener">PDF ↗</a>`:'';
+const driveUrl=id=>/^[A-Za-z0-9_-]{20,}$/.test(id||'')?'https://drive.google.com/file/d/'+id+'/view':'';
+const driveLink=id=>driveUrl(id)?` · <a href="${esc(driveUrl(id))}" target="_blank" rel="noopener">PDF ↗</a>`:'';
 let MES_SEL='Nov-26';
 function renderOficiales(){
   const set=(id,text)=>{const el=document.getElementById(id);if(el)el.textContent=text;};
@@ -2292,7 +2262,6 @@ function renderKPIs(){
   document.querySelectorAll('[data-bind="ICC_OCT_TL"]').forEach(e=>e.textContent=k.oct_pendiente?'s/d':fmt(ICC[MESI.indexOf('Oct-26')]));
 }
 /* ── GAP CONV–SL y SEMÁFORO: se dibujan desde radar_data.json ───── */
-const GAP_BADGE={nd_sl:['sin par SL','dn'],nd_conv:['sin par CONV','dn'],ncomp:['no comparable','dw']};
 function refFila(l){
   if(!l||l.tipo!=='fila')return '';
   return `<span class="upd-ref">N2 fila ${l.fila}${l.campo?' · campo '+esc(l.campo):''}${driveLink(l.file_id)}</span>`;
@@ -2337,30 +2306,120 @@ function valorDestacado(l){
   }
   return fmt(l.valor)+(l.unidad==='%'?'%':'');
 }
+const OG_MESES=['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'];
+const OG_MES_LARGO=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+function ogMes(m){const i=OG_MESES.indexOf(String(m||'').slice(0,3));return i<0?String(m||'mes sin informar'):OG_MES_LARGO[i].replace(/^./,c=>c.toUpperCase())+' 20'+String(m).slice(4);}
+function ogCampo(c){
+  const f=t=>{const [a,m,d]=String(t).split('-').map(Number);return d+' '+OG_MESES[m-1].toLowerCase()+' '+a;};
+  const p=String(c||'').split('→').filter(x=>/^\d{4}-\d{2}-\d{2}$/.test(x));
+  return p.length===2?f(p[0])+' – '+f(p[1]):p.length?f(p[0]):'';
+}
+const ogTexto=t=>String(t||'').replace(/La capa SL/g,'La conversación digital').replace(/indicador SL/g,'indicador digital').replace(/pregunta CONV/g,'pregunta de encuesta').replace(/CONV mide/g,'las encuestas miden').replace(/SL mide/g,'la conversación digital mide').replace(/\bCONV\b/g,'encuestas').replace(/\bSL\b/g,'conversación digital').replace(/GAP\s*·\s*/g,'').replace(/GAP encuestas–conversación digital/g,'Encuestas y redes');
+// Lecturas individuales de una capa: una por consultora (rango) o una sola (fila / simple).
+function ogLecturas(l){
+  if(!l)return [];
+  if(l.tipo==='rango')return l.grupos.flatMap(g=>Object.entries(g.consultoras).map(([n,x])=>({...(x.ref||{}),consultora:n,valor:x.valor,unidad:l.unidad,mes:l.mes,composicion:g.composicion})));
+  return [{...l,consultora:l.consultora||l.fuente||''}];
+}
+const ogSecundaria=r=>!!r.secundaria||/fuente secundaria/i.test(r.file_id||'');
+function ogEnlace(r){
+  const url=r.url_fuente||(String(r.secundaria||'').match(/https?:\/\/[^\s·)]+/)||[''])[0];
+  if(url)return '<a href="'+esc(url)+'" target="_blank" rel="noopener">'+(ogSecundaria(r)?'nota periodística':'fuente')+' ↗</a>';
+  if(driveUrl(r.file_id))return '<a href="'+esc(driveUrl(r.file_id))+'" target="_blank" rel="noopener">informe ↗</a>';
+  return '<span class="og-sin">enlace no registrado</span>';
+}
+const ogSec=r=>ogSecundaria(r)?' <span class="og-sec">fuente secundaria</span>':'';
+function ogTraza(r){
+  const campo=ogCampo(r.campo);
+  return '<span class="og-traza">'+(r.fila?'N2 fila '+esc(r.fila):'sin fila de Nivel 2')+(campo?' · campo '+esc(campo):'')+' · '+ogEnlace(r)+'</span>';
+}
+const ogValor=r=>r.valor==null?'s/d':r.unidad==='%'?fmt(r.valor)+'%':Number(r.valor).toLocaleString('es-AR')+(r.unidad?' <small>'+esc(r.unidad)+'</small>':'');
+// Titular de una capa de encuestas: rango solo si el generador lo habilita.
+function ogResumen(l){
+  if(!l)return {valor:'s/d',nota:''};
+  const rs=ogLecturas(l),n=rs.length,cant=n+' consultora'+(n===1?'':'s');
+  const g=l.tipo==='rango'&&l.grupos.length===1?l.grupos[0]:null;
+  if(g&&g.rango_valido&&!l.lecturas_separadas)return {valor:fmt(g.min)+'–'+fmt(g.max)+'%',nota:'rango entre '+cant};
+  if(n===1)return {valor:ogValor(rs[0]),nota:rs[0].consultora+(ogSecundaria(rs[0])?' · fuente secundaria':'')};
+  return {valor:'Por consultora',nota:cant+' · sin rango habilitado'};
+}
+function ogDesplegable(items){
+  return '<details class="og-det"><summary>Resultados por consultora</summary>'+items.map(g=>
+    (items.length>1?'<h5>'+esc(ogNombre(g))+'</h5>':'')+'<ul class="og-lista">'+ogLecturas(g.conv).sort((a,b)=>b.valor-a.valor).map(r=>
+      '<li><span>'+esc(r.consultora)+ogSec(r)+'</span><strong>'+ogValor(r)+'</strong>'+ogTraza(r)+'</li>').join('')+'</ul>').join('')+'</details>';
+}
+const ogNombre=g=>{const t=g.label.replace(/^Problema principal:\s*/i,'').replace(/\s+de Milei$/i,'').replace(/\s+sobre Milei$/i,'');return t.charAt(0).toUpperCase()+t.slice(1);};
+function ogCifra(g){
+  const x=ogResumen(g.conv);
+  return '<div class="og-cifra"><span class="og-k">'+esc(ogNombre(g))+'</span><strong>'+x.valor+'</strong><span class="og-n">'+esc(x.nota)+'</span></div>';
+}
+const ogMeses=rs=>[...new Set(rs.map(r=>r.mes))].sort((a,b)=>claveMesMonitor(b)-claveMesMonitor(a)).map(ogMes).join(' y ');
+// Una medición = misma consultora, mes nominal y período de campo.
+function ogMediciones(rs){
+  const m=new Map();
+  rs.forEach(r=>{const k=[String(r.consultora).replace(/\s+Consultores$/i,''),r.mes,r.campo].join('|');if(!m.has(k))m.set(k,[]);m.get(k).push(r);});
+  return [...m.values()].sort((a,b)=>claveMesMonitor(b[0].mes)-claveMesMonitor(a[0].mes));
+}
+function ogPreocupaciones(items){
+  if(!items.length)return '';
+  const rs=items.flatMap(g=>ogLecturas(g.conv).map(r=>({...r,etiqueta:ogNombre(g)})));
+  const bloques=ogMediciones(rs).map(m=>{
+    const r0=m[0],sec=m.some(ogSecundaria);
+    return '<article class="og-card"><header><h4>'+esc(ogMes(r0.mes))+'</h4><span>'+esc(r0.consultora)+(sec?' <span class="og-sec">fuente secundaria</span>':'')+'</span></header>'+
+      m.sort((a,b)=>b.valor-a.valor).map(r=>'<div class="og-barra"><span>'+esc(r.etiqueta)+'</span><span class="og-pista" aria-hidden="true"><i style="width:'+Math.max(0,Math.min(100,r.valor))+'%"></i></span><strong>'+ogValor(r)+'</strong></div>').join('')+
+      '<details class="og-det"><summary>Trazabilidad</summary><ul class="og-lista">'+m.map(r=>'<li><span>'+esc(r.etiqueta)+ogSec(r)+'</span><strong></strong>'+ogTraza(r)+'</li>').join('')+'</ul></details></article>';
+  }).join('');
+  const digital=items.filter(g=>g.sl);
+  const nota=digital.length?'':'<p class="og-nota">No hay mediciones digitales equivalentes en la base.</p>';
+  return '<h3 class="og-h">Principales preocupaciones</h3><div class="og-grid">'+bloques+'</div>'+nota+(digital.length?ogDigital(digital):'');
+}
+function ogDigital(items){
+  const rs=items.flatMap(g=>ogLecturas(g.sl).map(r=>({...r,etiqueta:/volumen/i.test(g.label)?'Volumen de publicaciones':/positiv/i.test(g.label)?'Sentimiento positivo':/negativ/i.test(g.label)?'Sentimiento negativo':ogNombre(g),orden:/positiv/i.test(g.label)?0:/negativ/i.test(g.label)?1:2})));
+  if(!rs.length)return '';
+  return '<article class="og-card og-digital"><header><h4>Conversación digital</h4></header>'+ogMediciones(rs).map(m=>{
+    const r0=m[0];
+    return '<p class="og-meta">'+esc(r0.consultora)+' · '+esc(ogMes(r0.mes))+(ogCampo(r0.campo)?' · relevamiento '+esc(ogCampo(r0.campo)):'')+'</p><ul class="og-lista">'+
+      m.sort((a,b)=>a.orden-b.orden).map(r=>'<li><span>'+esc(r.etiqueta)+(/cuentas reales/i.test(r.categoria||'')?' <span class="og-n">cuentas reales</span>':'')+ogSec(r)+'</span><strong class="og-grande">'+ogValor(r)+'</strong><span class="og-traza">'+(r.fila?'N2 fila '+esc(r.fila)+' · ':'')+ogEnlace(r)+'</span></li>').join('')+'</ul>';
+  }).join('')+'</article>';
+}
+function ogEncuestas(titulo,items){
+  const rs=items.flatMap(g=>ogLecturas(g.conv));
+  if(!rs.length)return '';
+  return '<article class="og-card"><header><h4>'+esc(titulo)+'</h4><span>'+esc(ogMeses(rs))+(rs.some(ogSecundaria)?' · incluye fuente secundaria':'')+'</span></header>'+
+    '<div class="og-cifras">'+items.filter(g=>g.conv).map(ogCifra).join('')+'</div>'+ogDesplegable(items.filter(g=>g.conv))+'</article>';
+}
 function renderGAP(){
   const cont=document.getElementById('gapCards');if(!cont)return;
-  const grupos=[...new Set(GAP.map(g=>g.grupo))];
-  cont.innerHTML=grupos.map(gr=>{
-    const cards=GAP.filter(g=>g.grupo===gr).map(g=>{
-      const [txt,cls]=GAP_BADGE[g.estado]||['—','dn'];
-      const zona=g.estado==='ncomp'?'zc explore':'zc';
-      const pri=g.conv||g.sl;
-      var hayTraza = (g.conv&&g.conv.tipo!=='simple')||(g.sl&&g.sl.tipo!=='simple');
-      var tz = hayTraza ? '<details class="gap-traza"><summary>trazabilidad</summary>'
-        + (g.conv ? '<div><span class="gap-capa c-conv">CONV</span> '+htmlLectura(g.conv,'traza')+'</div>' : '')
-        + (g.sl ? '<div><span class="gap-capa c-sl">SL</span> '+htmlLectura(g.sl,'traza')+'</div>' : '')
-        + '</details>' : '';
-      var sinPar = '<span style="color:var(--fg-dim)">sin par en la base</span>';
-      return '<div class="gap-card '+zona+'">'
-        + '<div class="gap-card-label">'+esc(g.label)+'</div>'
-        + '<div class="gap-card-avg'+(g.conv&&g.conv.tipo==='rango'?' sm':'')+'">'+valorDestacado(pri)+'</div>'
-        + '<div class="gap-card-ev" style="margin:2px 0 8px"><span class="gap-delta-badge '+cls+'">'+txt+'</span></div>'
-        + '<div class="gap-lect"><span class="gap-capa c-conv">CONV</span> '+(g.conv?htmlLectura(g.conv):sinPar)+'</div>'
-        + '<div class="gap-lect"><span class="gap-capa c-sl">SL</span> '+(g.sl?htmlLectura(g.sl):sinPar)+'</div>'
-        + '<div class="gap-motivo">'+esc(g.motivo)+'</div>'
-        + tz + '</div>';}).join('');
-    return `<div class="gap-zone-group"><div class="gap-zone-title">${esc(gr)}</div><div class="gap-zone-cards">${cards}</div></div>`;
-  }).join('');
+  const todos=GAP.filter(g=>g.conv||g.sl);
+  const nEnc=todos.filter(g=>g.conv).length,nDig=todos.filter(g=>g.sl).length,nAmbas=todos.filter(g=>g.conv&&g.sl).length;
+  const preoc=todos.filter(g=>g.grupo==='Principales problemas');
+  const milei=todos.filter(g=>!preoc.includes(g)&&/milei/i.test(g.label)).sort((a,b)=>/positiv/i.test(b.label)-/positiv/i.test(a.label));
+  const gestion=todos.filter(g=>!preoc.includes(g)&&!milei.includes(g)&&/aprobaci|gesti/i.test(g.label));
+  const otros=todos.filter(g=>!preoc.includes(g)&&!milei.includes(g)&&!gestion.includes(g));
+  const cuenta=n=>n+' indicador'+(n===1?'':'es');
+  const fuente=(t,d,n)=>'<div class="og-card og-fuente"><h4>'+t+'</h4><p>'+d+'</p><strong>'+cuenta(n)+'</strong></div>';
+  const bloque=(titulo,items)=>items.length?'<h3 class="og-h">'+titulo+'</h3><div class="og-grid">'+ogEncuestas('En encuestas',items)+(items.some(g=>g.sl)?ogDigital(items.filter(g=>g.sl)):'')+'</div>'+(items.some(g=>g.sl)?'':'<p class="og-nota">No existe una medición digital equivalente en la base.</p>'):'';
+  const porMotivo=new Map();
+  todos.forEach(g=>{const t=ogTexto(g.motivo).replace(/NO COMPARABLE:\s*/,'').replace(/\s*Se muestran por separado;/,'').replace(/\s*[Nn]o corresponde calcular una brecha\./g,'').trim();if(t)porMotivo.set(t,[...(porMotivo.get(t)||[]),ogNombre(g)]);});
+  const motivos=[...porMotivo].map(([t,n])=>n.join(', ')+': '+t);
+  cont.innerHTML='<h2 class="og-titulo">Dos miradas sobre la opinión pública</h2>'+
+    '<div class="og-grid">'+fuente('Encuestas','Opiniones declaradas',nEnc)+fuente('Conversación digital','Sentimiento y volumen de publicaciones',nDig)+'</div>'+
+    '<p class="og-nota">'+cuenta(todos.length)+' distintos · '+nAmbas+' con ambas perspectivas, no equivalentes estadísticamente.</p>'+
+    ogPreocupaciones(preoc)+
+    (milei.length?'<h3 class="og-h">Imagen y conversación digital sobre Milei</h3><div class="og-grid">'+ogEncuestas('Imagen en encuestas',milei)+ogDigital(milei.filter(g=>g.sl))+'</div>':'')+
+    bloque('Aprobación de gestión nacional',gestion)+bloque('Otros indicadores',otros)+
+    '<details class="det-tab og-metodo"><summary><b>Notas metodológicas</b></summary><ul>'+
+    '<li>Encuestas y conversación digital miden universos y magnitudes distintos: no se calculan brechas, promedios, convergencias ni divergencias entre ambas.</li>'+
+    '<li>Un rango muestra el mínimo y el máximo entre consultoras; no es un promedio.</li>'+
+    (AGENDA_RANKING&&AGENDA_RANKING.nota?'<li>Preocupaciones: '+esc(AGENDA_RANKING.nota)+'</li>':'')+
+    motivos.map(m=>'<li>'+esc(m)+'</li>').join('')+'</ul></details>';
+  const refs=new Map();
+  todos.forEach(g=>[...ogLecturas(g.conv),...ogLecturas(g.sl)].forEach(r=>{if(r.fila)refs.set(r.fila,r);}));
+  const sec=[...refs.values()].filter(ogSecundaria).length;
+  const nUpd=Object.values((UPD||{}).gap||{}).reduce((a,x)=>a+x.filter(i=>i.tipo!=='pendiente').length,0);
+  const n=document.querySelector('[data-finn="gap"]');if(n)n.textContent=refs.size+' referencias';
+  const inv=document.getElementById('gapInventario');
+  if(inv)inv.textContent='Los indicadores se respaldan en '+refs.size+' filas de Nivel 2 ('+sec+' de fuente secundaria), detalladas en cada bloque. El inventario de actualizaciones recientes, abajo, registra '+nUpd+' y no es el total de referencias.';
 }
 function renderEjes(){
   const cont=document.getElementById('ejesTabla');if(!cont)return;
@@ -2402,7 +2461,7 @@ function renderOfiOpo(){
   const tarjeta=f=>{
     const total=Number((f.oficialismo+f.oposicion+f.aparte).toFixed(2));
     const comp=(items)=>items.map(x=>esc(x.categoria)+' '+fmt(x.valor,'%')).join(' + ');
-    const fuentes=[...new Set([...f.comp_oficialismo,...f.comp_oposicion,...f.comp_aparte].map(x=>x.file_id).filter(Boolean))];
+    const fuentes=[...new Set([...f.comp_oficialismo,...f.comp_oposicion,...f.comp_aparte].map(x=>x.file_id).filter(id=>/^[A-Za-z0-9_-]+$/.test(id||"")))];
     return '<article class="chart-wrap voto-card"><div class="chart-head"><div><h3>'+esc(f.consultora)+'</h3><p>'+esc(f.mes)+'</p></div></div>'+
       votoEscala()+votoBarra('Oficialismo (LLA)',f.oficialismo,'var(--c2)')+votoBarra('Oposición',f.oposicion,'var(--c1)')+votoBarra('En blanco / no sabe',f.aparte,'var(--neu)')+
       '<p class="voto-nota">Suma de categorías: <b>'+fmt(total,'%')+'</b>'+(total!==100?' · se conservan los valores publicados sin forzar el total.':'')+'</p>'+
@@ -2513,11 +2572,12 @@ function renderSemaforo(){
   }).join('');
 }
 function itemHTML(it){
+  if(/^GAP/.test(it.modulo||''))it={...it,modulo:'Encuestas y redes',etiqueta:ogTexto(it.etiqueta),nota:ogTexto(it.nota),url_fuente:it.url_fuente||(GAP.flatMap(g=>[g.conv,g.sl]).find(l=>l&&l.fila===it.fila)||{}).url_fuente};
   if(it.tipo==='pendiente')return `<li class="upd-it pend"><span class="upd-tag">pendiente</span><span class="upd-mod">${esc(it.modulo)}</span> ${esc(it.etiqueta)}${it.necesita&&it.necesita!=='—'?` <span class="upd-need">Necesita: ${esc(it.necesita)}</span>`:''}</li>`;
   const tag=it.tipo==='puntual'?'puntual':({nuevo:'serie · nuevo',corregido:'serie · corregido',retirado:'retirado','sin cambio':'serie · verificado'}[it.estado]||'serie');
   const ant=it.estado==='corregido'||it.estado==='retirado'?` <span class="upd-ant">antes ${fmt(it.anterior)}</span>`:'';
   const ref=it.fila?`<span class="upd-ref">${it.base==='base_maestra_2026'?'N1':'N2'} fila ${esc(it.fila)}${it.campo?' · campo '+esc(it.campo):''}${driveLink(it.file_id)}</span>`:(it.base?`<span class="upd-ref">${esc(it.base)}${driveLink(it.file_id)}</span>`:'');
-  if(it.secundaria){const url=(it.secundaria.match(/https?:\/\/\S+/)||[''])[0];
+  if(it.secundaria){const url=it.url_fuente||(it.secundaria.match(/https?:\/\/\S+/)||[''])[0];
     return `<li class="upd-it secu"><span class="upd-tag">serie · fuente secundaria</span><span class="upd-mod">${esc(it.modulo)}</span> <strong>${esc(it.consultora)} · ${esc(it.categoria||it.etiqueta)}</strong>: <span class="upd-val">${it.valor==null?'—':fmt(it.valor)+(it.unidad==='%'?'%':'')}</span> <span class="upd-nota">${esc(it.secundaria)}${url?` · <a href="${esc(url)}" target="_blank" rel="noopener">ver registro</a>`:''} · evidencia máx. MEDIA</span> <span class="upd-ref">N2 fila ${esc(it.fila)}${it.campo?' · período '+esc(it.campo):''}</span></li>`;}
   return `<li class="upd-it ${it.tipo==='puntual'?'punt':''} ${it.estado==='retirado'?'ret':''}"><span class="upd-tag">${tag}</span><span class="upd-mod">${esc(it.modulo)}</span> <strong>${esc(it.etiqueta)}</strong>: <span class="upd-val">${it.valor==null?'—':fmt(it.valor)+(it.unidad==='%'?'%':it.unidad==='pp'?' pp':'')}</span>${ant}${it.nota?` <span class="upd-nota">${esc(it.nota)}</span>`:''} ${ref}</li>`;
 }
