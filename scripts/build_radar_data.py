@@ -822,14 +822,66 @@ def construir():
     D['NOTA_SECUNDARIA'] = NS
     D['UPD'] = UPD
     D['COBERTURA'] = COB
+    # Corte puntual territorial: no se agrega a IMG, GESTION, PARES, CONS, EVOL ni COBERTURA nacionales.
+    pba = cfg.get('pba_puntual_22dic')
+    if pba:
+        ficha = next((r for r in tsv(BASES / pba['fichas']) if r['fila'] == str(pba['fila_n1'])), None)
+        if not ficha or ficha['jurisdiccion_estimada'] != pba['jurisdiccion'] or ficha['capa_analitica'] != 'CONV':
+            raise BuildError('PBA: ficha primaria no acreditada')
+        idents = {r['fila']: r for r in cargar_identidades()}
+        registros = {r['fila']: r for r in estado_n2.anotar(tsv(BASES / pba['extracto']))}
+        utilizados = set()
+        grupos = []
+        for g in pba['grupos']:
+            items = []
+            for f in map(str, g['filas']):
+                if f in utilizados or f not in registros:
+                    raise BuildError('PBA: fila inexistente o repetida ' + f)
+                estado_n2.exigir_publicable(f)
+                r = registros[f]
+                identity = idents.get(f, {})
+                if (r['id_informe'] != pba['id_informe'] or r['jurisdiccion'] != pba['jurisdiccion']
+                    or identity.get('id_informe') != pba['id_informe'] or identity.get('jurisdiccion') != pba['jurisdiccion']
+                    or identity.get('universo') != r['universo'] or r['universo'] != ficha['universo']
+                    or identity.get('id_indicador') != r['id_indicador'] or identity.get('categoria_respuesta') != r['categoria_respuesta']
+                    or identity.get('dirigente_actor') != r['dirigente_actor'] or r['archivo_fuente_file_id'] != ficha['file_id']
+                    or r['mes'] != ficha['mes'] or r['anio'] != ficha['anio']
+                    or r['fecha_campo_inicio'] != ficha['fecha_campo_inicio'] or r['fecha_campo_fin'] != ficha['fecha_campo_fin']
+                    or not r['nivel_comparabilidad'].startswith('BAJA') or r['unidad'] != '%'):
+                    raise BuildError('PBA: identidad o universo no conciliado ' + f)
+                v = num(r['resultado'])
+                if not 0 <= v <= 100:
+                    raise BuildError('PBA: resultado fuera de escala')
+                items.append({'fila': int(f), 'id_registro': r['id_registro'], 'id_indicador': r['id_indicador'],
+                              'categoria': r['categoria_respuesta'], 'valor': v, 'pregunta': r['pregunta_original']})
+                utilizados.add(f)
+                traza.append({'modulo': 'PBA · medición puntual', 'ruta': 'PBA_PUNTUAL.' + g['titulo'],
+                              'mes': etiqueta_mes(r['mes'], int(r['anio'])), 'estado': 'puntual', 'valor': v,
+                              'base': 'nivel2_indicadores', 'fila': int(f), 'id_informe': r['id_informe'],
+                              'id_indicador': r['id_indicador'], 'consultora': r['consultora'], 'categoria': r['categoria_respuesta'],
+                              'campo': r['fecha_campo_inicio'] + '→' + r['fecha_campo_fin'], 'file_id': ficha['file_id'],
+                              'url_fuente': ficha['link'], 'nota': 'Universo PBA · primera ola · comparabilidad BAJA · sin variaciones'})
+            grupos.append({'titulo': g['titulo'], 'tipo': g['tipo'], 'items': items})
+        if utilizados != set(registros) or len(utilizados) != int(ficha['n_indicadores_n2']):
+            raise BuildError('PBA: filas incompletas respecto de N1/N2')
+        D['PBA_PUNTUAL'] = {'id_informe': pba['id_informe'], 'jurisdiccion': pba['jurisdiccion'],
+                            'consultora': ficha['consultora'], 'mes': etiqueta_mes(ficha['mes'], int(ficha['anio'])),
+                            'titulo': ficha['informe_titulo'], 'universo': ficha['universo'],
+                            'campo_inicio': ficha['fecha_campo_inicio'], 'campo_fin': ficha['fecha_campo_fin'],
+                            'muestra': ficha['muestra'], 'tecnica': ficha['tecnica'], 'margen_error': ficha['margen_error'],
+                            'nivel_confianza': ficha['nivel_confianza'], 'fecha_publicacion': ficha['fecha_publicacion'],
+                            'comparabilidad': 'BAJA · primera ola · sin variaciones', 'fuente': ficha['link'],
+                            'fila_n1': int(ficha['fila']), 'grupos': grupos}
     D['META'] = {'corte': cfg['corte'], 'generado_por': 'scripts/build_radar_data.py',
                  'entradas': ['data/bases/radar_historico_publicado_b43fcb8.json', 'data/bases/nivel2_extracto_radar.tsv',
                               'data/bases/base_maestra_extracto_oct_nov.tsv', 'data/bases/base_maestra_resultados_clave.tsv', 'data/bases/radar_fuentes_complementarias.tsv',
                               'data/radar_mapping.json'],
                  'valores_trazados': len(traza),
                  'nuevos': sum(t['estado'] == 'nuevo' for t in traza), 'corregidos': sum(t['estado'] == 'corregido' for t in traza),
-                 'retirados': sum(t['estado'] == 'retirado' for t in traza), 'puntuales': 0, 'en_series_de_evolucion': sum(t['estado'] == 'serie de evolución' for t in traza),
+                 'retirados': sum(t['estado'] == 'retirado' for t in traza), 'puntuales': sum(t['estado'] == 'puntual' for t in traza), 'en_series_de_evolucion': sum(t['estado'] == 'serie de evolución' for t in traza),
                  'fuente_secundaria': sorted({t['secundaria'] for t in traza if t.get('secundaria')})}
+    if pba:
+        D['META']['entradas'].extend(['data/bases/' + pba['extracto'], 'data/bases/' + pba['fichas']])
     filas_pares = pares.cargar(BASES / 'nivel2_extracto_pares.tsv', estado_n2)
     # No eliminar del maestro; conservar olas excepcionales como auditoría, sin habilitar par.
     exclusiones = set(map(str, cfg.get('lote_opinion', {}).get('bloqueo_pares', []))) - set(map(str, cfg.get('pares_desbloqueo_19dic', [])))

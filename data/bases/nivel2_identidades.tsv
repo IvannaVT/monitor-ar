@@ -2545,9 +2545,9 @@ fila	id_informe	jurisdiccion	universo	id_indicador	categoria_respuesta	dirigente
 2545	PULSORESEARCH_2026_12_NAC	Nacional	Ciudadanos argentinos mayores de 16 años en condiciones de votar	IMG_KICILLOF_POSITIVA_NAC	Positiva	Axel Kicillof		ok		2026	12	1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O	N2-002545
 2546	PULSORESEARCH_2026_12_NAC	Nacional	Ciudadanos argentinos mayores de 16 años en condiciones de votar	IMG_KICILLOF_NEGATIVA_NAC	Negativa	Axel Kicillof		ok		2026	12	1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O	N2-002546
 2547	ICC_UTDT_2026_11	Nacional	Población general de grandes centros urbanos mayor de 18 años	ICC_UTDT_MENSUAL	valor mensual			ok		2026	11	10POIuBWidK3Apbxj2K73PxqmMvwCs2-u	N2-002547
-2548	ICC_UTDT_2026_11	Nacional	Población general de grandes centros urbanos mayor de 18 años	ICC_CIF_CABA	valor mensual			ok		2026	11	10POIuBWidK3Apbxj2K73PxqmMvwCs2-u	N2-002548
-2549	ICC_UTDT_2026_11	Nacional	Población general de grandes centros urbanos mayor de 18 años	ICC_CIF_GBA	valor mensual			ok		2026	11	10POIuBWidK3Apbxj2K73PxqmMvwCs2-u	N2-002549
-2550	ICC_UTDT_2026_11	Nacional	Población general de grandes centros urbanos mayor de 18 años	ICC_CIF_INTERIOR	valor mensual			ok		2026	11	10POIuBWidK3Apbxj2K73PxqmMvwCs2-u	N2-002550
+2548	ICC_UTDT_2026_11	CABA	Población general de grandes centros urbanos mayor de 18 años	ICC_CIF_CABA	valor mensual			ok		2026	11	10POIuBWidK3Apbxj2K73PxqmMvwCs2-u	N2-002548
+2549	ICC_UTDT_2026_11	PBA (GBA)	Población general de grandes centros urbanos mayor de 18 años	ICC_CIF_GBA	valor mensual			ok		2026	11	10POIuBWidK3Apbxj2K73PxqmMvwCs2-u	N2-002549
+2550	ICC_UTDT_2026_11	Otra provincia (Interior)	Población general de grandes centros urbanos mayor de 18 años	ICC_CIF_INTERIOR	valor mensual			ok		2026	11	10POIuBWidK3Apbxj2K73PxqmMvwCs2-u	N2-002550
 2551	ICC_UTDT_2026_11	Nacional	Población general de grandes centros urbanos mayor de 18 años	ICC_CIF_CONDICIONES_PRESENTES	valor mensual			ok		2026	11	10POIuBWidK3Apbxj2K73PxqmMvwCs2-u	N2-002551
 2552	ICC_UTDT_2026_11	Nacional	Población general de grandes centros urbanos mayor de 18 años	ICC_CIF_EXPECTATIVAS	valor mensual			ok		2026	11	10POIuBWidK3Apbxj2K73PxqmMvwCs2-u	N2-002552
 2553	PULSORESEARCH_2026_12_NAC	Nacional	Ciudadanos argentinos mayores de 16 años en condiciones de votar	IMG_BULLRICH_POSITIVA_NAC	Positiva	Patricia Bullrich		ok		2026	12	1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O	N2-002553
@@ -2868,3 +2868,24 @@ fila	id_informe	jurisdiccion	universo	id_indicador	categoria_respuesta	dirigente
 2868	SURVEI_2026_11_CABA	CABA	No informado (fuente secundaria)	VOTO_CABA_ESPACIO_2027_SURVEI	FIT (V. Biasi)		Escenario 2 — espacios políticos (coaliciones)	ok		2026	11	No aplica (fuente secundaria)	N2-002868
 2869	SURVEI_2026_11_CABA	CABA	No informado (fuente secundaria)	VOTO_CABA_ESPACIO_2027_SURVEI	OTROS (R. Garcia Moritan)		Escenario 2 — espacios políticos (coaliciones)	ok		2026	11	No aplica (fuente secundaria)	N2-002869
 2870	SURVEI_2026_11_CABA	CABA	No informado (fuente secundaria)	VOTO_CABA_ESPACIO_2027_SURVEI	INDECISOS		Escenario 2 — espacios políticos (coaliciones)	ok		2026	11	No aplica (fuente secundaria)	N2-002870
+2871	ZUBANCORDOBA_2026_12_PBA	PBA	Población general mayor de 16 años, Provincia de Buenos Aires	GESTION_NACIONAL_APROBACION	Aprueba	Javier Milei		ok		2026	12	12MDyW_2l7hDFTJP5Z_kpYLSwGMc1IpQP	N2-002871
+2872	ZUBANCORDOBA_2026_12_PBA	PBA	Población general mayor de 16 años, Provincia de Buenos Aires	GESTION_NACIONAL_DESAPROBACION	Desaprueba	Javier Milei		ok		2026	12	12MDyW_2l7hDFTJP5Z_kpYLSwGMc1IpQP	N2-002872
+2873	ZUBANCORDOBA_2026_12_PBA	PBA	Población general mayor de 16 años, Provincia de Buenos Aires	GESTION_NACIONAL_NSNC	No sabe	Javier Milei		ok		2026	12	12MDyW_2l7hDFTJP5Z_kpYLSwGMc1IpQP	N2-002873
+2874	ZUBANCORDOBA_2026_12_PBA	PBA	Población general mayor de 16 años, Provincia de Buenos Aires	GESTION_PROVINCIAL_APROBACION	Aprueba	Axel Kicillof		ok		2026	12	12MDyW_2l7hDFTJP5Z_kpYLSwGMc1IpQP	N2-002874
+2875	ZUBANCORDOBA_2026_12_PBA	PBA	Población general mayor de 16 años, Provincia de Buenos Aires	GESTION_PROVINCIAL_DESAPROBACION	Desaprueba	Axel Kicillof		ok		2026	12	12MDyW_2l7hDFTJP5Z_kpYLSwGMc1IpQP	N2-002875
+2876	ZUBANCORDOBA_2026_12_PBA	PBA	Población general mayor de 16 años, Provincia de Buenos Aires	GESTION_PROVINCIAL_NSNC	No sabe	Axel Kicillof		ok		2026	12	12MDyW_2l7hDFTJP5Z_kpYLSwGMc1IpQP	N2-002876
+2877	ZUBANCORDOBA_2026_12_PBA	PBA	Población general mayor de 16 años, Provincia de Buenos Aires	IMG_MILEI_POSITIVA	Positiva	Javier Milei		ok		2026	12	12MDyW_2l7hDFTJP5Z_kpYLSwGMc1IpQP	N2-002877
+2878	ZUBANCORDOBA_2026_12_PBA	PBA	Población general mayor de 16 años, Provincia de Buenos Aires	IMG_MILEI_NEGATIVA	Negativa	Javier Milei		ok		2026	12	12MDyW_2l7hDFTJP5Z_kpYLSwGMc1IpQP	N2-002878
+2879	ZUBANCORDOBA_2026_12_PBA	PBA	Población general mayor de 16 años, Provincia de Buenos Aires	IMG_MILEI_NOCONOCE	No conoce	Javier Milei		ok		2026	12	12MDyW_2l7hDFTJP5Z_kpYLSwGMc1IpQP	N2-002879
+2880	ZUBANCORDOBA_2026_12_PBA	PBA	Población general mayor de 16 años, Provincia de Buenos Aires	IMG_MILEI_NSNC	No sabe	Javier Milei		ok		2026	12	12MDyW_2l7hDFTJP5Z_kpYLSwGMc1IpQP	N2-002880
+2881	ZUBANCORDOBA_2026_12_PBA	PBA	Población general mayor de 16 años, Provincia de Buenos Aires	IMG_KICILLOF_POSITIVA	Positiva	Axel Kicillof		ok		2026	12	12MDyW_2l7hDFTJP5Z_kpYLSwGMc1IpQP	N2-002881
+2882	ZUBANCORDOBA_2026_12_PBA	PBA	Población general mayor de 16 años, Provincia de Buenos Aires	IMG_KICILLOF_NEGATIVA	Negativa	Axel Kicillof		ok		2026	12	12MDyW_2l7hDFTJP5Z_kpYLSwGMc1IpQP	N2-002882
+2883	ZUBANCORDOBA_2026_12_PBA	PBA	Población general mayor de 16 años, Provincia de Buenos Aires	IMG_KICILLOF_NOCONOCE	No conoce	Axel Kicillof		ok		2026	12	12MDyW_2l7hDFTJP5Z_kpYLSwGMc1IpQP	N2-002883
+2884	ZUBANCORDOBA_2026_12_PBA	PBA	Población general mayor de 16 años, Provincia de Buenos Aires	IMG_KICILLOF_NSNC	No sabe	Axel Kicillof		ok		2026	12	12MDyW_2l7hDFTJP5Z_kpYLSwGMc1IpQP	N2-002884
+2885	ZUBANCORDOBA_2026_12_PBA	PBA	Población general mayor de 16 años, Provincia de Buenos Aires	VOTO_GOBERNADOR_PBA_2027_ESPACIO	Peronismo			ok		2026	12	12MDyW_2l7hDFTJP5Z_kpYLSwGMc1IpQP	N2-002885
+2886	ZUBANCORDOBA_2026_12_PBA	PBA	Población general mayor de 16 años, Provincia de Buenos Aires	VOTO_GOBERNADOR_PBA_2027_ESPACIO	La Libertad Avanza			ok		2026	12	12MDyW_2l7hDFTJP5Z_kpYLSwGMc1IpQP	N2-002886
+2887	ZUBANCORDOBA_2026_12_PBA	PBA	Población general mayor de 16 años, Provincia de Buenos Aires	VOTO_GOBERNADOR_PBA_2027_ESPACIO	PRO / Juntos por el Cambio			ok		2026	12	12MDyW_2l7hDFTJP5Z_kpYLSwGMc1IpQP	N2-002887
+2888	ZUBANCORDOBA_2026_12_PBA	PBA	Población general mayor de 16 años, Provincia de Buenos Aires	VOTO_GOBERNADOR_PBA_2027_ESPACIO	Espacio de Victoria Villarruel			ok		2026	12	12MDyW_2l7hDFTJP5Z_kpYLSwGMc1IpQP	N2-002888
+2889	ZUBANCORDOBA_2026_12_PBA	PBA	Población general mayor de 16 años, Provincia de Buenos Aires	VOTO_GOBERNADOR_PBA_2027_ESPACIO	Frente de Izquierda			ok		2026	12	12MDyW_2l7hDFTJP5Z_kpYLSwGMc1IpQP	N2-002889
+2890	ZUBANCORDOBA_2026_12_PBA	PBA	Población general mayor de 16 años, Provincia de Buenos Aires	VOTO_GOBERNADOR_PBA_2027_ESPACIO	UCR			ok		2026	12	12MDyW_2l7hDFTJP5Z_kpYLSwGMc1IpQP	N2-002890
+2891	ZUBANCORDOBA_2026_12_PBA	PBA	Población general mayor de 16 años, Provincia de Buenos Aires	VOTO_GOBERNADOR_PBA_2027_ESPACIO	No sabe			ok		2026	12	12MDyW_2l7hDFTJP5Z_kpYLSwGMc1IpQP	N2-002891

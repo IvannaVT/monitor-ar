@@ -1,10 +1,11 @@
 {
   "_descripcion": "Especificación de qué fila de las bases alimenta cada celda del Radar. No contiene valores: build_radar_data.py los lee de data/bases/*.tsv (extractos de base_maestra_2026 y nivel2_indicadores). Las filas son números de fila de Google Sheets.",
   "corte": {
-    "fecha": "2026-12-19",
+    "fecha": "2026-12-22",
     "mes_parcial": "Dic-26",
-    "etiqueta": "Actualizado al 19 de diciembre de 2026 · corte al 19/12/2026",
-    "base_publicada": "b43fcb8 (index.html publicado en ivannavt.github.io/monitor-ar)"
+    "etiqueta": "Actualizado al 22 de diciembre de 2026 · corte al 22/12/2026",
+    "base_publicada": "b43fcb8 (index.html publicado en ivannavt.github.io/monitor-ar)",
+    "alcance": "Integración de altas verificadas al 22/12; última detección de originales en Drive 21/12, según cierre documental de Claude."
   },
   "extender_ejes_diciembre": {
     "MI": {
@@ -1587,25 +1588,33 @@
       "modulo": "ICC",
       "ruta": "ICC",
       "eje": "MESI",
-      "fuente_complementaria": "ICC_CIF_NAC_NOV26"
+      "fila": 2547,
+      "url_fuente": "https://drive.google.com/file/d/10POIuBWidK3Apbxj2K73PxqmMvwCs2-u/view",
+      "nota": "Fuente primaria ICC noviembre acreditada en N1 fila 516; se conserva antecedente de difusión ICC_CIF_NAC_NOV26 en radar_fuentes_complementarias.tsv."
     },
     {
       "modulo": "ICC",
       "ruta": "ICC_CABA_13",
       "eje": "MESI",
-      "fuente_complementaria": "ICC_CIF_CABA_NOV26"
+      "fila": 2548,
+      "url_fuente": "https://drive.google.com/file/d/10POIuBWidK3Apbxj2K73PxqmMvwCs2-u/view",
+      "nota": "Fuente primaria ICC noviembre acreditada en N1 fila 516; se conserva antecedente de difusión ICC_CIF_CABA_NOV26 en radar_fuentes_complementarias.tsv."
     },
     {
       "modulo": "ICC",
       "ruta": "ICC_INT_13",
       "eje": "MESI",
-      "fuente_complementaria": "ICC_CIF_INTERIOR_NOV26"
+      "fila": 2550,
+      "url_fuente": "https://drive.google.com/file/d/10POIuBWidK3Apbxj2K73PxqmMvwCs2-u/view",
+      "nota": "Fuente primaria ICC noviembre acreditada en N1 fila 516; se conserva antecedente de difusión ICC_CIF_INTERIOR_NOV26 en radar_fuentes_complementarias.tsv."
     },
     {
       "modulo": "ICC",
       "ruta": "ICC_GBA_14",
       "eje": "MESI",
-      "fuente_complementaria": "ICC_CIF_GBA_NOV26"
+      "fila": 2549,
+      "url_fuente": "https://drive.google.com/file/d/10POIuBWidK3Apbxj2K73PxqmMvwCs2-u/view",
+      "nota": "Fuente primaria ICC noviembre acreditada en N1 fila 516; se conserva antecedente de difusión ICC_CIF_GBA_NOV26 en radar_fuentes_complementarias.tsv."
     },
     {
       "modulo": "Gestión nacional",
@@ -3891,6 +3900,11 @@
             },
             {
               "fila": 1349
+            },
+            {
+              "fila": 2551,
+              "url_fuente": "https://drive.google.com/file/d/10POIuBWidK3Apbxj2K73PxqmMvwCs2-u/view",
+              "nota": "Informe primario acreditado N1 fila 516"
             }
           ],
           "nota": ""
@@ -4222,6 +4236,11 @@
             },
             {
               "fila": 1350
+            },
+            {
+              "fila": 2552,
+              "url_fuente": "https://drive.google.com/file/d/10POIuBWidK3Apbxj2K73PxqmMvwCs2-u/view",
+              "nota": "Informe primario acreditado N1 fila 516"
             }
           ],
           "nota": ""
@@ -8141,5 +8160,65 @@
     "Jul-26",
     "Ago-26",
     "Sep-26"
-  ]
+  ],
+  "pba_puntual_22dic": {
+    "extracto": "nivel2_extracto_pba_2026-12-22.tsv",
+    "fichas": "base_maestra_lote_2026-12-22.tsv",
+    "fila_n1": 517,
+    "id_informe": "ZUBANCORDOBA_2026_12_PBA",
+    "jurisdiccion": "PBA",
+    "grupos": [
+      {
+        "titulo": "Voto a gobernador 2027 · por espacio",
+        "tipo": "voto",
+        "filas": [
+          2885,
+          2886,
+          2887,
+          2888,
+          2889,
+          2890,
+          2891
+        ]
+      },
+      {
+        "titulo": "Gestión nacional · Javier Milei",
+        "tipo": "gestion",
+        "filas": [
+          2871,
+          2872,
+          2873
+        ]
+      },
+      {
+        "titulo": "Gestión provincial · Axel Kicillof",
+        "tipo": "gestion",
+        "filas": [
+          2874,
+          2875,
+          2876
+        ]
+      },
+      {
+        "titulo": "Imagen personal · Javier Milei",
+        "tipo": "imagen",
+        "filas": [
+          2877,
+          2878,
+          2879,
+          2880
+        ]
+      },
+      {
+        "titulo": "Imagen personal · Axel Kicillof",
+        "tipo": "imagen",
+        "filas": [
+          2881,
+          2882,
+          2883,
+          2884
+        ]
+      }
+    ]
+  }
 }

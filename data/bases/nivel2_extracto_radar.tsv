@@ -808,3 +808,9 @@ fila	id_informe	mes	fecha_campo_inicio	fecha_campo_fin	consultora	id_indicador	c
 2745	ISASIBURDMAN_2026_09_NAC	9	2026-09-24	2026-09-30	ISASI BURDMAN (Consultores Politicos)	IMG_MILEI_NEGATIVA	Negativa	46	%	No aplica (fuente secundaria)	ok	N2-002745
 2746	ZUBANCORDOBA_2026_12_NAC	12	2026-12-01	2026-12-05	Zuban Cordoba y Asociados	IMG_MILEI_POSITIVA	Positiva	35.2	%	https://sinfiltro.ar/wp-content/uploads/2026/12/Zuban-Cordoba-dic-2026.pdf	ok	N2-002746
 2747	ZUBANCORDOBA_2026_12_NAC	12	2026-12-01	2026-12-05	Zuban Cordoba y Asociados	IMG_MILEI_NEGATIVA	Negativa	63.8	%	https://sinfiltro.ar/wp-content/uploads/2026/12/Zuban-Cordoba-dic-2026.pdf	ok	N2-002747
+2547	ICC_UTDT_2026_11	11	2026-11-03	2026-11-17	UTDT - CIF	ICC_UTDT_MENSUAL	valor mensual	40,99	puntos (escala 0-100)	10POIuBWidK3Apbxj2K73PxqmMvwCs2-u	ok	N2-002547
+2548	ICC_UTDT_2026_11	11	2026-11-03	2026-11-17	UTDT - CIF	ICC_CIF_CABA	valor mensual	43,41	puntos (escala 0-100)	10POIuBWidK3Apbxj2K73PxqmMvwCs2-u	ok	N2-002548
+2549	ICC_UTDT_2026_11	11	2026-11-03	2026-11-17	UTDT - CIF	ICC_CIF_GBA	valor mensual	36,51	puntos (escala 0-100)	10POIuBWidK3Apbxj2K73PxqmMvwCs2-u	ok	N2-002549
+2550	ICC_UTDT_2026_11	11	2026-11-03	2026-11-17	UTDT - CIF	ICC_CIF_INTERIOR	valor mensual	47,52	puntos (escala 0-100)	10POIuBWidK3Apbxj2K73PxqmMvwCs2-u	ok	N2-002550
+2551	ICC_UTDT_2026_11	11	2026-11-03	2026-11-17	UTDT - CIF	ICC_CIF_CONDICIONES_PRESENTES	valor mensual	34,15	puntos (escala 0-100)	10POIuBWidK3Apbxj2K73PxqmMvwCs2-u	ok	N2-002551
+2552	ICC_UTDT_2026_11	11	2026-11-03	2026-11-17	UTDT - CIF	ICC_CIF_EXPECTATIVAS	valor mensual	47,83	puntos (escala 0-100)	10POIuBWidK3Apbxj2K73PxqmMvwCs2-u	ok	N2-002552

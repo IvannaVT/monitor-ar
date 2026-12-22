@@ -5958,7 +5958,8 @@
             1370,
             835,
             829,
-            1349
+            1349,
+            2551
           ],
           "fuentes_complementarias": []
         },
@@ -6538,7 +6539,8 @@
             1369,
             834,
             828,
-            1350
+            1350,
+            2552
           ],
           "fuentes_complementarias": []
         },
@@ -9287,42 +9289,6 @@
       "fuente_original": "Zuban Córdoba"
     },
     {
-      "ruta": "ICC",
-      "mes": "Nov-26",
-      "valor": 40.99,
-      "fila": "",
-      "rotulo": "FUENTE SECUNDARIA · Perfil (reproduce la nota de prensa de UTDT, publicada 19/11/2026) · https://www.utdt.edu/ver_nota_prensa.php?id_item_menu=6&id_nota_prensa=23683 · consultado 2026-11-27 · fuente original: UTDT, Índice de Confianza del Consumidor (campo 3–17/11, Poliarquía)",
-      "modulo": "ICC",
-      "fuente_original": "CIF/UTDT"
-    },
-    {
-      "ruta": "ICC_CABA_13",
-      "mes": "Nov-26",
-      "valor": 43.41,
-      "fila": "",
-      "rotulo": "FUENTE SECUNDARIA · Perfil (reproduce la nota de prensa de UTDT, publicada 19/11/2026) · https://www.utdt.edu/ver_nota_prensa.php?id_item_menu=6&id_nota_prensa=23683 · consultado 2026-11-27 · fuente original: UTDT, Índice de Confianza del Consumidor (campo 3–17/11, Poliarquía)",
-      "modulo": "ICC",
-      "fuente_original": "CIF/UTDT"
-    },
-    {
-      "ruta": "ICC_INT_13",
-      "mes": "Nov-26",
-      "valor": 47.52,
-      "fila": "",
-      "rotulo": "FUENTE SECUNDARIA · Perfil (reproduce la nota de prensa de UTDT, publicada 19/11/2026) · https://www.utdt.edu/ver_nota_prensa.php?id_item_menu=6&id_nota_prensa=23683 · consultado 2026-11-27 · fuente original: UTDT, Índice de Confianza del Consumidor (campo 3–17/11, Poliarquía)",
-      "modulo": "ICC",
-      "fuente_original": "CIF/UTDT"
-    },
-    {
-      "ruta": "ICC_GBA_14",
-      "mes": "Nov-26",
-      "valor": 36.51,
-      "fila": "",
-      "rotulo": "FUENTE SECUNDARIA · Perfil (reproduce la nota de prensa de UTDT, publicada 19/11/2026) · https://www.utdt.edu/ver_nota_prensa.php?id_item_menu=6&id_nota_prensa=23683 · consultado 2026-11-27 · fuente original: UTDT, Índice de Confianza del Consumidor (campo 3–17/11, Poliarquía)",
-      "modulo": "ICC",
-      "fuente_original": "CIF/UTDT"
-    },
-    {
       "ruta": "CONS.ESPOP.lla",
       "mes": "Jun-26",
       "valor": 24,
@@ -9785,7 +9751,7 @@
         "clase_valor": "neu",
         "valor": 40.99,
         "periodo": "nov-26",
-        "secundaria": "FUENTE SECUNDARIA · Perfil (reproduce la nota de prensa de UTDT, publicada 19/11/2026) · https://www.utdt.edu/ver_nota_prensa.php?id_item_menu=6&id_nota_prensa=23683 · consultado 2026-11-27 · fuente original: UTDT, Índice de Confianza del Consumidor (campo 3–17/11, Poliarquía)"
+        "secundaria": ""
       },
       {
         "icono": "🏛️",
@@ -12266,10 +12232,21 @@
                 "campo": "2026-10-05→2026-10-16",
                 "secundaria": "",
                 "unidad": "puntos (escala 0-100)"
+              },
+              "Nov-26": {
+                "v": 34.15,
+                "fila": 2551,
+                "base": "nivel2_indicadores",
+                "file_id": "10POIuBWidK3Apbxj2K73PxqmMvwCs2-u",
+                "clave_fuente": "",
+                "url_fuente": "https://drive.google.com/file/d/10POIuBWidK3Apbxj2K73PxqmMvwCs2-u/view",
+                "campo": "2026-11-03→2026-11-17",
+                "secundaria": "",
+                "unidad": "puntos (escala 0-100)"
               }
             },
-            "n": 8,
-            "delta": 1.95,
+            "n": 9,
+            "delta": -1.02,
             "evidencia": "ALTA",
             "nota": ""
           },
@@ -13062,10 +13039,21 @@
                 "campo": "2026-10-05→2026-10-16",
                 "secundaria": "",
                 "unidad": "puntos (escala 0-100)"
+              },
+              "Nov-26": {
+                "v": 47.83,
+                "fila": 2552,
+                "base": "nivel2_indicadores",
+                "file_id": "10POIuBWidK3Apbxj2K73PxqmMvwCs2-u",
+                "clave_fuente": "",
+                "url_fuente": "https://drive.google.com/file/d/10POIuBWidK3Apbxj2K73PxqmMvwCs2-u/view",
+                "campo": "2026-11-03→2026-11-17",
+                "secundaria": "",
+                "unidad": "puntos (escala 0-100)"
               }
             },
-            "n": 8,
-            "delta": -1.28,
+            "n": 9,
+            "delta": -0.04,
             "evidencia": "ALTA",
             "nota": ""
           },
@@ -18314,13 +18302,6 @@
       "rotulo": "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (ficha del 04/08/2026, registro sin URL propia; hilo X: https://x.com/_EncuestAR_/status/2084520359408148892) · consultado 2026-11-18 · fuente original: Zuban Córdoba"
     },
     {
-      "indicador": "ICC",
-      "mes": "Nov-26",
-      "valor": 40.99,
-      "fila": "",
-      "rotulo": "FUENTE SECUNDARIA · Perfil (reproduce la nota de prensa de UTDT, publicada 19/11/2026) · https://www.utdt.edu/ver_nota_prensa.php?id_item_menu=6&id_nota_prensa=23683 · consultado 2026-11-27 · fuente original: UTDT, Índice de Confianza del Consumidor (campo 3–17/11, Poliarquía)"
-    },
-    {
       "indicador": "CONS.ESPOP.lla",
       "mes": "Jun-26",
       "valor": 24,
@@ -23226,15 +23207,15 @@
           "valor": 40.99,
           "anterior": null,
           "estado": "nuevo",
-          "consultora": "CIF/UTDT",
-          "fila": "",
-          "base": "radar_fuentes_complementarias",
-          "file_id": "",
+          "consultora": "UTDT - CIF",
+          "fila": 2547,
+          "base": "nivel2_indicadores",
+          "file_id": "10POIuBWidK3Apbxj2K73PxqmMvwCs2-u",
           "campo": "2026-11-03→2026-11-17",
-          "unidad": "puntos (0–100)",
-          "nota": "",
-          "secundaria": "FUENTE SECUNDARIA · Perfil (reproduce la nota de prensa de UTDT, publicada 19/11/2026) · https://www.utdt.edu/ver_nota_prensa.php?id_item_menu=6&id_nota_prensa=23683 · consultado 2026-11-27 · fuente original: UTDT, Índice de Confianza del Consumidor (campo 3–17/11, Poliarquía)",
-          "categoria": "Nacional"
+          "unidad": "puntos (escala 0-100)",
+          "nota": "Fuente primaria ICC noviembre acreditada en N1 fila 516; se conserva antecedente de difusión ICC_CIF_NAC_NOV26 en radar_fuentes_complementarias.tsv.",
+          "secundaria": "",
+          "categoria": "valor mensual"
         },
         {
           "tipo": "serie",
@@ -23243,15 +23224,15 @@
           "valor": 43.41,
           "anterior": null,
           "estado": "nuevo",
-          "consultora": "CIF/UTDT",
-          "fila": "",
-          "base": "radar_fuentes_complementarias",
-          "file_id": "",
+          "consultora": "UTDT - CIF",
+          "fila": 2548,
+          "base": "nivel2_indicadores",
+          "file_id": "10POIuBWidK3Apbxj2K73PxqmMvwCs2-u",
           "campo": "2026-11-03→2026-11-17",
-          "unidad": "puntos (0–100)",
-          "nota": "",
-          "secundaria": "FUENTE SECUNDARIA · Perfil (reproduce la nota de prensa de UTDT, publicada 19/11/2026) · https://www.utdt.edu/ver_nota_prensa.php?id_item_menu=6&id_nota_prensa=23683 · consultado 2026-11-27 · fuente original: UTDT, Índice de Confianza del Consumidor (campo 3–17/11, Poliarquía)",
-          "categoria": "CABA"
+          "unidad": "puntos (escala 0-100)",
+          "nota": "Fuente primaria ICC noviembre acreditada en N1 fila 516; se conserva antecedente de difusión ICC_CIF_CABA_NOV26 en radar_fuentes_complementarias.tsv.",
+          "secundaria": "",
+          "categoria": "valor mensual"
         },
         {
           "tipo": "serie",
@@ -23260,15 +23241,15 @@
           "valor": 47.52,
           "anterior": null,
           "estado": "nuevo",
-          "consultora": "CIF/UTDT",
-          "fila": "",
-          "base": "radar_fuentes_complementarias",
-          "file_id": "",
+          "consultora": "UTDT - CIF",
+          "fila": 2550,
+          "base": "nivel2_indicadores",
+          "file_id": "10POIuBWidK3Apbxj2K73PxqmMvwCs2-u",
           "campo": "2026-11-03→2026-11-17",
-          "unidad": "puntos (0–100)",
-          "nota": "",
-          "secundaria": "FUENTE SECUNDARIA · Perfil (reproduce la nota de prensa de UTDT, publicada 19/11/2026) · https://www.utdt.edu/ver_nota_prensa.php?id_item_menu=6&id_nota_prensa=23683 · consultado 2026-11-27 · fuente original: UTDT, Índice de Confianza del Consumidor (campo 3–17/11, Poliarquía)",
-          "categoria": "Interior"
+          "unidad": "puntos (escala 0-100)",
+          "nota": "Fuente primaria ICC noviembre acreditada en N1 fila 516; se conserva antecedente de difusión ICC_CIF_INTERIOR_NOV26 en radar_fuentes_complementarias.tsv.",
+          "secundaria": "",
+          "categoria": "valor mensual"
         },
         {
           "tipo": "serie",
@@ -23277,15 +23258,15 @@
           "valor": 36.51,
           "anterior": null,
           "estado": "nuevo",
-          "consultora": "CIF/UTDT",
-          "fila": "",
-          "base": "radar_fuentes_complementarias",
-          "file_id": "",
+          "consultora": "UTDT - CIF",
+          "fila": 2549,
+          "base": "nivel2_indicadores",
+          "file_id": "10POIuBWidK3Apbxj2K73PxqmMvwCs2-u",
           "campo": "2026-11-03→2026-11-17",
-          "unidad": "puntos (0–100)",
-          "nota": "",
-          "secundaria": "FUENTE SECUNDARIA · Perfil (reproduce la nota de prensa de UTDT, publicada 19/11/2026) · https://www.utdt.edu/ver_nota_prensa.php?id_item_menu=6&id_nota_prensa=23683 · consultado 2026-11-27 · fuente original: UTDT, Índice de Confianza del Consumidor (campo 3–17/11, Poliarquía)",
-          "categoria": "GBA"
+          "unidad": "puntos (escala 0-100)",
+          "nota": "Fuente primaria ICC noviembre acreditada en N1 fila 516; se conserva antecedente de difusión ICC_CIF_GBA_NOV26 en radar_fuentes_complementarias.tsv.",
+          "secundaria": "",
+          "categoria": "valor mensual"
         },
         {
           "tipo": "serie",
@@ -25646,14 +25627,18 @@
         "estado": "con datos",
         "n_fuentes": 1,
         "fuentes": [
-          "CIF/UTDT"
+          "UTDT - CIF"
         ],
-        "filas": [],
+        "filas": [
+          "NI:2547",
+          "NI:2548",
+          "NI:2549",
+          "NI:2550"
+        ],
         "pendiente": []
       },
       "bases": [
-        "nivel2_indicadores",
-        "radar_fuentes_complementarias"
+        "nivel2_indicadores"
       ]
     },
     {
@@ -26150,16 +26135,18 @@
       },
       "Nov-26": {
         "estado": "con datos",
-        "n_fuentes": 2,
+        "n_fuentes": 3,
         "fuentes": [
           "Proyección",
-          "QMonitor"
+          "QMonitor",
+          "UTDT - CIF"
         ],
         "filas": [
           "NI:1359",
           "NI:1360",
           "NI:1466",
-          "NI:1498"
+          "NI:1498",
+          "NI:2551"
         ],
         "pendiente": []
       },
@@ -26202,12 +26189,14 @@
       },
       "Nov-26": {
         "estado": "con datos",
-        "n_fuentes": 1,
+        "n_fuentes": 2,
         "fuentes": [
-          "Proyección"
+          "Proyección",
+          "UTDT - CIF"
         ],
         "filas": [
-          "NI:1467"
+          "NI:1467",
+          "NI:2552"
         ],
         "pendiente": []
       },
@@ -26532,12 +26521,231 @@
       ]
     }
   ],
+  "PBA_PUNTUAL": {
+    "id_informe": "ZUBANCORDOBA_2026_12_PBA",
+    "jurisdiccion": "PBA",
+    "consultora": "Zuban Córdoba y Asociados",
+    "mes": "Dic-26",
+    "titulo": "Intención de voto — Provincia de Buenos Aires (Diciembre 2026)",
+    "universo": "Población general mayor de 16 años, Provincia de Buenos Aires",
+    "campo_inicio": "2026-12-07",
+    "campo_fin": "2026-12-10",
+    "muestra": "1.300 casos",
+    "tecnica": "100% online; cuestionario estructurado",
+    "margen_error": "±2,72%",
+    "nivel_confianza": "0.95",
+    "fecha_publicacion": "No informado en el documento",
+    "comparabilidad": "BAJA · primera ola · sin variaciones",
+    "fuente": "https://drive.google.com/file/d/12MDyW_2l7hDFTJP5Z_kpYLSwGMc1IpQP/view",
+    "fila_n1": 517,
+    "grupos": [
+      {
+        "titulo": "Voto a gobernador 2027 · por espacio",
+        "tipo": "voto",
+        "items": [
+          {
+            "fila": 2885,
+            "id_registro": "N2-002885",
+            "id_indicador": "VOTO_GOBERNADOR_PBA_2027_ESPACIO",
+            "categoria": "Peronismo",
+            "valor": 43,
+            "pregunta": "¿A qué partido votaría en las próximas elecciones a gobernador de la provincia de Buenos Aires?"
+          },
+          {
+            "fila": 2886,
+            "id_registro": "N2-002886",
+            "id_indicador": "VOTO_GOBERNADOR_PBA_2027_ESPACIO",
+            "categoria": "La Libertad Avanza",
+            "valor": 29.6,
+            "pregunta": "¿A qué partido votaría en las próximas elecciones a gobernador de la provincia de Buenos Aires?"
+          },
+          {
+            "fila": 2887,
+            "id_registro": "N2-002887",
+            "id_indicador": "VOTO_GOBERNADOR_PBA_2027_ESPACIO",
+            "categoria": "PRO / Juntos por el Cambio",
+            "valor": 7.2,
+            "pregunta": "¿A qué partido votaría en las próximas elecciones a gobernador de la provincia de Buenos Aires?"
+          },
+          {
+            "fila": 2888,
+            "id_registro": "N2-002888",
+            "id_indicador": "VOTO_GOBERNADOR_PBA_2027_ESPACIO",
+            "categoria": "Espacio de Victoria Villarruel",
+            "valor": 3.3,
+            "pregunta": "¿A qué partido votaría en las próximas elecciones a gobernador de la provincia de Buenos Aires?"
+          },
+          {
+            "fila": 2889,
+            "id_registro": "N2-002889",
+            "id_indicador": "VOTO_GOBERNADOR_PBA_2027_ESPACIO",
+            "categoria": "Frente de Izquierda",
+            "valor": 3.1,
+            "pregunta": "¿A qué partido votaría en las próximas elecciones a gobernador de la provincia de Buenos Aires?"
+          },
+          {
+            "fila": 2890,
+            "id_registro": "N2-002890",
+            "id_indicador": "VOTO_GOBERNADOR_PBA_2027_ESPACIO",
+            "categoria": "UCR",
+            "valor": 1.7,
+            "pregunta": "¿A qué partido votaría en las próximas elecciones a gobernador de la provincia de Buenos Aires?"
+          },
+          {
+            "fila": 2891,
+            "id_registro": "N2-002891",
+            "id_indicador": "VOTO_GOBERNADOR_PBA_2027_ESPACIO",
+            "categoria": "No sabe",
+            "valor": 12.1,
+            "pregunta": "¿A qué partido votaría en las próximas elecciones a gobernador de la provincia de Buenos Aires?"
+          }
+        ]
+      },
+      {
+        "titulo": "Gestión nacional · Javier Milei",
+        "tipo": "gestion",
+        "items": [
+          {
+            "fila": 2871,
+            "id_registro": "N2-002871",
+            "id_indicador": "GESTION_NACIONAL_APROBACION",
+            "categoria": "Aprueba",
+            "valor": 40.8,
+            "pregunta": "¿Qué aprobación tiene del gobierno nacional de Javier Milei?"
+          },
+          {
+            "fila": 2872,
+            "id_registro": "N2-002872",
+            "id_indicador": "GESTION_NACIONAL_DESAPROBACION",
+            "categoria": "Desaprueba",
+            "valor": 58.9,
+            "pregunta": "¿Qué aprobación tiene del gobierno nacional de Javier Milei?"
+          },
+          {
+            "fila": 2873,
+            "id_registro": "N2-002873",
+            "id_indicador": "GESTION_NACIONAL_NSNC",
+            "categoria": "No sabe",
+            "valor": 0.3,
+            "pregunta": "¿Qué aprobación tiene del gobierno nacional de Javier Milei?"
+          }
+        ]
+      },
+      {
+        "titulo": "Gestión provincial · Axel Kicillof",
+        "tipo": "gestion",
+        "items": [
+          {
+            "fila": 2874,
+            "id_registro": "N2-002874",
+            "id_indicador": "GESTION_PROVINCIAL_APROBACION",
+            "categoria": "Aprueba",
+            "valor": 50,
+            "pregunta": "¿Qué aprobación tiene del gobierno provincial de Axel Kicillof?"
+          },
+          {
+            "fila": 2875,
+            "id_registro": "N2-002875",
+            "id_indicador": "GESTION_PROVINCIAL_DESAPROBACION",
+            "categoria": "Desaprueba",
+            "valor": 49,
+            "pregunta": "¿Qué aprobación tiene del gobierno provincial de Axel Kicillof?"
+          },
+          {
+            "fila": 2876,
+            "id_registro": "N2-002876",
+            "id_indicador": "GESTION_PROVINCIAL_NSNC",
+            "categoria": "No sabe",
+            "valor": 1,
+            "pregunta": "¿Qué aprobación tiene del gobierno provincial de Axel Kicillof?"
+          }
+        ]
+      },
+      {
+        "titulo": "Imagen personal · Javier Milei",
+        "tipo": "imagen",
+        "items": [
+          {
+            "fila": 2877,
+            "id_registro": "N2-002877",
+            "id_indicador": "IMG_MILEI_POSITIVA",
+            "categoria": "Positiva",
+            "valor": 39.3,
+            "pregunta": "¿Qué imagen tiene Ud. de los siguientes dirigentes nacionales?"
+          },
+          {
+            "fila": 2878,
+            "id_registro": "N2-002878",
+            "id_indicador": "IMG_MILEI_NEGATIVA",
+            "categoria": "Negativa",
+            "valor": 59.4,
+            "pregunta": "¿Qué imagen tiene Ud. de los siguientes dirigentes nacionales?"
+          },
+          {
+            "fila": 2879,
+            "id_registro": "N2-002879",
+            "id_indicador": "IMG_MILEI_NOCONOCE",
+            "categoria": "No conoce",
+            "valor": 0.9,
+            "pregunta": "¿Qué imagen tiene Ud. de los siguientes dirigentes nacionales?"
+          },
+          {
+            "fila": 2880,
+            "id_registro": "N2-002880",
+            "id_indicador": "IMG_MILEI_NSNC",
+            "categoria": "No sabe",
+            "valor": 0.4,
+            "pregunta": "¿Qué imagen tiene Ud. de los siguientes dirigentes nacionales?"
+          }
+        ]
+      },
+      {
+        "titulo": "Imagen personal · Axel Kicillof",
+        "tipo": "imagen",
+        "items": [
+          {
+            "fila": 2881,
+            "id_registro": "N2-002881",
+            "id_indicador": "IMG_KICILLOF_POSITIVA",
+            "categoria": "Positiva",
+            "valor": 49.9,
+            "pregunta": "¿Qué imagen tiene Ud. de los siguientes dirigentes nacionales?"
+          },
+          {
+            "fila": 2882,
+            "id_registro": "N2-002882",
+            "id_indicador": "IMG_KICILLOF_NEGATIVA",
+            "categoria": "Negativa",
+            "valor": 48.9,
+            "pregunta": "¿Qué imagen tiene Ud. de los siguientes dirigentes nacionales?"
+          },
+          {
+            "fila": 2883,
+            "id_registro": "N2-002883",
+            "id_indicador": "IMG_KICILLOF_NOCONOCE",
+            "categoria": "No conoce",
+            "valor": 0.4,
+            "pregunta": "¿Qué imagen tiene Ud. de los siguientes dirigentes nacionales?"
+          },
+          {
+            "fila": 2884,
+            "id_registro": "N2-002884",
+            "id_indicador": "IMG_KICILLOF_NSNC",
+            "categoria": "No sabe",
+            "valor": 0.8,
+            "pregunta": "¿Qué imagen tiene Ud. de los siguientes dirigentes nacionales?"
+          }
+        ]
+      }
+    ]
+  },
   "META": {
     "corte": {
-      "fecha": "2026-12-19",
+      "fecha": "2026-12-22",
       "mes_parcial": "Dic-26",
-      "etiqueta": "Actualizado al 19 de diciembre de 2026 · corte al 19/12/2026",
-      "base_publicada": "b43fcb8 (index.html publicado en ivannavt.github.io/monitor-ar)"
+      "etiqueta": "Actualizado al 22 de diciembre de 2026 · corte al 22/12/2026",
+      "base_publicada": "b43fcb8 (index.html publicado en ivannavt.github.io/monitor-ar)",
+      "alcance": "Integración de altas verificadas al 22/12; última detección de originales en Drive 21/12, según cierre documental de Claude."
     },
     "generado_por": "scripts/build_radar_data.py",
     "entradas": [
@@ -26547,15 +26755,17 @@
       "data/bases/base_maestra_resultados_clave.tsv",
       "data/bases/radar_fuentes_complementarias.tsv",
       "data/radar_mapping.json",
+      "data/bases/nivel2_extracto_pba_2026-12-22.tsv",
+      "data/bases/base_maestra_lote_2026-12-22.tsv",
       "data/bases/lote_opinion_2026-12-17.tsv",
       "data/bases/base_maestra_lote_2026-12-17.tsv"
     ],
-    "valores_trazados": 846,
+    "valores_trazados": 869,
     "nuevos": 369,
     "corregidos": 15,
     "retirados": 0,
-    "puntuales": 0,
-    "en_series_de_evolucion": 407,
+    "puntuales": 21,
+    "en_series_de_evolucion": 409,
     "fuente_secundaria": [
       "FUENTE SECUNDARIA · Clarín (excepción ALTA autorizada) · https://www.clarin.com/politica/nueva-encuesta-electoral-consultora-optimista-milei-amplia-ventaja-2027_0_xCuWUsclBg.html",
       "FUENTE SECUNDARIA · Diario Junio · https://www.diariojunio.com.ar/166953_encuesta-como-cambio-la-imagen-de-milei-y-kicillof-entre-noviembre-y-diciembre-de-cara-a-las-elecciones-2027/ · difundido 2026-12-16 · consultado 2026-12-17 · fuente original: Proyección Consultores",
@@ -26563,7 +26773,6 @@
       "FUENTE SECUNDARIA · Electomanía, 12/12/2026 (contraste del relevamiento Contexto24/Instinct)",
       "FUENTE SECUNDARIA · Equipo Mide, estudio de octubre 2026, publicado por Perfil e Infoplatense; comparabilidad máxima MEDIA",
       "FUENTE SECUNDARIA · Nota oficial UdeSA · https://www.udesa.edu.ar/noticias/espop-la-falta-de-trabajo-desplazo-la-corrupcion-como-mayor-preocupacion-y-cayo-la-imagen-de-milei · difusión 2026-11-17 · consultado 2026-12-14 (registro de Claude, N1 488) · fuente original: ESPOP (UdeSA) · Continuidad de ESPOP noviembre autorizada por Ivanna el 17/12/2026 con su ficha aportada (18+ conectados a internet, estratificación/ponderación); la nota oficial acredita cifras, pero la ficha no fue contrastada con el PDF. Evidencia máxima MEDIA en noviembre. Excepción de continuidad, no habilita pares de noviembre.",
-      "FUENTE SECUNDARIA · Perfil (reproduce la nota de prensa de UTDT, publicada 19/11/2026) · https://www.utdt.edu/ver_nota_prensa.php?id_item_menu=6&id_nota_prensa=23683 · consultado 2026-11-27 · fuente original: UTDT, Índice de Confianza del Consumidor (campo 3–17/11, Poliarquía)",
       "FUENTE SECUNDARIA · Qué Pasa Ciudad / El Bernabé (MEDIA) · https://quepasaciudad.com.ar/los-bajos-salarios-se-consolidaron-como-la-mayor-preocupacion-de-los-argentinos-y-desplazaron-a-la-inflacion-en-la-agenda-publica/",
       "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (ficha del 03/10/2026; hilo X: https://x.com/_EncuestAR_/status/2106382609651577156) · consultado 2026-11-27 · fuente original: DC Consultores",
       "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (ficha del 04/08/2026, registro sin URL propia en el listado) · consultado 2026-11-18 · fuente original: Zuban Córdoba",
