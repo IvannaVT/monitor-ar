@@ -18,7 +18,7 @@ class RadarDataTests(unittest.TestCase):
 
     def test_corte_22dic_pba_aislado(self):
         p = self.D['PBA_PUNTUAL']
-        self.assertEqual(self.D['META']['corte']['fecha'], '2026-12-22')
+        self.assertEqual(self.D['META']['corte']['fecha'], '2026-12-23')
         self.assertEqual((p['jurisdiccion'], p['mes'], p['fila_n1']), ('PBA', 'Dic-26', 517))
         items = [item for g in p['grupos'] for item in g['items']]
         self.assertEqual(sorted(i['fila'] for i in items), list(range(2871, 2892)))
@@ -37,7 +37,13 @@ class RadarDataTests(unittest.TestCase):
         self.assertIn('renderPBA(D.PBA_PUNTUAL)', html)
 
     def test_icc_noviembre_primario(self):
-        self.assertEqual(self.D['KPI']['ICC']['valor'], 40.99)
+        self.assertEqual(self.D['KPI']['ICC']['valor'], 42.95)
+        self.assertEqual(self.D['ICC'][self.D['MESI'].index('Nov-26')], 40.99)
+        for n in range(2997,3003):
+            t = [r for r in self.T if r['fila']==str(n)]
+            self.assertTrue(t and all(r['file_id']=='1cenfcVr_wGlD1vnwVL1lGzOPEx2rB9VZ' and not r['secundaria'] for r in t))
+        self.assertEqual([self.D[k][-1] for k in ('ICC','ICC_CABA_13','ICC_GBA_14','ICC_INT_13')],[42.95,45.66,40.05,46.6])
+        self.assertEqual(next(s['ultima']['valor'] for s in self.D['SEMAFORO'] if s['indicador']=='Expectativas económicas'),49.76)
         for n in range(2547,2553):
             t = [r for r in self.T if r['fila']==str(n)]
             self.assertTrue(t, f'ICC N2 {n} sin trazabilidad')
@@ -100,12 +106,12 @@ class RadarDataTests(unittest.TestCase):
 
     def test_noviembre_parcial_presente(self):
         for eje in ('MESI', 'MI', 'MG', 'MV'):
-            self.assertEqual(self.D[eje][-1], 'Dic-26' if eje in ('MI', 'MG') else 'Nov-26')
+            self.assertEqual(self.D[eje][-1], 'Dic-26' if eje in ('MESI', 'MI', 'MG') else 'Nov-26')
         corte = self.D['META']['corte']
         fecha = date.fromisoformat(corte['fecha'])
         self.assertIn(f'corte al {fecha:%d/%m/%Y}', corte['etiqueta'])
         html = (ROOT / 'index.html').read_text(encoding='utf-8')
-        self.assertIn('id="corteGeneral"', html)
+        self.assertNotIn('id="corteGeneral"', html)
         self.assertIn('META.corte.fecha', html)
 
     def test_html_no_trae_valores_embebidos(self):
@@ -116,7 +122,7 @@ class RadarDataTests(unittest.TestCase):
 
     def test_tarjetas_oficiales_dinamicas(self):
         html = (ROOT / 'index.html').read_text(encoding='utf-8')
-        for node in ('kpiIPC','kpiIPCBA','fuenteIPC','fuenteIPCacum','fuenteIPCBAacum','corteGeneral','cortePie'):
+        for node in ('kpiIPC','kpiIPCBA','fuenteIPC','fuenteIPCacum','fuenteIPCBAacum','cortePie'):
             self.assertIn('id="'+node+'"', html)
         self.assertIn('renderOficiales();', html)
         self.assertNotIn('Acum. ene-oct 2026: 26,3%', html)
@@ -249,8 +255,9 @@ class LoteOpinion17DicTests(unittest.TestCase):
             self.assertEqual(len(tr),1)
             self.assertIn('Universo específico no informado',tr[0]['nota'])
         for campo,valor in [('aprob',36.6),('desaprob',58.1)]:
-            self.assertEqual(self.D['GESTION']['M&F'][campo][self.D['MG'].index('Sep-26')],valor)
-            self.assertIsNone(self.D['GESTION']['M&F'][campo][self.D['MG'].index('Oct-26')])
+            self.assertNotIn('M&F',self.D['GESTION'])
+            self.assertEqual(self.D['ANTECEDENTES']['GESTION']['M&F'][campo][self.D['MG'].index('Sep-26')],valor)
+            self.assertIsNone(self.D['ANTECEDENTES']['GESTION']['M&F'][campo][self.D['MG'].index('Oct-26')])
         self.assertFalse(any(p['cons']=='Giacobbe' and p['mes'] in ('Sep-26','Oct-26','Nov-26') for p in self.D['PARES']['pares']))
     def test_cierre_18_12_reservas_zuban_y_isasi(self):
         for f in ('2654','2655','2656'):

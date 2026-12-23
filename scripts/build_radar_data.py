@@ -227,6 +227,17 @@ def construir():
         poner(c['ruta'], c['eje'], c['mes'], c['valor'], {'modulo': c['modulo'], 'base': 'corrección documentada', 'fila': '',
                                                          'consultora': 'Isasi-Burdman', 'file_id': '1Phw7mb5Dy9q7of8G-5wbfxUqy2lwxKgT',
                                                          'nota': c['motivo'] + ' Fuente: ' + c['fuente']})
+    # Cierre del 22/12: reservas de continuidad, conservadas como antecedentes.
+    no_lineal = {
+        'IMG': {'Synopsis','Trends','Zuban','Analogías','CELAG','DC Consultores','Management & Fit'},
+        'GESTION': {'Vozna','Synopsis','Analogías','CELAG','M&F','RDT',"D'Alessio"},
+    }
+    D['ANTECEDENTES'] = {g: {n: copy.deepcopy(D[g][n]) for n in sorted(nombres) if n in D[g]}
+                         for g, nombres in no_lineal.items()}
+    # Diciembre de Mide es puntual; no hay noviembre. Se preserva en EVOL.
+    for grupo, eje in [('IMG','MI'),('GESTION','MG')]:
+        for campo, serie in D[grupo]['Equipo Mide'].items():
+            if isinstance(serie,list): serie[D[eje].index('Dic-26')]=None
     # Las vistas cruzadas reutilizan las series canónicas, sin crear nuevas observaciones.
     # Se conserva el intervalo histórico común y la trazabilidad de las fuentes.
     D['CROSS_MES'] = cfg.get('cross_meses_19dic', D['CROSS_MES'])
@@ -377,7 +388,7 @@ def construir():
         ni se arma un rango entre composiciones distintas (p. ej. PJ agregado vs. sin kirchnerismo)."""
         eje = EJE_DE_GRUPO[grupo]
         for i in range(len(D[eje]) - 1, -1, -1):
-            vals = {n: ser[campo][i] for n, ser in D[grupo].items() if ser.get(campo) and ser[campo][i] is not None}
+            vals = {n: ser[campo][i] for n, ser in D[grupo].items() if n not in no_lineal.get(grupo,set()) and ser.get(campo) and ser[campo][i] is not None}
             # Un mes todavía parcial (recién abierto) no reemplaza la lectura comparada.
             recien = {s['mes'] for s in cfg.get('extender_ejes_diciembre', {}).values()}
             if not vals or (D[eje][i] in recien and not incluir_parcial):
@@ -437,7 +448,7 @@ def construir():
                     grupo, campo = arg[0].split('.')
                     mes = arg[1]
                     i = D[EJE_DE_GRUPO[grupo]].index(mes)
-                    vals = {n: ser[campo][i] for n, ser in D[grupo].items() if ser.get(campo) and ser[campo][i] is not None}
+                    vals = {n: ser[campo][i] for n, ser in D[grupo].items() if n not in no_lineal.get(grupo,set()) and ser.get(campo) and ser[campo][i] is not None}
                     if tipo in ('rangoc', 'nc'):
                         comp = arg[2]
                         vals = {n: v for n, v in vals.items()
@@ -746,7 +757,7 @@ def construir():
     icc, icc_m = ultimo(D['ICC'], 'MESI')
     icg, icg_m = ultimo(D['ICG'], 'MESI')
     i_icg = D['MESI'].index(icg_m)
-    gest_oct = {n: s['aprob'][D['MG'].index('Oct-26')] for n, s in D['GESTION'].items() if s['aprob'][D['MG'].index('Oct-26')] is not None}
+    gest_oct = {n: s['aprob'][D['MG'].index('Oct-26')] for n, s in D['GESTION'].items() if n not in no_lineal['GESTION'] and s['aprob'][D['MG'].index('Oct-26')] is not None}
     rango = round(max(gest_oct.values()) - min(gest_oct.values()), 1) if len(gest_oct) > 1 else None
     D['KPI'] = {
         'ICC': {'valor': icc, 'mes': icc_m, 'oct_pendiente': D['ICC'][D['MESI'].index('Oct-26')] is None,
@@ -900,6 +911,9 @@ def construir():
     D['ECONO_PAIS_QMON'] = qmonitor['serie']
     D['PREGUNTAS_ESPECIFICAS'].append(qmonitor['pregunta'])
     D['NOTA_SECUNDARIA'].extend(qmonitor['notas'])
+    # Conservar los datos y referencias históricas en ANTECEDENTES, fuera de rangos y líneas.
+    for grupo,nombres in no_lineal.items():
+        for nombre in nombres: D[grupo].pop(nombre,None)
     return D, traza
 
 

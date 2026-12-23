@@ -33,7 +33,7 @@ def build():
             'www.perfil.com': 'prensa', 'tn.com.ar': 'prensa', 'www.puraciudad.com.ar': 'prensa',
             'www.parlamentario.com': 'prensa',
             'acij.org.ar': 'actor',
-            'po.org.ar': 'actor', 'guadalupetagliaferri.com.ar': 'actor',
+            'po.org.ar': 'actor', 'prensaobrera.com': 'actor', 'radiografica.org.ar': 'prensa', 'guadalupetagliaferri.com.ar': 'actor',
             'www.xn--presupuestoporteo-uxb.com.ar': 'actor',
         }
         assert u.scheme == 'https' and (official or source['url'] == 'https://www.youtube.com/watch?v=13kL6A9MfdA' or (u.hostname in attributed and attributed[u.hostname] == source.get('clase')))

@@ -243,8 +243,10 @@ def overlay(base,snapshot):
     for item in d.get('SEMAFORO',[]):
         k=next((k for k in ('ICG','ICC') if item['indicador'].startswith(k+' ·')),None)
         if k:
-            q=d['KPI'][k];item['ultima'].update(valor=q['valor'],mes=q['mes'])
-            item['nota']='Última lectura: '+q['mes']+'. La tendencia corresponde al período histórico indicado; no se recalcula automáticamente.'
+            q=d['KPI'][k]
+            if item['ultima'].get('mes')!=q['mes']:
+                item['nota']='Última lectura: '+q['mes']+'. La tendencia corresponde al período histórico indicado; no se recalcula automáticamente.'
+            item['ultima'].update(valor=q['valor'],mes=q['mes'])
         elif item['indicador']=='ICC CABA':
             i=max(i for i,v in enumerate(d['ICC_CABA_13']) if v is not None)
             item['ultima'].update(valor=d['ICC_CABA_13'][i],mes=d['MESI'][i])

@@ -43,7 +43,7 @@ class VotoPresentacion(unittest.TestCase):
         self.assertEqual({r['celdas']['Dic-26']['fila']:r['celdas']['Dic-26']['v'] for r in first if 'Dic-26' in r['celdas']},
                          {2725:35.5,2726:31.5,2727:7.4,2728:4.9,2729:10.3,2730:10.4})
         p=next(g for g in grupos if g['titulo']=='Proyección · balotaje Milei–Kicillof')
-        self.assertEqual([r['celdas']['Dic-26']['v'] for r in p['filas'] if 'Dic-26' in r['celdas']],[41.3,41.5])
+        self.assertEqual([r['celdas']['Dic-26']['v'] for r in p['filas'] if 'Dic-26' in r['celdas']],[41.3,41.5,10.5,6.7])
         e=next(g for g in grupos if g['titulo']=='Explanans · balotaje Milei–Kicillof')
         self.assertEqual([r['celdas']['Dic-26']['v'] for r in e['filas']],[43.5,44.4])
         self.assertEqual(d['OFIOPO']['mes'],'Nov-26')
@@ -73,12 +73,13 @@ for(const [label,n] of [['Milei',35.5],['Kicillof',31.5],['Myriam Bregman',7.4],
 assert.ok(first.includes('<details class="det-tab voto-corte-anterior"><summary><b>noviembre de 2026'));
 assert.ok(first.includes('Fuente complementaria'));
 assert.ok(bal.includes('Kicillof +0,9 pp')&&bal.includes('Kicillof +0,2 pp'));
-assert.ok(bal.includes('Sin dato acreditado en este corte: En blanco / impugnado · No lo sé'));
-assert.ok(esp.includes('Último corte disponible · <b>noviembre de 2026')&&!esp.includes('Analogías')&&escen.includes('Analogías'));
+assert.ok(bal.includes('data-voto-categoria="En blanco / impugnado" data-voto-valor="10.5"')&&bal.includes('data-voto-categoria="No lo sé" data-voto-valor="6.7"'));
+assert.ok(esp.includes('Último corte disponible · <b>diciembre de 2026')&&!esp.includes('Analogías')&&escen.includes('Analogías'));
 assert.ok(ofi.includes('Suma de categorías: <b>102%')&&ofi.includes('width:61%;')&&!ofi.includes('width:59.8%'));
 assert.equal((first.match(/data-voto-pregunta=/g)||[]).length,3);
 assert.equal((bal.match(/data-voto-pregunta=/g)||[]).length,4);
-assert.equal((esp.match(/data-voto-pregunta=/g)||[]).length,5);
+assert.equal((esp.match(/data-voto-pregunta=/g)||[]).length,7);
+assert.ok(esp.includes('Pulso Research · voto por espacio diciembre')&&esp.includes('Equipo Mide · voto por espacio diciembre'));
 const pba=ids.votoPBACards.innerHTML;
 assert.equal(ids.votoPBA.hidden,false);
 assert.equal((pba.match(/data-voto-valor=/g)||[]).length,21);

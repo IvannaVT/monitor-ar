@@ -1,11 +1,11 @@
 {
   "_descripcion": "Especificación de qué fila de las bases alimenta cada celda del Radar. No contiene valores: build_radar_data.py los lee de data/bases/*.tsv (extractos de base_maestra_2026 y nivel2_indicadores). Las filas son números de fila de Google Sheets.",
   "corte": {
-    "fecha": "2026-12-22",
+    "fecha": "2026-12-23",
     "mes_parcial": "Dic-26",
-    "etiqueta": "Actualizado al 22 de diciembre de 2026 · corte al 22/12/2026",
+    "etiqueta": "Actualizado al 23 de diciembre de 2026 · corte al 23/12/2026",
     "base_publicada": "b43fcb8 (index.html publicado en ivannavt.github.io/monitor-ar)",
-    "alcance": "Integración de altas verificadas al 22/12; última detección de originales en Drive 21/12, según cierre documental de Claude."
+    "alcance": "Cotejo de N1 (521 filas) y N2 (3002 filas) al 23/12; candidato de revisión, con altas y correcciones verificadas."
   },
   "extender_ejes_diciembre": {
     "MI": {
@@ -18,6 +18,16 @@
       "mes": "Dic-26",
       "grupos": [
         "GESTION"
+      ]
+    },
+    "MESI": {
+      "mes": "Dic-26",
+      "series": [
+        "ICC",
+        "ICG",
+        "ICC_CABA_13",
+        "ICC_INT_13",
+        "ICC_GBA_14"
       ]
     }
   },
@@ -340,7 +350,9 @@
       "modulo": "Imagen Milei",
       "ruta": "IMG.Equipo Mide.pos",
       "eje": "MI",
-      "fuente_complementaria": "MIDE_OCT26_POS"
+      "fila": 2619,
+      "rotulo": "FUENTE SECUNDARIA · Perfil, 17/11/2026; mes nominal octubre, campo 28/10–6/11",
+      "url_fuente": "https://www.perfil.com/politica/una-nueva-encuesta-midio-un-escenario-de-balotaje-entre-javier-milei-y-axel-kicillof-aeQal6n8OmaF"
     },
     {
       "modulo": "Imagen Milei",
@@ -352,7 +364,9 @@
       "modulo": "Imagen Milei",
       "ruta": "IMG.Equipo Mide.neg",
       "eje": "MI",
-      "fuente_complementaria": "MIDE_OCT26_NEG"
+      "fila": 2620,
+      "rotulo": "FUENTE SECUNDARIA · Perfil, 17/11/2026; mes nominal octubre, campo 28/10–6/11",
+      "url_fuente": "https://www.perfil.com/politica/una-nueva-encuesta-midio-un-escenario-de-balotaje-entre-javier-milei-y-axel-kicillof-aeQal6n8OmaF"
     },
     {
       "modulo": "Imagen Milei",
@@ -364,7 +378,9 @@
       "modulo": "Gestión nacional",
       "ruta": "GESTION.Equipo Mide.aprob",
       "eje": "MG",
-      "fuente_complementaria": "MIDE_OCT26_GPOS"
+      "fila": 2621,
+      "rotulo": "FUENTE SECUNDARIA · Perfil, 17/11/2026; mes nominal octubre, campo 28/10–6/11",
+      "url_fuente": "https://www.perfil.com/politica/una-nueva-encuesta-midio-un-escenario-de-balotaje-entre-javier-milei-y-axel-kicillof-aeQal6n8OmaF"
     },
     {
       "modulo": "Gestión nacional",
@@ -376,7 +392,9 @@
       "modulo": "Gestión nacional",
       "ruta": "GESTION.Equipo Mide.desaprob",
       "eje": "MG",
-      "fuente_complementaria": "MIDE_OCT26_GNEG"
+      "fila": 2622,
+      "rotulo": "FUENTE SECUNDARIA · Perfil, 17/11/2026; mes nominal octubre, campo 28/10–6/11",
+      "url_fuente": "https://www.perfil.com/politica/una-nueva-encuesta-midio-un-escenario-de-balotaje-entre-javier-milei-y-axel-kicillof-aeQal6n8OmaF"
     },
     {
       "modulo": "Gestión nacional",
@@ -935,17 +953,17 @@
       "ruta": "CONS.Eq. Mide.lla",
       "eje": "MV",
       "fila": 1210,
-      "nota": "mes 10 según la base: se aplica la fecha indicada por el informe/publicación de la consultora (criterio confirmado 11/11); campo en septiembre"
+      "nota": "Mes nominal de la ola, corregido en N2 el 22/12/2026; no se asigna por fecha de difusión."
     },
     {
       "modulo": "Intención de voto",
       "ruta": "CONS.Eq. Mide.pj",
       "eje": "MV",
       "fila_n1": 324,
-      "mes": "Oct-26",
+      "mes": "Sep-26",
       "texto": "PJ 33%",
       "valor_texto": "33",
-      "nota": "sin fila N2; valor citado en resultados_clave de N1 (mes 10 según la base)"
+      "nota": "Voto PJ 33% registrado en resultados_clave N1 324; mes nominal septiembre, campo 18–25/9."
     },
     {
       "modulo": "Intención de voto",
@@ -1848,7 +1866,7 @@
       "ruta": "CONS.Eq. Mide.lla",
       "eje": "MV",
       "fila": 2226,
-      "nota": "Mes por fecha de publicación (criterio de la serie). Completado desde fuente secundaria; evidencia máxima MEDIA. Verificar el mes que enuncia la consultora al cargar el informe.",
+      "nota": "Mes nominal de la ola, corregido en N2 el 22/12/2026; no se asigna por fecha de difusión.",
       "rotulo": "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (ficha del 12/11/2026; hilo X: https://x.com/_EncuestAR_/status/2120881979881079077) · consultado 2026-11-27 · fuente original: Equipo Mide"
     },
     {
@@ -1856,7 +1874,7 @@
       "ruta": "CONS.Eq. Mide.pj",
       "eje": "MV",
       "fila": 2227,
-      "nota": "Mes por fecha de publicación (criterio de la serie). Completado desde fuente secundaria; evidencia máxima MEDIA. Verificar el mes que enuncia la consultora al cargar el informe.",
+      "nota": "Mes nominal de la ola, corregido en N2 el 22/12/2026; no se asigna por fecha de difusión.",
       "rotulo": "FUENTE SECUNDARIA · encuestas-argentinas.com · https://encuestas-argentinas.com/encuestas/ (ficha del 12/11/2026; hilo X: https://x.com/_EncuestAR_/status/2120881979881079077) · consultado 2026-11-27 · fuente original: Equipo Mide"
     },
     {
@@ -2455,28 +2473,28 @@
       "ruta": "GESTION.Equipo Mide.aprob",
       "eje": "MG",
       "fila": 836,
-      "nota": "Ola con campo 18–25/09/2026 cargada en Nivel 2 con mes 9 y sin mapear; verificar: otras filas de la misma ola figuran con mes 10 (EQUIPOMIDE_2026_10_NAC)."
+      "nota": "Ola de septiembre, campo 18–25/9; identidad nominal corregida el 22/12 en N2."
     },
     {
       "modulo": "Gestión nacional",
       "ruta": "GESTION.Equipo Mide.desaprob",
       "eje": "MG",
       "fila": 837,
-      "nota": "Ola con campo 18–25/09/2026 cargada en Nivel 2 con mes 9 y sin mapear; verificar: otras filas de la misma ola figuran con mes 10 (EQUIPOMIDE_2026_10_NAC)."
+      "nota": "Ola de septiembre, campo 18–25/9; identidad nominal corregida el 22/12 en N2."
     },
     {
       "modulo": "Imagen Milei",
       "ruta": "IMG.Equipo Mide.pos",
       "eje": "MI",
       "fila": 838,
-      "nota": "Ola con campo 18–25/09/2026 cargada en Nivel 2 con mes 9 y sin mapear; verificar: otras filas de la misma ola figuran con mes 10 (EQUIPOMIDE_2026_10_NAC)."
+      "nota": "Ola de septiembre, campo 18–25/9; identidad nominal corregida el 22/12 en N2."
     },
     {
       "modulo": "Imagen Milei",
       "ruta": "IMG.Equipo Mide.neg",
       "eje": "MI",
       "fila": 839,
-      "nota": "Ola con campo 18–25/09/2026 cargada en Nivel 2 con mes 9 y sin mapear; verificar: otras filas de la misma ola figuran con mes 10 (EQUIPOMIDE_2026_10_NAC)."
+      "nota": "Ola de septiembre, campo 18–25/9; identidad nominal corregida el 22/12 en N2."
     },
     {
       "modulo": "IPCBA CABA",
@@ -2940,9 +2958,70 @@
       "nota": "Cierre Claude 19/12/2026: FUENTE SECUNDARIA · Misiones Online / iProfesional 9–10/12/2026, URL pendientes · alta 2026-12-17 autorizada por Ivanna. Mes nominal sin acreditar (id con 12 es referencia de campo). | 2026-12-19 (autorizada): valores verificados por Claude en el PDF primario https://sinfiltro.ar/wp-content/uploads/2026/12/Zuban-Cordoba-dic-2026.pdf (gestión 35,1/63,8/1,1; ficha campo 1–5/12, 2.000 casos). Respaldo secundario Misiones Online se conserva. RESERVA: la lámina evolutiva y el archivo (ZC-INFORME-11-26) rotulan nov-26; mes nominal 12 por decisión de Ivanna. EXCEPCIÓN de Ivanna (19/12): gestión Sep–Oct–Dic cuenta como tres olas consecutivas, sin ola de noviembre documentada.",
       "url_fuente": "https://sinfiltro.ar/wp-content/uploads/2026/12/Zuban-Cordoba-dic-2026.pdf",
       "rotulo": "FUENTE SECUNDARIA · lámina Isasi-Burdman reproducida en prensa (MEDIA; medio no identificado) · "
+    },
+    {
+      "modulo": "ICC",
+      "ruta": "ICC",
+      "eje": "MESI",
+      "fila": 2997,
+      "url_fuente": "https://drive.google.com/file/d/1cenfcVr_wGlD1vnwVL1lGzOPEx2rB9VZ/view",
+      "nota": "Fuente primaria UTDT-CIF diciembre, consultada 23/12/2026; N1 521, comparabilidad ALTA."
+    },
+    {
+      "modulo": "ICC",
+      "ruta": "ICC_CABA_13",
+      "eje": "MESI",
+      "fila": 2998,
+      "url_fuente": "https://drive.google.com/file/d/1cenfcVr_wGlD1vnwVL1lGzOPEx2rB9VZ/view",
+      "nota": "Fuente primaria UTDT-CIF diciembre, consultada 23/12/2026; N1 521, comparabilidad ALTA."
+    },
+    {
+      "modulo": "ICC",
+      "ruta": "ICC_GBA_14",
+      "eje": "MESI",
+      "fila": 2999,
+      "url_fuente": "https://drive.google.com/file/d/1cenfcVr_wGlD1vnwVL1lGzOPEx2rB9VZ/view",
+      "nota": "Fuente primaria UTDT-CIF diciembre, consultada 23/12/2026; N1 521, comparabilidad ALTA."
+    },
+    {
+      "modulo": "ICC",
+      "ruta": "ICC_INT_13",
+      "eje": "MESI",
+      "fila": 3000,
+      "url_fuente": "https://drive.google.com/file/d/1cenfcVr_wGlD1vnwVL1lGzOPEx2rB9VZ/view",
+      "nota": "Fuente primaria UTDT-CIF diciembre, consultada 23/12/2026; N1 521, comparabilidad ALTA."
     }
   ],
-  "retiros": [],
+  "retiros": [
+    {
+      "ruta": "GESTION.Vozna.desaprob",
+      "eje": "MG",
+      "mes": "Jul-26",
+      "modulo": "Gestión nacional",
+      "motivo": "Cierre 22/12: dato sin respaldo N2 nacional, o mes nominal reubicado."
+    },
+    {
+      "ruta": "GESTION.Vozna.desaprob",
+      "eje": "MG",
+      "mes": "Sep-26",
+      "modulo": "Gestión nacional",
+      "motivo": "Cierre 22/12: dato sin respaldo N2 nacional, o mes nominal reubicado."
+    },
+    {
+      "ruta": "CONS.Eq. Mide.lla",
+      "eje": "MV",
+      "mes": "Nov-26",
+      "modulo": "Intención de voto",
+      "motivo": "Cierre 22/12: dato sin respaldo N2 nacional, o mes nominal reubicado."
+    },
+    {
+      "ruta": "CONS.Eq. Mide.pj",
+      "eje": "MV",
+      "mes": "Nov-26",
+      "modulo": "Intención de voto",
+      "motivo": "Cierre 22/12: dato sin respaldo N2 nacional, o mes nominal reubicado."
+    }
+  ],
   "correcciones_documentadas": [
     {
       "modulo": "Gestión nacional",
@@ -3905,6 +3984,10 @@
               "fila": 2551,
               "url_fuente": "https://drive.google.com/file/d/10POIuBWidK3Apbxj2K73PxqmMvwCs2-u/view",
               "nota": "Informe primario acreditado N1 fila 516"
+            },
+            {
+              "fila": 3001,
+              "url_fuente": "https://drive.google.com/file/d/1cenfcVr_wGlD1vnwVL1lGzOPEx2rB9VZ/view"
             }
           ],
           "nota": ""
@@ -3936,6 +4019,11 @@
             },
             {
               "fila": 1359
+            },
+            {
+              "fila": 2702,
+              "url_fuente": "https://yahoraque.com.ar/wp-content/uploads/2026/06/QMonitor_Junio2026.pdf#page=74",
+              "rotulo": "FUENTE SECUNDARIA · QMonitor junio, página 74 (lectura visual acreditada)"
             }
           ],
           "nota": "jun-26 sin dato: QMonitor no publica el total de campo mayo · oct: campo 5–28/9 · nov: campo 8–26/10 (mes enunciado por QMonitor)"
@@ -3967,6 +4055,11 @@
             },
             {
               "fila": 1360
+            },
+            {
+              "fila": 2703,
+              "url_fuente": "https://yahoraque.com.ar/wp-content/uploads/2026/06/QMonitor_Junio2026.pdf#page=74",
+              "rotulo": "FUENTE SECUNDARIA · QMonitor junio, página 74 (lectura visual acreditada)"
             }
           ],
           "nota": "jun-26 sin dato: QMonitor no publica el total de campo mayo · oct: campo 5–28/9 · nov: campo 8–26/10 (mes enunciado por QMonitor)"
@@ -4241,6 +4334,10 @@
               "fila": 2552,
               "url_fuente": "https://drive.google.com/file/d/10POIuBWidK3Apbxj2K73PxqmMvwCs2-u/view",
               "nota": "Informe primario acreditado N1 fila 516"
+            },
+            {
+              "fila": 3002,
+              "url_fuente": "https://drive.google.com/file/d/1cenfcVr_wGlD1vnwVL1lGzOPEx2rB9VZ/view"
             }
           ],
           "nota": ""
@@ -4894,8 +4991,14 @@
             },
             {
               "fila": 1495
+            },
+            {
+              "fila": 2995,
+              "rotulo": "FUENTE SECUNDARIA · Electomanía, 12/12/2026",
+              "url_fuente": "https://electomania.es/encuesta-argentina-proyeccion-10-dic-2026/"
             }
-          ]
+          ],
+          "evidencia": "MEDIA"
         },
         {
           "etiqueta": "Proyección · No lo sé",
@@ -4909,8 +5012,14 @@
             },
             {
               "fila": 1496
+            },
+            {
+              "fila": 2996,
+              "rotulo": "FUENTE SECUNDARIA · Electomanía, 12/12/2026",
+              "url_fuente": "https://electomania.es/encuesta-argentina-proyeccion-10-dic-2026/"
             }
-          ]
+          ],
+          "evidencia": "MEDIA"
         }
       ]
     },
@@ -4963,7 +5072,7 @@
             }
           ],
           "evidencia": "ALTA intra-serie",
-          "nota": "Kicillof supera a Milei desde el corte de ago-26 y abre la mayor distancia en nov-26: 45 contra 40."
+          "nota": "QMonitor: la ventaja cambia entre olas; en octubre Milei 42%, Kicillof 41%. No hay ventaja sostenida desde agosto."
         }
       ]
     },
@@ -7051,6 +7160,1105 @@
         }
       ],
       "nota": "Noviembre: escala Positiva/Negativa/No lo conozco distinta de Buena/Regular/Mala previa; corte descriptivo aislado, no encadenar ni calcular variación. Campo casi superpuesto con octubre."
+    },
+    {
+      "tab": "imagen",
+      "modulo": "Gestión nacional",
+      "titulo": "Vozna · gestión nacional mayo (medición puntual)",
+      "filas": [
+        {
+          "etiqueta": "Positiva",
+          "consultora": "Vozna",
+          "celdas": [
+            {
+              "fila": 2990,
+              "url_fuente": "https://drive.google.com/file/d/1RXuiAqCRkgw8vu04q5czXmXPZYIheNkz/view",
+              "nota": "No comparable con PBA; no forma serie nacional."
+            }
+          ],
+          "evidencia": "BAJA",
+          "nota": "No comparable con PBA; no forma serie nacional."
+        },
+        {
+          "etiqueta": "Negativa",
+          "consultora": "Vozna",
+          "celdas": [
+            {
+              "fila": 2991,
+              "url_fuente": "https://drive.google.com/file/d/1RXuiAqCRkgw8vu04q5czXmXPZYIheNkz/view",
+              "nota": "No comparable con PBA; no forma serie nacional."
+            }
+          ],
+          "evidencia": "BAJA",
+          "nota": "No comparable con PBA; no forma serie nacional."
+        },
+        {
+          "etiqueta": "No sabe",
+          "consultora": "Vozna",
+          "celdas": [
+            {
+              "fila": 2992,
+              "url_fuente": "https://drive.google.com/file/d/1RXuiAqCRkgw8vu04q5czXmXPZYIheNkz/view",
+              "nota": "No comparable con PBA; no forma serie nacional."
+            }
+          ],
+          "evidencia": "BAJA",
+          "nota": "No comparable con PBA; no forma serie nacional."
+        }
+      ]
+    },
+    {
+      "tab": "imagen",
+      "modulo": "Imagen Milei",
+      "titulo": "Vozna · imagen Milei mayo (medición puntual)",
+      "filas": [
+        {
+          "etiqueta": "Positiva",
+          "consultora": "Vozna",
+          "celdas": [
+            {
+              "fila": 2993,
+              "url_fuente": "https://drive.google.com/file/d/1RXuiAqCRkgw8vu04q5czXmXPZYIheNkz/view",
+              "nota": "No comparable con PBA; no forma serie nacional."
+            }
+          ],
+          "evidencia": "BAJA",
+          "nota": "No comparable con PBA; no forma serie nacional."
+        },
+        {
+          "etiqueta": "Negativa",
+          "consultora": "Vozna",
+          "celdas": [
+            {
+              "fila": 2994,
+              "url_fuente": "https://drive.google.com/file/d/1RXuiAqCRkgw8vu04q5czXmXPZYIheNkz/view",
+              "nota": "No comparable con PBA; no forma serie nacional."
+            }
+          ],
+          "evidencia": "BAJA",
+          "nota": "No comparable con PBA; no forma serie nacional."
+        }
+      ]
+    },
+    {
+      "tab": "indicadores",
+      "modulo": "Economía percibida",
+      "titulo": "Pulso Research · situación económica diciembre",
+      "filas": [
+        {
+          "etiqueta": "En recesión",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2559,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "Estancada",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2560,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "Creciendo",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2561,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "NsNc",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2562,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        }
+      ]
+    },
+    {
+      "tab": "indicadores",
+      "modulo": "Economía percibida",
+      "titulo": "Pulso Research · ajuste diciembre",
+      "filas": [
+        {
+          "etiqueta": "Empeoró",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2563,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "Mejoró",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2564,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "No cambió",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2565,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "NsNc",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2566,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        }
+      ]
+    },
+    {
+      "tab": "indicadores",
+      "modulo": "Economía percibida",
+      "titulo": "Pulso Research · responsabilidad económica diciembre",
+      "filas": [
+        {
+          "etiqueta": "Se debe a las decisiones tomadas por la gestión anterior",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2567,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "Se debe a las decisiones tomadas recientemente por Milei",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2568,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "NsNc",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2569,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        }
+      ]
+    },
+    {
+      "tab": "agenda",
+      "modulo": "Agenda pública",
+      "titulo": "Pulso Research · liderazgo oposición diciembre",
+      "filas": [
+        {
+          "etiqueta": "NsNc",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2570,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "Ninguno - No hay líder",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2571,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "Axel Kicillof",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2572,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "Cristina Fernández de Kirchner",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2573,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "Javier Milei",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2574,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "Sergio Massa",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2575,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "El peronismo",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2576,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "Mauricio Macri",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2577,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "El kirchnerismo - los K",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2578,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        }
+      ]
+    },
+    {
+      "tab": "agenda",
+      "modulo": "Agenda pública",
+      "titulo": "Pulso Research · principal problema diciembre",
+      "filas": [
+        {
+          "etiqueta": "La economía en general",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2579,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "Desempleo - falta de trabajo",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2580,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "Corrupción",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2581,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "Milei y su gobierno - Las políticas de Milei",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2582,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "Bajos salarios - costo de vida",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2583,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "Inseguridad",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2584,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "Inflación",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2585,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "Pobreza - Desigualdad - Hambre",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2586,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "La educación - escuelas",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2587,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "Cultural - Moral - La gente",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2588,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "Salud - Hospitales",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2589,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "La herencia K - peronista - los peronistas",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2590,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "Malas administraciones de los gobiernos",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2591,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "Situación de los jubilados",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2592,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "La falta de justicia - su lentitud",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2593,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "Entrega del país",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2594,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "Deuda externa - FMI",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2595,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "Suba de impuestos - tarifas",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2596,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "Desindustrialización - cierre de empresas, fábricas, PyMES",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2597,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "La grieta",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2598,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        }
+      ]
+    },
+    {
+      "tab": "voto",
+      "modulo": "Intención de voto",
+      "titulo": "Pulso Research · voto por espacio diciembre (sin proyección)",
+      "filas": [
+        {
+          "etiqueta": "La Libertad Avanza",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2599,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "La izquierda",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2600,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "PRO",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2601,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "Provincias Unidas",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2602,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "UCR",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2603,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "Otro",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2604,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "NsNc",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2605,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        }
+      ]
+    },
+    {
+      "tab": "voto",
+      "modulo": "Intención de voto",
+      "titulo": "Equipo Mide · voto por espacio diciembre",
+      "filas": [
+        {
+          "etiqueta": "La Libertad Avanza",
+          "consultora": "Equipo Mide",
+          "celdas": [
+            {
+              "fila": 2538,
+              "url_fuente": "https://drive.google.com/file/d/1hkj6JiA3CEDPzWhfClZz_1u-nEwQxiW5/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        }
+      ]
+    },
+    {
+      "tab": "indicadores",
+      "modulo": "Clima / rumbo",
+      "titulo": "Equipo Mide · rumbo diciembre",
+      "filas": [
+        {
+          "etiqueta": "En la dirección correcta",
+          "consultora": "Equipo Mide",
+          "celdas": [
+            {
+              "fila": 2606,
+              "url_fuente": "https://drive.google.com/file/d/1hkj6JiA3CEDPzWhfClZz_1u-nEwQxiW5/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        }
+      ]
+    },
+    {
+      "tab": "indicadores",
+      "modulo": "Economía percibida",
+      "titulo": "Equipo Mide · expectativas y economía personal diciembre",
+      "filas": [
+        {
+          "etiqueta": "Mejor (agregado del informe: mejor + igual de bien)",
+          "consultora": "Equipo Mide",
+          "celdas": [
+            {
+              "fila": 2607,
+              "url_fuente": "https://drive.google.com/file/d/1hkj6JiA3CEDPzWhfClZz_1u-nEwQxiW5/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "Estoy peor",
+          "consultora": "Equipo Mide",
+          "celdas": [
+            {
+              "fila": 2608,
+              "url_fuente": "https://drive.google.com/file/d/1hkj6JiA3CEDPzWhfClZz_1u-nEwQxiW5/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        }
+      ]
+    },
+    {
+      "tab": "agenda",
+      "modulo": "Agenda pública",
+      "titulo": "Equipo Mide · salarios diciembre",
+      "filas": [
+        {
+          "etiqueta": "Los bajos salarios respecto de la inflación",
+          "consultora": "Equipo Mide",
+          "celdas": [
+            {
+              "fila": 2609,
+              "url_fuente": "https://drive.google.com/file/d/1hkj6JiA3CEDPzWhfClZz_1u-nEwQxiW5/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        }
+      ]
+    },
+    {
+      "tab": "voto",
+      "modulo": "Intención de voto",
+      "titulo": "Equipo Mide · temor electoral diciembre",
+      "filas": [
+        {
+          "etiqueta": "Que vuelva el peronismo",
+          "consultora": "Equipo Mide",
+          "celdas": [
+            {
+              "fila": 2610,
+              "url_fuente": "https://drive.google.com/file/d/1hkj6JiA3CEDPzWhfClZz_1u-nEwQxiW5/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        }
+      ]
+    },
+    {
+      "tab": "voto",
+      "modulo": "Intención de voto",
+      "titulo": "Explanans · primera vuelta escenario 1 diciembre",
+      "filas": [
+        {
+          "etiqueta": "Javier Milei",
+          "consultora": "Explanans",
+          "celdas": [
+            {
+              "fila": 2395,
+              "url_fuente": "https://drive.google.com/file/d/13FnQgf3ccZsNpdITP2wKpGhJ_KKuCEDq/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "Axel Kicillof",
+          "consultora": "Explanans",
+          "celdas": [
+            {
+              "fila": 2396,
+              "url_fuente": "https://drive.google.com/file/d/13FnQgf3ccZsNpdITP2wKpGhJ_KKuCEDq/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "Myriam Bregman",
+          "consultora": "Explanans",
+          "celdas": [
+            {
+              "fila": 2397,
+              "url_fuente": "https://drive.google.com/file/d/13FnQgf3ccZsNpdITP2wKpGhJ_KKuCEDq/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "Sergio Massa",
+          "consultora": "Explanans",
+          "celdas": [
+            {
+              "fila": 2398,
+              "url_fuente": "https://drive.google.com/file/d/13FnQgf3ccZsNpdITP2wKpGhJ_KKuCEDq/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "Patricia Bullrich",
+          "consultora": "Explanans",
+          "celdas": [
+            {
+              "fila": 2399,
+              "url_fuente": "https://drive.google.com/file/d/13FnQgf3ccZsNpdITP2wKpGhJ_KKuCEDq/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "Juan Schiaretti",
+          "consultora": "Explanans",
+          "celdas": [
+            {
+              "fila": 2400,
+              "url_fuente": "https://drive.google.com/file/d/13FnQgf3ccZsNpdITP2wKpGhJ_KKuCEDq/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "En blanco",
+          "consultora": "Explanans",
+          "celdas": [
+            {
+              "fila": 2401,
+              "url_fuente": "https://drive.google.com/file/d/13FnQgf3ccZsNpdITP2wKpGhJ_KKuCEDq/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "No se",
+          "consultora": "Explanans",
+          "celdas": [
+            {
+              "fila": 2402,
+              "url_fuente": "https://drive.google.com/file/d/13FnQgf3ccZsNpdITP2wKpGhJ_KKuCEDq/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        }
+      ]
+    },
+    {
+      "tab": "voto",
+      "modulo": "Intención de voto",
+      "titulo": "Explanans · primera vuelta escenario 2 diciembre",
+      "filas": [
+        {
+          "etiqueta": "Javier Milei",
+          "consultora": "Explanans",
+          "celdas": [
+            {
+              "fila": 2403,
+              "url_fuente": "https://drive.google.com/file/d/13FnQgf3ccZsNpdITP2wKpGhJ_KKuCEDq/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "Axel Kicillof",
+          "consultora": "Explanans",
+          "celdas": [
+            {
+              "fila": 2404,
+              "url_fuente": "https://drive.google.com/file/d/13FnQgf3ccZsNpdITP2wKpGhJ_KKuCEDq/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "Myriam Bregman",
+          "consultora": "Explanans",
+          "celdas": [
+            {
+              "fila": 2405,
+              "url_fuente": "https://drive.google.com/file/d/13FnQgf3ccZsNpdITP2wKpGhJ_KKuCEDq/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "Juan Schiaretti",
+          "consultora": "Explanans",
+          "celdas": [
+            {
+              "fila": 2406,
+              "url_fuente": "https://drive.google.com/file/d/13FnQgf3ccZsNpdITP2wKpGhJ_KKuCEDq/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "En blanco",
+          "consultora": "Explanans",
+          "celdas": [
+            {
+              "fila": 2407,
+              "url_fuente": "https://drive.google.com/file/d/13FnQgf3ccZsNpdITP2wKpGhJ_KKuCEDq/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "No se",
+          "consultora": "Explanans",
+          "celdas": [
+            {
+              "fila": 2408,
+              "url_fuente": "https://drive.google.com/file/d/13FnQgf3ccZsNpdITP2wKpGhJ_KKuCEDq/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        }
+      ]
+    },
+    {
+      "tab": "voto",
+      "modulo": "Intención de voto",
+      "titulo": "Explanans · opinión sobre eliminación de PASO diciembre",
+      "filas": [
+        {
+          "etiqueta": "Hay que eliminarlas, no sirven para nada",
+          "consultora": "Explanans",
+          "celdas": [
+            {
+              "fila": 2678,
+              "url_fuente": "https://drive.google.com/file/d/1FnRFVeIIQoXbuGyHqel938J2dVtwb0p8/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "Hay que mantenerlas, son útiles",
+          "consultora": "Explanans",
+          "celdas": [
+            {
+              "fila": 2679,
+              "url_fuente": "https://drive.google.com/file/d/1FnRFVeIIQoXbuGyHqel938J2dVtwb0p8/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        },
+        {
+          "etiqueta": "No sé",
+          "consultora": "Explanans",
+          "celdas": [
+            {
+              "fila": 2680,
+              "url_fuente": "https://drive.google.com/file/d/1FnRFVeIIQoXbuGyHqel938J2dVtwb0p8/view",
+              "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+            }
+          ],
+          "nota": "Medición puntual de diciembre; no se combina con otros escenarios ni se calculan variaciones sin comparabilidad."
+        }
+      ]
+    },
+    {
+      "tab": "voto",
+      "modulo": "Intención de voto",
+      "titulo": "Pulso Research · peronismo agregado (diciembre)",
+      "filas": [
+        {
+          "etiqueta": "Peronismo (suma: Peronismo + Kirchnerismo)",
+          "consultora": "Pulso Research",
+          "celdas": [
+            {
+              "fila": 2611,
+              "url_fuente": "https://drive.google.com/file/d/1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O/view",
+              "nota": "Agregado informado en N2; no comparar con Peronismo de noviembre ni sumar nuevamente a sus componentes."
+            }
+          ],
+          "evidencia": "BAJA",
+          "nota": "Agregado informado en N2; no comparar con Peronismo de noviembre ni sumar nuevamente a sus componentes."
+        }
+      ]
+    },
+    {
+      "tab": "imagen",
+      "modulo": "Gestión nacional",
+      "titulo": "Equipo Mide · gestión nacional diciembre (puntual)",
+      "filas": [
+        {
+          "etiqueta": "Aprobación",
+          "consultora": "Equipo Mide",
+          "celdas": [
+            {
+              "fila": 2534,
+              "url_fuente": "https://drive.google.com/file/d/1hkj6JiA3CEDPzWhfClZz_1u-nEwQxiW5/view"
+            }
+          ],
+          "nota": "No hay ola nominal de noviembre; no se calcula variación mensual ni se encadena diciembre.",
+          "evidencia": "BAJA"
+        },
+        {
+          "etiqueta": "Desaprobación",
+          "consultora": "Equipo Mide",
+          "celdas": [
+            {
+              "fila": 2535,
+              "url_fuente": "https://drive.google.com/file/d/1hkj6JiA3CEDPzWhfClZz_1u-nEwQxiW5/view"
+            }
+          ],
+          "nota": "No hay ola nominal de noviembre; no se calcula variación mensual ni se encadena diciembre.",
+          "evidencia": "BAJA"
+        }
+      ]
+    },
+    {
+      "tab": "imagen",
+      "modulo": "Imagen Milei",
+      "titulo": "Equipo Mide · imagen de Milei diciembre (puntual)",
+      "filas": [
+        {
+          "etiqueta": "Positiva",
+          "consultora": "Equipo Mide",
+          "celdas": [
+            {
+              "fila": 2536,
+              "url_fuente": "https://drive.google.com/file/d/1hkj6JiA3CEDPzWhfClZz_1u-nEwQxiW5/view"
+            }
+          ],
+          "nota": "No hay ola nominal de noviembre; no se calcula variación mensual ni se encadena diciembre.",
+          "evidencia": "BAJA"
+        },
+        {
+          "etiqueta": "Negativa",
+          "consultora": "Equipo Mide",
+          "celdas": [
+            {
+              "fila": 2537,
+              "url_fuente": "https://drive.google.com/file/d/1hkj6JiA3CEDPzWhfClZz_1u-nEwQxiW5/view"
+            }
+          ],
+          "nota": "No hay ola nominal de noviembre; no se calcula variación mensual ni se encadena diciembre.",
+          "evidencia": "BAJA"
+        }
+      ]
     }
   ],
   "calendario": [
@@ -7094,7 +8302,7 @@
       "eje": "MESI",
       "unidad": "",
       "fuente": "UTDT CIF",
-      "fecha": "19 nov",
+      "fecha": "22 dic",
       "clase_valor": "neu"
     },
     {
@@ -7392,7 +8600,7 @@
       "tendencia": "may–nov 2026 · avance dic.",
       "cobertura": "{n:GESTION.aprob|Oct-26} consultoras en oct-26 (mes completo) · {n:GESTION.aprob|Nov-26} en nov-26",
       "comparabilidad": "MEDIA — misma pregunta de aprobación, pero universo, técnica y escala difieren entre consultoras",
-      "nota": "Avance de diciembre: Proyección, Pulso Research y ESPOP suben respecto de noviembre. Zuban y Equipo Mide no tienen ola inmediata anterior; no calcular variación mensual a través del hueco. No generalizar al total."
+      "nota": "Avance de diciembre: se muestran las olas elegibles; Equipo Mide queda como medición puntual y Vozna como antecedente, sin interpolar meses."
     },
     {
       "bloque": "Nacional",
@@ -7405,7 +8613,7 @@
       "tendencia": "may–nov 2026 · avance dic.",
       "cobertura": "{n:IMG.pos|Oct-26} consultoras en oct-26 · {n:IMG.pos|Nov-26} en nov-26",
       "comparabilidad": "MEDIA — misma pregunta de imagen personal; las escalas difieren (algunas consultoras suman buena + muy buena)",
-      "nota": "Avance de diciembre: dos consultoras con ola inmediata anterior muestran caída y una suba; otras no tienen par mensual. No se promedian las mediciones ni se infiere dirección común."
+      "nota": "Avance de diciembre: sólo series elegibles; los cortes no consecutivos quedan como antecedentes. No se promedian las mediciones."
     },
     {
       "bloque": "Nacional",
@@ -7418,7 +8626,7 @@
       "tendencia": "may–nov 2026 · avance dic.",
       "cobertura": "{n:IMG.neg|Oct-26} consultoras en oct-26 · {n:IMG.neg|Nov-26} en nov-26",
       "comparabilidad": "MEDIA — misma pregunta; Zentrix agrega mala + muy mala y Giacobbe separa «regular» y «no lo conozco»",
-      "nota": "Avance de diciembre: dos consultoras con ola inmediata anterior muestran suba y una baja. Sin dirección común; no se extrapola al total de consultoras."
+      "nota": "Avance de diciembre: sólo series elegibles; los cortes no consecutivos quedan como antecedentes. No se promedian las mediciones."
     },
     {
       "bloque": "Nacional",
@@ -7445,11 +8653,11 @@
         "eje": "MESI",
         "fuente": "UTDT CIF"
       },
-      "tendencia": "may–nov 2026",
+      "tendencia": "may–dic 2026",
       "cobertura": "fuente única (UTDT CIF) · serie mensual continua",
       "comparabilidad": "ALTA — misma serie",
-      "direccion": "Baja en noviembre (−1,27% mensual oficial); sin dirección sostenida.",
-      "nota": "UTDT: {serieval:ICC|MESI|Nov-26} puntos en noviembre frente a {serieval:ICC|MESI|Oct-26} en octubre. Variación oficial −1,27% (valores no redondeados). Índice general de confianza del consumidor, no equivale al subíndice de expectativas."
+      "direccion": "Sube en diciembre (+4,79% mensual oficial); sin dirección sostenida.",
+      "nota": "UTDT: {serieval:ICC|MESI|Dic-26} puntos en diciembre, frente a {serieval:ICC|MESI|Nov-26} en noviembre. Variación oficial +4,79%."
     },
     {
       "bloque": "Nacional",
@@ -7469,13 +8677,13 @@
       "indicador": "Expectativas económicas",
       "estado": "🟡",
       "ultima": {
-        "fila": 1350
+        "fila": 3002
       },
-      "tendencia": "jul–oct 2026",
-      "cobertura": "fuente única (UTDT CIF) · 4 cortes",
+      "tendencia": "jul–dic 2026",
+      "cobertura": "fuente única (UTDT CIF) · 6 cortes",
       "comparabilidad": "ALTA intra-serie",
-      "direccion": "sin dirección sostenida: sube en septiembre y revierte en octubre",
-      "nota": "Subíndice Expectativas futuras del ICC: 47,14 → 47,35 → 49,15 → 47,87 puntos. Un movimiento mensual no es tendencia."
+      "direccion": "Sube en diciembre; sin dirección sostenida.",
+      "nota": "Subíndice Expectativas futuras del ICC: 47,14 → 47,35 → 49,15 → 47,87 → 47,83 → 49,76 puntos. No se confunde con el ICC general."
     },
     {
       "bloque": "Nacional",
@@ -7528,8 +8736,8 @@
       "tendencia": "sep–dic 2026",
       "cobertura": "Proyección · 4 cortes, diciembre fuente secundaria",
       "comparabilidad": "MEDIA — serie intra-Proyección, última ola sin PDF original",
-      "direccion": "Sin inferencia de significación: margen de error no acreditado para diciembre.",
-      "nota": "Proyección diciembre: Milei 41,3% y Kicillof 41,5% (N2 2731–2732). Septiembre a noviembre quedan en el histórico; no se encadenan con balotajes de otras consultoras."
+      "direccion": "Sin inferencia de significación: ±2,82%, 1.210 casos; diferencia de 0,2 pp.",
+      "nota": "Proyección diciembre: Milei 41,3%, Kicillof 41,5%, blanco/impugnado 10,5%, indeciso 6,7%. Fuente secundaria MEDIA."
     },
     {
       "bloque": "Territorial",
@@ -7540,11 +8748,11 @@
         "eje": "MESI",
         "fuente": "UTDT CIF"
       },
-      "tendencia": "jul–nov 2026",
-      "cobertura": "fuente única (UTDT CIF) · 5 cortes consecutivos jul–nov",
+      "tendencia": "jul–dic 2026",
+      "cobertura": "fuente única (UTDT CIF) · 6 cortes consecutivos",
       "comparabilidad": "ALTA intra-serie; MEDIA contra el nivel nacional (otra canasta territorial)",
-      "direccion": "Sube en octubre y noviembre después del mínimo de septiembre.",
-      "nota": "Septiembre {serieval:ICC_CABA_13|MESI|Sep-26} → octubre {serieval:ICC_CABA_13|MESI|Oct-26} → noviembre {serieval:ICC_CABA_13|MESI|Nov-26} puntos. ICC nacional de noviembre: {serieval:ICC|MESI|Nov-26}. No inferir representatividad fuera de cada territorio."
+      "direccion": "Sube en diciembre (+5,19% mensual).",
+      "nota": "Diciembre: {serieval:ICC_CABA_13|MESI|Dic-26} puntos; ICC nacional {serieval:ICC|MESI|Dic-26}."
     },
     {
       "bloque": "Territorial",
@@ -7593,10 +8801,10 @@
     "nota": "Variación oficial informada por UTDT (+4,1% vs octubre), calculada con valores sin redondear. El cociente de los índices redondeados de la serie (2,04 / 1,95) da +4,6%: no es equivalente y no se publica como tal."
   },
   "icc_variacion_oficial": {
-    "mes": "Nov-26",
-    "valor": -1.27,
-    "fuente": "UTDT, CIF · nota de prensa del ICC de noviembre de 2026 (40,99 puntos vs 41,52 en octubre), publicada 19/11/2026",
-    "nota": "Variación oficial informada por UTDT (−1,27% vs octubre; el titular la redondea a −1,3%), calculada con valores sin redondear. El cociente de los índices redondeados de la serie (40,99 / 41,52) da −1,28%: no es equivalente y no se publica como tal."
+    "mes": "Dic-26",
+    "valor": 4.79,
+    "fuente": "UTDT-CIF · PDF ICC diciembre 2026, consultado 23/12/2026",
+    "nota": "Variación mensual oficial sobre valores no redondeados; 42,95 frente a 40,99."
   },
   "agenda_ranking": {
     "titulo": "Preocupaciones relevadas · Proyección · diciembre 2026 (corte parcial)",
@@ -7751,7 +8959,7 @@
       "hallazgos": [
         {
           "titulo": "Imagen Milei (Zuban Córdoba, oct-26, n≈1.800, Mixto)",
-          "texto": "{val:IMG.Zuban.pos|Oct-26} positiva / {val:IMG.Zuban.neg|Oct-26} negativa — diferencial {difer:IMG.Zuban.pos.neg|Oct-26}. Respecto del corte anterior: positiva {delta:IMG.Zuban.pos|Oct-26} y negativa {delta:IMG.Zuban.neg|Oct-26}. La serie de imagen de esta consultora tiene tres cortes (jul, sep, oct) y julio es de fuente secundaria: da variaciones, no una tendencia (evidencia BAJA). Consistente en dirección con la señal de deterioro ya registrada por Zentrix (may–jul) y Equipo Mide (may–ago), aunque no comparable directamente por diferencias de universo y método."
+          "texto": "{val:IMG.Zuban.pos|Oct-26} positiva / {val:IMG.Zuban.neg|Oct-26} negativa — diferencial {difer:IMG.Zuban.pos.neg|Oct-26}. Respecto del corte anterior: positiva {delta:IMG.Zuban.pos|Oct-26} y negativa {delta:IMG.Zuban.neg|Oct-26}. La serie de imagen de esta consultora tiene tres cortes (jul, sep, oct) y julio es de fuente secundaria: da variaciones, no una tendencia (evidencia BAJA). Consistente en dirección con la señal de deterioro ya registrada por Zentrix (may–jul) ; en Equipo Mide (may–ago) la imagen mejora levemente, aunque no comparable directamente por diferencias de universo y método."
         },
         {
           "titulo": "Gestión Milei (Zuban Córdoba, oct-26)",
