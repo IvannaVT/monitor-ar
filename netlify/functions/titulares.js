@@ -3,7 +3,18 @@ const FEEDS = [
   { source: 'Clarín', topic: 'Política', host: 'clarin.com', url: 'https://www.clarin.com/rss/politica/' },
   { source: 'Clarín', topic: 'Economía', host: 'clarin.com', url: 'https://www.clarin.com/rss/economia/' },
   { source: 'Ámbito', topic: 'Política', host: 'ambito.com', url: 'https://www.ambito.com/rss/pages/politica.xml' },
-  { source: 'Ámbito', topic: 'Economía', host: 'ambito.com', url: 'https://www.ambito.com/rss/pages/economia.xml' }
+  { source: 'Ámbito', topic: 'Economía', host: 'ambito.com', url: 'https://www.ambito.com/rss/pages/economia.xml' },
+  // Canal general oficial, únicamente política y economía (no mercados).
+  { source: 'Ámbito', topic: 'Política/Economía', host: 'ambito.com', url: 'https://www.ambito.com/rss/pages/ultimas-noticias.xml', filterTopic: true }
+];
+// Diagnóstico técnico, sin redistribución. No habilitar en FEEDS sin acreditar las condiciones de uso.
+const CANDIDATE_FEEDS = [
+  { source: 'Infobae', topic: 'Política', host: 'infobae.com', url: 'https://www.infobae.com/arc/outboundfeeds/rss/category/politica/' },
+  { source: 'Infobae', topic: 'Economía', host: 'infobae.com', url: 'https://www.infobae.com/arc/outboundfeeds/rss/category/economia/' },
+  { source: 'La Nación', topic: 'Política', host: 'lanacion.com.ar', url: 'https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/politica/?outputType=xml' },
+  { source: 'La Nación', topic: 'Economía', host: 'lanacion.com.ar', url: 'https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/economia/?outputType=xml' },
+  { source: 'La Nación', topic: 'Política/Economía', host: 'lanacion.com.ar', url: 'https://www.lanacion.com.ar/arc/outboundfeeds/rss/?outputType=xml', filterTopic: true },
+  { source: 'elDiarioAR', topic: 'Política/Economía', host: 'eldiarioar.com', url: 'https://www.eldiarioar.com/rss/', filterTopic: true }
 ];
 const MAX_AGE_MS = 72 * 60 * 60 * 1000;
 function decodeXml(value) {
@@ -38,7 +49,13 @@ function parseRss(xml, feed, now = Date.now()) {
     if (!rawDate || !/(?:GMT|UTC|[+-]\d{4}|Z)\s*$/i.test(rawDate)) continue;
     const stamp = Date.parse(rawDate);
     if (!title || title.length > 400 || !url || !Number.isFinite(stamp) || stamp > now + 5*60000 || now-stamp > MAX_AGE_MS) continue;
-    rows.push({source:feed.source,topic:feed.topic,title,url,publishedAt:new Date(stamp).toISOString()});
+    let topic=feed.topic;
+    if(feed.filterTopic){
+      const section=new URL(url).pathname.split('/')[1]?.toLowerCase();
+      if(section!=='politica'&&section!=='economia')continue;
+      topic=section==='politica'?'Política':'Economía';
+    }
+    rows.push({source:feed.source,topic,title,url,publishedAt:new Date(stamp).toISOString()});
   }
   return rows;
 }
@@ -59,21 +76,39 @@ function merge(rows) {
   }
   return out;
 }
-async function collect(fetchImpl=fetch, now=Date.now()) {
-  const results=await Promise.allSettled(FEEDS.map(async feed=>{
+async function queryFeed(feed, fetchImpl, now) {
+  try {
     const res=await fetchImpl(feed.url,{signal:AbortSignal.timeout(7000),headers:{Accept:'application/rss+xml, application/xml, text/xml'}});
-    if(!res.ok)throw new Error('HTTP '+res.status);
+    if(!res.ok)return {rows:[],status:'error',reason:'HTTP '+res.status};
     const xml=await res.text();
-    if(xml.length>2_000_000)throw new Error('RSS demasiado grande');
-    return parseRss(xml,feed,now);
-  }));
-  const items=merge(results.flatMap(r=>r.status==='fulfilled'?r.value:[]));
-  const ok=results.filter(r=>r.status==='fulfilled').length;
-  return { fetchedAt:new Date(now).toISOString(), feedsOk:ok, feedsTotal:FEEDS.length, items };
+    if(xml.length>2_000_000)return {rows:[],status:'error',reason:'RSS demasiado grande'};
+    let rows;
+    try{rows=parseRss(xml,feed,now);}catch{return {rows:[],status:'error',reason:'RSS inválido'};}
+    return {rows,status:rows.length?'ok':'empty'};
+  } catch(e) {
+    return {rows:[],status:'error',reason:e?.name==='TimeoutError'||e?.name==='AbortError'?'Tiempo agotado':'Error de conexión'};
+  }
+}
+async function inspect(feeds, fetchImpl, now){
+  const results=await Promise.all(feeds.map(feed=>queryFeed(feed,fetchImpl,now)));
+  const channels=results.map((r,i)=>({source:feeds[i].source,topic:feeds[i].topic,url:feeds[i].url,status:r.status,recent:r.rows.length,...(r.reason?{reason:r.reason}:{})}));
+  return {results,channels};
+}
+async function collect(fetchImpl=fetch, now=Date.now()) {
+  const {results,channels}=await inspect(FEEDS,fetchImpl,now);
+  const items=merge(results.flatMap(r=>r.rows));
+  const ok=results.filter(r=>r.status!=='error').length;
+  return { fetchedAt:new Date(now).toISOString(), feedsOk:ok, feedsTotal:FEEDS.length, items, channels };
+}
+async function diagnose(fetchImpl=fetch, now=Date.now()) {
+  // Solo metadatos; nunca titulares, enlaces de artículos ni cuerpo de las notas de fuentes pendientes.
+  const {channels}=await inspect([...FEEDS,...CANDIDATE_FEEDS],fetchImpl,now);
+  return {fetchedAt:new Date(now).toISOString(),channels:channels.map((channel,i)=>({...channel,publication:i<FEEDS.length?'enabled':'pending'}))};
 }
 exports.parseRss=parseRss;
 exports.merge=merge;
 exports.collect=collect;
+exports.diagnose=diagnose;
 exports.handler=async function(event) {
   if(event.httpMethod!=='GET')return { statusCode:405,headers:{Allow:'GET'},body:'' };
   const payload=await collect();

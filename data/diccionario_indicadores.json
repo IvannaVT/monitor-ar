@@ -376,5 +376,6 @@
     "reserva": "N2 2319–2334 sin URL/fecha/archivo; excluir 2329–2334 por posible_duplicado hasta decisión"
   },
   "nota_ids_historicos_18_12": "Se registran en el backlog las grafías originales de QMonitor secundario (ECONO_PAIS_EVAL_*) y sufijos UDESA verificados por lectura N2; normalización técnica, sin escritura en maestros ni declarar nuevas excepciones de pregunta.",
-  "nota_ids_lote_19_12": "N2 2729 y 2730: variantes nuevas registradas en backlog, sin renombrar ni declarar equivalencia canónica. Propuesta a Claude: cotejar con 1491/1492 y confirmar identidad de pregunta y categoría."
+  "nota_ids_lote_19_12": "N2 2729 y 2730: variantes nuevas registradas en backlog, sin renombrar ni declarar equivalencia canónica. Propuesta a Claude: cotejar con 1491/1492 y confirmar identidad de pregunta y categoría.",
+  "nota_ids_lote_22dic": "Zuban Córdoba PBA diciembre, N2 2871–2891: GESTION_PROVINCIAL_NSNC, IMG_KICILLOF_NOCONOCE e IMG_KICILLOF_NSNC, preservados tal como definidos por Claude. Jurisdicción PBA separa la ola de las mediciones nacionales. Sin equivalencias nuevas ni series longitudinales."
 }

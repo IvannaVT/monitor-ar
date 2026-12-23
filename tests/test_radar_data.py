@@ -16,6 +16,34 @@ class RadarDataTests(unittest.TestCase):
         r = subprocess.run([sys.executable, 'scripts/build_radar_data.py', '--check'], cwd=ROOT)
         self.assertEqual(r.returncode, 0, 'radar_data.json no coincide con lo que generan las bases')
 
+    def test_corte_22dic_pba_aislado(self):
+        p = self.D['PBA_PUNTUAL']
+        self.assertEqual(self.D['META']['corte']['fecha'], '2026-12-22')
+        self.assertEqual((p['jurisdiccion'], p['mes'], p['fila_n1']), ('PBA', 'Dic-26', 517))
+        items = [item for g in p['grupos'] for item in g['items']]
+        self.assertEqual(sorted(i['fila'] for i in items), list(range(2871, 2892)))
+        self.assertEqual(len({i['id_registro'] for i in items}), 21)
+        self.assertEqual(self.D['META']['puntuales'], 21)
+        voto = next(g for g in p['grupos'] if g['tipo']=='voto')
+        self.assertAlmostEqual(sum(i['valor'] for i in voto['items']), 100.0)
+        self.assertEqual([i['valor'] for i in voto['items']], [43,29.6,7.2,3.3,3.1,1.7,12.1])
+        trazas = [t for t in self.T if t['fila'].isdigit() and 2871<=int(t['fila'])<=2891]
+        self.assertEqual(len(trazas), 21)
+        self.assertTrue(all(t['estado']=='puntual' and t['modulo']=='PBA · medición puntual' for t in trazas))
+        self.assertNotIn('ZUBANCORDOBA_2026_12_PBA', json.dumps(self.D['PARES']))
+        self.assertNotIn('ZUBANCORDOBA_2026_12_PBA', json.dumps(self.D['EVOL']))
+        html=(ROOT/'index.html').read_text(encoding='utf-8')
+        self.assertIn('id="votoPBA"', html)
+        self.assertIn('renderPBA(D.PBA_PUNTUAL)', html)
+
+    def test_icc_noviembre_primario(self):
+        self.assertEqual(self.D['KPI']['ICC']['valor'], 40.99)
+        for n in range(2547,2553):
+            t = [r for r in self.T if r['fila']==str(n)]
+            self.assertTrue(t, f'ICC N2 {n} sin trazabilidad')
+            self.assertTrue(all(r['file_id']=='10POIuBWidK3Apbxj2K73PxqmMvwCs2-u' and not r['secundaria'] for r in t))
+        self.assertFalse(next(t for t in self.D['ENCABEZADO']['publicados'] if t.get('serie')=='ICC')['secundaria'])
+
     def test_icg_octubre_una_sola_vez(self):
         filas = [t for t in self.T if t['ruta'] == 'ICG' and t['mes'] == 'Oct-26']
         self.assertEqual(len(filas), 1)
