@@ -47,4 +47,26 @@ assert(!/Consultando API|API consultada el/.test(congresoJs+indicadoresJs));
 const leg=fs.readFileSync('monitor_leg.html','utf8');
 assert(leg.includes('class="theme-btn"')&&leg.includes('◐</button>'));
 assert(!leg.includes('data-theme-choice='));
+// Ajustes de lectura solicitados el 22/12: el orden de la evidencia y la navegación no cambian datos.
+assert(!html.includes('corte general'));
+assert(!html.includes('id="corteGeneral"'));
+assert(html.includes('id="cortePie"'));
+assert(html.indexOf('id="resultadoFiscal"')>html.indexOf('data-fin="indicadores"'));
+assert(html.indexOf('id="resultadoFiscal"')<html.indexOf('id="presidenciaHistorica"'));
+assert(html.indexOf('id="chartParDesG"')<html.indexOf('id="parTabFav"'));
+assert(html.indexOf('id="chartParDesG"')<html.indexOf('id="parTabDes"'));
+const sl=html.slice(html.indexOf('id="tab-sl"'),html.indexOf('id="tab-gap"'));
+assert(sl.indexOf('Fuentes secundarias identificadas. Lectura documental;')>sl.indexOf('id="slNovedades"'));
+assert(sl.indexOf('La actividad y el sentimiento en redes no miden')>sl.indexOf('id="slNovedades"'));
+const panels=['2027','indicadores','voto','imagen','sl','gap','caba','semaforo','agenda'];
+for(const id of panels){
+ const start=html.indexOf('id="tab-'+id+'"'),end=html.indexOf('</section>',start);
+ assert(start>=0&&end>start);
+ assert(/<nav class="(?:imagen|e27)-nav"/.test(html.slice(start,end)),id);
+}
+for(const match of html.matchAll(/onclick="irImagen\('([^']+)'\)"/g)){
+ assert(html.includes('id="'+match[1]+'"'),'Ancla ausente: '+match[1]);
+}
+assert(html.includes('ICG = Índice de Confianza en el Gobierno'));
+assert(html.includes('data-siglas="true"'));
 console.log('Controles API ICG/fiscal y navegación: OK');

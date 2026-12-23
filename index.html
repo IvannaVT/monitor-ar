@@ -450,7 +450,7 @@ footer a{color:var(--accent)}
 
 <header class="site-header" id="monitorTop" tabindex="-1">
   <div class="header-inner">
-    <div class="logo">Monitor<span>AR</span><small id="corteGeneral">Cargando fecha de corte…</small></div>
+    <div class="logo">Monitor<span>AR</span></div>
     <div class="header-tools">
       <nav class="site-nav" aria-label="Monitores del sitio">
         <a class="site-nav-link" href="#caba" id="navCaba"><svg class="nav-lupa" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>CABA</a>
@@ -602,6 +602,14 @@ footer a{color:var(--accent)}
 <!-- ── TAB 1: INDICADORES ───────────────────── -->
 <section class="panel active" id="tab-indicadores">
   <p class="sec">Panorama económico · Argentina</p>
+  <nav class="imagen-nav" aria-label="Navegación de Economía y confianza">
+    <button type="button" onclick="irImagen('indicInflacion')">Inflación</button>
+    <button type="button" onclick="irImagen('indicConfianza')">Confianza</button>
+    <button type="button" onclick="irImagen('indicEconomia')">Economía percibida</button>
+    <button type="button" onclick="irImagen('indicFuentes')">Fuentes</button>
+    <button type="button" onclick="irImagen('resultadoFiscal')">Resultado fiscal</button>
+    <button type="button" onclick="irImagen('presidenciaHistorica')">ICG histórico</button>
+  </nav>
   <div class="kpi-grid" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr))">
     <!-- Indicadores oficiales: una sola fuente de valores, radar_data.json -->
     <div class="kpi highlight" id="kpiIPC"><div class="kpi-label">IPC Nacional</div><div class="kpi-num">Cargando…</div></div>
@@ -610,13 +618,14 @@ footer a{color:var(--accent)}
     <div class="kpi" id="kpiICC"></div>
     <div class="kpi" id="kpiICG"></div>
   </div>
-  <div class="chart-wrap">
+  <div class="chart-wrap" id="indicInflacion" tabindex="-1">
     <div class="chart-head">
       <div><h3>Inflación mensual: país y Ciudad de Buenos Aires</h3><p>INDEC e IDECBA · <span id="rangoIPC"></span> · líneas mensuales + media móvil 3 meses (punteada) · clic en leyenda para filtrar</p></div>
     </div>
     <div class="chart-box med"><canvas id="chartInflComp"></canvas></div>
     <div class="legend" id="legendInflComp"></div>
     <p class="source" id="fuenteIPC"></p>
+    <p class="source" data-siglas="true">IPC = Índice de Precios al Consumidor · IPCBA = Índice de Precios al Consumidor de Buenos Aires · INDEC = Instituto Nacional de Estadística y Censos · IDECBA = Instituto de Estadística y Censos de la Ciudad Autónoma de Buenos Aires · MM3 = media móvil de tres meses.</p>
   </div>
   <div class="cross-grid" style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
     <div class="chart-wrap" style="margin:0">
@@ -624,21 +633,17 @@ footer a{color:var(--accent)}
       <div class="chart-box tall"><canvas id="chartInflNacAcumIA"></canvas></div>
       <div class="legend" id="legendInflNacAcumIA"></div>
       <p class="source" id="fuenteIPCacum"></p>
+      <p class="source" data-siglas="true">IPC = Índice de Precios al Consumidor · INDEC = Instituto Nacional de Estadística y Censos.</p>
     </div>
     <div class="chart-wrap" style="margin:0">
       <div class="chart-head"><div><h3>Inflación en la Ciudad: en el año y en 12 meses</h3><p>IDECBA · <span id="rangoIPCBAacum"></span> · las dos líneas en la misma escala</p></div></div>
       <div class="chart-box tall"><canvas id="chartInflCabaAcumIA"></canvas></div>
       <div class="legend" id="legendInflCabaAcumIA"></div>
       <p class="source" id="fuenteIPCBAacum"></p>
+      <p class="source" data-siglas="true">IPCBA = Índice de Precios al Consumidor de Buenos Aires · IDECBA = Instituto de Estadística y Censos de la Ciudad Autónoma de Buenos Aires.</p>
     </div>
   </div>
-  <div class="chart-wrap" id="resultadoFiscal">
-    <div class="chart-head api-header"><div><h3>Resultado fiscal nacional · base caja</h3><p>Sector Público Nacional No Financiero · desde diciembre 2023 · valores nominales</p></div><button type="button" class="api-refresh" id="fiscalApiRefresh" title="Actualizar resultado fiscal desde datos.gob.ar"><span class="api-icon" aria-hidden="true">↻</span> Actualizar datos</button></div>
-    <p class="api-status" id="fiscalApiStatus" role="status" aria-live="polite">Cargando último corte validado…</p>
-    <div class="chart-box med"><canvas id="fiscalApiCanvas" role="img" aria-label="Resultado primario y financiero mensual del Sector Público Nacional No Financiero"></canvas></div>
-    <p class="source">Fuente: Secretaría de Hacienda, IMIG · <a href="https://datos.gob.ar/es/dataset/sspm-informe-mensual-ingresos-gastos-sector-publico-nacional-no-financiero-imig" target="_blank" rel="noopener">serie oficial</a> · <a href="https://dashboard.argentinadatos.com/gobierno" target="_blank" rel="noopener">referencia Gobierno</a>. Serie en millones de pesos corrientes; eje en billones (un millón de millones). No es ejecución CABA ni variación real.</p>
-  </div>
-  <div class="chart-wrap">
+  <div class="chart-wrap" id="indicConfianza" tabindex="-1">
     <div class="chart-head"><div><h3>Confianza del consumidor y en el Gobierno · Univ. Di Tella</h3><p><span id="rangoConfianza"></span> · ICC nacional y regional · ICG nacional</p></div></div>
     <p class="source" style="margin:8px 0 4px">Confianza del consumidor (ICC) · escala 0–100</p>
     <div class="chart-box med"><canvas id="chartICCICG"></canvas></div>
@@ -646,26 +651,35 @@ footer a{color:var(--accent)}
     <p class="source" style="margin:16px 0 4px">Confianza en el Gobierno (ICG) · escala 0–5</p>
     <div class="chart-box"><canvas id="chartICG"></canvas></div>
     <p class="source" id="srcICCICG"></p>
+    <p class="source" data-siglas="true">ICC = Índice de Confianza del Consumidor · ICG = Índice de Confianza en el Gobierno · UTDT = Universidad Torcuato Di Tella · CIF = Centro de Investigación en Finanzas · CABA = Ciudad Autónoma de Buenos Aires · GBA = Gran Buenos Aires.</p>
   </div>
-  <div class="chart-wrap">
+  <div class="chart-wrap" id="indicEconomia" tabindex="-1">
     <div class="chart-head"><div><h3>Cómo se evalúa la economía del país · QMonitor</h3><p id="subEconoPaisQmon">Positiva y negativa · mes de publicación; * excepción temporal · † difusión con reserva</p></div></div>
     <div class="chart-box med"><canvas id="chartEconoPaisQmon"></canvas></div>
     <div class="legend" id="legendEconoPaisQmon"></div>
     <p class="source" id="srcEconoPaisQmon"></p>
   </div>
   <div class="evolc-box" data-evolc="indicadores"></div>
-  <details class="det-fin" data-fin="indicadores"><summary>Fuentes y origen de los datos · <span class="det-fin-n" data-finn="indicadores"></span></summary>
+  <details class="det-fin" data-fin="indicadores" id="indicFuentes" tabindex="-1"><summary>Fuentes y origen de los datos · <span class="det-fin-n" data-finn="indicadores"></span></summary>
     <p class="source" id="fuentesCp">C-P Consultora es una consultora económica; informe propio sobre series oficiales de empleo e ingresos · medición única por serie (sin corte anterior comparable) · miles de puestos · no se promedian ni se comparan entre consultoras. La unidad miles de puestos corresponde a las series de empleo que la declaran; las demás mantienen su unidad original. <a href="https://c-pconsultora.com.ar/" target="_blank" rel="noopener">C-P Consultora ↗</a></p>
     <div class="upd-box" data-upd="indicadores"></div>
     <div class="evol-box" data-evol="indicadores"></div>
   </details>
-  <div class="chart-wrap" id="presidenciaHistorica">
+  <div class="chart-wrap" id="resultadoFiscal" tabindex="-1">
+    <div class="chart-head api-header"><div><h3>Resultado fiscal nacional · base caja</h3><p>Sector Público Nacional No Financiero · desde diciembre 2023 · valores nominales</p></div><button type="button" class="api-refresh" id="fiscalApiRefresh" title="Actualizar resultado fiscal desde datos.gob.ar"><span class="api-icon" aria-hidden="true">↻</span> Actualizar datos</button></div>
+    <p class="api-status" id="fiscalApiStatus" role="status" aria-live="polite">Cargando último corte validado…</p>
+    <div class="chart-box med"><canvas id="fiscalApiCanvas" role="img" aria-label="Resultado primario y financiero mensual del Sector Público Nacional No Financiero"></canvas></div>
+    <p class="source">Fuente: Secretaría de Hacienda, IMIG · <a href="https://datos.gob.ar/es/dataset/sspm-informe-mensual-ingresos-gastos-sector-publico-nacional-no-financiero-imig" target="_blank" rel="noopener">serie oficial</a> · <a href="https://dashboard.argentinadatos.com/gobierno" target="_blank" rel="noopener">referencia Gobierno</a>. Serie en millones de pesos corrientes; eje en billones (un millón de millones). No es ejecución CABA ni variación real.</p>
+    <p class="source" data-siglas="true">IMIG = Informe Mensual de Ingresos y Gastos · CABA = Ciudad Autónoma de Buenos Aires.</p>
+  </div>
+  <div class="chart-wrap" id="presidenciaHistorica" tabindex="-1">
     <div class="chart-head api-header"><div><h3>Presidencia · ICG histórico por mandato</h3><p>Universidad Torcuato Di Tella · serie mensual nacional · escala 0–5</p></div><button type="button" class="api-refresh" id="icgApiRefresh" title="Actualizar serie y mandatos desde ArgentinaDatos"><span class="api-icon" aria-hidden="true">↻</span> Actualizar datos</button></div>
     <p class="api-status" id="icgApiStatus" role="status" aria-live="polite">Cargando último corte validado…</p>
     <div class="api-modes" id="icgApiModes" role="group" aria-label="Lectura del ICG histórico"><button type="button" data-icg-mode="chrono" aria-pressed="true">Cronológico</button><button type="button" data-icg-mode="aligned" aria-pressed="false">Mandatos alineados</button></div>
     <div class="chart-box tall"><canvas id="icgHistoricCanvas" role="img" aria-label="Índice de Confianza en el Gobierno histórico en escala de cero a cinco"></canvas></div>
     <div id="icgMandateLegend" class="api-mandates"></div>
     <p class="source">UTDT vía <a href="https://argentinadatos.com/docs/operations/get-politica-indices-confianza-gobierno" target="_blank" rel="noopener">Serie ICG</a> · <a href="https://argentinadatos.com/docs/operations/get-presidentes" target="_blank" rel="noopener">Mandatos presidenciales</a> · <a href="https://dashboard.argentinadatos.com/gobierno/presidencia" target="_blank" rel="noopener">referencia Presidencia</a>. Complemento histórico separado del radar; no modifica las cifras de las bases. Las bandas asignan meses calendario completos, no fechas de campo; los meses de transición siguen visibles en la serie cronológica y no se alinean. Primer mes completo = 1; sin promedios ni imputaciones. Los tramos consecutivos de Néstor Kirchner de 2003 se representan como una gestión.</p>
+    <p class="source" data-siglas="true">ICG = Índice de Confianza en el Gobierno · UTDT = Universidad Torcuato Di Tella.</p>
   </div>
   <div class="panel-end"><button type="button" class="back-top-ar" onclick="volverArriba()">↑ Volver arriba</button></div>
 </section>
@@ -690,6 +704,7 @@ footer a{color:var(--accent)}
   <h2 class="sec" id="votoEspacio" tabindex="-1">Voto por espacio político</h2>
   <p class="source">Últimas mediciones disponibles de cada pregunta. El escenario por candidato de diciembre no reemplaza el voto por espacio de noviembre.</p>
   <div class="voto-cortes" id="votoEspacioCards"></div>
+  <p class="source" data-siglas="true">LLA = La Libertad Avanza · PJ = Partido Justicialista · PRO = Propuesta Republicana · UCR = Unión Cívica Radical · NS/NC = no sabe/no contesta.</p>
   <details class="det-tab" id="votoEscenarios"><summary><b>Escenarios propios · candidatura y espacio</b></summary><div class="voto-cortes" id="votoEscenarioCards"></div></details>
   <details class="det-tab" id="votoAgregados"><summary><b>Oficialismo y oposición · <span id="ofiopoMes"></span> · lectura derivada</b></summary><p class="voto-nota">Suma de categorías publicadas; no equivale a una pregunta directa. Barras independientes, sin reescalar los totales.</p><div id="ofiopoPanel"></div></details>
   <details class="det-fin" id="votoHistorico" tabindex="-1"><summary>Series históricas de espacios y escenarios · febrero–noviembre 2026</summary>
@@ -799,6 +814,7 @@ footer a{color:var(--accent)}
   <div id="votoPBA" tabindex="-1" role="region" aria-label="Encuesta provincial de Buenos Aires" hidden>
     <h2 class="sec">Provincia de Buenos Aires · medición puntual</h2>
     <div id="votoPBACards"></div>
+    <p class="source" data-siglas="true">PBA = Provincia de Buenos Aires.</p>
   </div>
   <details class="det-fin" data-fin="voto" id="votoFuentes" tabindex="-1"><summary>Fuentes y origen de los datos · <span class="det-fin-n" data-finn="voto"></span></summary>
     <div class="upd-box" data-upd="voto"></div>
@@ -913,8 +929,6 @@ footer a{color:var(--accent)}
     </div>
   </div>
   <div class="legend" id="legendParFav"></div>
-  <div class="table-wrap" id="parTabFav" style="margin:8px 0 0"></div>
-  <div class="source" id="parLecFav" style="margin:8px 0 14px"></div>
   <p class="sec" style="margin:14px 0 6px;font-size:12px">Valoración desfavorable</p>
   <div class="mosaic">
     <div class="chart-wrap">
@@ -927,9 +941,14 @@ footer a{color:var(--accent)}
     </div>
   </div>
   <div class="legend" id="legendParDes"></div>
+  <h3 class="sec" style="margin-top:16px">Detalle por consultora · valoración favorable</h3>
+  <div class="table-wrap" id="parTabFav" style="margin:8px 0 0"></div>
+  <div class="source" id="parLecFav" style="margin:8px 0 14px"></div>
+  <h3 class="sec" style="margin-top:16px">Detalle por consultora · valoración desfavorable</h3>
   <div class="table-wrap" id="parTabDes" style="margin:8px 0 0"></div>
   <p class="source" data-nota-titulo="Nota CELAG" style="margin:6px 0">CELAG oct: valoración negativa (incluye regular mal).</p>
   <div class="source" id="parLecDes" data-nota-titulo="Nota de lectura" style="margin:8px 0 14px"></div>
+  <p class="source" data-siglas="true">pp = puntos porcentuales (Δ = variación entre dos cortes).</p>
   <p class="source" data-nota-titulo="Nota sobre huecos" style="margin:-6px 0 12px">Los huecos del gráfico son olas sin medición comparable (la tabla indica qué falta). Un hueco no se completa por diferencia ni por interpolación.</p>
   <div class="mosaic">
     <div class="chart-wrap">
@@ -994,11 +1013,17 @@ footer a{color:var(--accent)}
 <!-- ── TAB 5: CONV. DIGITAL ──────────────────── -->
 <section class="panel" id="tab-sl">
   <p class="sec">Conversación en redes (social listening) · corte 19/12/2026</p>
-  <p class="cb-n" style="margin-top:0">La actividad y el sentimiento en redes no miden intención de voto, imagen ni aprobación poblacional.</p>
+  <nav class="imagen-nav" aria-label="Navegación de Conversación digital">
+    <button type="button" onclick="irImagen('slNovedades')">Novedades</button>
+    <button type="button" onclick="irImagen('slOtrosInformes')">Otros informes</button>
+    <button type="button" onclick="irImagen('slHistEstudios')">Estudios puntuales</button>
+    <button type="button" onclick="irImagen('slHistHallazgos')">Hallazgos históricos</button>
+    <button type="button" onclick="irImagen('slHistIndices')">Índices y series</button>
+    <button type="button" onclick="irImagen('slFuentes')">Fuentes</button>
+  </nav>
 
   <!-- Novedades documentales: evidencia periodística, separada del Nivel 2 y del semáforo. Los períodos y denominadores son propios de cada estudio. -->
   <p class="sec">Novedades · diciembre y noviembre 2026</p>
-  <p class="cb-n" style="margin-top:0">Fuentes secundarias identificadas. Lectura documental; no integran todavía las series de Nivel 2.</p>
   <div class="mosaic mos-par" id="slNovedades">
     <article class="chart-wrap mos-full">
       <div class="chart-head"><div><h3>Inflación, bolsillo y reelección</h3><p>Reputación Digital (Sapiens) · diciembre 2026 · difusión 17/12 · alcance nacional</p></div></div>
@@ -1042,6 +1067,8 @@ footer a{color:var(--accent)}
       <p class="source"><a href="https://www.latecla.info/171503-economia-y-politica-coparon-la-conversacion-digital-en-un-clima-de-hartazgo" target="_blank" rel="noopener">La Tecla · 29/11/2026 ↗</a> · fuente secundaria</p>
     </article>
   </div>
+  <p class="source" style="margin:-4px 0 12px">Fuentes secundarias identificadas. Lectura documental; no integran todavía las series de Nivel 2.</p>
+  <p class="source" style="margin:0 0 14px">La actividad y el sentimiento en redes no miden intención de voto, imagen ni aprobación poblacional.</p>
   <details class="det-txt" id="slOtrosInformes"><summary>Otros informes registrados en noviembre</summary><div id="slCatalogoComplemento"></div></details>
 
   <!-- ISN Scaloneta + Llaryora + Bullrich-Lali -->
@@ -1181,6 +1208,7 @@ footer a{color:var(--accent)}
     </div>
   </div>
 
+  <p class="source" data-siglas="true">SL = Social Listening (escucha social) · IDN = Índice de Disonancia Narrativa · ISN = Índice de Sentimiento Neto · ITS = Índice de Tolerancia Social · RD = Reputación Digital · Q2 = segundo trimestre · N1 = Nivel 1 (catálogo de informes).</p>
   <p class="sec" style="margin-bottom:12px">Reputación Digital y AD HOC · índices y series históricas · último corte mensual AD HOC incorporado: septiembre 2026</p>
   <div class="mosaic">
 <div class="chart-wrap">
@@ -1305,7 +1333,7 @@ footer a{color:var(--accent)}
 
   <div class="evolc-box" data-evolc="sl"></div>
   </details>
-  <details class="det-fin" data-fin="sl"><summary>Fuentes y origen de los datos · <span class="det-fin-n" data-finn="sl"></span></summary>
+  <details class="det-fin" data-fin="sl" id="slFuentes" tabindex="-1"><summary>Fuentes y origen de los datos · <span class="det-fin-n" data-finn="sl"></span></summary>
     <div class="upd-box" data-upd="sl"></div>
     <div class="evol-box" data-evol="sl"></div>
   </details>
@@ -1314,9 +1342,14 @@ footer a{color:var(--accent)}
 
 <!-- ── TAB 6: ENCUESTAS Y REDES ─────────────── -->
 <section class="panel" id="tab-gap">
-  <div id="gapCards"></div>
-  <div class="evolc-box" data-evolc="gap"></div>
-  <details class="det-fin" data-fin="gap"><summary>Fuentes y origen de los datos · <span class="det-fin-n" data-finn="gap"></span></summary>
+  <nav class="imagen-nav" aria-label="Navegación de Encuestas y redes">
+    <button type="button" onclick="irImagen('gapCards')">Dos miradas</button>
+    <button type="button" onclick="irImagen('gapEvolucion')">Evolución</button>
+    <button type="button" onclick="irImagen('gapFuentes')">Fuentes</button>
+  </nav>
+  <div id="gapCards" tabindex="-1"></div>
+  <div class="evolc-box" data-evolc="gap" id="gapEvolucion" tabindex="-1"></div>
+  <details class="det-fin" data-fin="gap" id="gapFuentes" tabindex="-1"><summary>Fuentes y origen de los datos · <span class="det-fin-n" data-finn="gap"></span></summary>
     <p class="source" id="gapInventario"></p>
     <div class="upd-box" data-upd="gap"></div>
     <div class="evol-box" data-evol="gap"></div>
@@ -1328,13 +1361,29 @@ footer a{color:var(--accent)}
 <section class="panel" id="tab-caba">
   <p class="sec">CABA · actualización al 19/12/2026</p>
   <div class="cb-n" style="margin-top:0">DC Consultores · último corte electoral noviembre · imagen puntual y antecedentes separados.</div>
-  <p class="cb-n" style="margin:-4px 0 6px"><button type="button" id="lnkCob" class="cb-lnk">Ver cobertura por consultora ↓</button></p>
+  <nav class="imagen-nav" aria-label="Navegación de CABA">
+    <button type="button" onclick="irImagen('cabaJefatura')">Jefatura</button>
+    <button type="button" onclick="irImagen('cabaRumbo')">Continuidad o cambio</button>
+    <button type="button" onclick="irImagen('cabaVoto')">Voto por espacio</button>
+    <button type="button" onclick="irImagen('cabaImagen')">Imagen</button>
+    <button type="button" onclick="irImagen('cabaGestion')">Gestión</button>
+    <button type="button" onclick="irImagen('cabaContexto')">Contexto económico</button>
+    <button type="button" onclick="irImagen('cabaCob')">Cobertura</button>
+  </nav>
   <div id="cabaCont"><p class="cb-n">Cargando…</p></div>
+  <p class="source" data-siglas="true">CABA = Ciudad Autónoma de Buenos Aires · IPCBA = Índice de Precios al Consumidor de Buenos Aires · ICC = Índice de Confianza del Consumidor · UTDT = Universidad Torcuato Di Tella · LLA = La Libertad Avanza · PRO = Propuesta Republicana · pp = puntos porcentuales.</p>
   <div class="panel-end"><button type="button" class="back-top-ar" onclick="volverArriba()">↑ Volver arriba</button></div>
 </section>
 
 <section class="panel" id="tab-semaforo">
   <div class="sec-row"><p class="sec">Señales clave · diciembre 2026 (avance al 19/12)</p><button type="button" class="lk-nota" aria-controls="notaSemaforo" aria-expanded="false" onclick="const n=document.getElementById('notaSemaforo');n.hidden=!n.hidden;this.setAttribute('aria-expanded',!n.hidden)">Cómo leerlo</button></div>
+  <nav class="imagen-nav" aria-label="Navegación de Señales clave">
+    <button type="button" onclick="irImagen('senalesHallazgos')">Hallazgos</button>
+    <button type="button" onclick="irImagen('semaforoTablas')">Semáforo</button>
+    <button type="button" onclick="irImagen('senalesEjes')">Diferencias entre consultoras</button>
+    <button type="button" onclick="irImagen('preguntasEspecificas')">Preguntas específicas</button>
+    <button type="button" onclick="irImagen('senalesFuentes')">Fuentes</button>
+  </nav>
   <div class="info-box" id="notaSemaforo" hidden style="margin-bottom:18px;font-size:11px;line-height:1.6">
     <strong>Última medición</strong> y <strong>tendencia</strong> tienen su propio período. El avance de diciembre se muestra donde ya existe una medición acreditada; noviembre sigue como referencia en ausencia de un corte equivalente. El recorrido acreditado sostiene la lectura, no un único corte.
 <strong>Cobertura, comparabilidad y dirección son tres cosas distintas</strong> y van en columnas separadas: cuántas fuentes miden, si son comparables entre sí, y si se mueven en el mismo sentido. Que nueve consultoras midan un indicador acredita cobertura, no una tendencia. Cuando las series se mueven en sentidos distintos se declara <strong>sin dirección común</strong>, que no es lo mismo que estabilidad.
@@ -1349,11 +1398,12 @@ footer a{color:var(--accent)}
     <span style="font-size:11px;color:var(--fg-dim)">⚪ Evidencia insuficiente</span>
   </div>
 
-  <h2 class="sec">Hallazgos de las últimas mediciones</h2>
+  <h2 class="sec" id="senalesHallazgos" tabindex="-1">Hallazgos de las últimas mediciones</h2>
   <div class="mosaic" id="alertasActuales"></div>
   <div id="semaforoTablas"></div>
+  <p class="source" data-siglas="true">ICC = Índice de Confianza del Consumidor · ICG = Índice de Confianza en el Gobierno · IPC = Índice de Precios al Consumidor · IPCBA = Índice de Precios al Consumidor de Buenos Aires · pp = puntos porcentuales.</p>
 
-  <p class="sec" style="margin-top:22px">Diferencias entre consultoras, tema por tema</p>
+  <p class="sec" id="senalesEjes" tabindex="-1" style="margin-top:22px">Diferencias entre consultoras, tema por tema</p>
   <div class="info-box" style="margin-bottom:14px;font-size:11px;line-height:1.6">
     Cada eje agrupa preguntas que miden lo mismo. Compartir tema no alcanza: antes de comparar se verifican formulación, categorías, universo, territorio y período, y eso se declara en cada eje. Las consultoras se muestran por separado; los rangos solo se arman dentro de un mismo eje y una misma composición de la pregunta, identificando qué fuentes incluyen. Donde la dispersión persiste, se informa: no se convierte en estabilidad ni se resuelve promediando.
   </div>
@@ -1421,7 +1471,7 @@ footer a{color:var(--accent)}
   <p class="source" style="margin:4px 0">Semáforo generado desde data/radar_data.json: cada fila toma su última medición de la base y declara aparte el período de la tendencia. Reemplaza la versión anterior, cuyo texto era estático y databa de may–oct. Las filas de Kicillof en PBA, Milei en Córdoba y retención del voto 2023 (PRAXIS) se retiraron el 17/11 por falta de fila en Nivel 1 y Nivel 2; quedan listadas como pendientes en el detalle de trazabilidad.</p>
   </details>
   <div class="evolc-box" data-evolc="semaforo"></div>
-  <details class="det-fin" data-fin="semaforo"><summary>Fuentes y origen de los datos · <span class="det-fin-n" data-finn="semaforo"></span></summary>
+  <details class="det-fin" data-fin="semaforo" id="senalesFuentes" tabindex="-1"><summary>Fuentes y origen de los datos · <span class="det-fin-n" data-finn="semaforo"></span></summary>
     <div class="upd-box" data-upd="semaforo"></div>
     <div class="evol-box" data-evol="semaforo"></div>
   </details>
@@ -1431,6 +1481,12 @@ footer a{color:var(--accent)}
 <!-- ── TAB 8: AGENDA PÚBLICA ─────────────────── -->
 <section class="panel" id="tab-agenda">
   <p class="sec">Agenda pública · principales problemas</p>
+  <nav class="imagen-nav" aria-label="Navegación de Preocupaciones">
+    <button type="button" onclick="irImagen('agendaActualKpis')">Últimas mediciones</button>
+    <button type="button" onclick="irImagen('agendaEvolucion')">Evolución</button>
+    <button type="button" onclick="irImagen('agendaDetalle')">Detalle por consultora</button>
+    <button type="button" onclick="irImagen('agendaFuentes')">Fuentes</button>
+  </nav>
 
   <div class="info-box">Proyección · diciembre 2026: tres resultados disponibles de la misma ola. No constituyen un ranking exhaustivo. Los resultados históricos de cada consultora se conservan en la evolución y en las fuentes.</div>
   <div class="kpi-grid" id="agendaActualKpis"></div>
@@ -1467,9 +1523,9 @@ footer a{color:var(--accent)}
     </div>
   </div>
   </div>
-  <div class="evolc-box" data-evolc="agenda"></div>
+  <div class="evolc-box" data-evolc="agenda" id="agendaEvolucion" tabindex="-1"></div>
   <div class="mosaic mos-par">
-  <details class="det-tab mos-full"><summary><b>Detalle por consultora · oct-26</b> · 2 fuentes · N2 1133–1137, 1145–1147</summary>
+  <details class="det-tab mos-full" id="agendaDetalle" tabindex="-1"><summary><b>Detalle por consultora · oct-26</b> · 2 fuentes · N2 1133–1137, 1145–1147</summary>
   <div class="table-wrap">
   <table>
     <thead><tr><th>Consultora</th><th>Campo</th><th>#1</th><th>#2</th><th>#3</th><th>Tipo pregunta</th><th>Comparabilidad</th></tr></thead>
@@ -1523,7 +1579,7 @@ footer a{color:var(--accent)}
   </div>
 
   <p class="source" style="margin-top:16px">Fuentes: Realle Dalla Torre, M&amp;F, Isasi-Burdman, UDESA, Explanans, OPSA · may–sep 2026 · Proyección, CELAG · oct-26 · respuesta espontánea y guiada: no comparar porcentajes como equivalentes</p>
-  <details class="det-fin" data-fin="agenda"><summary>Fuentes y origen de los datos · <span class="det-fin-n" data-finn="agenda"></span></summary>
+  <details class="det-fin" data-fin="agenda" id="agendaFuentes" tabindex="-1"><summary>Fuentes y origen de los datos · <span class="det-fin-n" data-finn="agenda"></span></summary>
     <div class="upd-box" data-upd="agenda"></div>
     <div class="evol-box" data-evol="agenda"></div>
   </details>
@@ -1658,6 +1714,8 @@ function volverArriba(){
 function irImagen(id){
   const target=document.getElementById(id);if(!target)return;
   if(target.tagName==='DETAILS')target.open=true;
+  for(let parent=target.parentElement;parent;parent=parent.parentElement)if(parent.tagName==='DETAILS')parent.open=true;
+  if(!target.hasAttribute('tabindex'))target.setAttribute('tabindex','-1');
   target.focus({preventScroll:true});
   const header=document.querySelector('.site-header');
   const offset=(header?.getBoundingClientRect().height||0)+12;
@@ -2239,7 +2297,7 @@ function renderOficiales(){
   render('kpiIPC','IPC Nacional','INDEC','IPC',nac,row('Núcleo',at(MIPC,window.__ipcNucleo||[],nac.mes))+row('Regulados',at(MIPC,window.__ipcRegulados||[],nac.mes))+row('Acumulado',na)+row('Interanual',ni,'ia'));
   render('kpiIPCBA','IPCBA CABA','IDECBA','IPCBA_FULL',caba,row('Bienes',at(TIPCBA_MES,TIPCBA_BIENES,caba.mes))+row('Servicios',at(TIPCBA_MES,TIPCBA_SERV,caba.mes))+row('Acumulado',ca)+row('Interanual',ci,'ia'));
   set('rangoConfianza',MESI[0]+' → '+MESI[MESI.length-1]);
-  const corte=META.corte.fecha, partes=corte.split('-');set('corteGeneral',partes[2]+'/'+partes[1]+'/'+partes[0]+' · corte general');set('cortePie','corte al '+partes.reverse().join('/'));
+  const corte=META.corte.fecha, partes=corte.split('-');set('cortePie','corte al '+partes.reverse().join('/'));
   set('rangoIPC',MINFL[0]+' → '+MINFL[MINFL.length-1]);set('rangoIPCacum',MIPCACUM[0]+' → '+MIPCACUM[MIPCACUM.length-1]);set('rangoIPCBAacum',MIPCACUM[0]+' → '+MIPCACUM[MIPCACUM.length-1]);
   const brecha=nac.mes===caba.mes&&nac.valor!=null&&caba.valor!=null?' · brecha IPCBA − IPC: '+fmt(Math.round((caba.valor-nac.valor)*10)/10)+' p.p.':' · períodos distintos; sin brecha';
   set('fuenteIPC','IPC INDEC '+nac.mes+': '+pct(nac.valor)+' (acum. '+pct(na)+' · i.a. '+pct(ni)+publication('IPC',nac.mes)+') · IPCBA '+caba.mes+': '+pct(caba.valor)+' (acum. '+pct(ca)+' · i.a. '+pct(ci)+publication('IPCBA_FULL',caba.mes)+')'+brecha+' · MM3: media móvil 3 meses');
@@ -2672,7 +2730,7 @@ async function renderCaba(){
     const k=f.serie?'serie':c.est;const [ic,tx,col]=IC[k];
     return `<button class="cm-c" data-f="${fi}" data-m="${m}" style="--ic:${col}"><b>${ic}</b><span>${tx}</span></button>`;
   };
-  cobH+=`<div id="cabaCob" class="cb-h"><b>Cobertura por consultora</b><span>Tocá una celda para ver campo, muestra y contenido</span></div>`+
+  cobH+=`<div id="cabaCob" class="cb-h" tabindex="-1"><b>Cobertura por consultora</b><span>Tocá una celda para ver campo, muestra y contenido</span></div>`+
      `<div class="cm-leg">${['informe','parcial','puntual','serie'].map(k=>`<span style="--ic:${IC[k][2]}"><b>${IC[k][0]}</b> ${IC[k][1]}${{informe:' cargado',parcial:' (carga incompleta)',puntual:' (un solo dato)',serie:' mensual propia'}[k]}</span>`).join('')}</div>`+
      `<div class="cm" role="table"><div class="cm-row cm-head" role="row"><div class="cm-n"></div>${MES5.map(m=>`<div class="cm-h">${m}</div>`).join('')}</div>`+
      filasCob.map((f,fi)=>`<div class="cm-row" role="row"><div class="cm-n"><b>${esc(f.nombre)}</b><small>${f.tipo}${f.serie&&f.rango?' · '+f.rango[0].toLowerCase()+' a '+f.rango[1].toLowerCase():''}</small></div>${MES5.map(m=>celdaMat(f,fi,m)).join('')}</div>`).join('')+
@@ -2727,12 +2785,12 @@ async function renderCaba(){
   }
   // 1 Jefatura · eje común desde cero, orden por noviembre, «Otro» al final
   const jefR=CABA.jefatura.series.map(x=>({...x,incomp:x.nombre==='Otro'})).sort((a,b)=>(a.nombre==='Otro')-(b.nombre==='Otro')||b.puntos.Nov.v-a.puntos.Nov.v);
-  h+=`<div class="cb-h"><b>Jefatura de Gobierno 2027 · DC Consultores</b><span>% de votos · octubre y noviembre · ordenado por noviembre</span></div>`+
+  h+=`<div class="cb-h" id="cabaJefatura" tabindex="-1"><b>Jefatura de Gobierno 2027 · DC Consultores</b><span>% de votos · octubre y noviembre · ordenado por noviembre</span></div>`+
      grafico(jefR,['Oct','Nov'],{max:40,step:10},'Diferencia')+
      `<div class="cb-n"><b>Comparabilidad media · cambió la proporción de «Otro»</b>. Dos cortes: no es tendencia.</div>`+
      vd(tabla(CABA.jefatura.series,['Oct','Nov'],['Oct','Nov']),['Oct','Nov'],allp(CABA.jefatura.series));
   // 2 Continuidad / cambio
-  h+=`<div class="cb-h"><b>Continuidad o cambio · 2027</b><span>% · septiembre, octubre y noviembre · comparabilidad ALTA</span></div>`+
+  h+=`<div class="cb-h" id="cabaRumbo" tabindex="-1"><b>Continuidad o cambio · 2027</b><span>% · septiembre, octubre y noviembre · comparabilidad ALTA</span></div>`+
      grafico(CABA.cambio.series,['Sep','Oct','Nov'],{max:60,step:20},'Variación entre cortes')+
      `<div class="cb-n">Septiembre solo tiene cargada la categoría «cambio de rumbo total»; el resto figura como «Sin dato».</div>`+
      vd(tabla(CABA.cambio.series,['Sep','Oct','Nov'],['Oct','Nov']),['Sep','Oct','Nov'],allp(CABA.cambio.series));
@@ -2741,7 +2799,7 @@ async function renderCaba(){
   const nocomp=CABA.espacio.series.filter(x=>!comp.includes(x));
   const grupo=m=>nocomp.filter(x=>x.puntos[m]).map(x=>({nombre:x.nombre,puntos:{[m]:x.puntos[m]}}));
   const grupoH=m=>`<div class="cb-sub">${MN[m]}</div>`+eje(40,10,'%')+grupo(m).map(x=>`<div class="cb-r"><div class="cb-nm">${esc(x.nombre)}</div><div class="cb-bs">${barra(m,x.puntos[m],{max:40,step:10},'%')}</div></div>`).join('');
-  h+=`<div class="cb-h"><b>Intención de voto por espacio · DC Consultores</b><span>% · comparabilidad MEDIA: solo LLA y PRO son comparables entre cortes</span></div>`+
+  h+=`<div class="cb-h" id="cabaVoto" tabindex="-1"><b>Intención de voto por espacio · DC Consultores</b><span>% · comparabilidad MEDIA: solo LLA y PRO son comparables entre cortes</span></div>`+
      grafico(comp,['Oct','Nov'],{max:40,step:10},'Diferencia')+
      `<div class="cb-h" style="margin-top:12px"><b>Categorías no comparables entre cortes</b><span>sin diferencias en puntos · cada mes por separado</span></div>`+
      leg(['Oct','Nov'])+grupoH('Oct')+grupoH('Nov')+
@@ -2759,7 +2817,7 @@ async function renderCaba(){
   // 4 Imagen: último corte puntual, sin saltar octubre.
   const imgS=k=>CABA.imagen_nov.map(x=>({nombre:x.nombre,puntos:{Nov:x[k]}}));
   const imgP=allp(imgS('pos')).concat(allp(imgS('neg')));
-  h+=`<div class="cb-h"><b>Imagen de dirigentes en CABA · DC Consultores</b><span>noviembre 2026 · porcentaje · medición puntual</span></div>`+
+  h+=`<div class="cb-h" id="cabaImagen" tabindex="-1"><b>Imagen de dirigentes en CABA · DC Consultores</b><span>noviembre 2026 · porcentaje · medición puntual</span></div>`+
      `<div class="cb-tabs" role="tablist" aria-label="Imagen positiva o negativa"><button role="tab" id="imgT-pos" aria-selected="true" aria-controls="imgPanel" tabindex="0">Positiva</button><button role="tab" id="imgT-neg" aria-selected="false" aria-controls="imgPanel" tabindex="-1">Negativa</button></div>`+
      `<div id="imgPanel" role="tabpanel" aria-labelledby="imgT-pos"></div>`+
      `<div class="cb-n">Imagen personal, no gestión. Comparabilidad longitudinal no acreditada: octubre no tiene imagen; no se calcula una variación septiembre–noviembre. Balance de Milei publicado por DC: ${f1(CABA.balance_milei_nov.v)} pp.</div>`+
@@ -2768,7 +2826,7 @@ async function renderCaba(){
      `<details class="cb-vd"><summary>Antecedente: imagen septiembre (sin continuidad acreditada)</summary><table class="cb-t"><thead><tr><th>Dirigente</th><th>Positiva</th><th>Negativa</th></tr></thead><tbody>`+
         CABA.imagen.map(x=>`<tr><td>${esc(x.nombre)}</td>${cel(x.pos.Sep)}${cel(x.neg.Sep)}</tr>`).join('')+'</tbody></table>'+trzCortes(['Sep'],CABA.imagen.flatMap(x=>[x.pos.Sep,x.neg.Sep].filter(Boolean)))+'</details>';
   const a=CABA.gestion_aresco_jul;
-  h+=`<div class="cb-h"><b>Gestión de Jorge Macri · Aresco</b><span>julio 2026 · medición puntual · fuente secundaria</span></div>
+  h+=`<div class="cb-h" id="cabaGestion" tabindex="-1"><b>Gestión de Jorge Macri · Aresco</b><span>julio 2026 · medición puntual · fuente secundaria</span></div>
     <table class="cb-t"><thead><tr><th>Positiva</th><th>Negativa</th></tr></thead><tbody><tr>${cel(a.positiva)}${cel(a.negativa)}</tr></tbody></table>
     <p class="cb-n">${esc(a.reserva)} Campo 13–16/7 · 2.000 casos · ${esc(a.tecnica)} · margen no informado. N2 ${a.positiva.fila}, ${a.negativa.fila}.</p>`;
   h+=`<details class="cb-vd"><summary>Potencial electoral de outsiders · DC noviembre</summary>
@@ -2783,7 +2841,7 @@ async function renderCaba(){
      vd(`<table class="cb-t"><tbody>${CABA.prob_voto.map(x=>`<tr><td>${esc(x.nombre)}</td><td>${f1(x.v)}</td></tr>`).join('')}</tbody></table>`,['Nov'],CABA.prob_voto.map(x=>({fila:x.fila})));
   h+=cobH;
   h+=`<div class="cb-n">DC Consultores (sep, oct y nov, mismo universo y técnica: residentes en CABA en condiciones de votar, online) tiene cortes sucesivos para algunos indicadores; imagen queda como medición puntual. Las demás lecturas son diferencias entre cortes, no tendencias. Sin promedios ni cruces con series nacionales. Octubre: Larreta, García Moritán y «Otro» vienen de encuestas-argentinas.com (fuente original DC; evidencia máxima MEDIA, marcados <sup style="color:var(--warn)">s</sup>); el mismo indicador identifica las cifras de intención de voto por espacio tomadas de la ficha de Nivel 1 (fila 335; PDF original pendiente de incorporación).</div>`;
-  h+=`<div class="cb-h"><b>Contexto TEM</b><span>no se cruza con las series de opinión</span></div>`+
+  h+=`<div class="cb-h" id="cabaContexto" tabindex="-1"><b>Contexto TEM</b><span>no se cruza con las series de opinión</span></div>`+
      `<table class="cb-t"><tbody><tr><td>IPCBA · variación mensual (IDECBA)</td><td>oct ${f1(IPCBA_FULL[MIPC.indexOf('Oct-26')])}%</td><td>nov ${f1(IPCBA_FULL[MIPC.indexOf('Nov-26')])}%</td></tr>`+
      `<tr><td>ICC CABA (UTDT)</td><td>oct ${f1(ICC_CABA_13[MESI.indexOf('Oct-26')])}</td><td>nov ${f1(ICC_CABA_13[MESI.indexOf('Nov-26')])}</td></tr></tbody></table>`;
   cont.innerHTML=h;
@@ -3137,7 +3195,7 @@ fetch('./data/radar_data.json',{cache:'no-store'})
 (function(){
   const sec=document.getElementById('tab-imagen'); if(!sec)return;
   [...sec.querySelectorAll('p.source, div.source, #parCobDes')]
-    .filter(el=>!el.closest('details, .table-wrap, #destacadosImagen') && el.id!=='parSelNota')
+    .filter(el=>!el.closest('details, .table-wrap, #destacadosImagen') && el.id!=='parSelNota' && !el.hasAttribute('data-siglas'))
     .forEach(el=>{
       let d=el.previousElementSibling;
       if(!d||!d.classList.contains('det-txt')||el.dataset.notaTitulo||d.querySelector('[data-nota-titulo]')){
@@ -3158,6 +3216,44 @@ fetch('./data/radar_data.json',{cache:'no-store'})
       const next=note.nextElementSibling;group.appendChild(note);note=next;
     }
   });
+})();
+</script>
+<script>
+/* Glossary at the foot of charts, including dynamically rendered graphics. */
+(function(){
+  const root=document.querySelector('.main-content');if(!root)return;
+  const defs=[
+    ['ICG','Índice de Confianza en el Gobierno'],['ICC','Índice de Confianza del Consumidor'],
+    ['IPCBA','Índice de Precios al Consumidor de Buenos Aires'],['IPC','Índice de Precios al Consumidor'],
+    ['INDEC','Instituto Nacional de Estadística y Censos'],['IDECBA','Instituto de Estadística y Censos de la Ciudad Autónoma de Buenos Aires'],
+    ['UTDT','Universidad Torcuato Di Tella'],['CIF','Centro de Investigación en Finanzas'],
+    ['CABA','Ciudad Autónoma de Buenos Aires'],['PBA','Provincia de Buenos Aires'],['GBA','Gran Buenos Aires'],['RMBA','Región Metropolitana de Buenos Aires'],
+    ['MM3','media móvil de tres meses'],['IMIG','Informe Mensual de Ingresos y Gastos'],
+    ['ISN','Índice de Sentimiento Neto'],['IDN','Índice de Disonancia Narrativa'],['ITS','Índice de Tolerancia Social'],
+    ['NSR','tasa neta de sentimiento (Net Sentiment Rate)'],['SL','Social Listening (escucha social)'],['RD','Reputación Digital'],
+    ['PASO','Primarias Abiertas, Simultáneas y Obligatorias'],['LLA','La Libertad Avanza'],['PJ','Partido Justicialista'],['PRO','Propuesta Republicana'],['UCR','Unión Cívica Radical'],
+    ['NS/NC','no sabe/no contesta'],['NS-NC','no sabe/no contesta'],['IPE','Índice de Perspectiva Económica'],
+    ['CELAG','Centro Estratégico Latinoamericano de Geopolítica'],['CATI','entrevista telefónica asistida por computadora'],
+    ['CAWI','entrevista web asistida por computadora'],['N1','Nivel 1 (catálogo de informes)'],['N2','Nivel 2 (base de indicadores)'],
+    ['pp','puntos porcentuales']
+  ];
+  let pending=false;
+  function update(){
+    pending=false;
+    root.querySelectorAll('.chart-wrap,.og-card,.ps-box,.hallazgo').forEach(card=>{
+      const own=[...card.children].find(x=>x.hasAttribute('data-glosario'));
+      const explicit=[...card.children].filter(x=>x.hasAttribute('data-siglas')).map(x=>x.textContent).join(' ');
+      const text=[...card.children].filter(x=>!x.hasAttribute('data-glosario')&&!x.hasAttribute('data-siglas')).map(x=>x.textContent).join(' ');
+      const label=defs.filter(([k])=>new RegExp('(?:^|[^A-Za-z0-9])'+k+'(?=$|[^A-Za-z0-9])',k==='pp'||k.startsWith('NS')?'i':'').test(text)&&!explicit.includes(k+' ='))
+        .map(([k,v])=>k+' = '+v).join(' · ');
+      if(!label){own?.remove();return;}
+      if(own){if(own.textContent!==label)own.textContent=label;return;}
+      const p=document.createElement('p');p.className='source';p.dataset.glosario='true';p.textContent=label;card.append(p);
+    });
+  }
+  function queue(){if(!pending){pending=true;requestAnimationFrame(update);}}
+  queue();
+  if(typeof MutationObserver!=='undefined')new MutationObserver(queue).observe(root,{subtree:true,childList:true,characterData:true});
 })();
 </script>
 </body></html>
