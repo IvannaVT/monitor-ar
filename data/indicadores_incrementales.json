@@ -34,12 +34,12 @@
     },
     {
       "modulo": "ICC",
-      "mes": "Dic-26",
+      "mes": "Ene-27",
       "icono": "🎯",
       "nombre": "ICC UTDT",
-      "periodo": "dic-26",
-      "fecha": "2026-12-22 · estimado",
-      "date_iso": "2026-12-22",
+      "periodo": "ene-27",
+      "fecha": "2027-01-21 · estimado",
+      "date_iso": "2027-01-21",
       "fuente": "UTDT CIF",
       "metodo": "Fecha estimada, no confirmada",
       "clase": "upcoming"
