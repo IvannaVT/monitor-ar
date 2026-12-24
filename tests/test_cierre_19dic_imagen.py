@@ -16,7 +16,11 @@ class Cierre19DicImagen(unittest.TestCase):
         self.assertEqual(d['GESTION']['Pulso Research']['desaprob'][-3:],[66.4,59.6,61.4])
         self.assertEqual(d['GESTION']['Zuban']['aprob'][-1],35.1)
         self.assertEqual(d['GESTION']['Zuban']['desaprob'][-1],63.8)
-        self.assertIsNone(d['IMG']['Zuban']['pos'][-1])
+        self.assertNotIn('Zuban',d['IMG'])
+        self.assertIsNone(d['ANTECEDENTES']['IMG']['Zuban']['pos'][-1])
+        self.assertTrue(any(v is not None for v in d['ANTECEDENTES']['IMG']['Zuban']['pos'][:-1]))
+        self.assertIsNone(d['IMG']['Equipo Mide']['pos'][-1])
+        self.assertIsNone(d['GESTION']['Equipo Mide']['aprob'][-1])
     def test_pares_excepciones_y_brechas(self):
         d=self.d
         self.assertEqual(sum(p['cons']=='Isasi-Burdman' for p in d['PARES']['pares']),10)

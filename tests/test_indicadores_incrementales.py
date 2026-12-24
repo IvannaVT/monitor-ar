@@ -9,21 +9,22 @@ class Automaticos(unittest.TestCase):
     def test_preview_nov(self):
         d=a.overlay(self.d,self.s)
         self.assertEqual(d['IPC'][-1],1.5)
-        self.assertEqual(d['ICC'][-1],40.99)
+        self.assertEqual(d['ICC'][-1],42.95)
+        self.assertEqual(d['ICC'][d['MESI'].index('Nov-26')],40.99)
         self.assertEqual(d['IPC_NUCLEO'][-1],1.4)
         self.assertEqual(d['GESTION'],self.d['GESTION'])
         self.assertEqual(d['IMG'],self.d['IMG'])
     def test_new_month_missing_regions(self):
         s=copy.deepcopy(self.s)
-        s['rows'] += [{'metric':'ICC','period':'2026-12','value':42,'observed':'2026-12-22'},
-                      {'metric':'ICC_VAR','period':'2026-12','value':2.5,'observed':'2026-12-22'}]
+        s['rows'] += [{'metric':'ICC','period':'2027-01','value':42,'observed':'2027-01-22'},
+                      {'metric':'ICC_VAR','period':'2027-01','value':2.5,'observed':'2027-01-22'}]
         d=a.overlay(self.d,s)
         self.assertEqual(d['KPI']['ICC']['valor'],42)
         self.assertEqual(d['KPI']['ICC']['var_oficial']['valor'],2.5)
         self.assertIsNone(d['ICC_CABA_13'][-1])
         self.assertEqual(d['KPI']['ICG']['mes'],'Nov-26')
         self.assertNotIn('ICC',[c['modulo'] for c in d['ENCABEZADO']['proximos']])
-        self.assertEqual(d['META']['corte']['fecha'],'2026-12-22')
+        self.assertEqual(d['META']['corte']['fecha'],'2027-01-22')
     def test_new_ipc_null_not_old(self):
         s=copy.deepcopy(self.s)
         s['rows'].append({'metric':'IPC','period':'2026-12','value':1.7,'observed':'2027-01-14'})

@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "corte": "2026-12-19",
+  "corte": "2026-12-23",
   "revision": {
     "estado": "aprobado",
-    "fecha": "2026-12-19",
-    "responsable": "ChatGPT · cotejo documental y preparación autorizada; aprobación humana del diff y publicación pendientes",
+    "fecha": "2026-12-23",
+    "responsable": "ChatGPT · cotejo de documentos oficiales y lecturas atribuidas 23/12; revisión humana del candidato y publicación pendientes",
     "css_sha256": "a21a0380daf50fdf57bcf12ab9e48594233e2fd152f02454b7eddf5a53a7b391",
-    "contenido_sha256": "78993d1159877be96200cce90e3df783fd49142e0f7a3d366c211eb6d0f60b33"
+    "contenido_sha256": "02568a5f7671c8117d2982537402df8f1ea626d8c09c2af18409d541bdccb544"
   },
   "fuentes": {
     "bloques": {
@@ -340,12 +340,12 @@
     "exp2961dic": {
       "etiqueta": "Exp. 2961-D-2026",
       "url": "https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=142566",
-      "consultada": "2026-12-14"
+      "consultada": "2026-12-23"
     },
     "exp2783dic": {
       "etiqueta": "Exp. 2783-D-2026",
       "url": "https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=142375",
-      "consultada": "2026-12-14"
+      "consultada": "2026-12-23"
     },
     "exp3731dic": {
       "etiqueta": "Exp. 3731-J-2026",
@@ -402,6 +402,87 @@
       "consultada": "2026-12-19",
       "clase": "prensa",
       "publicada": "2026-12-02"
+    },
+    "subte276": {
+      "etiqueta": "BO · Res. 276/SBASE/26",
+      "url": "https://boletinoficial.buenosaires.gob.ar/normativaba/norma/892743",
+      "consultada": "2026-12-23",
+      "publicada": "2026-12-21"
+    },
+    "subte276anx": {
+      "etiqueta": "Anexo II · tarifa enero",
+      "url": "https://documentosboletinoficial.buenosaires.gob.ar/publico/PE-RESDIC-MJGGC-SBASE-276-26-ANX.pdf",
+      "consultada": "2026-12-23"
+    },
+    "subtefeb": {
+      "etiqueta": "Anexo II · propuesta febrero",
+      "url": "https://buenosaires.gob.ar/sites/default/files/2026-11/2.%20ANEXO%20II%20-%20CUADROS%20TARIFARIOS%20FEB%202027.pdf",
+      "consultada": "2026-12-23"
+    },
+    "subteap": {
+      "etiqueta": "GCBA · orden del día, Dec. 390/26",
+      "url": "https://buenosaires.gob.ar/sites/default/files/2026-12/ORDEN%20DEL%20DIA%20AP%20SUBTES.pdf",
+      "consultada": "2026-12-23"
+    },
+    "ausaap": {
+      "etiqueta": "GCBA · orden del día, Dec. 391/26",
+      "url": "https://buenosaires.gob.ar/sites/default/files/2026-12/ORDEN%20DEL%20DIA%20AP%20AUSA%20DICIEMBRE.pdf",
+      "consultada": "2026-12-23"
+    },
+    "lineaf_acta": {
+      "etiqueta": "BO · acta de preadjudicación 11/12",
+      "url": "https://documentosboletinoficial.buenosaires.gob.ar/publico/LIC-LOP-PREADJUDICACION-MMIGC-DGTALMMI-94-25-ANX.pdf",
+      "consultada": "2026-12-23"
+    },
+    "lineaf_bo": {
+      "etiqueta": "BO 7513 · preadjudicación 14/12",
+      "url": "https://documentosboletinoficial.buenosaires.gob.ar/publico/ck_LIC-LOP-PREADJUDICACION-MMIGC-DGTALMMI-94-25-7513.pdf",
+      "consultada": "2026-12-23",
+      "publicada": "2026-12-14"
+    },
+    "higiene101": {
+      "etiqueta": "BO · Res. 101/SECH/26",
+      "url": "https://documentosboletinoficial.buenosaires.gob.ar/publico/ck_PE-RES-MJGGC-SECH-101-26-7507.pdf",
+      "consultada": "2026-12-23"
+    },
+    "higiene_circ1": {
+      "etiqueta": "BO 7518 · circular modificatoria 1/2026, pág. 40",
+      "url": "https://documentosboletinoficial.buenosaires.gob.ar/publico/20261221.pdf#page=40",
+      "consultada": "2026-12-23",
+      "publicada": "2026-12-21"
+    },
+    "exp3207dic": {
+      "etiqueta": "Exp. 3207-D-2026 · ficha legislativa",
+      "url": "https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=142826",
+      "consultada": "2026-12-23"
+    },
+    "ivc_p12_17": {
+      "etiqueta": "Página/12 · 17/12",
+      "url": "https://www.pagina12.com.ar/2026/12/17/el-achique-del-instituto-de-vivienda-de-la-ciudad/",
+      "consultada": "2026-12-23",
+      "clase": "prensa",
+      "publicada": "2026-12-17"
+    },
+    "ivc_po_18": {
+      "etiqueta": "Prensa Obrera · 18/12",
+      "url": "https://prensaobrera.com/politicas/macri-despide-a-los-trabajadores-mas-precarizados",
+      "consultada": "2026-12-23",
+      "clase": "actor",
+      "publicada": "2026-12-18"
+    },
+    "ate_rg_21": {
+      "etiqueta": "Radio Gráfica · 21/12",
+      "url": "https://radiografica.org.ar/2026/12/21/ate-capital-movilizo-al-ministerio-de-hacienda-contra-los-recortes-en-ciudad/",
+      "consultada": "2026-12-23",
+      "clase": "prensa",
+      "publicada": "2026-12-21"
+    },
+    "ate_ta_21": {
+      "etiqueta": "Tiempo Argentino · 21/12",
+      "url": "https://www.tiempoar.com.ar/ta_article/fuerte-movilizacion-de-ate-capital-contra-el-ajuste-los-despidos-y-recortes-salariales-del-gobierno-porteno/",
+      "consultada": "2026-12-23",
+      "clase": "prensa",
+      "publicada": "2026-12-21"
     }
   },
   "rondas": [
@@ -835,6 +916,18 @@
       "estado": "verificado",
       "tipo": "grey",
       "fecha_hito": "2026-11-18"
+    },
+    {
+      "id": "D-07",
+      "titulo": "Línea F · preadjudicación",
+      "texto": "Acta del 11/12 publicada en BO 7513 el 14/12, licitación 10241-0094-LPU25: preadjudicación a la UT CITIC / Ranken / Eleprint / Supercemento / Panedile por $2.423.242.994.013,67 equivalentes. Adjudicación definitiva no acreditada al corte.",
+      "fuentes": [
+        "lineaf_acta",
+        "lineaf_bo"
+      ],
+      "estado": "verificado",
+      "tipo": "yellow",
+      "fecha_hito": "2026-12-14"
     }
   ],
   "seguimiento": [
@@ -914,18 +1007,20 @@
     },
     {
       "id": "S-03",
-      "titulo": "Línea F · adjudicación",
-      "texto": "Seguir la evolución de la licitación respecto del cronograma anunciado para diciembre.",
+      "titulo": "Línea F · preadjudicación",
+      "texto": "Acta del 11/12 publicada en BO 7513 el 14/12, licitación 10241-0094-LPU25: preadjudicación a la UT CITIC / Ranken / Eleprint / Supercemento / Panedile por $2.423.242.994.013,67 equivalentes. Adjudicación definitiva no acreditada al corte.",
       "fuentes": [
-        "lineaf"
+        "lineaf_acta",
+        "lineaf_bo"
       ],
       "estado": "verificado",
-      "tipo": "yellow"
+      "tipo": "yellow",
+      "fecha_hito": "2026-12-14"
     },
     {
       "id": "S-04",
       "titulo": "Línea F · inicio previsto",
-      "texto": "El anuncio sitúa el inicio de las obras a principios de 2027.",
+      "texto": "El anuncio previo proyectaba el inicio de obras a principios de 2027; no se acredita adjudicación definitiva ni inicio efectivo.",
       "fuentes": [
         "lineaf"
       ],
@@ -1077,6 +1172,39 @@
       "estado": "verificado",
       "tipo": "green",
       "fecha": "2027-01-01"
+    },
+    {
+      "id": "A-13",
+      "titulo": "Subte · convocatoria de audiencia",
+      "texto": "Convocada a las 12 h. Realización y resultado no acreditados al corte.",
+      "fuentes": [
+        "subteap"
+      ],
+      "estado": "verificado",
+      "tipo": "yellow",
+      "fecha": "2026-12-22"
+    },
+    {
+      "id": "A-14",
+      "titulo": "AUSA · convocatoria de audiencia",
+      "texto": "Convocada a las 12 h; realización y resultado no acreditados.",
+      "fuentes": [
+        "ausaap"
+      ],
+      "estado": "verificado",
+      "tipo": "yellow",
+      "fecha": "2026-12-21"
+    },
+    {
+      "id": "A-15",
+      "titulo": "Higiene urbana · apertura de ofertas",
+      "texto": "Última fecha acreditada: 15 h, licitación 2051-1793-LPU26.",
+      "fuentes": [
+        "higiene101"
+      ],
+      "estado": "verificado",
+      "tipo": "yellow",
+      "fecha": "2027-01-11"
     }
   ],
   "preguntas_bloques": [
@@ -1523,24 +1651,24 @@
     },
     {
       "id": "N-DIC14-03",
-      "titulo": "Basura Cero · pedido de informes",
-      "texto": "Exp. 2783-D-2026. Solicita información sobre cumplimiento de metas de la Ley 1854. La ficha del 14/12 indica despacho con observaciones terminadas, en condiciones de tratamiento.",
+      "titulo": "Basura Cero · Res. 771/2026",
+      "texto": "Exp. 2783-D-2026. Pedido de informes sobre metas de la Ley 1854; sanción definitiva el 10/12, Res. 771/2026. Último movimiento 15/12: espera comunicación. La ficha conserva un movimiento del 14/12 en condiciones de tratamiento, posterior a la sanción.",
       "fuentes": [
         "exp2783dic"
       ],
       "estado": "verificado",
-      "tipo": "yellow",
-      "fecha_hito": "2026-12-14"
+      "tipo": "blue",
+      "fecha_hito": "2026-12-10"
     },
     {
       "id": "N-DIC14-02",
-      "titulo": "Higiene urbana · contratación SPHU",
-      "texto": "Exp. 2961-D-2026. Pedido de informes sobre contratación del servicio de higiene urbana. La ficha registra pase a MEP el 10/12, sin número de resolución visible.",
+      "titulo": "Higiene urbana · Res. 787/2026",
+      "texto": "Exp. 2961-D-2026. Pedido de informes sobre contratación del servicio; sanción definitiva 10/12, Res. 787/2026. Movimiento del 14/12: espera comunicación.",
       "fuentes": [
         "exp2961dic"
       ],
       "estado": "verificado",
-      "tipo": "yellow",
+      "tipo": "blue",
       "fecha_hito": "2026-12-10"
     },
     {
@@ -1691,6 +1819,66 @@
       "estado": "verificado",
       "tipo": "green",
       "fecha_hito": "2026-12-16"
+    },
+    {
+      "id": "N-DIC23-SUB",
+      "titulo": "Subte · tarifa de enero y propuesta de febrero",
+      "texto": "Resolución 276/SBASE/26 del 18/12, publicada el 21/12: $2.034,00 para los primeros 20 viajes nominalizados, según Anexo II. Vigencia después del quinto día hábil de publicación. Para febrero, $2.104,00 es el valor propuesto; no se acredita su aprobación. Audiencia convocada para el 22/12 a las 12 h (Decreto 390/26); realización y resultado no acreditados al corte.",
+      "fuentes": [
+        "subte276",
+        "subte276anx",
+        "subtefeb",
+        "subteap"
+      ],
+      "estado": "verificado",
+      "tipo": "blue",
+      "fecha_hito": "2026-12-22"
+    },
+    {
+      "id": "N-DIC23-AUSA",
+      "titulo": "AUSA · audiencia tarifaria convocada",
+      "texto": "Audiencia sobre modificación de peajes convocada para el 21/12 a las 12 h (Decreto 391/26). No se acredita realización, resultado ni nuevo cuadro tarifario aprobado.",
+      "fuentes": [
+        "ausaap"
+      ],
+      "estado": "verificado",
+      "tipo": "yellow",
+      "fecha_hito": "2026-12-21"
+    },
+    {
+      "id": "N-DIC23-HIG",
+      "titulo": "Higiene urbana · nueva licitación",
+      "texto": "Licitación pública 2051-1793-LPU26. La Res. 101/SECH/26 postergó la apertura al 11/01/2027 a las 15 h. Circular modificatoria 1/2026 ratificada (BO 21/12): mayo 2026 como base del presupuesto oficial y ofertas de clústeres 1-A, 1-B, 2 y 3; noviembre 2026 para clúster 4. Sin cambio de importes oficiales.",
+      "fuentes": [
+        "higiene101",
+        "higiene_circ1"
+      ],
+      "estado": "verificado",
+      "tipo": "blue",
+      "fecha_hito": "2026-12-21"
+    },
+    {
+      "id": "N-DIC23-LF",
+      "titulo": "Línea F · preadjudicación",
+      "texto": "Acta del 11/12 publicada en BO 7513 el 14/12, licitación 10241-0094-LPU25: preadjudicación a la UT CITIC / Ranken / Eleprint / Supercemento / Panedile por $2.423.242.994.013,67 equivalentes. Adjudicación definitiva no acreditada al corte.",
+      "fuentes": [
+        "lineaf_acta",
+        "lineaf_bo"
+      ],
+      "estado": "verificado",
+      "tipo": "yellow",
+      "fecha_hito": "2026-12-14"
+    },
+    {
+      "id": "N-DIC23-605",
+      "titulo": "Higiene urbana · Res. 605/2026",
+      "texto": "Exp. 3207-D-2026. Pedido de informes sobre organización y desarrollo de la audiencia de los pliegos; sanción definitiva 5/11, Res. 605/2026. Movimiento del 12/11: espera comunicación.",
+      "fuentes": [
+        "exp3207dic"
+      ],
+      "estado": "verificado",
+      "tipo": "blue",
+      "fecha_hito": "2026-11-05"
     }
   ],
   "controversias": [
@@ -1889,6 +2077,30 @@
       "estado": "verificado",
       "tipo": "blue",
       "fecha": "2026-12-02"
+    },
+    {
+      "id": "M-DIC23-IVC",
+      "titulo": "IVC · reclamos gremiales y legislativos",
+      "texto": "Página/12 informó denuncias de ATE por avisos de no renovación. Prensa Obrera atribuyó al FIT un proyecto de declaración y reportó la asamblea del 17/12 en Villa Lugano y denuncias de rebajas a contratados. No se acredita resolución administrativa ni expediente del proyecto.",
+      "fuentes": [
+        "ivc_p12_17",
+        "ivc_po_18"
+      ],
+      "estado": "verificado",
+      "tipo": "blue",
+      "fecha": "2026-12-18"
+    },
+    {
+      "id": "M-DIC23-ATE",
+      "titulo": "Contratados GCBA · movilización ante Hacienda",
+      "texto": "Radio Gráfica y Tiempo Argentino informaron la movilización de ATE Capital el 21/12 ante Hacienda en rechazo de recortes y no renovaciones denunciados; Tiempo Argentino consignó la entrega de un petitorio. Sin respuesta oficial localizada.",
+      "fuentes": [
+        "ate_rg_21",
+        "ate_ta_21"
+      ],
+      "estado": "verificado",
+      "tipo": "blue",
+      "fecha": "2026-12-21"
     }
   ],
   "lecturas_previas": [
@@ -2008,26 +2220,26 @@
       "fecha_hito": "2026-12-16"
     },
     {
-      "titulo": "Higiene urbana · contratación SPHU",
-      "texto": "Exp. 2961-D-2026. Pedido de informes sobre contratación del servicio de higiene urbana. La ficha registra pase a MEP el 10/12, sin número de resolución visible.",
+      "titulo": "Higiene urbana · Res. 787/2026",
+      "texto": "Exp. 2961-D-2026. Pedido de informes sobre contratación del servicio; sanción definitiva 10/12, Res. 787/2026. Movimiento del 14/12: espera comunicación.",
       "fuentes": [
         "exp2961dic"
       ],
-      "tipo": "yellow",
-      "etapa": "Movimiento parlamentario",
-      "fecha_verificada": "2026-12-14",
+      "tipo": "blue",
+      "etapa": "Sancionado",
+      "fecha_verificada": "2026-12-23",
       "fecha_hito": "2026-12-10"
     },
     {
-      "titulo": "Basura Cero · pedido de informes",
-      "texto": "Exp. 2783-D-2026. Solicita información sobre cumplimiento de metas de la Ley 1854. La ficha del 14/12 indica despacho con observaciones terminadas, en condiciones de tratamiento.",
+      "titulo": "Basura Cero · Res. 771/2026",
+      "texto": "Exp. 2783-D-2026. Pedido de informes sobre metas de la Ley 1854; sanción definitiva el 10/12, Res. 771/2026. Último movimiento 15/12: espera comunicación. La ficha conserva un movimiento del 14/12 en condiciones de tratamiento, posterior a la sanción.",
       "fuentes": [
         "exp2783dic"
       ],
-      "tipo": "yellow",
-      "etapa": "Dictamen",
-      "fecha_verificada": "2026-12-14",
-      "fecha_hito": "2026-12-14"
+      "tipo": "blue",
+      "etapa": "Sancionado",
+      "fecha_verificada": "2026-12-23",
+      "fecha_hito": "2026-12-10"
     },
     {
       "titulo": "Ley de Ministerios",
@@ -2204,6 +2416,17 @@
       "etapa": "Designación aprobada",
       "fecha_verificada": "2026-12-19",
       "fecha_hito": "2026-12-10"
+    },
+    {
+      "titulo": "Higiene urbana · Res. 605/2026",
+      "texto": "Exp. 3207-D-2026. Pedido de informes sobre organización y desarrollo de la audiencia de los pliegos; sanción definitiva 5/11, Res. 605/2026. Movimiento del 12/11: espera comunicación.",
+      "fuentes": [
+        "exp3207dic"
+      ],
+      "tipo": "blue",
+      "fecha_hito": "2026-11-05",
+      "etapa": "Sancionado",
+      "fecha_verificada": "2026-12-23"
     }
   ],
   "posiciones_sesion": {
@@ -2218,9 +2441,10 @@
     "Presupuesto 2027 y paquete fiscal: leyes 7019–7022 publicadas el 16/12; gastos aprobados por $24.094.340.599.263.",
     "Belgrano Sur: Ley 7039 sancionada por 37–0–22, autorización de crédito hasta USD 75 millones; publicación y desembolso no acreditados.",
     "Última ordinaria del 10/12: reformas judiciales y de faltas; electromovilidad y regularización de obras en primera lectura.",
-    "Agenda pendiente: Ley de Ministerios, IVC y seguimiento de publicación y puesta en marcha de las normas sancionadas."
+    "Agenda pendiente: Ley de Ministerios, IVC y seguimiento de publicación y puesta en marcha de las normas sancionadas.",
+    "Transporte: tarifa de subte de enero aprobada; febrero es propuesta. Línea F: preadjudicación, no adjudicación definitiva. Higiene urbana: apertura prevista 11/1/2027."
   ],
-  "hora_corte": "19:03",
+  "hora_corte": "12:45",
   "posturas": [
     [
       "Vamos por Más",
@@ -2246,6 +2470,10 @@
     "cierre10dic",
     "exp3084",
     "exp3731dic",
-    "ivc_letrap5"
+    "ivc_letrap5",
+    "subte276",
+    "subte276anx",
+    "lineaf_acta",
+    "higiene101"
   ]
 }

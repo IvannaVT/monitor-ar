@@ -104,7 +104,7 @@ def render_monitor(d):
     pasados = sorted([r for r in d['agenda'] if r['fecha']<=d['corte']],key=lambda r:r['fecha'],reverse=True)
     for row in futuros+pasados:
         if futuros and row==futuros[0]: agenda+='<h3>Próximos hitos</h3>'
-        if row==pasados[0]: agenda+='<h3>Actividades realizadas</h3>'
+        if row==pasados[0]: agenda+='<h3>Hitos anteriores</h3>'
         day = '/'.join(reversed(row['fecha'].split('-')))
         agenda+=f'<div class="ag-item"><span class="ag-fecha">{day}</span><div class="ag-body"><strong>{e(row["titulo"])}</strong><span>{e(row["texto"])}</span><small class="sources">{refs(row)}</small></div></div>'
     banks = ' · '.join(f'<span title="{e(block["titulo"], quote=True)}">{e(block["filtro"])} <strong>{block["bancas"]}</strong></span>' for block in d['bloques'])

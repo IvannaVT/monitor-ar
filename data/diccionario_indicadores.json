@@ -171,7 +171,15 @@
     "IMG_MACRI_POSITIVA_NAC_MYF",
     "IMG_MASSA_POSITIVA_NAC_MYF",
     "IMG_SANTILLI_POSITIVA_NAC_MYF",
-    "IMG_VILLARRUEL_POSITIVA_NAC_MYF"
+    "IMG_VILLARRUEL_POSITIVA_NAC_MYF",
+    "ECONOMIA_EXPECTATIVA_PAIS_6M_MIDE",
+    "ECONOMIA_PERSONAL_DESDE_MILEI_MIDE",
+    "PASO_ELIMINACION_ELIMINAR_EXPLANANS",
+    "PASO_ELIMINACION_MANTENER_EXPLANANS",
+    "PASO_ELIMINACION_NS_EXPLANANS",
+    "PROBLEMA_PRINCIPAL_SALARIOS_MIDE",
+    "RUMBO_PAIS_MIDE",
+    "VOTO_MIEDO_MILEI_VS_PERONISMO_MIDE"
   ],
   "_nota_excepciones": "Un ID entra acá cuando el token que parece consultora o territorio es en realidad parte de la pregunta: el nombre propio de un índice (ICC_CIF, ICG_DITELLA, IPC_INDEC), una jurisdicción que distingue preguntas distintas de una misma consultora (escenarios de Córdoba, PBA, La Plata), o un organismo que es el objeto de la pregunta y no quien la hace (credibilidad del INDEC).",
   "_nota_territorio": "Los sufijos territoriales NO se quitan automáticamente. A veces son redundantes con la columna jurisdiccion y a veces distinguen preguntas distintas: ICC_CIF_CABA, _GBA e _INTERIOR son subíndices regionales del índice, no jurisdicciones. Se resuelven a mano, mirando el informe.",
@@ -377,5 +385,6 @@
   },
   "nota_ids_historicos_18_12": "Se registran en el backlog las grafías originales de QMonitor secundario (ECONO_PAIS_EVAL_*) y sufijos UDESA verificados por lectura N2; normalización técnica, sin escritura en maestros ni declarar nuevas excepciones de pregunta.",
   "nota_ids_lote_19_12": "N2 2729 y 2730: variantes nuevas registradas en backlog, sin renombrar ni declarar equivalencia canónica. Propuesta a Claude: cotejar con 1491/1492 y confirmar identidad de pregunta y categoría.",
-  "nota_ids_lote_22dic": "Zuban Córdoba PBA diciembre, N2 2871–2891: GESTION_PROVINCIAL_NSNC, IMG_KICILLOF_NOCONOCE e IMG_KICILLOF_NSNC, preservados tal como definidos por Claude. Jurisdicción PBA separa la ola de las mediciones nacionales. Sin equivalencias nuevas ni series longitudinales."
+  "nota_ids_lote_22dic": "Zuban Córdoba PBA diciembre, N2 2871–2891: GESTION_PROVINCIAL_NSNC, IMG_KICILLOF_NOCONOCE e IMG_KICILLOF_NSNC, preservados tal como definidos por Claude. Jurisdicción PBA separa la ola de las mediciones nacionales. Sin equivalencias nuevas ni series longitudinales.",
+  "nota_ids_lote_23dic": "Se preservan los identificadores de N2 tal como se leyeron el 23/12, sin escribir en Drive. Estos ocho IDs distinguen formulaciones de encuestas puntuales; normalización canónica pendiente en la base maestra. No habilitan encadenamiento entre instrumentos."
 }
