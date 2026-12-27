@@ -31,7 +31,8 @@ const withGap=api.monthly([icg[0],icg[2]],r=>r.fecha);assert.equal(withGap[1].ro
 const html=fs.readFileSync('index.html','utf8');
 assert.equal((html.match(/class="panel(?: active)?" id="tab-/g)||[]).length,9);
 assert.equal((html.match(/class="back-top-ar"/g)||[]).length,9);
-assert(html.indexOf('id="presidenciaHistorica"')>html.indexOf('data-fin="indicadores"'));
+assert(html.indexOf('id="indicadoresConfianza"') < html.indexOf('id="resultadoFiscal"'));
+assert(html.indexOf('id="resultadoFiscal"') < html.indexOf('id="presidenciaHistorica"'));
 for(const id of ['elec2027Refresh','icgApiRefresh','fiscalApiRefresh']){
  const match=html.match(new RegExp('<button[^>]+id="'+id+'"[^>]*>'));
  assert(match&&match[0].includes('api-refresh'),id);

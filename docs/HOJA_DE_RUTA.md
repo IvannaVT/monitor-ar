@@ -71,3 +71,10 @@ Implementación circunscrita a las altas/acreditaciones de la transferencia Clau
 ### Eje 2027 — decisión Ivanna 19/12/2026
 - [x] Composición, renovación por bloque y territorio; conexión API independiente y corte base local contrastado.
 - [ ] Validar visualmente en el próximo Deploy Preview consolidado, verificar CORS desde Netlify, integrar cronograma y resultados oficiales cuando estén disponibles; evaluar histórico compartido de cambios sin despliegues automáticos.
+
+### Candidato incremental 27/12/2026
+- [x] Relectura de las filas del cierre Claude (N1 527/N2 3133) y control íntegro de identidades/estados.
+- [x] Integración reproducible de lecturas puntuales y continuidad acreditada de imagen Zentrix; sin series nuevas ni pares nuevos.
+- [x] Implementación de UX consolidada: orden de indicadores, compacidad, navegación y notas SL.
+- [x] Consulta ICG en vivo: 301 registros y noviembre validado; parser de mandatos correcto.
+- [ ] Confirmar preview final y publicación; solo tras aprobación expresa.

@@ -883,6 +883,11 @@ def construir():
                             'nivel_confianza': ficha['nivel_confianza'], 'fecha_publicacion': ficha['fecha_publicacion'],
                             'comparabilidad': 'BAJA · primera ola · sin variaciones', 'fuente': ficha['link'],
                             'fila_n1': int(ficha['fila']), 'grupos': grupos}
+    lote27 = cfg.get('lote_puntual_27dic')
+    if lote27:
+        from lote_puntual_27dic import construir as construir_lote27
+        D['LOTE_27DIC'], trazas27 = construir_lote27(lote27, BASES, estado_n2, cargar_identidades(), etiqueta_mes, num)
+        traza.extend(trazas27)
     D['META'] = {'corte': cfg['corte'], 'generado_por': 'scripts/build_radar_data.py',
                  'entradas': ['data/bases/radar_historico_publicado_b43fcb8.json', 'data/bases/nivel2_extracto_radar.tsv',
                               'data/bases/base_maestra_extracto_oct_nov.tsv', 'data/bases/base_maestra_resultados_clave.tsv', 'data/bases/radar_fuentes_complementarias.tsv',
@@ -891,6 +896,8 @@ def construir():
                  'nuevos': sum(t['estado'] == 'nuevo' for t in traza), 'corregidos': sum(t['estado'] == 'corregido' for t in traza),
                  'retirados': sum(t['estado'] == 'retirado' for t in traza), 'puntuales': sum(t['estado'] == 'puntual' for t in traza), 'en_series_de_evolucion': sum(t['estado'] == 'serie de evolución' for t in traza),
                  'fuente_secundaria': sorted({t['secundaria'] for t in traza if t.get('secundaria')})}
+    if lote27:
+        D['META']['entradas'].extend(['data/bases/' + lote27['extracto'], 'data/bases/' + lote27['fichas']])
     if pba:
         D['META']['entradas'].extend(['data/bases/' + pba['extracto'], 'data/bases/' + pba['fichas']])
     filas_pares = pares.cargar(BASES / 'nivel2_extracto_pares.tsv', estado_n2)

@@ -16,14 +16,29 @@ class RadarDataTests(unittest.TestCase):
         r = subprocess.run([sys.executable, 'scripts/build_radar_data.py', '--check'], cwd=ROOT)
         self.assertEqual(r.returncode, 0, 'radar_data.json no coincide con lo que generan las bases')
 
+    def test_cierre_27dic_puntual(self):
+        grupos = self.D['LOTE_27DIC']
+        items = [i for g in grupos for i in g['items']]
+        self.assertEqual(sorted(i['fila'] for i in items), list(range(3003,3134)))
+        self.assertEqual(len({i['id_registro'] for i in items}), 131)
+        self.assertEqual({g['tab'] for g in grupos}, {'imagen','voto','agenda','indicadores'})
+        v = {i['fila']: i['valor'] for i in items}
+        self.assertEqual([v[i] for i in [3003,3026,3027,3028,3029,3030,3031,3032,3033,3034]], [28.8,-26.7,37,60,41,58,36.3,53.2,36.9,55.3])
+        self.assertEqual(self.D['IMG']['Zentrix']['pos'][self.D['MI'].index('Nov-26')],36.9)
+        self.assertEqual(self.D['IMG']['Zentrix']['neg'][self.D['MI'].index('Nov-26')],55.3)
+        self.assertIsNone(self.D['GESTION']['Zentrix']['aprob'][self.D['MG'].index('Nov-26')])
+        self.assertEqual(len([t for t in self.T if t['ruta'].startswith('LOTE_27DIC.')]),131)
+        self.assertFalse(any(g['fila_n1']==527 for g in grupos))
+        self.assertEqual(self.D['ICG'][self.D['MESI'].index('Nov-26')],2.04)
+
     def test_corte_22dic_pba_aislado(self):
         p = self.D['PBA_PUNTUAL']
-        self.assertEqual(self.D['META']['corte']['fecha'], '2026-12-23')
+        self.assertEqual(self.D['META']['corte']['fecha'], '2026-12-27')
         self.assertEqual((p['jurisdiccion'], p['mes'], p['fila_n1']), ('PBA', 'Dic-26', 517))
         items = [item for g in p['grupos'] for item in g['items']]
         self.assertEqual(sorted(i['fila'] for i in items), list(range(2871, 2892)))
         self.assertEqual(len({i['id_registro'] for i in items}), 21)
-        self.assertEqual(self.D['META']['puntuales'], 21)
+        self.assertEqual(self.D['META']['puntuales'], 21 + 131)
         voto = next(g for g in p['grupos'] if g['tipo']=='voto')
         self.assertAlmostEqual(sum(i['valor'] for i in voto['items']), 100.0)
         self.assertEqual([i['valor'] for i in voto['items']], [43,29.6,7.2,3.3,3.1,1.7,12.1])
