@@ -1,11 +1,11 @@
 {
   "_descripcion": "Especificación de qué fila de las bases alimenta cada celda del Radar. No contiene valores: build_radar_data.py los lee de data/bases/*.tsv (extractos de base_maestra_2026 y nivel2_indicadores). Las filas son números de fila de Google Sheets.",
   "corte": {
-    "fecha": "2026-12-23",
+    "fecha": "2026-12-27",
     "mes_parcial": "Dic-26",
-    "etiqueta": "Actualizado al 23 de diciembre de 2026 · corte al 23/12/2026",
+    "etiqueta": "Actualizado al 27 de diciembre de 2026 · corte al 27/12/2026",
     "base_publicada": "b43fcb8 (index.html publicado en ivannavt.github.io/monitor-ar)",
-    "alcance": "Cotejo de N1 (521 filas) y N2 (3002 filas) al 23/12; candidato de revisión, con altas y correcciones verificadas."
+    "alcance": "Cotejo de N1 hasta fila 527 y N2 hasta fila 3133; lote 27/12 y correcciones UX."
   },
   "extender_ejes_diciembre": {
     "MI": {
@@ -2990,6 +2990,20 @@
       "fila": 3000,
       "url_fuente": "https://drive.google.com/file/d/1cenfcVr_wGlD1vnwVL1lGzOPEx2rB9VZ/view",
       "nota": "Fuente primaria UTDT-CIF diciembre, consultada 23/12/2026; N1 521, comparabilidad ALTA."
+    },
+    {
+      "modulo": "Imagen Milei",
+      "ruta": "IMG.Zentrix.pos",
+      "eje": "MI",
+      "fila": 3033,
+      "nota": "Continuación de serie existente: mes nominal noviembre; comparabilidad MEDIA, mismas categorías y universo de octubre acreditados."
+    },
+    {
+      "modulo": "Imagen Milei",
+      "ruta": "IMG.Zentrix.neg",
+      "eje": "MI",
+      "fila": 3034,
+      "nota": "Continuación de serie existente: mes nominal noviembre; comparabilidad MEDIA, mismas categorías y universo de octubre acreditados."
     }
   ],
   "retiros": [
@@ -9426,6 +9440,297 @@
           2883,
           2884
         ]
+      }
+    ]
+  },
+  "lote_puntual_27dic": {
+    "extracto": "nivel2_lote_2026-12-27.tsv",
+    "fichas": "base_maestra_lote_2026-12-27.tsv",
+    "grupos": [
+      {
+        "tab": "imagen",
+        "titulo": "CB Global Data · diferencial municipal GBA",
+        "filas": [
+          3003,
+          3004,
+          3005,
+          3006,
+          3007,
+          3008,
+          3009,
+          3010,
+          3011,
+          3012,
+          3013,
+          3014,
+          3015,
+          3016,
+          3017,
+          3018,
+          3019,
+          3020,
+          3021,
+          3022,
+          3023,
+          3024,
+          3025,
+          3026
+        ],
+        "nota": "Diferencial publicado (imagen positiva menos negativa, en pp); municipios separados, no es imagen nacional ni ranking propio."
+      },
+      {
+        "tab": "imagen",
+        "titulo": "D’Alessio · imagen Milei",
+        "filas": [
+          3027,
+          3028
+        ],
+        "nota": "Lectura puntual; continuidad pendiente de control longitudinal."
+      },
+      {
+        "tab": "imagen",
+        "titulo": "D’Alessio · evaluación de gestión nacional",
+        "filas": [
+          3029,
+          3030
+        ],
+        "nota": "Valoración positiva/negativa, no aprobación. Lectura puntual."
+      },
+      {
+        "tab": "imagen",
+        "titulo": "Zentrix · aprobación de la gestión",
+        "filas": [
+          3031,
+          3032
+        ],
+        "nota": "Octubre conserva ID de aprobación distinto; no unificar ni encadenar."
+      },
+      {
+        "tab": "imagen",
+        "titulo": "Zentrix · imagen Milei",
+        "filas": [
+          3033,
+          3034
+        ],
+        "nota": "Lectura puntual de noviembre, también en la serie de imagen existente."
+      },
+      {
+        "tab": "imagen",
+        "titulo": "Doxa Data · gestión nacional en Santa Fe",
+        "filas": [
+          3035,
+          3036
+        ],
+        "nota": "Universo provincial; no integra series nacionales."
+      },
+      {
+        "tab": "imagen",
+        "titulo": "Doxa Data · gestión provincial Pullaro",
+        "filas": [
+          3037,
+          3038
+        ],
+        "nota": "Universo provincial; no integra series nacionales."
+      },
+      {
+        "tab": "voto",
+        "titulo": "Doxa Data · voto presidencial en Santa Fe",
+        "filas": [
+          3039,
+          3040,
+          3041,
+          3042,
+          3043,
+          3044,
+          3045,
+          3046,
+          3047
+        ],
+        "nota": "Escenario provincial; no extrapolar al país."
+      },
+      {
+        "tab": "voto",
+        "titulo": "Siri & Ortega · presidente, Gran Mendoza",
+        "filas": [
+          3048,
+          3049
+        ],
+        "nota": "Escenario local; sin variación contra octubre."
+      },
+      {
+        "tab": "voto",
+        "titulo": "Siri & Ortega · gobernador, Gran Mendoza",
+        "filas": [
+          3050,
+          3051,
+          3052,
+          3053
+        ],
+        "nota": "Escenario local; sin variación contra octubre."
+      },
+      {
+        "tab": "agenda",
+        "titulo": "Zentrix · preocupaciones",
+        "filas": [
+          3054,
+          3055,
+          3056,
+          3057,
+          3058,
+          3059,
+          3060,
+          3061,
+          3062,
+          3063
+        ],
+        "nota": "Respuesta múltiple, suma publicada 291,3%; no equivale a reparto del total."
+      },
+      {
+        "tab": "voto",
+        "titulo": "Zentrix · potencial de voto",
+        "filas": [
+          3064,
+          3065,
+          3066,
+          3067,
+          3068,
+          3069,
+          3070,
+          3071,
+          3072,
+          3073,
+          3074,
+          3075,
+          3076,
+          3077,
+          3078,
+          3079
+        ],
+        "nota": "Categorías publicadas; no sumar un techo ni equiparar con intención de voto."
+      },
+      {
+        "tab": "voto",
+        "titulo": "Zentrix · cuatro balotajes hipotéticos",
+        "filas": [
+          3080,
+          3081,
+          3082,
+          3083,
+          3084,
+          3085,
+          3086,
+          3087
+        ],
+        "nota": "Porcentajes sobre el total de la muestra, no proyección sobre votos válidos; escenarios independientes."
+      },
+      {
+        "tab": "voto",
+        "titulo": "Zentrix · preocupación por 2027",
+        "filas": [
+          3088,
+          3089,
+          3090,
+          3091
+        ],
+        "nota": "Preocupación, no intención de voto."
+      },
+      {
+        "tab": "indicadores",
+        "titulo": "Zentrix · economía personal",
+        "filas": [
+          3092,
+          3093,
+          3094,
+          3095,
+          3096
+        ],
+        "nota": ""
+      },
+      {
+        "tab": "indicadores",
+        "titulo": "Zentrix · situación económica del país",
+        "filas": [
+          3097,
+          3098,
+          3099,
+          3100,
+          3101
+        ],
+        "nota": ""
+      },
+      {
+        "tab": "indicadores",
+        "titulo": "Zentrix · credibilidad del INDEC",
+        "filas": [
+          3102,
+          3103,
+          3104
+        ],
+        "nota": "Suma 99,9%; no completar."
+      },
+      {
+        "tab": "indicadores",
+        "titulo": "Zentrix · salario frente a inflación",
+        "filas": [
+          3105,
+          3106,
+          3107
+        ],
+        "nota": ""
+      },
+      {
+        "tab": "indicadores",
+        "titulo": "Zentrix · fecha del mes hasta la que llegan los ingresos",
+        "filas": [
+          3108,
+          3109,
+          3110,
+          3111,
+          3112,
+          3113,
+          3114,
+          3115
+        ],
+        "nota": ""
+      },
+      {
+        "tab": "indicadores",
+        "titulo": "Zentrix · endeudamiento últimos seis meses",
+        "filas": [
+          3116,
+          3117,
+          3118
+        ],
+        "nota": ""
+      },
+      {
+        "tab": "indicadores",
+        "titulo": "Zentrix · destino de la deuda",
+        "filas": [
+          3119,
+          3120,
+          3121,
+          3122,
+          3123
+        ],
+        "nota": "Base: quienes tomaron deuda; tamaño de esa base no informado."
+      },
+      {
+        "tab": "imagen",
+        "titulo": "Zentrix · imagen de otros dirigentes",
+        "filas": [
+          3124,
+          3125,
+          3126,
+          3127,
+          3128,
+          3129,
+          3130,
+          3131,
+          3132,
+          3133
+        ],
+        "nota": "Kicillof octubre conserva 39,5%; Bregman no se completa. No habilitar series longitudinales nuevas."
       }
     ]
   }
