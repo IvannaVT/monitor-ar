@@ -31,7 +31,11 @@ const withGap=api.monthly([icg[0],icg[2]],r=>r.fecha);assert.equal(withGap[1].ro
 const html=fs.readFileSync('index.html','utf8');
 assert.equal((html.match(/class="panel(?: active)?" id="tab-/g)||[]).length,9);
 assert.equal((html.match(/class="back-top-ar"/g)||[]).length,9);
-assert(html.indexOf('id="indicadoresConfianza"') < html.indexOf('id="resultadoFiscal"'));
+assert(html.indexOf('id="indicadoresConfianza"') < html.indexOf('id="indicadoresEconomia"'));
+assert(html.indexOf('id="indicadoresEconomia"') < html.indexOf('data-evolc="indicadores"'));
+assert(html.indexOf('id="fuentes-indicadores"') < html.indexOf('id="resultadoFiscal"'));
+assert(html.indexOf('id="imagenAntecedentes"') < html.indexOf('id="lote27-imagen"'));
+assert(html.indexOf('id="lote27-imagen"') < html.indexOf('id="tab-sl"'));
 assert(html.indexOf('id="resultadoFiscal"') < html.indexOf('id="presidenciaHistorica"'));
 for(const id of ['elec2027Refresh','icgApiRefresh','fiscalApiRefresh']){
  const match=html.match(new RegExp('<button[^>]+id="'+id+'"[^>]*>'));
@@ -49,3 +53,22 @@ const leg=fs.readFileSync('monitor_leg.html','utf8');
 assert(leg.includes('class="theme-btn"')&&leg.includes('◐</button>'));
 assert(!leg.includes('data-theme-choice='));
 console.log('Controles API ICG/fiscal y navegación: OK');
+// Mosaicos de economía de diciembre y de otros dirigentes: datos reales del JSON y orden.
+const vm=require('node:vm');
+const radar=require('../data/radar_data.json');
+let out='';
+const ctx={esc:x=>String(x??''),fmt:(v,u='')=>Number(v).toLocaleString('es-AR',{maximumFractionDigits:2})+(u==='%'?'%':''),box:{insertAdjacentHTML:(_,s)=>{out+=s}},data:radar};
+vm.createContext(ctx);
+vm.runInContext(html.slice(html.indexOf('const ECON_DIC_TITULOS'),html.indexOf('function renderEvolCharts(tab)'))+
+  "\nrenderEconomiaDiciembre(box,data.EVOL.indicadores.filter(g=>ECON_DIC_TITULOS.has(g.titulo)));",ctx);
+assert.equal((out.match(/class="chart-wrap"/g)||[]).length,4);
+assert.equal((out.match(/class="dirigentes-tarjeta"/g)||[]).length,14);
+for(const v of ['56,2%','45,3%','47,2%','49,1%']) assert(out.includes(v),v);
+assert(out.includes('indicadoresEconomiaDiciembre')&&out.includes('Informe original'));
+out='';
+vm.runInContext(html.slice(html.indexOf('function renderDirigentesMosaico'),html.indexOf('// Barras de porcentaje sin normalización'))+
+  "\nconst g=data.EVOL.imagen.find(g=>g.titulo==='Imagen de otros dirigentes · series por consultora');renderDirigentesMosaico(box,g.meses,g.filas);",ctx);
+assert(out.indexOf('diciembre de 2026')<out.indexOf('noviembre de 2026'));
+assert.equal((out.match(/class="dirigentes-pulso-par"/g)||[]).length,5);
+for(const v of ['45,7%','51,8%','40,8%','52,3%','38,6%','55,9%','38,1%','56,3%','27,2%','67,8%']) assert(out.includes(v),v);
+assert(out.includes('no se calcula variación.'));

@@ -4568,6 +4568,186 @@
           "fuentes_complementarias": []
         },
         {
+          "campo": "Pulso Research · Cristina Fernández de Kirchner · positiva",
+          "mes": "",
+          "composicion": "serie propia",
+          "n": 1,
+          "rango_valido": false,
+          "direccion": "serie intra-consultora",
+          "consultoras": {},
+          "min": null,
+          "max": null,
+          "titulo": "Imagen de otros dirigentes · series por consultora",
+          "evidencia": "MEDIA",
+          "nota": "Dic-26 · lectura puntual; wording de noviembre no verificado. Sin variación longitudinal.",
+          "filas": [
+            2543
+          ],
+          "fuentes_complementarias": []
+        },
+        {
+          "campo": "Pulso Research · Cristina Fernández de Kirchner · negativa",
+          "mes": "",
+          "composicion": "serie propia",
+          "n": 1,
+          "rango_valido": false,
+          "direccion": "serie intra-consultora",
+          "consultoras": {},
+          "min": null,
+          "max": null,
+          "titulo": "Imagen de otros dirigentes · series por consultora",
+          "evidencia": "MEDIA",
+          "nota": "Dic-26 · lectura puntual; wording de noviembre no verificado. Sin variación longitudinal.",
+          "filas": [
+            2544
+          ],
+          "fuentes_complementarias": []
+        },
+        {
+          "campo": "Pulso Research · Axel Kicillof · positiva",
+          "mes": "",
+          "composicion": "serie propia",
+          "n": 1,
+          "rango_valido": false,
+          "direccion": "serie intra-consultora",
+          "consultoras": {},
+          "min": null,
+          "max": null,
+          "titulo": "Imagen de otros dirigentes · series por consultora",
+          "evidencia": "MEDIA",
+          "nota": "Dic-26 · lectura puntual; wording de noviembre no verificado. Sin variación longitudinal.",
+          "filas": [
+            2545
+          ],
+          "fuentes_complementarias": []
+        },
+        {
+          "campo": "Pulso Research · Axel Kicillof · negativa",
+          "mes": "",
+          "composicion": "serie propia",
+          "n": 1,
+          "rango_valido": false,
+          "direccion": "serie intra-consultora",
+          "consultoras": {},
+          "min": null,
+          "max": null,
+          "titulo": "Imagen de otros dirigentes · series por consultora",
+          "evidencia": "MEDIA",
+          "nota": "Dic-26 · lectura puntual; wording de noviembre no verificado. Sin variación longitudinal.",
+          "filas": [
+            2546
+          ],
+          "fuentes_complementarias": []
+        },
+        {
+          "campo": "Pulso Research · Patricia Bullrich · positiva",
+          "mes": "",
+          "composicion": "serie propia",
+          "n": 1,
+          "rango_valido": false,
+          "direccion": "serie intra-consultora",
+          "consultoras": {},
+          "min": null,
+          "max": null,
+          "titulo": "Imagen de otros dirigentes · series por consultora",
+          "evidencia": "MEDIA",
+          "nota": "Dic-26 · lectura puntual; wording de noviembre no verificado. Sin variación longitudinal.",
+          "filas": [
+            2553
+          ],
+          "fuentes_complementarias": []
+        },
+        {
+          "campo": "Pulso Research · Patricia Bullrich · negativa",
+          "mes": "",
+          "composicion": "serie propia",
+          "n": 1,
+          "rango_valido": false,
+          "direccion": "serie intra-consultora",
+          "consultoras": {},
+          "min": null,
+          "max": null,
+          "titulo": "Imagen de otros dirigentes · series por consultora",
+          "evidencia": "MEDIA",
+          "nota": "Dic-26 · lectura puntual; wording de noviembre no verificado. Sin variación longitudinal.",
+          "filas": [
+            2554
+          ],
+          "fuentes_complementarias": []
+        },
+        {
+          "campo": "Pulso Research · Sergio Massa · positiva",
+          "mes": "",
+          "composicion": "serie propia",
+          "n": 1,
+          "rango_valido": false,
+          "direccion": "serie intra-consultora",
+          "consultoras": {},
+          "min": null,
+          "max": null,
+          "titulo": "Imagen de otros dirigentes · series por consultora",
+          "evidencia": "MEDIA",
+          "nota": "Dic-26 · lectura puntual; wording de noviembre no verificado. Sin variación longitudinal.",
+          "filas": [
+            2555
+          ],
+          "fuentes_complementarias": []
+        },
+        {
+          "campo": "Pulso Research · Sergio Massa · negativa",
+          "mes": "",
+          "composicion": "serie propia",
+          "n": 1,
+          "rango_valido": false,
+          "direccion": "serie intra-consultora",
+          "consultoras": {},
+          "min": null,
+          "max": null,
+          "titulo": "Imagen de otros dirigentes · series por consultora",
+          "evidencia": "MEDIA",
+          "nota": "Dic-26 · lectura puntual; wording de noviembre no verificado. Sin variación longitudinal.",
+          "filas": [
+            2556
+          ],
+          "fuentes_complementarias": []
+        },
+        {
+          "campo": "Pulso Research · Mauricio Macri · positiva",
+          "mes": "",
+          "composicion": "serie propia",
+          "n": 1,
+          "rango_valido": false,
+          "direccion": "serie intra-consultora",
+          "consultoras": {},
+          "min": null,
+          "max": null,
+          "titulo": "Imagen de otros dirigentes · series por consultora",
+          "evidencia": "MEDIA",
+          "nota": "Dic-26 · lectura puntual; wording de noviembre no verificado. Sin variación longitudinal.",
+          "filas": [
+            2557
+          ],
+          "fuentes_complementarias": []
+        },
+        {
+          "campo": "Pulso Research · Mauricio Macri · negativa",
+          "mes": "",
+          "composicion": "serie propia",
+          "n": 1,
+          "rango_valido": false,
+          "direccion": "serie intra-consultora",
+          "consultoras": {},
+          "min": null,
+          "max": null,
+          "titulo": "Imagen de otros dirigentes · series por consultora",
+          "evidencia": "MEDIA",
+          "nota": "Dic-26 · lectura puntual; wording de noviembre no verificado. Sin variación longitudinal.",
+          "filas": [
+            2558
+          ],
+          "fuentes_complementarias": []
+        },
+        {
           "campo": "DC Consultores (inf. nov) · Milei positiva",
           "mes": "",
           "composicion": "serie propia",
@@ -16574,7 +16754,8 @@
         "glosa": "",
         "meses": [
           "Oct-26",
-          "Nov-26"
+          "Nov-26",
+          "Dic-26"
         ],
         "filas": [
           {
@@ -16987,6 +17168,216 @@
             "delta": null,
             "evidencia": "BAJA",
             "nota": "Ficha técnica no informada en el documento."
+          },
+          {
+            "etiqueta": "Pulso Research · Cristina Fernández de Kirchner · positiva",
+            "consultora": "Pulso Research",
+            "celdas": {
+              "Dic-26": {
+                "v": 45.7,
+                "fila": 2543,
+                "base": "nivel2_indicadores",
+                "file_id": "1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-12-01→2026-12-07",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "MEDIA",
+            "nota": "Dic-26 · lectura puntual; wording de noviembre no verificado. Sin variación longitudinal."
+          },
+          {
+            "etiqueta": "Pulso Research · Cristina Fernández de Kirchner · negativa",
+            "consultora": "Pulso Research",
+            "celdas": {
+              "Dic-26": {
+                "v": 51.8,
+                "fila": 2544,
+                "base": "nivel2_indicadores",
+                "file_id": "1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-12-01→2026-12-07",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "MEDIA",
+            "nota": "Dic-26 · lectura puntual; wording de noviembre no verificado. Sin variación longitudinal."
+          },
+          {
+            "etiqueta": "Pulso Research · Axel Kicillof · positiva",
+            "consultora": "Pulso Research",
+            "celdas": {
+              "Dic-26": {
+                "v": 40.8,
+                "fila": 2545,
+                "base": "nivel2_indicadores",
+                "file_id": "1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-12-01→2026-12-07",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "MEDIA",
+            "nota": "Dic-26 · lectura puntual; wording de noviembre no verificado. Sin variación longitudinal."
+          },
+          {
+            "etiqueta": "Pulso Research · Axel Kicillof · negativa",
+            "consultora": "Pulso Research",
+            "celdas": {
+              "Dic-26": {
+                "v": 52.3,
+                "fila": 2546,
+                "base": "nivel2_indicadores",
+                "file_id": "1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-12-01→2026-12-07",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "MEDIA",
+            "nota": "Dic-26 · lectura puntual; wording de noviembre no verificado. Sin variación longitudinal."
+          },
+          {
+            "etiqueta": "Pulso Research · Patricia Bullrich · positiva",
+            "consultora": "Pulso Research",
+            "celdas": {
+              "Dic-26": {
+                "v": 38.6,
+                "fila": 2553,
+                "base": "nivel2_indicadores",
+                "file_id": "1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-12-01→2026-12-07",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "MEDIA",
+            "nota": "Dic-26 · lectura puntual; wording de noviembre no verificado. Sin variación longitudinal."
+          },
+          {
+            "etiqueta": "Pulso Research · Patricia Bullrich · negativa",
+            "consultora": "Pulso Research",
+            "celdas": {
+              "Dic-26": {
+                "v": 55.9,
+                "fila": 2554,
+                "base": "nivel2_indicadores",
+                "file_id": "1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-12-01→2026-12-07",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "MEDIA",
+            "nota": "Dic-26 · lectura puntual; wording de noviembre no verificado. Sin variación longitudinal."
+          },
+          {
+            "etiqueta": "Pulso Research · Sergio Massa · positiva",
+            "consultora": "Pulso Research",
+            "celdas": {
+              "Dic-26": {
+                "v": 38.1,
+                "fila": 2555,
+                "base": "nivel2_indicadores",
+                "file_id": "1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-12-01→2026-12-07",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "MEDIA",
+            "nota": "Dic-26 · lectura puntual; wording de noviembre no verificado. Sin variación longitudinal."
+          },
+          {
+            "etiqueta": "Pulso Research · Sergio Massa · negativa",
+            "consultora": "Pulso Research",
+            "celdas": {
+              "Dic-26": {
+                "v": 56.3,
+                "fila": 2556,
+                "base": "nivel2_indicadores",
+                "file_id": "1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-12-01→2026-12-07",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "MEDIA",
+            "nota": "Dic-26 · lectura puntual; wording de noviembre no verificado. Sin variación longitudinal."
+          },
+          {
+            "etiqueta": "Pulso Research · Mauricio Macri · positiva",
+            "consultora": "Pulso Research",
+            "celdas": {
+              "Dic-26": {
+                "v": 27.2,
+                "fila": 2557,
+                "base": "nivel2_indicadores",
+                "file_id": "1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-12-01→2026-12-07",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "MEDIA",
+            "nota": "Dic-26 · lectura puntual; wording de noviembre no verificado. Sin variación longitudinal."
+          },
+          {
+            "etiqueta": "Pulso Research · Mauricio Macri · negativa",
+            "consultora": "Pulso Research",
+            "celdas": {
+              "Dic-26": {
+                "v": 67.8,
+                "fila": 2558,
+                "base": "nivel2_indicadores",
+                "file_id": "1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O",
+                "clave_fuente": "",
+                "url_fuente": "",
+                "campo": "2026-12-01→2026-12-07",
+                "secundaria": "",
+                "unidad": "%"
+              }
+            },
+            "n": 1,
+            "delta": null,
+            "evidencia": "MEDIA",
+            "nota": "Dic-26 · lectura puntual; wording de noviembre no verificado. Sin variación longitudinal."
           }
         ]
       },
@@ -29108,6 +29499,26 @@
         ],
         "pendiente": []
       },
+      "Dic-26": {
+        "estado": "con datos",
+        "n_fuentes": 1,
+        "fuentes": [
+          "Pulso Research"
+        ],
+        "filas": [
+          "NI:2543",
+          "NI:2544",
+          "NI:2545",
+          "NI:2546",
+          "NI:2553",
+          "NI:2554",
+          "NI:2555",
+          "NI:2556",
+          "NI:2557",
+          "NI:2558"
+        ],
+        "pendiente": []
+      },
       "bases": [
         "nivel2_indicadores"
       ]
@@ -32349,12 +32760,12 @@
       "data/bases/lote_opinion_2026-12-17.tsv",
       "data/bases/base_maestra_lote_2026-12-17.tsv"
     ],
-    "valores_trazados": 1096,
+    "valores_trazados": 1106,
     "nuevos": 375,
     "corregidos": 17,
     "retirados": 2,
     "puntuales": 152,
-    "en_series_de_evolucion": 495,
+    "en_series_de_evolucion": 505,
     "fuente_secundaria": [
       "FUENTE SECUNDARIA · Clarín (excepción ALTA autorizada) · https://www.clarin.com/politica/nueva-encuesta-electoral-consultora-optimista-milei-amplia-ventaja-2027_0_xCuWUsclBg.html",
       "FUENTE SECUNDARIA · Diario Junio · https://www.diariojunio.com.ar/166953_encuesta-como-cambio-la-imagen-de-milei-y-kicillof-entre-noviembre-y-diciembre-de-cara-a-las-elecciones-2027/ · difundido 2026-12-16 · consultado 2026-12-17 · fuente original: Proyección Consultores",

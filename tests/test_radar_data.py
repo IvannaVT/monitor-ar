@@ -31,6 +31,15 @@ class RadarDataTests(unittest.TestCase):
         self.assertFalse(any(g['fila_n1']==527 for g in grupos))
         self.assertEqual(self.D['ICG'][self.D['MESI'].index('Nov-26')],2.04)
 
+    def test_dirigentes_diciembre_pulso_puntual(self):
+        g = next(g for g in self.D['EVOL']['imagen'] if g['titulo']=='Imagen de otros dirigentes · series por consultora')
+        f = [f for f in g['filas'] if f['consultora']=='Pulso Research' and 'Dic-26' in f['celdas']]
+        self.assertEqual(len(f),10)
+        self.assertTrue(all(x['n']==1 and x['delta'] is None and x['evidencia']=='MEDIA' for x in f))
+        c = {x['celdas']['Dic-26']['fila']: x['celdas']['Dic-26']['v'] for x in f}
+        self.assertEqual(c, {2543:45.7,2544:51.8,2545:40.8,2546:52.3,2553:38.6,2554:55.9,2555:38.1,2556:56.3,2557:27.2,2558:67.8})
+        self.assertTrue(all(x['celdas']['Dic-26']['file_id']=='1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O' for x in f))
+
     def test_corte_22dic_pba_aislado(self):
         p = self.D['PBA_PUNTUAL']
         self.assertEqual(self.D['META']['corte']['fecha'], '2026-12-27')

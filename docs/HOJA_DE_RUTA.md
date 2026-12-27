@@ -78,3 +78,9 @@ Implementación circunscrita a las altas/acreditaciones de la transferencia Clau
 - [x] Implementación de UX consolidada: orden de indicadores, compacidad, navegación y notas SL.
 - [x] Consulta ICG en vivo: 301 registros y noviembre validado; parser de mandatos correcto.
 - [ ] Confirmar preview final y publicación; solo tras aprobación expresa.
+
+### UX siguiente al PR #135 · 27/12/2026
+- [x] Reordenar economía y gráficos fiscales/histórico, compactar Explanans y Pulso; llevar las mediciones puntuales de Imagen al final.
+- [x] Recuperar diez observaciones de otros dirigentes en diciembre (Pulso Research) como corte puntual, sin continuidad automática.
+- [x] Pruebas locales de construcción, regeneración y render aislado.
+- [ ] Acumular con siguiente lote, abrir una sola vista previa, comprobar layout real en navegador y publicar solo tras autorización.
