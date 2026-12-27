@@ -5,7 +5,14 @@ const FEEDS = [
   { source: 'Ámbito', topic: 'Política', host: 'ambito.com', url: 'https://www.ambito.com/rss/pages/politica.xml' },
   { source: 'Ámbito', topic: 'Economía', host: 'ambito.com', url: 'https://www.ambito.com/rss/pages/economia.xml' },
   // Canal general oficial, únicamente política y economía (no mercados).
-  { source: 'Ámbito', topic: 'Política/Economía', host: 'ambito.com', url: 'https://www.ambito.com/rss/pages/ultimas-noticias.xml', filterTopic: true }
+  { source: 'Ámbito', topic: 'Política/Economía', host: 'ambito.com', url: 'https://www.ambito.com/rss/pages/ultimas-noticias.xml', filterTopic: true },
+  // Los editores ofrecen explícitamente estos canales para inclusión en sitios web:
+  // https://www.letrap.com.ar/contenidos/rss.html
+  // https://www.losandes.com.ar/contenidos/rss.html
+  { source: 'Letra P', topic: 'Política', host: 'letrap.com.ar', url: 'https://www.letrap.com.ar/rss/pages/politica.xml' },
+  { source: 'Letra P', topic: 'Economía', host: 'letrap.com.ar', url: 'https://www.letrap.com.ar/rss/pages/economia.xml' },
+  { source: 'Los Andes', topic: 'Política', host: 'losandes.com.ar', url: 'https://www.losandes.com.ar/rss/pages/politica.xml' },
+  { source: 'Los Andes', topic: 'Economía', host: 'losandes.com.ar', url: 'https://www.losandes.com.ar/rss/pages/economia.xml' }
 ];
 // Diagnóstico técnico, sin redistribución. No habilitar en FEEDS sin acreditar las condiciones de uso.
 const CANDIDATE_FEEDS = [

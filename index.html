@@ -509,7 +509,7 @@ footer a{color:var(--accent)}
     try{
       const u=new URL(row.url);
       const stamp=Date.parse(row.publishedAt);
-      return row.title&&typeof row.title==='string'&&typeof row.source==='string'&&u.protocol==='https:'&&['clarin.com','www.clarin.com','ambito.com','www.ambito.com'].includes(u.hostname)&&Number.isFinite(stamp)&&Date.now()-stamp<=72*3600000&&stamp<=Date.now()+300000;
+      return row.title&&typeof row.title==='string'&&typeof row.source==='string'&&u.protocol==='https:'&&['clarin.com','www.clarin.com','ambito.com','www.ambito.com','letrap.com.ar','www.letrap.com.ar','losandes.com.ar','www.losandes.com.ar'].includes(u.hostname)&&Number.isFinite(stamp)&&Date.now()-stamp<=72*3600000&&stamp<=Date.now()+300000;
     }catch{return false;}
   }
   function render(payload, cached){
@@ -620,11 +620,13 @@ footer a{color:var(--accent)}
     <button type="button" onclick="irImagen('indicadoresPanorama')">Panorama</button>
     <button type="button" onclick="irImagen('indicadoresInflacion')">Inflación</button>
     <button type="button" onclick="irImagen('indicadoresConfianza')">Confianza</button>
-    <button type="button" onclick="irImagen('resultadoFiscal')">Resultado fiscal</button>
-    <button type="button" onclick="irImagen('presidenciaHistorica')">ICG histórico</button>
     <button type="button" onclick="irImagen('indicadoresEconomia')">Economía percibida</button>
+    <button type="button" onclick="irImagen('indicadoresIPE')">IPE</button>
+    <button type="button" onclick="irImagen('indicadoresEconomiaDiciembre')">Bolsillo y situación económica</button>
     <button type="button" onclick="irImagen('lote27-indicadores')">Nuevas mediciones</button>
     <button type="button" onclick="irImagen('fuentes-indicadores')">Fuentes</button>
+    <button type="button" onclick="irImagen('resultadoFiscal')">Resultado fiscal</button>
+    <button type="button" onclick="irImagen('presidenciaHistorica')">ICG histórico</button>
   </nav>
   <p class="sec" id="indicadoresPanorama" tabindex="-1">Panorama económico · Argentina</p>
   <div class="kpi-grid" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr))">
@@ -666,6 +668,19 @@ footer a{color:var(--accent)}
     <div class="chart-box"><canvas id="chartICG"></canvas></div>
     <p class="source" id="srcICCICG"></p>
   </div>
+  <div class="chart-wrap" id="indicadoresEconomia" tabindex="-1">
+    <div class="chart-head"><div><h3>Cómo se evalúa la economía del país · QMonitor</h3><p id="subEconoPaisQmon">Positiva y negativa · mes de publicación; * excepción temporal · † difusión con reserva</p></div></div>
+    <div class="chart-box med"><canvas id="chartEconoPaisQmon"></canvas></div>
+    <div class="legend" id="legendEconoPaisQmon"></div>
+    <p class="source" id="srcEconoPaisQmon"></p>
+  </div>
+  <div class="evolc-box" data-evolc="indicadores"></div>
+  <div id="lote27-indicadores" tabindex="-1" class="lote27" hidden></div>
+  <details class="det-fin" id="fuentes-indicadores" tabindex="-1" data-fin="indicadores"><summary>Fuentes y origen de los datos · <span class="det-fin-n" data-finn="indicadores"></span></summary>
+    <p class="source" id="fuentesCp">C-P Consultora es una consultora económica; informe propio sobre series oficiales de empleo e ingresos · medición única por serie (sin corte anterior comparable) · miles de puestos · no se promedian ni se comparan entre consultoras. La unidad miles de puestos corresponde a las series de empleo que la declaran; las demás mantienen su unidad original. <a href="https://c-pconsultora.com.ar/" target="_blank" rel="noopener">C-P Consultora ↗</a></p>
+    <div class="upd-box" data-upd="indicadores"></div>
+    <div class="evol-box" data-evol="indicadores"></div>
+  </details>
   <div class="chart-wrap" id="resultadoFiscal">
     <div class="chart-head api-header"><div><h3>Resultado fiscal nacional · base caja</h3><p>Sector Público Nacional No Financiero · desde diciembre 2023 · valores nominales</p></div><button type="button" class="api-refresh" id="fiscalApiRefresh" title="Actualizar resultado fiscal desde datos.gob.ar"><span class="api-icon" aria-hidden="true">↻</span> Actualizar datos</button></div>
     <p class="api-status" id="fiscalApiStatus" role="status" aria-live="polite">Cargando último corte validado…</p>
@@ -680,19 +695,6 @@ footer a{color:var(--accent)}
     <div id="icgMandateLegend" class="api-mandates"></div>
     <p class="source">UTDT vía <a href="https://argentinadatos.com/docs/operations/get-politica-indices-confianza-gobierno" target="_blank" rel="noopener">Serie ICG</a> · <a href="https://argentinadatos.com/docs/operations/get-presidentes" target="_blank" rel="noopener">Mandatos presidenciales</a> · <a href="https://dashboard.argentinadatos.com/gobierno/presidencia" target="_blank" rel="noopener">referencia Presidencia</a>. Complemento histórico separado del radar; no modifica las cifras de las bases. Las bandas asignan meses calendario completos, no fechas de campo; los meses de transición siguen visibles en la serie cronológica y no se alinean. Primer mes completo = 1; sin promedios ni imputaciones. Los tramos consecutivos de Néstor Kirchner de 2003 se representan como una gestión.</p>
   </div>
-  <div class="chart-wrap" id="indicadoresEconomia" tabindex="-1">
-    <div class="chart-head"><div><h3>Cómo se evalúa la economía del país · QMonitor</h3><p id="subEconoPaisQmon">Positiva y negativa · mes de publicación; * excepción temporal · † difusión con reserva</p></div></div>
-    <div class="chart-box med"><canvas id="chartEconoPaisQmon"></canvas></div>
-    <div class="legend" id="legendEconoPaisQmon"></div>
-    <p class="source" id="srcEconoPaisQmon"></p>
-  </div>
-  <div class="evolc-box" data-evolc="indicadores"></div>
-  <div id="lote27-indicadores" tabindex="-1" class="lote27" hidden></div>
-  <details class="det-fin" id="fuentes-indicadores" tabindex="-1" data-fin="indicadores"><summary>Fuentes y origen de los datos · <span class="det-fin-n" data-finn="indicadores"></span></summary>
-    <p class="source" id="fuentesCp">C-P Consultora es una consultora económica; informe propio sobre series oficiales de empleo e ingresos · medición única por serie (sin corte anterior comparable) · miles de puestos · no se promedian ni se comparan entre consultoras. La unidad miles de puestos corresponde a las series de empleo que la declaran; las demás mantienen su unidad original. <a href="https://c-pconsultora.com.ar/" target="_blank" rel="noopener">C-P Consultora ↗</a></p>
-    <div class="upd-box" data-upd="indicadores"></div>
-    <div class="evol-box" data-evol="indicadores"></div>
-  </details>
   <div class="panel-end"><button type="button" class="back-top-ar" onclick="volverArriba()">↑ Volver arriba</button></div>
 </section>
 
@@ -847,8 +849,9 @@ footer a{color:var(--accent)}
     <button type="button" onclick="irImagen('parModulo')">Comparar imagen y gestión</button>
     <button type="button" onclick="irImagen('imagenVariacion')">Variaciones</button>
     <button type="button" onclick="irImagen('imagenHallazgos')">Hallazgos</button>
-    <button type="button" onclick="irImagen('lote27-imagen')">Nuevas mediciones</button>
+    <button type="button" onclick="irImagen('imagenOtrosDirigentes')">Otros dirigentes</button>
     <button type="button" onclick="irImagen('imagenFuentes')">Fuentes</button>
+    <button type="button" onclick="irImagen('lote27-imagen')">Mediciones puntuales</button>
   </nav>
   <div class="imagen-nav" style="align-items:center;margin:0 0 8px">
     <label for="imagenFiltro" style="font-size:12px;font-weight:600">Consultora</label>
@@ -898,7 +901,6 @@ footer a{color:var(--accent)}
   </div>
   <p class="source" style="margin:6px 0 12px">Series disponibles de imagen positiva y negativa, por consultora. No se promedian entre sí ni con la gestión nacional. Giacobbe sep–nov: universo específico no informado en los informes; continuidad de imagen, sin habilitar pares.</p>
   </div>
-  <div id="lote27-imagen" tabindex="-1" class="lote27" hidden></div>
   <!-- ── CRUCE IMAGEN–GESTIÓN ─────────────────── -->
   <details class="det-fin" id="imagenIsasi" tabindex="-1"><summary>Isasi-Burdman · comparación de mayo a septiembre de 2026</summary>
   <div class="info-box" style="margin-bottom:12px">
@@ -1013,13 +1015,14 @@ footer a{color:var(--accent)}
     </div>
   </div>
 
-  <div class="evolc-box" data-evolc="imagen"></div>
+  <div class="evolc-box" id="imagenOtrosDirigentes" tabindex="-1" data-evolc="imagen"></div>
   <details class="det-fin" data-fin="imagen" id="imagenFuentes" tabindex="-1"><summary>Fuentes y origen de los datos · <span class="det-fin-n" data-finn="imagen"></span></summary>
     <div class="upd-box" data-upd="imagen"></div>
     <div class="evol-box" data-evol="imagen"></div>
   </details>
   <button type="button" class="imagen-volver" onclick="irImagen('imagenInicio')">Volver al inicio de Imagen y gestión</button>
   <details class="det-fin" id="imagenAntecedentes"><summary>Antecedentes · mediciones fuera de las series comparables</summary><div id="imagenAntecedentesBody"></div><p class="source">Mediciones de archivo: no alcanzan tres olas consecutivas comparables; no forman rango ni tendencia. La excepción de Zuban Córdoba de diciembre corresponde solamente a gestión. Vozna PBA no integra gestión nacional.</p></details>
+  <div id="lote27-imagen" tabindex="-1" class="lote27" hidden></div>
 <div class="panel-end"><button type="button" class="back-top-ar" onclick="volverArriba()">↑ Volver arriba</button></div>
 </section>
 
@@ -1646,6 +1649,13 @@ footer a{color:var(--accent)}
 .dirigentes-tarjeta { border: 1px solid var(--border); border-radius: 8px; padding: 9px 12px; background: var(--surface); font-size: 12px; }
 .dirigentes-valor { font-family: 'IBM Plex Mono',monospace; font-size: 21px; margin-top: 4px; }
 .dirigentes-valor .evol-pdf { margin-left: 4px; }
+.dirigentes-pulso-par{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:4px}
+.econ-dic-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:6px;align-items:stretch}
+.econ-dic-grid>.chart-wrap{padding:12px}
+.econ-dic-metricas{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin:6px 0}
+.econ-dic-metricas .dirigentes-tarjeta{padding:7px 9px;overflow-wrap:anywhere}
+.econ-dic-metricas .dirigentes-valor{font-size:20px}
+@media(max-width:680px){.econ-dic-grid{grid-template-columns:1fr}}
 /* Hallazgos: valores pareados de una misma ola, escala de barras 0–100%. */
 .hall-pairs{display:grid;gap:10px;margin:12px 0 16px}
 .hall-pair-card{border:1px solid var(--border);border-radius:9px;padding:12px;background:var(--surface);min-width:0}
@@ -2939,7 +2949,9 @@ function renderDirigentesMosaico(box, meses, series) {
   const html = periodos.map(({mes, filas}, i) => {
     const [abreviatura, anio] = mes.split('-');
     const etiqueta = periodoFmt.format(new Date(Date.UTC(2000 + Number(anio), abreviaturas.indexOf(abreviatura), 1)));
-    const tarjetas = filas.map(f => {
+    const pulsoDic = mes==='Dic-26' ? filas.filter(f=>f.consultora==='Pulso Research'&&f.n===1&&f.etiqueta.startsWith('Pulso Research · ')) : [];
+    const otros = filas.filter(f=>!pulsoDic.includes(f));
+    const tarjetas = otros.map(f => {
       const c = f.celdas[mes];
       const origen = (c.base === 'nivel2_indicadores' ? 'N2' : 'N1') + ' fila ' + c.fila;
       const fuente = c.file_id && !c.file_id.startsWith('No aplica')
@@ -2949,11 +2961,14 @@ function renderDirigentesMosaico(box, meses, series) {
         <div class="dirigentes-valor" title="${esc(origen + (c.campo ? ' · campo ' + c.campo : ''))}">${fmt(c.v, c.unidad)}${fuente}</div>
         ${f.nota ? `<div class="evol-nota">${esc(f.nota)}</div>` : ''}</article>`;
     }).join('');
+    const porActor=new Map();
+    for(const f of pulsoDic){const [,actor,categoria]=f.etiqueta.split(' · ');if(!porActor.has(actor))porActor.set(actor,[]);porActor.get(actor).push({categoria,c:f.celdas[mes]});}
+    const pulso=porActor.size?`<p class="source">Pulso Research · nacional · comparabilidad MEDIA · pregunta literal de noviembre no verificada; no se calcula variación.</p><div class="dirigentes-mosaico">${[...porActor].map(([actor,items])=>`<article class="dirigentes-tarjeta"><strong>${esc(actor)}</strong><div class="dirigentes-pulso-par">${items.map(({categoria,c})=>`<div><span class="source">${esc(categoria)}</span><div class="dirigentes-valor" title="N2 fila ${esc(c.fila)}">${esc(fmt(c.v,c.unidad))}</div></div>`).join('')}</div></article>`).join('')}</div><p class="source"><a href="https://drive.google.com/file/d/${esc(pulsoDic[0].celdas[mes].file_id)}/view" target="_blank" rel="noopener">Informe original ↗</a></p>`:'';
     return `<details class="det-tab dirigentes-mes"${i === 0 ? ' open' : ''}><summary><b>${esc(etiqueta)}</b></summary>
-      <div class="dirigentes-mosaico">${tarjetas}</div></details>`;
+      ${pulso}${tarjetas?`<div class="dirigentes-mosaico">${tarjetas}</div>`:''}</details>`;
   }).join('');
   box.insertAdjacentHTML('beforeend', `<div class="chart-wrap evolc-full"><div class="chart-head"><div>
-    <h3>Imagen de otros dirigentes · evolución</h3><p>Mediciones por mes</p></div></div>${html}</div>`);
+    <h3>Imagen de otros dirigentes · evolución</h3><p>Mediciones por mes · cortes no enlazados cuando la continuidad no está acreditada.</p></div></div>${html}</div>`);
 }
 // Barras de porcentaje sin normalización por suma ni por máximo de la tarjeta.
 function votoEscala(){
@@ -3090,12 +3105,38 @@ function renderVotoSecciones(){
   }
 }
 
+const ECON_DIC_TITULOS = new Map([
+  ['Explanans · impacto de las medidas en el bolsillo','Impacto percibido de las medidas en el bolsillo'],
+  ['Pulso Research · situación económica diciembre','Situación económica del país'],
+  ['Pulso Research · ajuste diciembre','Impacto del ajuste fiscal'],
+  ['Pulso Research · responsabilidad económica diciembre','Responsabilidad de los problemas económicos']
+]);
+function renderEconomiaDiciembre(box, grupos){
+  const tarjetas=grupos.map(g=>{
+    const mes='Dic-26', filas=g.filas.filter(f=>f.celdas[mes]?.v!=null);
+    const enlaces=[...new Set(filas.map(f=>{const c=f.celdas[mes];return c.url_fuente||(c.file_id?'https://drive.google.com/file/d/'+c.file_id+'/view':'');}).filter(Boolean))];
+    const metricas=filas.map(f=>{
+      const c=f.celdas[mes], etiqueta=f.etiqueta.replace(/^Explanans · /,'');
+      return '<div class="dirigentes-tarjeta"><strong>'+esc(etiqueta)+'</strong><div class="dirigentes-valor" title="N2 fila '+esc(c.fila)+'">'+esc(fmt(c.v,c.unidad))+'</div></div>';
+    }).join('');
+    return '<article class="chart-wrap"><div class="chart-head"><div><h3>'+esc(ECON_DIC_TITULOS.get(g.titulo))+'</h3><p>'+esc(filas[0]?.consultora||'')+' · diciembre 2026</p></div></div><div class="dirigentes-mosaico econ-dic-metricas">'+metricas+'</div><p class="source">'+enlaces.map(u=>'<a href="'+esc(u)+'" target="_blank" rel="noopener">Informe original ↗</a>').join(' · ')+'</p></article>';
+  }).join('');
+  box.insertAdjacentHTML('beforeend','<div class="evolc-full" id="indicadoresEconomiaDiciembre" tabindex="-1"><h2 class="sec">Economía percibida · diciembre 2026</h2><div class="mosaic econ-dic-grid">'+tarjetas+'</div><p class="source">Encuestas nacionales · porcentaje de personas encuestadas. Cada tarjeta conserva su pregunta y categorías; cortes puntuales, no se promedian ni se calculan variaciones sin comparabilidad.</p></div>');
+}
 function renderEvolCharts(tab){
   const box=document.querySelector(`[data-evolc="${tab}"]`);if(!box)return;
   const pal=['var(--c1)','var(--c2)','var(--c3)','var(--c4)','var(--c5)','var(--c6)','var(--c7)','var(--c8)','var(--c9)'];
   // Las series económicas de C-P quedan en Fuentes y nota metodológica.
-  const grupos=(EVOL[tab]||[]);
+  const original=(EVOL[tab]||[]);
+  // Mantener las series económicas primero, seguidas del IPE y del mosaico mensual.
+  const prioridad=g=>g.titulo==='Economía percibida · series por consultora'?0:g.titulo.startsWith('Índice de Perspectiva Económica (IPE)')?1:ECON_DIC_TITULOS.has(g.titulo)?2:3;
+  const grupos=tab==='indicadores'?[...original].sort((a,b)=>prioridad(a)-prioridad(b)):original;
+  let mosaicoEconomia=false;
   grupos.filter(g=>!g.titulo.includes(' · C-P Consultora · ')).forEach((g,gi)=>{
+    if(tab==='indicadores'&&ECON_DIC_TITULOS.has(g.titulo)){
+      if(!mosaicoEconomia){renderEconomiaDiciembre(box,grupos.filter(x=>ECON_DIC_TITULOS.has(x.titulo)));mosaicoEconomia=true;}
+      return;
+    }
     const dirigentes = g.modulo === 'Imagen otros dirigentes';
     const conDatos = f => g.meses.filter(m => f.celdas[m]?.v != null).length;
     const ser = dirigentes ? g.filas.filter(f => conDatos(f) >= 3) : g.filas.filter(f => f.n > 1);
@@ -3137,7 +3178,7 @@ function renderEvolCharts(tab){
     const textoEvol=esc(meses[0])+' → '+esc(meses[meses.length-1])+' · una línea por consultora e indicador · no se promedian · clic en leyenda para filtrar'+(g.nota?' · '+esc(g.nota):'');
     const sueltas=g.filas.filter(f=>f.n===1&&g.meses.some(m=>f.celdas[m]));
     const id=`evolc_${tab}_${gi}`;
-    box.insertAdjacentHTML('beforeend',`<div class="chart-wrap evolc-full"><div class="chart-head"><div><h3>${esc(g.titulo.split(' · ')[0])} · evolución</h3>${qmonitorBalotaje?'':`<p>${textoEvol}</p>`}</div></div>
+    box.insertAdjacentHTML('beforeend',`<div class="chart-wrap evolc-full"${tab==='indicadores'&&g.titulo.startsWith('Índice de Perspectiva Económica (IPE)')?' id="indicadoresIPE" tabindex="-1"':''}><div class="chart-head"><div><h3>${esc(g.titulo.split(' · ')[0])} · evolución</h3>${qmonitorBalotaje?'':`<p>${textoEvol}</p>`}</div></div>
       <div class="chart-box"><canvas id="${id}"></canvas></div><div class="legend" id="${id}_lg"></div>
       ${qmonitorBalotaje?`<details class="det-txt"><summary>Ver notas de evolución de QMonitor</summary><p class="source" style="margin:4px 0">${textoEvol}</p></details>`:''}
       ${['Economía percibida · series por consultora','Expectativas · series por consultora','Agenda pública · problema principal por consultora','Intención de voto · series por consultora (no se promedian entre consultoras)'].includes(g.titulo)?`<details class="det-txt"><summary>Ver fuentes y notas del gráfico</summary><p class="source" style="margin:4px 0">${esc(ser.map(f=>f.etiqueta+(f.nota?' ('+f.nota+')':'')).join(' · '))}${sueltas.length?' — con una sola medición, fuera del gráfico: '+esc(sueltas.slice(0,4).map(f=>f.etiqueta+' ('+Object.keys(f.celdas).join(', ').toLowerCase()+')').join(' · '))+(sueltas.length>4?' y '+(sueltas.length-4)+' más':''):''}</p></details>`:`<p class="source">${esc(ser.map(f=>f.etiqueta+(f.nota?' ('+f.nota+')':'')).join(' · '))}${sueltas.length?' — con una sola medición, fuera del gráfico: '+esc(sueltas.slice(0,4).map(f=>f.etiqueta+' ('+Object.keys(f.celdas).join(', ').toLowerCase()+')').join(' · '))+(sueltas.length>4?' y '+(sueltas.length-4)+' más':''):''}</p>`}</div>`);

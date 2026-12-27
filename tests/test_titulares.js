@@ -20,11 +20,11 @@ const xml='<rss version="2.0"><channel>'+good+
   assert.equal(merge([...rows,{...rows[0],url:rows[0].url+'?utm_source=test'}]).length,1);
   assert.equal(merge([...rows,{...rows[0],url:'https://clarin.com/otra',title:'UNO y dos'.replace('y','&')}]).length,1);
   const partial=await collect(async url=>{
-    if(url.includes('ambito.com'))throw Error('offline');
+    if(!url.includes('clarin.com'))throw Error('offline');
     return {ok:true,text:async()=>xml};
   },now);
-  assert.equal(partial.feedsOk,2);assert.equal(partial.feedsTotal,5);assert.equal(partial.items.length,1);
-  assert.equal(partial.channels.filter(c=>c.status==='error').length,3);
+  assert.equal(partial.feedsOk,2);assert.equal(partial.feedsTotal,9);assert.equal(partial.items.length,1);
+  assert.equal(partial.channels.filter(c=>c.status==='error').length,7);
   const general={source:'Ámbito',topic:'Política/Economía',host:'ambito.com',filterTopic:true};
   const day='Mon, 21 Dec 2026 14:00:00 -0300';
   const generalXml='<rss><channel>'+item('Política','https://www.ambito.com/politica/nota-n1',day)+item('Economía','https://www.ambito.com/economia/nota-n2',day)+item('Mercados','https://www.ambito.com/finanzas/nota-n3',day)+'</channel></rss>';
@@ -34,16 +34,20 @@ const xml='<rss version="2.0"><channel>'+good+
     calls.push(url);
     if(url.includes('ambito.com/rss/pages/ultimas-noticias.xml')) return {ok:true,text:async()=>generalXml};
     if(url.includes('infobae.com'))return {ok:true,text:async()=>'<rss><channel>'+item('NO REDISTRIBUIR','https://www.infobae.com/politica/nota',day)+'</channel></rss>'};
+    if(url.includes('letrap.com.ar'))return {ok:true,text:async()=>'<rss><channel>'+item('Nota Letra P','https://www.letrap.com.ar/politica/nota',day)+'</channel></rss>'};
+    if(url.includes('losandes.com.ar'))return {ok:true,text:async()=>'<rss><channel>'+item('Nota Los Andes','https://www.losandes.com.ar/economia/nota',day)+'</channel></rss>'};
     if(url.includes('clarin.com'))return {ok:true,text:async()=>xml};
     return {ok:false,status:403};
   };
   const live=await collect(simulated,now);
-  assert.equal(calls.length,5);
-  assert.equal(live.items.length,3);
+  assert.equal(calls.length,9);
+  assert.equal(live.items.length,5);
   assert.ok(live.items.some(r=>r.source==='Ámbito'));
+  assert.ok(live.items.some(r=>r.source==='Letra P'));
+  assert.ok(live.items.some(r=>r.source==='Los Andes'));
   assert.ok(!calls.some(u=>u.includes('infobae.com')));
   const info=await diagnose(simulated,now);
-  assert.equal(info.channels.length,11);
+  assert.equal(info.channels.length,15);
   assert.equal(info.channels.filter(c=>c.publication==='pending').length,6);
   assert.ok(info.channels.some(c=>c.source==='Infobae'&&c.status==='ok'));
   assert.ok(info.channels.some(c=>c.source==='La Nación'&&c.reason==='HTTP 403'));
@@ -52,5 +56,7 @@ const xml='<rss version="2.0"><channel>'+good+
   assert.equal((await handler({httpMethod:'POST'})).statusCode,405);
   const failed=await collect(async()=>{throw Error('offline')},now);
   assert.equal(failed.feedsOk,0);assert.deepEqual(failed.items,[]);
+  const html=require('node:fs').readFileSync('index.html','utf8');
+  for(const host of ['letrap.com.ar','losandes.com.ar'])assert(html.includes("'www."+host+"'"));
   console.log('Titulares: RSS, fechas, enlaces, deduplicación y errores OK');
 })().catch(e=>{console.error(e);process.exitCode=1});
