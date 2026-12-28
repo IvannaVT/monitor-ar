@@ -20,6 +20,8 @@ python3 scripts/build_caba_data.py --check
 python3 scripts/check_cifras.py
 python3 scripts/check_indicadores.py
 python3 scripts/check_sintaxis.py
+node scripts/build_provincias.js --check
+node tests/test_provincias.js
 python3 -m unittest discover -s tests -p 'test_colisiones_n2.py'
 python3 -m unittest discover -s tests -p 'test_radar_data.py'
 python3 -m unittest discover -s tests -p 'test_*19dic*.py'
@@ -34,6 +36,7 @@ rm -rf _site
 mkdir -p _site/data _site/scripts
 cp index.html monitor_ar.html monitor_leg.html radar_eeuu_2026.html espana_29n.html g20.html 404.html _site/
 cp data/indicadores.json data/radar_data.json data/caba_data.json data/espana_29n.json data/congreso_2027.json data/congreso_2027_mapa.json data/indicadores_api.json _site/data/
+cp data/provincias_data.json _site/data/
 cp scripts/elecciones_2027.js scripts/indicadores_api.js _site/scripts/
 
 python3 scripts/actualizar_indicadores.py --output _site/data/radar_data.json

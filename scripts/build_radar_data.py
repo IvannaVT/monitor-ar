@@ -888,6 +888,10 @@ def construir():
         from lote_puntual_27dic import construir as construir_lote27
         D['LOTE_27DIC'], trazas27 = construir_lote27(lote27, BASES, estado_n2, cargar_identidades(), etiqueta_mes, num)
         traza.extend(trazas27)
+    from icg_puntual_28dic import construir as construir_icg, EXTRACTO as ICG_EXTRACTO
+    D['ICG_DIC'], trazas_icg = construir_icg(BASES / ICG_EXTRACTO, estado_n2,
+        {r['fila']: r for r in cargar_identidades()}, D['ICG'], D['MESI'], cfg['icg_variacion_oficial'], num)
+    traza.extend(trazas_icg)
     D['META'] = {'corte': cfg['corte'], 'generado_por': 'scripts/build_radar_data.py',
                  'entradas': ['data/bases/radar_historico_publicado_b43fcb8.json', 'data/bases/nivel2_extracto_radar.tsv',
                               'data/bases/base_maestra_extracto_oct_nov.tsv', 'data/bases/base_maestra_resultados_clave.tsv', 'data/bases/radar_fuentes_complementarias.tsv',
@@ -898,6 +902,7 @@ def construir():
                  'fuente_secundaria': sorted({t['secundaria'] for t in traza if t.get('secundaria')})}
     if lote27:
         D['META']['entradas'].extend(['data/bases/' + lote27['extracto'], 'data/bases/' + lote27['fichas']])
+    D['META']['entradas'].append('data/bases/' + ICG_EXTRACTO)
     if pba:
         D['META']['entradas'].extend(['data/bases/' + pba['extracto'], 'data/bases/' + pba['fichas']])
     filas_pares = pares.cargar(BASES / 'nivel2_extracto_pares.tsv', estado_n2)
