@@ -1,0 +1,331 @@
+{
+  "equivalencias": {
+    "Almirante Brown (PBA)": {
+      "provincia_canonica": "Buenos Aires",
+      "ambito": "municipio"
+    },
+    "Avellaneda (PBA)": {
+      "provincia_canonica": "Buenos Aires",
+      "ambito": "municipio"
+    },
+    "Berazategui (PBA)": {
+      "provincia_canonica": "Buenos Aires",
+      "ambito": "municipio"
+    },
+    "Buenos Aires": {
+      "provincia_canonica": "Buenos Aires",
+      "ambito": "provincia"
+    },
+    "CABA": {
+      "provincia_canonica": "CABA",
+      "ambito": "provincia"
+    },
+    "Catamarca": {
+      "provincia_canonica": "Catamarca",
+      "ambito": "provincia"
+    },
+    "Chaco": {
+      "provincia_canonica": "Chaco",
+      "ambito": "provincia"
+    },
+    "Chubut": {
+      "provincia_canonica": "Chubut",
+      "ambito": "provincia"
+    },
+    "Ciudad de Santa Fe": {
+      "provincia_canonica": "Santa Fe",
+      "ambito": "municipio"
+    },
+    "Corrientes": {
+      "provincia_canonica": "Corrientes",
+      "ambito": "provincia"
+    },
+    "Córdoba (ciudad)": {
+      "provincia_canonica": "Córdoba",
+      "ambito": "municipio"
+    },
+    "Córdoba": {
+      "provincia_canonica": "Córdoba",
+      "ambito": "provincia"
+    },
+    "Entre Ríos": {
+      "provincia_canonica": "Entre Ríos",
+      "ambito": "provincia"
+    },
+    "Escobar (PBA)": {
+      "provincia_canonica": "Buenos Aires",
+      "ambito": "municipio"
+    },
+    "Esteban Echeverría (PBA)": {
+      "provincia_canonica": "Buenos Aires",
+      "ambito": "municipio"
+    },
+    "Ezeiza (PBA)": {
+      "provincia_canonica": "Buenos Aires",
+      "ambito": "municipio"
+    },
+    "Florencio Varela (PBA)": {
+      "provincia_canonica": "Buenos Aires",
+      "ambito": "municipio"
+    },
+    "Formosa": {
+      "provincia_canonica": "Formosa",
+      "ambito": "provincia"
+    },
+    "Gral. San Martín (PBA)": {
+      "provincia_canonica": "Buenos Aires",
+      "ambito": "municipio"
+    },
+    "Hurlingham (PBA)": {
+      "provincia_canonica": "Buenos Aires",
+      "ambito": "municipio"
+    },
+    "Ituzaingó (PBA)": {
+      "provincia_canonica": "Buenos Aires",
+      "ambito": "municipio"
+    },
+    "José C. Paz (PBA)": {
+      "provincia_canonica": "Buenos Aires",
+      "ambito": "municipio"
+    },
+    "Jujuy": {
+      "provincia_canonica": "Jujuy",
+      "ambito": "provincia"
+    },
+    "La Matanza (PBA)": {
+      "provincia_canonica": "Buenos Aires",
+      "ambito": "municipio"
+    },
+    "La Pampa": {
+      "provincia_canonica": "La Pampa",
+      "ambito": "provincia"
+    },
+    "La Rioja": {
+      "provincia_canonica": "La Rioja",
+      "ambito": "provincia"
+    },
+    "Lanús (PBA)": {
+      "provincia_canonica": "Buenos Aires",
+      "ambito": "municipio"
+    },
+    "Lomas de Zamora (PBA)": {
+      "provincia_canonica": "Buenos Aires",
+      "ambito": "municipio"
+    },
+    "Malvinas Argentinas (PBA)": {
+      "provincia_canonica": "Buenos Aires",
+      "ambito": "municipio"
+    },
+    "Mendoza (Gran Mendoza)": {
+      "provincia_canonica": "Mendoza",
+      "ambito": "aglomerado"
+    },
+    "Mendoza": {
+      "provincia_canonica": "Mendoza",
+      "ambito": "provincia"
+    },
+    "Merlo (PBA)": {
+      "provincia_canonica": "Buenos Aires",
+      "ambito": "municipio"
+    },
+    "Misiones": {
+      "provincia_canonica": "Misiones",
+      "ambito": "provincia"
+    },
+    "Moreno (PBA)": {
+      "provincia_canonica": "Buenos Aires",
+      "ambito": "municipio"
+    },
+    "Morón (PBA)": {
+      "provincia_canonica": "Buenos Aires",
+      "ambito": "municipio"
+    },
+    "Municipio (Córdoba Capital)": {
+      "provincia_canonica": "Córdoba",
+      "ambito": "municipio"
+    },
+    "Municipio (General San Martin, PBA)": {
+      "provincia_canonica": "Buenos Aires",
+      "ambito": "municipio"
+    },
+    "Municipio (La Plata, PBA)": {
+      "provincia_canonica": "Buenos Aires",
+      "ambito": "municipio"
+    },
+    "Municipio (Rosario)": {
+      "provincia_canonica": "Santa Fe",
+      "ambito": "municipio"
+    },
+    "Neuquén": {
+      "provincia_canonica": "Neuquén",
+      "ambito": "provincia"
+    },
+    "Otra provincia (Cordoba)": {
+      "provincia_canonica": "Córdoba",
+      "ambito": "provincia"
+    },
+    "Otra provincia (Córdoba) — electorado de la capital": {
+      "provincia_canonica": "Córdoba",
+      "ambito": "municipio"
+    },
+    "Otra provincia (Córdoba)": {
+      "provincia_canonica": "Córdoba",
+      "ambito": "provincia"
+    },
+    "Otra provincia (Mendoza)": {
+      "provincia_canonica": "Mendoza",
+      "ambito": "provincia"
+    },
+    "Otra provincia (Municipio La Plata)": {
+      "provincia_canonica": "Buenos Aires",
+      "ambito": "municipio"
+    },
+    "Otra provincia (PBA - 24 municipios del Gran Buenos Aires)": {
+      "provincia_canonica": "Buenos Aires",
+      "ambito": "aglomerado"
+    },
+    "Otra provincia (Rio Negro)": {
+      "provincia_canonica": "Río Negro",
+      "ambito": "provincia"
+    },
+    "Otra provincia (Santa Fe)": {
+      "provincia_canonica": "Santa Fe",
+      "ambito": "provincia"
+    },
+    "Otra provincia — Ciudad de Santa Fe": {
+      "provincia_canonica": "Santa Fe",
+      "ambito": "municipio"
+    },
+    "Otra provincia — Rosario (Santa Fe)": {
+      "provincia_canonica": "Santa Fe",
+      "ambito": "municipio"
+    },
+    "PBA (GBA)": {
+      "provincia_canonica": "Buenos Aires",
+      "ambito": "aglomerado"
+    },
+    "PBA": {
+      "provincia_canonica": "Buenos Aires",
+      "ambito": "provincia"
+    },
+    "Pilar (PBA)": {
+      "provincia_canonica": "Buenos Aires",
+      "ambito": "municipio"
+    },
+    "Provincia de Buenos Aires": {
+      "provincia_canonica": "Buenos Aires",
+      "ambito": "provincia"
+    },
+    "Quilmes (PBA)": {
+      "provincia_canonica": "Buenos Aires",
+      "ambito": "municipio"
+    },
+    "Rosario": {
+      "provincia_canonica": "Santa Fe",
+      "ambito": "municipio"
+    },
+    "Río Negro": {
+      "provincia_canonica": "Río Negro",
+      "ambito": "provincia"
+    },
+    "Salta": {
+      "provincia_canonica": "Salta",
+      "ambito": "provincia"
+    },
+    "San Isidro (PBA)": {
+      "provincia_canonica": "Buenos Aires",
+      "ambito": "municipio"
+    },
+    "San Juan": {
+      "provincia_canonica": "San Juan",
+      "ambito": "provincia"
+    },
+    "San Luis": {
+      "provincia_canonica": "San Luis",
+      "ambito": "provincia"
+    },
+    "San Miguel (PBA)": {
+      "provincia_canonica": "Buenos Aires",
+      "ambito": "municipio"
+    },
+    "Santa Cruz": {
+      "provincia_canonica": "Santa Cruz",
+      "ambito": "provincia"
+    },
+    "Santa Fe": {
+      "provincia_canonica": "Santa Fe",
+      "ambito": "provincia"
+    },
+    "Santiago del Estero": {
+      "provincia_canonica": "Santiago del Estero",
+      "ambito": "provincia"
+    },
+    "Tierra del Fuego": {
+      "provincia_canonica": "Tierra del Fuego",
+      "ambito": "provincia"
+    },
+    "Tigre (PBA)": {
+      "provincia_canonica": "Buenos Aires",
+      "ambito": "municipio"
+    },
+    "Tucumán": {
+      "provincia_canonica": "Tucumán",
+      "ambito": "provincia"
+    },
+    "Vicente López (PBA)": {
+      "provincia_canonica": "Buenos Aires",
+      "ambito": "municipio"
+    },
+    "Formosa (Capital)": {
+      "provincia_canonica": "Formosa",
+      "ambito": "municipio"
+    },
+    "Puerto Madryn": {
+      "provincia_canonica": "Chubut",
+      "ambito": "municipio"
+    },
+    "San Fernando del Valle de Catamarca": {
+      "provincia_canonica": "Catamarca",
+      "ambito": "municipio"
+    },
+    "Resistencia": {
+      "provincia_canonica": "Chaco",
+      "ambito": "municipio"
+    },
+    "La Rioja (Capital)": {
+      "provincia_canonica": "La Rioja",
+      "ambito": "municipio"
+    },
+    "La Plata": {
+      "provincia_canonica": "Buenos Aires",
+      "ambito": "municipio"
+    }
+  },
+  "excluir": [
+    "Argentina",
+    "Argentina (en contexto LATAM)",
+    "CABA (apertura territorial de la encuesta nacional)",
+    "GBA",
+    "ICC CABA",
+    "ICC GBA",
+    "ICC INTERIOR",
+    "Interior",
+    "Internacional",
+    "Internacional (Brasil) - anexo, fuera de las jurisdicciones del sistema",
+    "Internacional (LATAM, 18 paises) - con desagregacion propia para Argentina",
+    "Nacional",
+    "Nacional (11 grandes conglomerados urbanos, con desagregacion propia por comuna de CABA)",
+    "Nacional (9 regiones: CABA, GBA 1ra y 3ra, Interior PBA, Centro, Cuyo, NOA, NEA, Patagonia)",
+    "Nacional (Ciudad de Buenos Aires y principales ciudades de las 23 provincias)",
+    "Nacional (a confirmar)",
+    "Nacional (con desagregacion por PBA, CABA, Cordoba, Santa Fe, Mendoza y resto del pais)",
+    "Nacional (con oversampling Córdoba)",
+    "Nacional (relevamiento en barrios populares; el documento no precisa cobertura geografica exacta)",
+    "Nacional / Internacional",
+    "Nacional — electorado de Córdoba Capital",
+    "Otra provincia (Interior)",
+    "Region",
+    "Region (AMBA - barrios populares)"
+  ],
+  "nota": "Equivalencias explícitas; no cambiar el valor original ni inferir jurisdicciones. CABA es distrito de primer nivel. PBA (GBA) se conserva como aglomerado; municipios con PBA explícito se agrupan en Buenos Aires. Se autorizó el 28/12/2026 resolver los seis municipios identificados en N2 filas 1644–1649, sin asignar provincia a etiquetas agregadas o no informadas."
+}

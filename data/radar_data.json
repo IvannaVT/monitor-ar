@@ -85,7 +85,7 @@
     1.94,
     1.95,
     2.04,
-    null
+    1.94
   ],
   "MINFL": [
     "Sep-25",
@@ -3199,17 +3199,17 @@
       "estado": "🟡",
       "ultima": {
         "tipo": "simple",
-        "valor": 2.04,
-        "mes": "Nov-26",
+        "valor": 1.94,
+        "mes": "Dic-26",
         "unidad": " / 5",
         "fuente": "UTDT Escuela de Gobierno"
       },
       "avance": null,
-      "tendencia": "may–nov 2026",
+      "tendencia": "may–dic 2026",
       "cobertura": "fuente única (UTDT) · serie mensual continua",
       "comparabilidad": "ALTA — misma serie, misma metodología (Poliarquía)",
-      "direccion": "Sube en noviembre (+4,1% mensual oficial); sin dirección sostenida en el recorrido.",
-      "nota": "UTDT: 2,04 puntos en noviembre, frente a 1,95 en octubre. Variación oficial +4,1% (calculada sobre valores no redondeados). Un cambio mensual no acredita tendencia."
+      "direccion": "Baja en diciembre (−4,7% mensual oficial); sin dirección sostenida en el recorrido.",
+      "nota": "UTDT: 1,94 puntos en diciembre, frente a 2,04 en noviembre. Variación mensual oficial −4,7% e interanual −21,3%, según el informe. Un cambio mensual no acredita tendencia."
     },
     {
       "bloque": "Nacional",
@@ -10333,14 +10333,14 @@
       }
     },
     "ICG": {
-      "valor": 2.04,
-      "mes": "Nov-26",
-      "anterior": 1.95,
+      "valor": 1.94,
+      "mes": "Dic-26",
+      "anterior": 2.04,
       "var_oficial": {
-        "mes": "Nov-26",
-        "valor": 4.1,
-        "fuente": "UTDT, Escuela de Gobierno · informe mensual del ICG de noviembre de 2026 (2,04 puntos)",
-        "nota": "Variación oficial informada por UTDT (+4,1% vs octubre), calculada con valores sin redondear. El cociente de los índices redondeados de la serie (2,04 / 1,95) da +4,6%: no es equivalente y no se publica como tal."
+        "mes": "Dic-26",
+        "valor": -4.7,
+        "fuente": "UTDT, Escuela de Gobierno · informe mensual del ICG de diciembre de 2026 (N2 3163)",
+        "nota": "Variación mensual oficial informada por UTDT (−4,7% vs noviembre). No se calcula a partir de los índices redondeados."
       },
       "max12": 2.5,
       "min12": 1.94
@@ -10926,10 +10926,10 @@
         "eje": "MESI",
         "unidad": "",
         "fuente": "UTDT",
-        "fecha": "campo 3–17 nov",
+        "fecha": "campo 9–16 dic",
         "clase_valor": "neu",
-        "valor": 2.04,
-        "periodo": "nov-26",
+        "valor": 1.94,
+        "periodo": "dic-26",
         "secundaria": ""
       }
     ],
@@ -27820,6 +27820,23 @@
       "Dic-26": [
         {
           "tipo": "serie",
+          "modulo": "ICG",
+          "etiqueta": "ICG",
+          "valor": 1.94,
+          "anterior": null,
+          "estado": "nuevo",
+          "consultora": "UTdT / Poliarquía Consultores",
+          "fila": 3163,
+          "base": "nivel2_indicadores",
+          "file_id": "1Ji5h5qoV81zfWaF7ef84-WhIlZWLetm5",
+          "campo": "2026-12-09→2026-12-16",
+          "unidad": "puntos (0-5)",
+          "nota": "Total nacional; variación mensual e interanual oficiales del informe. No se utilizan los cortes zonales ni la fila 1219.",
+          "secundaria": "",
+          "categoria": "Índice total"
+        },
+        {
+          "tipo": "serie",
           "modulo": "ICC",
           "etiqueta": "ICC",
           "valor": 42.95,
@@ -29217,6 +29234,17 @@
         ],
         "filas": [
           "NI:1788"
+        ],
+        "pendiente": []
+      },
+      "Dic-26": {
+        "estado": "con datos",
+        "n_fuentes": 1,
+        "fuentes": [
+          "UTdT / Poliarquía Consultores"
+        ],
+        "filas": [
+          "NI:3163"
         ],
         "pendiente": []
       },
@@ -32737,13 +32765,132 @@
       ]
     }
   ],
+  "ICG_DIC": {
+    "id_informe": "ICG_DITELLA_2026_12_NAC",
+    "rotulo": "ICG · UTDT · Poliarquía · dic-26 · n=1.000 · telefónica",
+    "mes": "Dic-26",
+    "fila_n1": 534,
+    "n_indicadores_n2": 9,
+    "serie_total": [
+      {
+        "mes": "Oct-26",
+        "valor": 1.95,
+        "fila": 1086,
+        "id_registro": "N2-001086",
+        "file_id": "1DDjurK-G4liSV0Z8ne17-MYXdp4jPxOg"
+      },
+      {
+        "mes": "Nov-26",
+        "valor": 2.04,
+        "fila": 1788,
+        "id_registro": "N2-001788",
+        "file_id": "1B1U8TC2nSgI-2x1c1OfuVn_pfxyNpNrg"
+      },
+      {
+        "mes": "Dic-26",
+        "valor": 1.94,
+        "fila": 3163,
+        "id_registro": "N2-003163",
+        "file_id": "1Ji5h5qoV81zfWaF7ef84-WhIlZWLetm5"
+      }
+    ],
+    "variacion_mensual_informada": -4.7,
+    "variacion_anual_informada": -21.3,
+    "componentes": [
+      {
+        "fila": 3164,
+        "id_registro": "N2-003164",
+        "id_indicador": "ICG_DITELLA_HONESTIDAD",
+        "etiqueta": "Honestidad",
+        "valor": 2.37,
+        "variacion_mensual_informada": -1.5,
+        "comparabilidad": "ALTA"
+      },
+      {
+        "fila": 3165,
+        "id_registro": "N2-003165",
+        "id_indicador": "ICG_DITELLA_CAPACIDAD",
+        "etiqueta": "Capacidad para resolver problemas",
+        "valor": 2.25,
+        "variacion_mensual_informada": -6.2,
+        "comparabilidad": "ALTA"
+      },
+      {
+        "fila": 3166,
+        "id_registro": "N2-003166",
+        "id_indicador": "ICG_DITELLA_EFICIENCIA",
+        "etiqueta": "Eficiencia",
+        "valor": 1.98,
+        "variacion_mensual_informada": -4.9,
+        "comparabilidad": "ALTA"
+      },
+      {
+        "fila": 3167,
+        "id_registro": "N2-003167",
+        "id_indicador": "ICG_DITELLA_EVAL_GOBIERNO",
+        "etiqueta": "Evaluación general del gobierno",
+        "valor": 1.64,
+        "variacion_mensual_informada": -2.6,
+        "comparabilidad": "ALTA"
+      },
+      {
+        "fila": 3168,
+        "id_registro": "N2-003168",
+        "id_indicador": "ICG_DITELLA_INTERES_GENERAL",
+        "etiqueta": "Preocupación por el interés general",
+        "valor": 1.45,
+        "variacion_mensual_informada": -9.2,
+        "comparabilidad": "ALTA"
+      }
+    ],
+    "cortes_zonales": [
+      {
+        "fila": 3169,
+        "id_registro": "N2-003169",
+        "id_indicador": "ICG_DITELLA_TOTAL",
+        "etiqueta": "CABA",
+        "valor": 1.97,
+        "variacion_mensual_informada": 1.2,
+        "comparabilidad": "MEDIA"
+      },
+      {
+        "fila": 3170,
+        "id_registro": "N2-003170",
+        "id_indicador": "ICG_DITELLA_TOTAL",
+        "etiqueta": "GBA",
+        "valor": 1.62,
+        "variacion_mensual_informada": 1.5,
+        "comparabilidad": "MEDIA"
+      },
+      {
+        "fila": 3171,
+        "id_registro": "N2-003171",
+        "id_indicador": "ICG_DITELLA_TOTAL",
+        "etiqueta": "Interior",
+        "valor": 2.09,
+        "variacion_mensual_informada": -7.7,
+        "comparabilidad": "MEDIA"
+      }
+    ],
+    "fuente": "https://drive.google.com/file/d/1Ji5h5qoV81zfWaF7ef84-WhIlZWLetm5/view",
+    "universo": "Población general mayor de 18 años, residente en ciudades de más de 10.000 habitantes",
+    "muestra": "1.000 casos",
+    "tecnica": "Encuesta telefónica",
+    "tipo_muestra": "Aleatoria, polietápica, estratificada por zonas; selección de entrevistados por cuotas de sexo y edad",
+    "cobertura": "Nacional (39 localidades de ciudades de más de 10.000 habitantes)",
+    "campo_inicio": "2026-12-09",
+    "campo_fin": "2026-12-16",
+    "fecha_publicacion": "No informado en el documento",
+    "margen_error": "Error estándar del ICG ±0,06 (IC 95%: 1,82–2,06)",
+    "nivel_confianza": "95%"
+  },
   "META": {
     "corte": {
-      "fecha": "2026-12-27",
+      "fecha": "2026-12-28",
       "mes_parcial": "Dic-26",
-      "etiqueta": "Actualizado al 27 de diciembre de 2026 · corte al 27/12/2026",
+      "etiqueta": "Actualizado al 28 de diciembre de 2026 · corte al 28/12/2026",
       "base_publicada": "b43fcb8 (index.html publicado en ivannavt.github.io/monitor-ar)",
-      "alcance": "Cotejo de N1 hasta fila 527 y N2 hasta fila 3133; lote 27/12 y correcciones UX."
+      "alcance": "Corte maestro N1 fila 534 y N2 fila 3171; nuevas lecturas puntuales de Chubut e ICG Di Tella diciembre, con el lote 27/12 conservado. Las observaciones SL/CIF 3134–3145 solo forman parte del control de identidades de este lote."
     },
     "generado_por": "scripts/build_radar_data.py",
     "entradas": [
@@ -32755,16 +32902,17 @@
       "data/radar_mapping.json",
       "data/bases/nivel2_lote_2026-12-27.tsv",
       "data/bases/base_maestra_lote_2026-12-27.tsv",
+      "data/bases/icg_lote_2026-12-28.json",
       "data/bases/nivel2_extracto_pba_2026-12-22.tsv",
       "data/bases/base_maestra_lote_2026-12-22.tsv",
       "data/bases/lote_opinion_2026-12-17.tsv",
       "data/bases/base_maestra_lote_2026-12-17.tsv"
     ],
-    "valores_trazados": 1106,
-    "nuevos": 375,
+    "valores_trazados": 1115,
+    "nuevos": 376,
     "corregidos": 17,
     "retirados": 2,
-    "puntuales": 152,
+    "puntuales": 160,
     "en_series_de_evolucion": 505,
     "fuente_secundaria": [
       "FUENTE SECUNDARIA · Clarín (excepción ALTA autorizada) · https://www.clarin.com/politica/nueva-encuesta-electoral-consultora-optimista-milei-amplia-ventaja-2027_0_xCuWUsclBg.html",

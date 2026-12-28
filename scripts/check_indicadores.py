@@ -35,7 +35,22 @@ def main():
 
     filas, datos = {}, {}
     with io.open(EXTRACTO, encoding='utf-8') as f:
-        for r in EstadoN2.cargar().sin_confirmados(csv.DictReader(f, delimiter='\t')):
+        extracto = list(csv.DictReader(f, delimiter='\t'))
+        # Controlar todas las observaciones de Provincias sin agregarlas al Radar.
+        # Los IDs de Santa Fe y Mendoza proceden del lote ya versionado 27/12;
+        # sus grafías históricas se documentan en el backlog, sin reescribir N2.
+        provincias = json.loads((RAIZ / 'data/bases/provincias_lote_2026-12-28.json').read_text(encoding='utf-8'))['n2']
+        icg = json.loads((RAIZ / 'data/bases/icg_lote_2026-12-28.json').read_text(encoding='utf-8'))['n2']
+        por_fila = {str(r['fila']): r for r in extracto}
+        altas = []
+        for r in provincias + icg:
+            previo = por_fila.get(str(r['fila']))
+            if previo is None:
+                altas.append(r)
+                por_fila[str(r['fila'])] = r
+            elif any(str(previo.get(k, '')) != str(r.get(k, '')) for k in ('id_registro', 'id_indicador', 'id_informe')):
+                raise ValueError(f"Extractos Radar y Provincias divergentes en N2 {r['fila']}")
+        for r in EstadoN2.cargar().sin_confirmados(extracto + altas):
             i = r.get('id_indicador')
             if not i:
                 continue

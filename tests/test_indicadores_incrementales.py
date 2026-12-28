@@ -22,7 +22,7 @@ class Automaticos(unittest.TestCase):
         self.assertEqual(d['KPI']['ICC']['valor'],42)
         self.assertEqual(d['KPI']['ICC']['var_oficial']['valor'],2.5)
         self.assertIsNone(d['ICC_CABA_13'][-1])
-        self.assertEqual(d['KPI']['ICG']['mes'],'Nov-26')
+        self.assertEqual(d['KPI']['ICG']['mes'],'Dic-26')
         self.assertNotIn('ICC',[c['modulo'] for c in d['ENCABEZADO']['proximos']])
         self.assertEqual(d['META']['corte']['fecha'],'2027-01-22')
     def test_new_ipc_null_not_old(self):

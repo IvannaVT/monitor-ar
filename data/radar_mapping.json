@@ -1,11 +1,11 @@
 {
   "_descripcion": "Especificación de qué fila de las bases alimenta cada celda del Radar. No contiene valores: build_radar_data.py los lee de data/bases/*.tsv (extractos de base_maestra_2026 y nivel2_indicadores). Las filas son números de fila de Google Sheets.",
   "corte": {
-    "fecha": "2026-12-27",
+    "fecha": "2026-12-28",
     "mes_parcial": "Dic-26",
-    "etiqueta": "Actualizado al 27 de diciembre de 2026 · corte al 27/12/2026",
+    "etiqueta": "Actualizado al 28 de diciembre de 2026 · corte al 28/12/2026",
     "base_publicada": "b43fcb8 (index.html publicado en ivannavt.github.io/monitor-ar)",
-    "alcance": "Cotejo de N1 hasta fila 527 y N2 hasta fila 3133; lote 27/12 y correcciones UX."
+    "alcance": "Corte maestro N1 fila 534 y N2 fila 3171; nuevas lecturas puntuales de Chubut e ICG Di Tella diciembre, con el lote 27/12 conservado. Las observaciones SL/CIF 3134–3145 solo forman parte del control de identidades de este lote."
   },
   "extender_ejes_diciembre": {
     "MI": {
@@ -1561,6 +1561,14 @@
       "ruta": "ICG",
       "eje": "MESI",
       "fila": 1788
+    },
+    {
+      "modulo": "ICG",
+      "ruta": "ICG",
+      "eje": "MESI",
+      "fila": 3163,
+      "url_fuente": "https://drive.google.com/file/d/1Ji5h5qoV81zfWaF7ef84-WhIlZWLetm5/view",
+      "nota": "Total nacional; variación mensual e interanual oficiales del informe. No se utilizan los cortes zonales ni la fila 1219."
     },
     {
       "modulo": "Imagen Milei",
@@ -8436,7 +8444,7 @@
       "eje": "MESI",
       "unidad": "",
       "fuente": "UTDT",
-      "fecha": "campo 3–17 nov",
+      "fecha": "campo 9–16 dic",
       "clase_valor": "neu"
     }
   ],
@@ -8762,11 +8770,11 @@
         "unidad": " / 5",
         "fuente": "UTDT Escuela de Gobierno"
       },
-      "tendencia": "may–nov 2026",
+      "tendencia": "may–dic 2026",
       "cobertura": "fuente única (UTDT) · serie mensual continua",
       "comparabilidad": "ALTA — misma serie, misma metodología (Poliarquía)",
-      "direccion": "Sube en noviembre (+4,1% mensual oficial); sin dirección sostenida en el recorrido.",
-      "nota": "UTDT: {serieval:ICG|MESI|Nov-26} puntos en noviembre, frente a {serieval:ICG|MESI|Oct-26} en octubre. Variación oficial +4,1% (calculada sobre valores no redondeados). Un cambio mensual no acredita tendencia."
+      "direccion": "Baja en diciembre (−4,7% mensual oficial); sin dirección sostenida en el recorrido.",
+      "nota": "UTDT: {serieval:ICG|MESI|Dic-26} puntos en diciembre, frente a {serieval:ICG|MESI|Nov-26} en noviembre. Variación mensual oficial −4,7% e interanual −21,3%, según el informe. Un cambio mensual no acredita tendencia."
     },
     {
       "bloque": "Nacional",
@@ -8919,10 +8927,10 @@
     }
   ],
   "icg_variacion_oficial": {
-    "mes": "Nov-26",
-    "valor": 4.1,
-    "fuente": "UTDT, Escuela de Gobierno · informe mensual del ICG de noviembre de 2026 (2,04 puntos)",
-    "nota": "Variación oficial informada por UTDT (+4,1% vs octubre), calculada con valores sin redondear. El cociente de los índices redondeados de la serie (2,04 / 1,95) da +4,6%: no es equivalente y no se publica como tal."
+    "mes": "Dic-26",
+    "valor": -4.7,
+    "fuente": "UTDT, Escuela de Gobierno · informe mensual del ICG de diciembre de 2026 (N2 3163)",
+    "nota": "Variación mensual oficial informada por UTDT (−4,7% vs noviembre). No se calcula a partir de los índices redondeados."
   },
   "icc_variacion_oficial": {
     "mes": "Dic-26",

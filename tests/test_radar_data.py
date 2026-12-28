@@ -42,12 +42,12 @@ class RadarDataTests(unittest.TestCase):
 
     def test_corte_22dic_pba_aislado(self):
         p = self.D['PBA_PUNTUAL']
-        self.assertEqual(self.D['META']['corte']['fecha'], '2026-12-27')
+        self.assertEqual(self.D['META']['corte']['fecha'], '2026-12-28')
         self.assertEqual((p['jurisdiccion'], p['mes'], p['fila_n1']), ('PBA', 'Dic-26', 517))
         items = [item for g in p['grupos'] for item in g['items']]
         self.assertEqual(sorted(i['fila'] for i in items), list(range(2871, 2892)))
         self.assertEqual(len({i['id_registro'] for i in items}), 21)
-        self.assertEqual(self.D['META']['puntuales'], 21 + 131)
+        self.assertEqual(self.D['META']['puntuales'], 21 + 131 + 8)
         voto = next(g for g in p['grupos'] if g['tipo']=='voto')
         self.assertAlmostEqual(sum(i['valor'] for i in voto['items']), 100.0)
         self.assertEqual([i['valor'] for i in voto['items']], [43,29.6,7.2,3.3,3.1,1.7,12.1])
@@ -79,6 +79,21 @@ class RadarDataTests(unittest.TestCase):
         self.assertEqual(len(filas), 1)
         self.assertEqual(filas[0]['fila'], '1086')
         self.assertEqual(self.D['ICG'][self.D['MESI'].index('Oct-26')], 1.95)
+
+    def test_icg_diciembre_serie_y_cortes_aislados(self):
+        g = self.D['ICG_DIC']
+        self.assertEqual((g['fila_n1'], g['n_indicadores_n2']), (534,9))
+        self.assertEqual([(r['mes'],r['valor'],r['fila']) for r in g['serie_total']],
+                         [('Oct-26',1.95,1086),('Nov-26',2.04,1788),('Dic-26',1.94,3163)])
+        self.assertEqual(self.D['ICG'][self.D['MESI'].index('Dic-26')],1.94)
+        self.assertEqual(self.D['KPI']['ICG']['var_oficial']['valor'],-4.7)
+        self.assertEqual(g['variacion_anual_informada'],-21.3)
+        self.assertEqual([(r['valor'],r['variacion_mensual_informada'],r['comparabilidad']) for r in g['componentes']],
+                         [(2.37,-1.5,'ALTA'),(2.25,-6.2,'ALTA'),(1.98,-4.9,'ALTA'),(1.64,-2.6,'ALTA'),(1.45,-9.2,'ALTA')])
+        self.assertEqual([(r['etiqueta'],r['valor'],r['comparabilidad']) for r in g['cortes_zonales']],
+                         [('CABA',1.97,'MEDIA'),('GBA',1.62,'MEDIA'),('Interior',2.09,'MEDIA')])
+        self.assertEqual({int(t['fila']) for t in self.T if t['ruta'].startswith('ICG_DIC.')},set(range(3164,3172)))
+        self.assertFalse(any(t['fila']=='1219' and t['ruta']=='ICG' for t in self.T))
 
     def test_isasi_agosto_corregido(self):
         i = self.D['MG'].index('Ago-26')
