@@ -12,7 +12,13 @@ const FEEDS = [
   { source: 'Letra P', topic: 'Política', host: 'letrap.com.ar', url: 'https://www.letrap.com.ar/rss/pages/politica.xml' },
   { source: 'Letra P', topic: 'Economía', host: 'letrap.com.ar', url: 'https://www.letrap.com.ar/rss/pages/economia.xml' },
   { source: 'Los Andes', topic: 'Política', host: 'losandes.com.ar', url: 'https://www.losandes.com.ar/rss/pages/politica.xml' },
-  { source: 'Los Andes', topic: 'Economía', host: 'losandes.com.ar', url: 'https://www.losandes.com.ar/rss/pages/economia.xml' }
+  { source: 'Los Andes', topic: 'Economía', host: 'losandes.com.ar', url: 'https://www.losandes.com.ar/rss/pages/economia.xml' },
+  // Licencia para mostrar títulos y enlaces: https://perfil.com/paginas-estaticas/canales-rss-aRyGO0y2C3cJ
+  { source: 'Perfil', topic: 'Política', host: 'perfil.com', url: 'https://www.perfil.com/feed/politica' },
+  { source: 'Perfil', topic: 'Economía', host: 'perfil.com', url: 'https://www.perfil.com/feed/economia' },
+  // Ofrece su RSS para otros sitios, sin copiar las notas: https://www.lapoliticaonline.com/institucionales/77763/
+  { source: 'La Política Online', topic: 'Política', host: 'lapoliticaonline.com', url: 'https://www.lapoliticaonline.com/files/rss/politica.xml' },
+  { source: 'La Política Online', topic: 'Economía', host: 'lapoliticaonline.com', url: 'https://www.lapoliticaonline.com/files/rss/economia.xml' }
 ];
 // Diagnóstico técnico, sin redistribución. No habilitar en FEEDS sin acreditar las condiciones de uso.
 const CANDIDATE_FEEDS = [

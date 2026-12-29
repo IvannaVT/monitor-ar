@@ -335,3 +335,8 @@ PR #111 fusionado en main (`bd94f0b547bf16af25a33c8ad46043f719f107fd`). Se prese
 ### 29/12/2026 — Autorización de publicación del candidato acumulado
 - Ivanna instruye «publica» tras la previsualización de doble lectura en Territorio. Base remota comprobada en 093fa57, sin PR abiertos ni rama remota homónima; candidato local f56e256 (integraciones dafeb4f, f6c2449 y f56e256), preservado en bundle. No se agregan estudios ni se alteran fuentes o master N1/N2.
 - Se autoriza un único PR y Deploy Preview del lote acumulado, con build y revisión de la versión candidata antes de fusionar. Se consolidan los cambios técnicos en una única entrega remota. La comprobación posterior de CI, Deploy Preview y producción se documentará en el mismo PR, sin commit adicional que dispare otro despliegue. Persisten las reservas y pendientes documentales y externos asentados arriba.
+
+### 29/12/2026 — Titulares: Perfil y La Política Online (candidato, sin publicar)
+- Ivanna pide revisar los RSS faltantes con bondterminal.com/2027 como ejemplo (declara La Nación, Clarín, El Cronista, Infobae y Ámbito). Diagnóstico Netlify en producción, 18:12 ART: Clarín 2/2 OK; Ámbito 0/3, Letra P 0/2 y Los Andes 0/2, HTTP 403.
+- Se agregan política y economía de Perfil (licencia para mostrar títulos y enlaces: https://perfil.com/paginas-estaticas/canales-rss-aRyGO0y2C3cJ) y La Política Online (https://www.lapoliticaonline.com/institucionales/77763/). Solo título, medio, fecha y enlace original. Límites, deduplicación y caché sin cambios.
+- La Nación, Infobae y elDiarioAR siguen solo en diagnóstico, sin permiso acreditado. El Cronista: feed no comprobado y términos que exigen autorización previa; no se incorpora. Publicación sujeta a «Publicá» de Ivanna.
