@@ -1,0 +1,130 @@
+{
+ "consulta": "2026-12-29",
+ "url": "https://api.argentinadatos.com/v1/censo/2022/poblacion",
+ "fuente": "INDEC. Censo Nacional de Población, Hogares y Viviendas 2022. Resultados definitivos.",
+ "pais": {
+  "poblacion": 45892285
+ },
+ "provincias": [
+  {
+   "id": "02",
+   "nombre": "Ciudad Autónoma de Buenos Aires",
+   "poblacion": 3121707
+  },
+  {
+   "id": "06",
+   "nombre": "Buenos Aires",
+   "poblacion": 17523996
+  },
+  {
+   "id": "10",
+   "nombre": "Catamarca",
+   "poblacion": 429562
+  },
+  {
+   "id": "14",
+   "nombre": "Córdoba",
+   "poblacion": 3840905
+  },
+  {
+   "id": "18",
+   "nombre": "Corrientes",
+   "poblacion": 1212696
+  },
+  {
+   "id": "22",
+   "nombre": "Chaco",
+   "poblacion": 1129606
+  },
+  {
+   "id": "26",
+   "nombre": "Chubut",
+   "poblacion": 592621
+  },
+  {
+   "id": "30",
+   "nombre": "Entre Ríos",
+   "poblacion": 1425578
+  },
+  {
+   "id": "34",
+   "nombre": "Formosa",
+   "poblacion": 607419
+  },
+  {
+   "id": "38",
+   "nombre": "Jujuy",
+   "poblacion": 811611
+  },
+  {
+   "id": "42",
+   "nombre": "La Pampa",
+   "poblacion": 361859
+  },
+  {
+   "id": "46",
+   "nombre": "La Rioja",
+   "poblacion": 383865
+  },
+  {
+   "id": "50",
+   "nombre": "Mendoza",
+   "poblacion": 2043540
+  },
+  {
+   "id": "54",
+   "nombre": "Misiones",
+   "poblacion": 1278873
+  },
+  {
+   "id": "58",
+   "nombre": "Neuquén",
+   "poblacion": 710814
+  },
+  {
+   "id": "62",
+   "nombre": "Río Negro",
+   "poblacion": 750768
+  },
+  {
+   "id": "66",
+   "nombre": "Salta",
+   "poblacion": 1441351
+  },
+  {
+   "id": "70",
+   "nombre": "San Juan",
+   "poblacion": 822853
+  },
+  {
+   "id": "74",
+   "nombre": "San Luis",
+   "poblacion": 542069
+  },
+  {
+   "id": "78",
+   "nombre": "Santa Cruz",
+   "poblacion": 337226
+  },
+  {
+   "id": "82",
+   "nombre": "Santa Fe",
+   "poblacion": 3544908
+  },
+  {
+   "id": "86",
+   "nombre": "Santiago del Estero",
+   "poblacion": 1060906
+  },
+  {
+   "id": "90",
+   "nombre": "Tucumán",
+   "poblacion": 1731820
+  },
+  {
+   "id": "94",
+   "nombre": "Tierra del Fuego, Antártida e Islas del Atlántico Sur",
+   "poblacion": 185732
+  }
+ ]
+}
