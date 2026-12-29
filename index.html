@@ -362,30 +362,60 @@ footer a{color:var(--accent)}
 .det-txt>summary::-webkit-details-marker{display:none}
 
 #tab-voto .voto-cortes{margin:0 0 18px}
-#tab-voto .voto-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:10px;margin:8px 0 10px;align-items:start}
-#tab-voto .voto-grid>.chart-wrap{min-width:0;margin:0}
+:is(#tab-voto,#tab-territorio) .voto-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:10px;margin:8px 0 10px;align-items:start}
+:is(#tab-voto,#tab-territorio) .voto-grid>.chart-wrap{min-width:0;margin:0}
 #tab-voto .voto-periodo{font-size:11px;color:var(--fg-dim);font-weight:500;margin:3px 0 7px}
 #tab-voto .voto-periodo b{color:var(--fg)}
 #tab-voto .voto-corte-anterior{margin:8px 0}
-#tab-voto .voto-card .chart-head{margin-bottom:8px}
-#tab-voto .voto-card .chart-head h3{font-size:15px}
+:is(#tab-voto,#tab-territorio) .voto-card .chart-head{margin-bottom:8px}
+:is(#tab-voto,#tab-territorio) .voto-card .chart-head h3{font-size:15px}
 #tab-voto .voto-diferencia{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap;font-size:11px;color:var(--fg-dim);border:1px solid var(--border);border-radius:6px;padding:6px 9px;margin:5px 0 10px}
 #tab-voto .voto-diferencia strong{font:500 15px 'IBM Plex Mono',monospace;color:var(--fg)}
-#tab-voto .voto-escala{display:grid;grid-template-columns:minmax(108px,1.05fr) minmax(55px,2fr) 56px;gap:8px;align-items:center;margin:0 0 5px;color:var(--fg-dim);font:10px 'IBM Plex Mono',monospace}
-#tab-voto .voto-escala>span:nth-child(2){display:flex;justify-content:space-between}
-#tab-voto .voto-barra{display:grid;grid-template-columns:minmax(108px,1.05fr) minmax(55px,2fr) 56px;gap:8px;align-items:center;padding:5px 0;border-bottom:1px solid color-mix(in srgb,var(--border) 55%,transparent)}
-#tab-voto .voto-barra:last-child{border:0}
-#tab-voto .voto-categoria{font-size:12px;font-weight:500;line-height:1.25;overflow-wrap:anywhere}
-#tab-voto .voto-pista{height:12px;background:color-mix(in srgb,var(--fg-dim) 11%,var(--surface));border-radius:3px;overflow:hidden;position:relative}
-#tab-voto .voto-pista:after{content:"";position:absolute;left:50%;top:0;bottom:0;border-left:1px solid color-mix(in srgb,var(--fg-dim) 35%,transparent)}
-#tab-voto .voto-pista>span{display:block;height:100%;border-radius:3px}
-#tab-voto .voto-valor{text-align:right;font:500 14px 'IBM Plex Mono',monospace;font-variant-numeric:tabular-nums;white-space:nowrap}
-#tab-voto .voto-card .source{margin:8px 0 0}
-#tab-voto .voto-card .det-txt{margin:8px 0 0}
-#tab-voto .voto-card .det-txt>summary{max-width:100%;white-space:normal}
+:is(#tab-voto,#tab-territorio) .voto-escala{display:grid;grid-template-columns:minmax(108px,1.05fr) minmax(55px,2fr) 56px;gap:8px;align-items:center;margin:0 0 5px;color:var(--fg-dim);font:10px 'IBM Plex Mono',monospace}
+:is(#tab-voto,#tab-territorio) .voto-escala>span:nth-child(2){display:flex;justify-content:space-between}
+:is(#tab-voto,#tab-territorio) .voto-barra{display:grid;grid-template-columns:minmax(108px,1.05fr) minmax(55px,2fr) 56px;gap:8px;align-items:center;padding:5px 0;border-bottom:1px solid color-mix(in srgb,var(--border) 55%,transparent)}
+:is(#tab-voto,#tab-territorio) .voto-barra:last-child{border:0}
+:is(#tab-voto,#tab-territorio) .voto-categoria{font-size:12px;font-weight:500;line-height:1.25;overflow-wrap:anywhere}
+:is(#tab-voto,#tab-territorio) .voto-pista{height:12px;background:color-mix(in srgb,var(--fg-dim) 11%,var(--surface));border-radius:3px;overflow:hidden;position:relative}
+:is(#tab-voto,#tab-territorio) .voto-pista:after{content:"";position:absolute;left:50%;top:0;bottom:0;border-left:1px solid color-mix(in srgb,var(--fg-dim) 35%,transparent)}
+:is(#tab-voto,#tab-territorio) .voto-pista>span{display:block;height:100%;border-radius:3px}
+:is(#tab-voto,#tab-territorio) .voto-valor{text-align:right;font:500 14px 'IBM Plex Mono',monospace;font-variant-numeric:tabular-nums;white-space:nowrap}
+:is(#tab-voto,#tab-territorio) .voto-card .source{margin:8px 0 0}
+:is(#tab-voto,#tab-territorio) .voto-card .det-txt{margin:8px 0 0}
+:is(#tab-voto,#tab-territorio) .voto-card .det-txt>summary{max-width:100%;white-space:normal}
 #tab-voto .voto-nota{font-size:11px;color:var(--fg-dim);line-height:1.45;margin:8px 0}
-#tab-voto .voto-card .voto-nota+.voto-nota{margin-top:0}
-@media(max-width:410px){#tab-voto .voto-barra,#tab-voto .voto-escala{grid-template-columns:minmax(82px,1.1fr) minmax(36px,1fr) 46px;gap:5px}#tab-voto .voto-categoria{font-size:11px}#tab-voto .voto-valor{font-size:12px}}
+:is(#tab-voto,#tab-territorio) .voto-card .voto-nota+.voto-nota{margin-top:0}
+@media(max-width:410px){:is(#tab-voto,#tab-territorio) .voto-barra,:is(#tab-voto,#tab-territorio) .voto-escala{grid-template-columns:minmax(82px,1.1fr) minmax(36px,1fr) 46px;gap:5px}:is(#tab-voto,#tab-territorio) .voto-categoria{font-size:11px}:is(#tab-voto,#tab-territorio) .voto-valor{font-size:12px}}
+
+#tab-territorio .voto-card{overflow-wrap:anywhere}
+#tab-territorio .voto-card .chart-head>div{min-width:0}
+#tab-territorio .tabla-municipal{grid-column:1/-1}
+#tab-territorio .tabla-municipal table{width:100%;min-width:0;table-layout:fixed}
+#tab-territorio .tabla-municipal th{text-align:left;padding:6px 3px}
+#tab-territorio .tabla-municipal th:last-child{text-align:right;width:70px}
+#tab-territorio .tabla-municipal td:first-child{overflow-wrap:anywhere}
+#tab-territorio .tabla-municipal td:last-child{white-space:nowrap}
+#tab-territorio .comparabilidad-det{margin:5px 0 0}
+#tab-territorio .comparabilidad-det li{margin:3px 0;overflow-wrap:anywhere}
+#tab-territorio .territorio-electoral{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start;margin:10px 0 16px}
+#tab-territorio .territorio-col{min-width:0;display:flex;flex-direction:column;gap:8px}
+#tab-territorio .territorio-col h4{margin:0;font-size:14px;font-weight:600;color:var(--fg)}
+#tab-territorio .territorio-col .chart-wrap{margin:0;min-width:0}
+#tab-territorio .territorio-col .voto-grid{grid-template-columns:minmax(0,1fr);margin:6px 0 0}
+#tab-territorio .territorio-fold{min-width:0;border:1px solid var(--border);border-radius:8px;background:var(--surface);overflow-wrap:anywhere;margin:8px 0}
+#tab-territorio .territorio-fold>summary{cursor:pointer;display:flex;align-items:center;gap:8px;padding:13px 14px;list-style:none;font-size:14px;font-weight:600;color:var(--fg)}
+#tab-territorio .territorio-fold>summary::-webkit-details-marker{display:none}
+#tab-territorio .territorio-fold>summary::before{content:'▸';color:var(--accent);font-size:17px}
+#tab-territorio .territorio-fold[open]>summary::before{content:'▾'}
+#tab-territorio .territorio-fold>summary:focus-visible{outline:2px solid var(--accent);outline-offset:-3px}
+#tab-territorio .territorio-fold>summary .territorio-count{margin-left:auto;color:var(--fg-dim);font-size:11px;font-weight:400;text-align:right}
+#tab-territorio .territorio-fold-body{padding:0 12px 10px}
+#tab-territorio .territorio-fold-body>.sec{margin:12px 0 4px}
+#tab-territorio .territorio-col .territorio-fold{margin:0}
+#tab-territorio .territorio-col .territorio-fold>summary{font-size:12px;padding:10px}
+#tab-territorio .territorio-empty{margin:0;padding:13px;border:1px dashed var(--border);border-radius:7px;color:var(--fg-dim);font-size:12px}
+@media(max-width:700px){#tab-territorio .territorio-electoral{grid-template-columns:minmax(0,1fr);gap:16px}#tab-territorio .territorio-fold-body{padding:0 8px 8px}}
+
 
 .imagen-nav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}.imagen-nav button,.imagen-volver{font:inherit;font-size:12px;color:var(--accent);background:var(--surface);border:1px solid var(--border);border-radius:7px;padding:8px 11px;cursor:pointer;min-height:44px}.imagen-nav button:hover,.imagen-volver:hover{border-color:var(--accent)}.imagen-nav button:focus-visible,.imagen-volver:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 #tab-imagen .notas-horizontales{display:flex;flex-wrap:wrap;align-items:flex-start;gap:6px 24px;margin:4px 0 14px}
@@ -601,7 +631,7 @@ footer a{color:var(--accent)}
 
 <section class="panel" id="tab-territorio">
   <h2 class="sec" tabindex="-1">Provincias</h2>
-  <p class="source">Mediciones territoriales puntuales · no comparables entre provincias. Se conserva el ámbito original de cada ficha.</p>
+  <p class="source">Mediciones territoriales puntuales · sin series ni variaciones; solo categorías registradas. No comparables entre provincias. Se conserva el ámbito original de cada ficha.</p>
   <div class="chart-wrap">
     <label for="provinciaSelect"><b>Provincia o distrito</b></label>
     <select id="provinciaSelect" aria-label="Elegir provincia" disabled style="font:inherit;margin:0 8px;padding:6px;max-width:100%"></select>
@@ -723,7 +753,6 @@ footer a{color:var(--accent)}
     <button type="button" onclick="irImagen('votoHistorico')">Histórico</button>
     <button type="button" onclick="irImagen('votoContexto')">PASO y otras preguntas</button>
     <button type="button" onclick="irImagen('lote27-voto')">Nuevas mediciones</button>
-    <button type="button" onclick="irImagen('votoPBA')">PBA</button>
     <button type="button" onclick="irImagen('votoFuentes')">Fuentes</button>
   </nav>
   <div class="notice">Barras en escala común de 0 a 100%. Cada cuadro corresponde a una consultora, pregunta y mes nominal. Las diferencias son descriptivas dentro de la misma medición, no una ventaja estadística. No se promedian ni se completan categorías faltantes.</div>
@@ -840,10 +869,6 @@ footer a{color:var(--accent)}
     </div>
     <p class="source" style="margin-top:10px">SL = Social Listening · ISN = Índice de Sentimiento Neto · Proxy: señal complementaria, no equivalente a CONV · Ver metodología completa en la pestaña «Encuestas y redes»</p>
   </details>
-  <div id="votoPBA" tabindex="-1" role="region" aria-label="Encuesta provincial de Buenos Aires" hidden>
-    <h2 class="sec">Provincia de Buenos Aires · medición puntual</h2>
-    <div id="votoPBACards"></div>
-  </div>
   <div id="lote27-voto" tabindex="-1" class="lote27" hidden></div>
   <details class="det-fin" data-fin="voto" id="votoFuentes" tabindex="-1"><summary>Fuentes y origen de los datos · <span class="det-fin-n" data-finn="voto"></span></summary>
     <div class="upd-box" data-upd="voto"></div>
@@ -2998,22 +3023,60 @@ function votoBarra(label,v,color='var(--accent)',traza=''){
 
 let provinciasCarga;
 function tarjetaProvincia(g){
-  const circuito=g.id_informe==='CIRCUITOS_2026_12_CHU';
+  const circuito=g.id_informe==='CIRCUITOS_2026_12_CHU',pba=g.provincia_canonica==='Buenos Aires';
+  const dato=v=>v==null||String(v).trim()===''?'No informado':v;
   const mes=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'][Number(g.mes)-1]+'-'+String(g.anio).slice(-2);
-  const rotulo=[g.provincia_canonica,circuito?'Circuitos':g.consultora,mes,circuito?'n=985':g.muestra,circuito?'telefónica con cuotas':g.tecnica,g.comparabilidad].join(' · ');
+  const rotulo=pba?[g.consultora,mes].join(' · '):[g.provincia_canonica,circuito?'Circuitos':g.consultora,mes,circuito?'n=985':dato(g.muestra),circuito?'telefónica con cuotas':dato(g.tecnica),dato(g.comparabilidad)].join(' · ');
   const alcance=g.jurisdiccion+' · ámbito '+g.ambito;
-  const reserva=(g.comparabilidad==='BAJA'?'Comparabilidad BAJA · uso orientativo. ':g.comparabilidad==='MEDIA'?'Comparabilidad MEDIA · uso con reserva. ':'')+g.nota;
-  const fuente=/^https:\/\/drive\.google\.com\/file\/d\/[\w-]+\/view$/.test(g.fuente)?'<a href="'+esc(g.fuente)+'" target="_blank" rel="noopener">Informe fuente ↗</a>':'';
+  const reserva=(pba?'':(g.comparabilidad==='BAJA'?'Comparabilidad BAJA · uso orientativo. ':g.comparabilidad==='MEDIA'?'Comparabilidad MEDIA · uso con reserva. ':''))+g.nota;
+  const fuente=/^https:\/\/drive\.google\.com\/file\/d\/[\w-]+\/view(?:\?[^#\s]*)?$/.test(g.fuente)?'<a href="'+esc(g.fuente)+'" target="_blank" rel="noopener">Informe fuente ↗</a>':'Fuente: No informado';
   const campo=[g.campo_inicio,g.campo_fin].filter(Boolean).join(' — ')||'No informado';
+  const etiqueta=r=>[r.actor,r.categoria].filter((v,i,a)=>v&&a.indexOf(v)===i).join(' · ');
+  const comparabilidades=g.comparabilidades||[g.comparabilidad];
+  const comp=pba?'<p class="source"><b>Comparabilidad N2:</b> '+(comparabilidades.length===1?esc(dato(comparabilidades[0])):'Distinta según categoría; ver detalle')+'</p>':'';
+  const parcial=g.items.length===1&&!g.tabla_municipal?'<p class="notice">Solo una categoría registrada en N2; no representa la distribución completa de respuestas.</p>':'';
+  const compDetalle=pba&&comparabilidades.length>1?'<ul class="source comparabilidad-det">'+comparabilidades.map(c=>'<li>'+esc(g.items.filter(r=>r.comparabilidad===c).map(etiqueta).join('; '))+': '+esc(dato(c))+'</li>').join('')+'</ul>':'';
   const agregados=(g.agregados_derivados||[]).map(a=>'<b>'+esc(a.etiqueta)+': '+esc(fmt(a.valor,a.unidad))+'</b> <span title="'+esc(a.componentes.map(r=>'N2 fila '+r.fila+' · '+r.id_registro+' · '+r.valor+'%').join(' + '))+'">(N2 '+esc(a.componentes.map(r=>r.fila).join(' + '))+')</span>').join(' · ');
-  return '<article class="chart-wrap voto-card"><div class="chart-head"><div><h3>'+esc(g.titulo)+'</h3><p>'+esc(rotulo)+'</p></div></div><p class="source">'+esc(alcance)+'</p><p class="notice">'+esc(reserva)+'</p><p class="source">'+esc(g.pregunta)+'</p>'+votoEscala()+g.items.map(r=>votoBarra(r.categoria,r.valor,'var(--accent)','N2 fila '+r.fila+' · '+r.id_registro+' · '+r.observaciones)).join('')+
+  const traza=r=>'N2 fila '+r.fila+' · '+r.id_registro+' · '+r.observaciones+(pba?' · Comparabilidad N2: '+dato(r.comparabilidad):'');
+  const cuerpo=g.tabla_municipal?'<table class="lote27-list"><thead><tr><th scope="col">Municipio · intendente/a · ficha</th><th scope="col">Dif. (pp)</th></tr></thead><tbody>'+g.items.map(r=>'<tr data-id-registro="'+esc(r.id_registro)+'"><td><b>'+esc(r.jurisdiccion.replace(/ \(PBA\)$/,''))+'</b><small>'+esc(r.actor)+'</small><small>'+esc(dato(r.universo))+' · n='+esc(dato(r.muestra))+' · '+esc(dato(r.tecnica))+'</small></td><td title="'+esc('N2 fila '+r.fila+' · '+r.id_registro)+'">'+esc(fmt(r.valor))+' pp</td></tr>').join('')+'</tbody></table>':votoEscala()+g.items.map(r=>votoBarra(pba?etiqueta(r):r.categoria,r.valor,'var(--accent)',traza(r))).join('');
+  return '<article class="chart-wrap voto-card'+(g.tabla_municipal?' tabla-municipal':'')+'" data-provincia="'+esc(g.provincia_canonica)+'" data-n1="'+esc(g.fila_n1)+'"><div class="chart-head"><div><h3>'+esc(g.titulo)+'</h3><p>'+esc(rotulo)+'</p></div></div><p class="source">'+esc(alcance)+'</p>'+(!pba||g.tabla_municipal||g.estado_ficha==='Parcial'?'<p class="notice">'+esc(reserva)+'</p>':'')+
+    (g.pregunta!==g.titulo?'<p class="source">'+esc(g.pregunta)+'</p>':'')+(g.escenario&&g.escenario!=='N/A'?'<p class="source">Escenario: '+esc(g.escenario)+'</p>':'')+comp+parcial+cuerpo+
     (agregados?'<p class="notice"><strong>Lectura derivada · sumas de categorías publicadas</strong><br>'+agregados+'<br>No es aprobación/desaprobación; las seis respuestas originales permanecen arriba.</p>':'')+
-    '<details class="det-txt"><summary>Ficha técnica y fuente</summary><p class="source">Universo: '+esc(g.universo)+' · Campo: '+esc(campo)+' · Publicación: '+esc(g.fecha_publicacion||'No informada')+' · Muestra: '+esc(g.muestra)+' · Técnica: '+esc(g.tecnica)+' · Tipo de muestra: '+esc(g.tipo_muestra)+' · Margen declarado: '+esc(g.margen_error||'No informado')+' · Confianza declarada: '+esc(g.nivel_confianza||'No informada')+'. '+(circuito?'Muestra no probabilística; el margen declarado es referencial. ':'')+fuente+' · N1 fila '+esc(g.fila_n1)+'</p></details></article>';
+    (pba?'<p class="source">'+fuente+'</p>':'')+
+    '<details class="det-txt"><summary>Ficha técnica y fuente</summary><p class="source">Universo: '+esc(dato(g.universo))+' · Campo: '+esc(campo)+' · Publicación: '+esc(dato(g.fecha_publicacion))+' · Muestra: '+esc(dato(g.muestra))+' · Técnica: '+esc(dato(g.tecnica))+' · Tipo de muestra: '+esc(dato(g.tipo_muestra))+' · Margen declarado: '+esc(dato(g.margen_error))+' · Confianza declarada: '+esc(dato(g.nivel_confianza))+'. '+(circuito?'Muestra no probabilística; el margen declarado es referencial. ':'')+fuente+' · N1 fila '+esc(g.fila_n1)+'</p>'+compDetalle+'</details></article>';
 }
 function renderProvincias(data,provincia){
   const cards=data.tarjetas.filter(g=>g.provincia_canonica===provincia);
-  document.getElementById('provinciasCards').innerHTML='<h3 class="sec">'+esc(provincia)+'</h3><div class="voto-grid">'+cards.map(tarjetaProvincia).join('')+'</div>';
-  document.getElementById('provinciasEstado').textContent='Corte '+data.corte.split('-').reverse().join('/')+' · '+cards.length+' mediciones puntuales';
+  const mes=g=>Number(g.anio)*12+Number(g.mes);
+  const orden=gs=>[...gs].sort((a,b)=>mes(b)-mes(a));
+  const por=(...lecturas)=>orden(cards.filter(g=>lecturas.includes(g.lectura)));
+  const grid=gs=>'<div class="voto-grid">'+gs.map(tarjetaProvincia).join('')+'</div>';
+  const grupo=(titulo,gs)=>gs.length?'<h4 class="sec">'+esc(titulo)+'</h4>'+grid(gs):'';
+  const fold=(titulo,gs,body,clase='')=>gs.length?'<details class="territorio-fold '+clase+'"><summary><span>'+esc(titulo)+'</span><span class="territorio-count">'+gs.length+' '+(gs.length===1?'tarjeta':'tarjetas')+'</span></summary><div class="territorio-fold-body">'+body+'</div></details>':'';
+  function columna(titulo,subtitulo,directos,extras){
+    // Se prioriza una pregunta con varias categorías registradas y sin evidencia
+    // insuficiente; esta selección editorial no acredita comparabilidad ni completitud.
+    const cabeza=directos.find(g=>g.items.length>1&&!g.comparabilidad.includes('EVIDENCIA INSUFICIENTE'))||directos[0];
+    const resto=directos.filter(g=>g!==cabeza);
+    const complementos=extras.flatMap(x=>x[1]);
+    return '<section class="territorio-col"><h4>'+esc(titulo)+'</h4><p class="source">'+esc(subtitulo)+'</p>'+
+      (cabeza?tarjetaProvincia(cabeza):'<p class="territorio-empty">Sin mediciones de este escenario incorporadas.</p>')+
+      fold('Otros escenarios y estudios',[...resto,...complementos],grid(resto)+extras.map(([t,gs])=>grupo(t,gs)).join(''),'territorio-fold-voto')+'</section>';
+  }
+  const votoProv=por('voto_provincial'),votoNac=por('voto_nacional');
+  const imagen=por('imagen'),gestionProv=por('gestion_provincial'),gestionNac=por('gestion_nacional');
+  const visionMunicipal=por('voto_municipal_corte_provincial'),votoMunicipal=por('voto_municipal','continuidad_municipal'),imagenMunicipal=por('imagen_municipal'),gestionMunicipal=por('gestion_municipal'),agendaMunicipal=por('agenda_municipal');
+  const municipios=[...visionMunicipal,...votoMunicipal,...imagenMunicipal,...gestionMunicipal,...agendaMunicipal],agenda=por('agenda');
+  const electoral='<h3 class="sec">Intención de voto</h3><p class="source">Escenarios independientes. No comparar porcentajes entre preguntas, universos ni fechas diferentes.</p><div class="territorio-electoral">'+
+    columna('Escenario provincial','Elección a gobernador · universo acreditado',votoProv,[['Proyección de indecisos publicada por la fuente',por('voto_provincial_proyectado')],['Internas y candidaturas · universos específicos',por('internas_provinciales')]])+
+    columna('Escenario nacional','Elección presidencial · medición territorial',votoNac,[['Continuidad o cambio nacional · pregunta específica',por('voto_nacional_continuidad')]])+'</div>';
+  const body=electoral+
+    fold('Imagen de dirigentes',imagen,grid(imagen))+
+    fold('Evaluación de gestión',[...gestionProv,...gestionNac],grupo('Gestión provincial',gestionProv)+grupo('Gestión nacional · universo territorial',gestionNac))+
+    fold('Municipios',municipios,grupo('Perspectiva municipal · universo provincial',visionMunicipal)+grupo('Intención de voto y continuidad local',votoMunicipal)+grupo('Imagen · estudios municipales',imagenMunicipal)+grupo('Gestión municipal',gestionMunicipal)+grupo('Agenda municipal',agendaMunicipal))+
+    fold('Agenda y percepciones',agenda,grid(agenda));
+  document.getElementById('provinciasCards').innerHTML='<h3 class="sec">'+esc(provincia)+'</h3>'+body;
+  document.getElementById('provinciasEstado').textContent='Corte '+data.corte.split('-').reverse().join('/')+' · '+cards.length+' tarjetas · '+new Set(cards.map(g=>g.fila_n1)).size+' estudios';
 }
 function initProvincias(){
   if(provinciasCarga)return provinciasCarga;
@@ -3050,7 +3113,7 @@ function renderLote27(grupos){
   for(const tab of ['indicadores','imagen','voto','agenda']){
     const host=document.getElementById('lote27-'+tab);if(!host)continue;
     // Santa Fe y Gran Mendoza se presentan solo en Territorio, sin duplicar tarjetas.
-    const gs=(grupos||[]).filter(g=>g.tab===tab&&!(g.items?.length&&g.items.every(r=>r.fila>=3035&&r.fila<=3053)));if(!gs.length)continue;
+    const gs=(grupos||[]).filter(g=>g.tab===tab&&!(g.items?.length&&g.items.every(r=>r.fila>=3035&&r.fila<=3053))&&(tab!=='voto'||g.items.every(r=>r.jurisdiccion==='Nacional')));if(!gs.length)continue;
     const tarjeta=g=>{
       let items=g.items.map(x=>{
         const etiqueta=[x.dirigente_actor,x.categoria_respuesta].filter((v,i,a)=>v&&a.indexOf(v)===i).join(' · ');
@@ -3070,19 +3133,6 @@ function renderLote27(grupos){
   }
 }
 
-function renderPBA(p){
-  const section=document.getElementById('votoPBA'),host=document.getElementById('votoPBACards');
-  if(!section||!host||!p||p.jurisdiccion!=='PBA'||!Array.isArray(p.grupos))return;
-  const campo=s=>s.split('-').reverse().join('/');
-  const tono=(g,r)=>g.tipo==='voto'?(r.categoria==='No sabe'?'var(--neu)':'var(--accent)'):
-    ['Aprueba','Positiva'].includes(r.categoria)?'var(--pos)': ['Desaprueba','Negativa'].includes(r.categoria)?'var(--neg)':'var(--neu)';
-  const tarjeta=g=>'<article class="chart-wrap voto-card"><div class="chart-head"><div><h3>'+esc(g.titulo)+'</h3><p>'+esc(g.items[0]?.pregunta||'')+'</p></div></div>'+votoEscala()+g.items.map(r=>votoBarra(r.categoria,r.valor,tono(g,r),'N2 fila '+r.fila+' · '+r.id_registro)).join('')+'</article>';
-  const voto=p.grupos.filter(g=>g.tipo==='voto'),otros=p.grupos.filter(g=>g.tipo!=='voto');
-  host.innerHTML='<p class="source">'+esc(p.consultora)+' · '+esc(p.mes)+' · campo '+esc(campo(p.campo_inicio)+'–'+campo(p.campo_fin))+' · '+esc(p.muestra)+'</p><p class="notice">Universo exclusivamente bonaerense. Primera ola: comparabilidad BAJA; sin variaciones. No integra series nacionales ni voto presidencial.</p>'+
-    '<div class="voto-grid">'+voto.map(tarjeta).join('')+'</div><details class="det-tab" open><summary><b>Imagen y gestión en PBA · preguntas independientes</b></summary><div class="voto-grid">'+otros.map(tarjeta).join('')+'</div></details>'+
-    '<details class="det-txt"><summary>Ficha técnica y fuente</summary><p class="source">'+esc(p.universo)+' · '+esc(p.tecnica)+' · error '+esc(p.margen_error)+' · confianza '+esc(fmt(Number(p.nivel_confianza)*100,'%'))+'. Mes nominal por portada; fecha de publicación no informada. <a href="'+esc(p.fuente)+'" target="_blank" rel="noopener">Informe primario ↗</a> · N1 fila '+esc(p.fila_n1)+'</p></details>';
-  section.hidden=false;
-}
 function renderVotoSecciones(){
   const gs=EVOL.voto||[], principal=gs.find(g=>g.titulo.startsWith('Intención de voto · series por consultora'));
   if(!principal)return;
@@ -3331,7 +3381,7 @@ document.querySelectorAll('.mes-btn').forEach(b=>b.addEventListener('click',()=>
 applyHash();
 fetch('./data/radar_data.json',{cache:'no-store'})
   .then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json();})
-  .then(D=>{applyData(D);renderAntecedentes(D);renderPBA(D.PBA_PUNTUAL);renderLote27(D.LOTE_27DIC);renderICGDetalle(D.ICG_DIC);window.__ipcNucleo=D.IPC_NUCLEO||[];window.__ipcRegulados=D.IPC_REGULADOS||[];renderOficiales();renderStaticTables();renderKPIs();renderEncabezado();renderRangos();renderTablaVar();renderSLEstudios();renderEvol();renderUpd();renderSec();renderNotaSec();renderCobertura();renderDestacados();renderCifras();renderOfiOpo();datosMonitorListos=true;initTab(document.querySelector('.panel.active')?.id.slice(4)||'indicadores');})
+  .then(D=>{applyData(D);renderAntecedentes(D);renderLote27(D.LOTE_27DIC);renderICGDetalle(D.ICG_DIC);window.__ipcNucleo=D.IPC_NUCLEO||[];window.__ipcRegulados=D.IPC_REGULADOS||[];renderOficiales();renderStaticTables();renderKPIs();renderEncabezado();renderRangos();renderTablaVar();renderSLEstudios();renderEvol();renderUpd();renderSec();renderNotaSec();renderCobertura();renderDestacados();renderCifras();renderOfiOpo();datosMonitorListos=true;initTab(document.querySelector('.panel.active')?.id.slice(4)||'indicadores');})
   .catch(err=>{console.error('Error cargando radar_data.json:',err);
     document.querySelector('.main-content').insertAdjacentHTML('afterbegin',`<p class="notice" style="color:var(--neg)">No se pudieron cargar los datos (data/radar_data.json): ${esc(err.message)}. Abrir el sitio desde un servidor (no como archivo local).</p>`);});
 

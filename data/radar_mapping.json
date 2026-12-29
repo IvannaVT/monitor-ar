@@ -9501,66 +9501,6 @@
     "Ago-26",
     "Sep-26"
   ],
-  "pba_puntual_22dic": {
-    "extracto": "nivel2_extracto_pba_2026-12-22.tsv",
-    "fichas": "base_maestra_lote_2026-12-22.tsv",
-    "fila_n1": 517,
-    "id_informe": "ZUBANCORDOBA_2026_12_PBA",
-    "jurisdiccion": "PBA",
-    "grupos": [
-      {
-        "titulo": "Voto a gobernador 2027 · por espacio",
-        "tipo": "voto",
-        "filas": [
-          2885,
-          2886,
-          2887,
-          2888,
-          2889,
-          2890,
-          2891
-        ]
-      },
-      {
-        "titulo": "Gestión nacional · Javier Milei",
-        "tipo": "gestion",
-        "filas": [
-          2871,
-          2872,
-          2873
-        ]
-      },
-      {
-        "titulo": "Gestión provincial · Axel Kicillof",
-        "tipo": "gestion",
-        "filas": [
-          2874,
-          2875,
-          2876
-        ]
-      },
-      {
-        "titulo": "Imagen personal · Javier Milei",
-        "tipo": "imagen",
-        "filas": [
-          2877,
-          2878,
-          2879,
-          2880
-        ]
-      },
-      {
-        "titulo": "Imagen personal · Axel Kicillof",
-        "tipo": "imagen",
-        "filas": [
-          2881,
-          2882,
-          2883,
-          2884
-        ]
-      }
-    ]
-  },
   "lote_puntual_27dic": {
     "extracto": "nivel2_lote_2026-12-27.tsv",
     "fichas": "base_maestra_lote_2026-12-27.tsv",

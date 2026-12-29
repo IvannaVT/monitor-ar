@@ -47,4 +47,8 @@ def construir(cfg, bases, estado, identidades, etiqueta_mes, num):
             campo_fin=ficha['fecha_campo_fin'],muestra=ficha['muestra'],tecnica=ficha['tecnica'],
             fecha_publicacion=ficha['fecha_publicacion'],items=items))
     if usados!=set(registros):raise ValueError('Lote 27/12: registros no representados')
-    return grupos,traza
+    # CB se trasladó a Provincias el 29/12; se verifica su extracto histórico
+    # pero no se emite por segunda vez en el JSON ni en las trazas del Radar.
+    traslado = set(range(3003,3027))
+    return ([g for g in grupos if not all(i['fila'] in traslado for i in g['items'])],
+            [t for t in traza if t['fila'] not in traslado])

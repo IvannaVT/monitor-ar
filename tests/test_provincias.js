@@ -10,11 +10,11 @@ assert.deepEqual(chu[1].agregados_derivados.map(r=>[r.etiqueta,r.valor,r.compone
 assert(chu[1].agregados_derivados.every(r=>r.autorizacion==='Ivanna · 28/12/2026'&&r.componentes.every(c=>c.id_registro)));
 assert(cards.filter(c=>c!==chu[1]).every(c=>!c.agregados_derivados));
 assert.deepEqual(chu[2].items.map(r=>r.valor),[25.7,22.6,14.5,37.2]);
-assert(cards.every(c=>c.items.every(r=>r.unidad==='%'&&r.valor>=0&&r.valor<=100&&r.id_registro)));
-assert.equal(new Set(cards.flatMap(c=>c.items.map(r=>r.id_registro))).size,36);
+assert(cards.every(c=>c.items.every(r=>r.unidad==='%'&&r.valor>=(c.tabla_municipal?-100:0)&&r.valor<=100&&r.id_registro)));
+assert.equal(new Set(cards.flatMap(c=>c.items.map(r=>r.id_registro))).size,233);
 assert(cards.filter(c=>c.provincia_canonica==='Mendoza').every(c=>c.ambito==='aglomerado'&&c.comparabilidad==='BAJA'&&c.nota.includes('Excluye indecisos, blanco e impugnado')));
 assert(cards.filter(c=>c.provincia_canonica==='Santa Fe').every(c=>c.ambito==='provincia'&&c.comparabilidad==='BAJA'));
-assert.equal(report.filas_n2,3170);assert.equal(Object.keys(report.sin_mapear).length,2);assert.equal(Object.values(report.sin_mapear).reduce((a,b)=>a+b,0),12);assert(report.sin_mapear['Otra provincia']);
+assert.equal(report.filas_n2,3222);assert.equal(Object.keys(report.sin_mapear).length,2);assert.equal(Object.values(report.sin_mapear).reduce((a,b)=>a+b,0),12);assert(report.sin_mapear['Otra provincia']);
 assert.equal(classifyIdentity({id_indicador:'ICG_DITELLA_TOTAL',categoria_respuesta:'Índice total - corte CABA',jurisdiccion:'CABA'},cfg),null);
 assert.equal(classifyIdentity({id_indicador:'ICC_CIF_GBA',categoria_respuesta:'valor mensual',jurisdiccion:'PBA (GBA)'},cfg),null);
 assert.equal(classify('Nacional — electorado de Córdoba Capital',cfg),null);
@@ -24,6 +24,40 @@ assert.deepEqual(classify('Mendoza (Gran Mendoza)',cfg),{provincia_canonica:'Men
 assert.deepEqual(classify('Municipio (Rosario)',cfg),{provincia_canonica:'Santa Fe',ambito:'municipio'});
 assert.deepEqual(classify('PBA (GBA)',cfg),{provincia_canonica:'Buenos Aires',ambito:'aglomerado'});
 for(const [municipio,provincia] of [['Formosa (Capital)','Formosa'],['Puerto Madryn','Chubut'],['San Fernando del Valle de Catamarca','Catamarca'],['Resistencia','Chaco'],['La Rioja (Capital)','La Rioja'],['La Plata','Buenos Aires']])assert.deepEqual(classify(municipio,cfg),{provincia_canonica:provincia,ambito:'municipio'});
+const lotePath=path.join(__dirname,'../data/bases/provincias_lote_pba_2026-12-29.json');
+assert.equal(require('node:crypto').createHash('sha256').update(fs.readFileSync(lotePath)).digest('hex'),'ef2e53b4a834fdf6c646efdf3626ffd19c2c71eeb33b0ecfcbacdc4f7d6e079b');
+const lote=require(lotePath);
+const pba=cards.filter(c=>c.provincia_canonica==='Buenos Aires');
+assert.equal(pba.length,40);assert.equal(pba.filter(c=>c.ambito==='provincia').length,32);assert.equal(pba.filter(c=>c.ambito==='municipio').length,8);
+const dcPath=path.join(__dirname,'../data/bases/provincias_lote_pba_complemento_DC_nov.json');
+assert.equal(require('node:crypto').createHash('sha256').update(fs.readFileSync(dcPath)).digest('hex'),'1006cf5ee1b1bca3999693bb9b5cef9a363219325a3a3a816a745bb43be2bb6b');
+const dc=require(dcPath),fichas=[...lote.n1,...dc.n1];
+const entradas=new Map([...lote.n2,...dc.n2].map(r=>[r.fila,r]));
+assert.equal(pba.flatMap(c=>c.items).length,197);
+const dcCards=pba.filter(c=>c.fila_n1===415);
+assert.equal(dcCards.length,4);
+assert.deepEqual(dcCards.map(c=>c.items.length),[36,7,6,3]);
+assert(dcCards.every(c=>c.jurisdiccion==='PBA'&&c.ambito==='provincia'&&c.estado_ficha==='Parcial'&&c.mes==='11'&&c.fecha_publicacion===''&&c.comparabilidad==='MEDIA -- medición territorial PBA; muestra no probabilística'&&c.nota.includes('fecha de publicación no acreditada')));
+assert.deepEqual(dcCards.flatMap(c=>c.items.map(i=>i.fila)).sort((a,b)=>a-b),Array.from({length:52},(_,i)=>3172+i));
+assert(dcCards.find(c=>c.escenario==='Intendencias PBA - continuidad/cambio').universo.includes('provincia de Buenos Aires'));
+for(const c of pba){
+  const z=c.items.map(r=>entradas.get(r.fila));
+  assert(z.every(r=>r&&r.pregunta_original===c.pregunta&&r.escenario_electoral===c.escenario));
+  assert(z.every(r=>r.archivo_fuente_file_id===fichas.find(f=>f.fila===c.fila_n1).file_id));
+  if(!c.tabla_municipal)assert(z.every(r=>r.jurisdiccion===c.jurisdiccion&&r.universo===c.universo));
+  for(const item of c.items){
+    const r=entradas.get(item.fila);assert.equal(item.valor,Number(r.resultado.replace(',','.')));
+    assert.equal(item.comparabilidad,r.nivel_comparabilidad);assert.equal(item.id_registro,r.id_registro);
+    assert.equal(item.categoria,r.categoria_respuesta);assert.equal(item.actor,r.dirigente_actor);
+  }
+}
+const tabla=pba.filter(c=>c.tabla_municipal);assert.equal(tabla.length,1);assert.equal(tabla[0].items.length,24);
+const municipios=tabla[0].items.map(r=>r.jurisdiccion);
+assert.equal(new Set(municipios).size,24);assert.deepEqual(municipios,[...municipios].sort((a,b)=>a.localeCompare(b,'es')));
+assert(tabla[0].items.every(r=>r.unidad_presentacion==='pp'&&r.muestra&&r.universo));
+assert.equal(pba.flatMap(c=>c.items).find(r=>r.fila===77).categoria,'Andrés "Cuervo" Larroque');
+assert(pba.filter(c=>c.fila_n1===413).every(c=>c.mes==='11'&&c.comparabilidad==='MEDIA'));
+assert(pba.filter(c=>c.fila_n1===210).some(c=>c.pregunta.includes('elecciones a presidente')));
 const html=fs.readFileSync(path.join(__dirname,'../index.html'),'utf8');
 assert(html.includes('data-tab="territorio"')&&html.includes('id="tab-territorio"'));
 const render=html.slice(html.indexOf('function votoEscala(){'),html.indexOf('function renderLote27('));
@@ -40,6 +74,28 @@ assert(!host.innerHTML.includes('Santa Fe'));assert(!host.innerHTML.includes('Me
 vm.runInContext('renderProvincias(data,"Mendoza")',context);
 assert.equal((host.innerHTML.match(/data-voto-valor=/g)||[]).length,6);assert(host.innerHTML.includes('Comparabilidad BAJA'));assert(host.innerHTML.includes('Excluye indecisos'));
 assert(!host.innerHTML.includes('Lectura derivada'));
+vm.runInContext('renderProvincias(data,"Buenos Aires")',context);
+assert(host.innerHTML.indexOf('>Escenario provincial</h4>')<host.innerHTML.indexOf('>Escenario nacional</h4>'));
+assert(host.innerHTML.indexOf('>Imagen de dirigentes</span>')<host.innerHTML.indexOf('>Evaluación de gestión</span>'));
+assert(host.innerHTML.indexOf('>Evaluación de gestión</span>')<host.innerHTML.indexOf('>Municipios</span>'));
+assert(host.innerHTML.includes('Perspectiva municipal · universo provincial'));
+assert(host.innerHTML.includes('Solo una categoría registrada en N2; no representa la distribución completa de respuestas.'));
+assert(host.innerHTML.includes('Internas y candidaturas · universos específicos')&&host.innerHTML.includes('Proyección de indecisos publicada por la fuente'));
+assert.equal((host.innerHTML.match(/data-provincia="Buenos Aires"/g)||[]).length,40);
+assert(!host.innerHTML.includes('<details open'));
+const directos=pba.filter(c=>c.lectura==='voto_nacional');
+assert.equal(directos.length,1);assert.equal(directos[0].items[0].id_registro,'N2-000644');
+const lectura=(id,l)=>assert.equal(cards.find(c=>c.items.some(i=>i.id_registro===id)).lectura,l);
+lectura('N2-003221','voto_municipal_corte_provincial');lectura('N2-003003','imagen_municipal');lectura('N2-000068','voto_provincial_proyectado');lectura('N2-000074','internas_provinciales');lectura('N2-000643','voto_nacional_continuidad');lectura('N2-003152','agenda');lectura('N2-000187','agenda');
+assert(cards.every(c=>c.lectura));
+
+assert.equal((host.innerHTML.match(/data-voto-valor=/g)||[]).length,173);
+assert.equal((host.innerHTML.match(/data-id-registro=/g)||[]).length,24);
+assert(host.innerHTML.includes('Diferencial de imagen de intendentes')&&host.innerHTML.includes('No informado'));
+assert(host.innerHTML.includes('https://drive.google.com/file/d/1EBVgF5UjI8KOGXoXLI0iPAh4R-1xJLaN/view?usp=drivesdk'));
+assert(host.innerHTML.includes('title="N2 fila 77'));
+assert(host.innerHTML.includes('Ficha parcial: solo láminas cargadas en N2.')&&host.innerHTML.includes('Publicación: No informado')&&host.innerHTML.includes('1F8fC8TT-PfYUiE0P9w-Q6ae7ziHVnRN2'));
+assert(host.innerHTML.includes('N2-003172')&&host.innerHTML.includes('N2-003223'));
 console.log('OK Provincias: identidades, correspondencia, categorías, reservas, aislamiento y render');
 const icg=require('../data/radar_data.json').ICG_DIC;
 const icgHost={innerHTML:'',hidden:true};

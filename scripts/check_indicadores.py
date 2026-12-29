@@ -40,6 +40,8 @@ def main():
         # Los IDs de Santa Fe y Mendoza proceden del lote ya versionado 27/12;
         # sus grafías históricas se documentan en el backlog, sin reescribir N2.
         provincias = json.loads((RAIZ / 'data/bases/provincias_lote_2026-12-28.json').read_text(encoding='utf-8'))['n2']
+        provincias += json.loads((RAIZ / 'data/bases/provincias_lote_pba_2026-12-29.json').read_text(encoding='utf-8'))['n2']
+        provincias += json.loads((RAIZ / 'data/bases/provincias_lote_pba_complemento_DC_nov.json').read_text(encoding='utf-8'))['n2']
         icg = json.loads((RAIZ / 'data/bases/icg_lote_2026-12-28.json').read_text(encoding='utf-8'))['n2']
         por_fila = {str(r['fila']): r for r in extracto}
         altas = []
