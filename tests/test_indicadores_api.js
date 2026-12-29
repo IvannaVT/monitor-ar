@@ -33,7 +33,13 @@ assert.equal((html.match(/class="panel(?: active)?" id="tab-/g)||[]).length,10);
 assert.equal((html.match(/class="back-top-ar"/g)||[]).length,10);
 assert(html.indexOf('id="indicadoresConfianza"') < html.indexOf('id="indicadoresEconomia"'));
 assert(html.indexOf('id="indicadoresEconomia"') < html.indexOf('data-evolc="indicadores"'));
-assert(html.indexOf('id="fuentes-indicadores"') < html.indexOf('id="resultadoFiscal"'));
+assert(html.indexOf('id="presidenciaHistorica"') < html.indexOf('id="fuentes-indicadores"'));
+const panelIndicadores=html.slice(html.indexOf('id="tab-indicadores"'),html.indexOf('id="tab-voto"'));
+const navIndicadores=panelIndicadores.slice(0,panelIndicadores.indexOf('</nav>'));
+assert(!navIndicadores.includes('Nuevas mediciones'));
+assert(navIndicadores.lastIndexOf('irImagen(')===navIndicadores.indexOf("irImagen('fuentes-indicadores')"));
+assert(!panelIndicadores.includes('id="lote27-indicadores"'));
+assert(/<\/details>\s*<div class="panel-end">/.test(panelIndicadores.slice(panelIndicadores.indexOf('id="fuentes-indicadores"'))));
 assert(html.indexOf('id="imagenAntecedentes"') < html.indexOf('id="lote27-imagen"'));
 assert(html.indexOf('id="lote27-imagen"') < html.indexOf('id="tab-sl"'));
 assert(html.indexOf('id="resultadoFiscal"') < html.indexOf('id="presidenciaHistorica"'));
@@ -59,12 +65,28 @@ const radar=require('../data/radar_data.json');
 let out='';
 const ctx={esc:x=>String(x??''),fmt:(v,u='')=>Number(v).toLocaleString('es-AR',{maximumFractionDigits:2})+(u==='%'?'%':''),box:{insertAdjacentHTML:(_,s)=>{out+=s}},data:radar};
 vm.createContext(ctx);
-vm.runInContext(html.slice(html.indexOf('const ECON_DIC_TITULOS'),html.indexOf('function renderEvolCharts(tab)'))+
-  "\nrenderEconomiaDiciembre(box,data.EVOL.indicadores.filter(g=>ECON_DIC_TITULOS.has(g.titulo)));",ctx);
-assert.equal((out.match(/class="chart-wrap"/g)||[]).length,4);
+vm.runInContext(html.slice(html.indexOf('let lote27Economia=[];'),html.indexOf('function renderVotoSecciones('))+
+  html.slice(html.indexOf('const ECON_DIC_TITULOS'),html.indexOf('function renderEvolCharts(tab)'))+
+  "\nrenderEconomiaDiciembre(box,data.EVOL.indicadores.filter(g=>ECON_DIC_TITULOS.has(g.titulo)),data.LOTE_27DIC.filter(g=>g.tab==='indicadores'));",ctx);
+assert.equal((out.match(/<article class="chart-wrap"/g)||[]).length,4);
 assert.equal((out.match(/class="dirigentes-tarjeta"/g)||[]).length,14);
 for(const v of ['56,2%','45,3%','47,2%','49,1%']) assert(out.includes(v),v);
 assert(out.includes('indicadoresEconomiaDiciembre')&&out.includes('Informe original'));
+assert(out.includes('<h2 class="sec">Bolsillo y situación económica</h2>'));
+assert(out.includes('data-mes="Dic-26" open'));
+assert(out.includes('data-mes="Nov-26" id="lote27-indicadores" tabindex="-1">'));
+assert(out.indexOf('Diciembre 2026')<out.indexOf('Noviembre 2026'));
+const puntuales=radar.LOTE_27DIC.filter(g=>g.tab==='indicadores');
+const noviembre=out.slice(out.indexOf('data-mes="Nov-26"'));
+assert.equal(puntuales.length,7);
+assert.equal((noviembre.match(/class="chart-wrap" open/g)||[]).length,7);
+assert.equal((noviembre.match(/<tr>/g)||[]).length,puntuales.reduce((n,g)=>n+g.items.length,0));
+for(const g of puntuales){
+  assert.equal(noviembre.split('<strong>'+g.titulo+'</strong>').length,2,g.titulo);
+  assert(noviembre.includes(g.fuente)&&noviembre.includes('Fuente · N1 '+g.fila_n1));
+  for(const r of g.items)assert(noviembre.includes(ctx.fmt(r.valor)+'%'));
+}
+assert(!out.includes('Mediciones puntuales incorporadas al 27/12'));
 out='';
 vm.runInContext(html.slice(html.indexOf('function renderDirigentesMosaico'),html.indexOf('// Barras de porcentaje sin normalización'))+
   "\nconst g=data.EVOL.imagen.find(g=>g.titulo==='Imagen de otros dirigentes · series por consultora');renderDirigentesMosaico(box,g.meses,g.filas);",ctx);
