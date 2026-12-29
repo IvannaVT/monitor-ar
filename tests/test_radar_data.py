@@ -19,15 +19,15 @@ class RadarDataTests(unittest.TestCase):
     def test_cierre_27dic_puntual(self):
         grupos = self.D['LOTE_27DIC']
         items = [i for g in grupos for i in g['items']]
-        self.assertEqual(sorted(i['fila'] for i in items), list(range(3003,3134)))
-        self.assertEqual(len({i['id_registro'] for i in items}), 131)
+        self.assertEqual(sorted(i['fila'] for i in items), list(range(3027,3134)))
+        self.assertEqual(len({i['id_registro'] for i in items}), 107)
         self.assertEqual({g['tab'] for g in grupos}, {'imagen','voto','agenda','indicadores'})
         v = {i['fila']: i['valor'] for i in items}
-        self.assertEqual([v[i] for i in [3003,3026,3027,3028,3029,3030,3031,3032,3033,3034]], [28.8,-26.7,37,60,41,58,36.3,53.2,36.9,55.3])
+        self.assertEqual([v[i] for i in [3027,3028,3029,3030,3031,3032,3033,3034]], [37,60,41,58,36.3,53.2,36.9,55.3])
         self.assertEqual(self.D['IMG']['Zentrix']['pos'][self.D['MI'].index('Nov-26')],36.9)
         self.assertEqual(self.D['IMG']['Zentrix']['neg'][self.D['MI'].index('Nov-26')],55.3)
         self.assertIsNone(self.D['GESTION']['Zentrix']['aprob'][self.D['MG'].index('Nov-26')])
-        self.assertEqual(len([t for t in self.T if t['ruta'].startswith('LOTE_27DIC.')]),131)
+        self.assertEqual(len([t for t in self.T if t['ruta'].startswith('LOTE_27DIC.')]),107)
         self.assertFalse(any(g['fila_n1']==527 for g in grupos))
         self.assertEqual(self.D['ICG'][self.D['MESI'].index('Nov-26')],2.04)
 
@@ -40,25 +40,37 @@ class RadarDataTests(unittest.TestCase):
         self.assertEqual(c, {2543:45.7,2544:51.8,2545:40.8,2546:52.3,2553:38.6,2554:55.9,2555:38.1,2556:56.3,2557:27.2,2558:67.8})
         self.assertTrue(all(x['celdas']['Dic-26']['file_id']=='1X0yw6ZJY1YD3jVJ7ubc5ic4y20rUzO0O' for x in f))
 
-    def test_corte_22dic_pba_aislado(self):
-        p = self.D['PBA_PUNTUAL']
-        self.assertEqual(self.D['META']['corte']['fecha'], '2026-12-28')
-        self.assertEqual((p['jurisdiccion'], p['mes'], p['fila_n1']), ('PBA', 'Dic-26', 517))
-        items = [item for g in p['grupos'] for item in g['items']]
-        self.assertEqual(sorted(i['fila'] for i in items), list(range(2871, 2892)))
-        self.assertEqual(len({i['id_registro'] for i in items}), 21)
-        self.assertEqual(self.D['META']['puntuales'], 21 + 131 + 8)
-        voto = next(g for g in p['grupos'] if g['tipo']=='voto')
-        self.assertAlmostEqual(sum(i['valor'] for i in voto['items']), 100.0)
-        self.assertEqual([i['valor'] for i in voto['items']], [43,29.6,7.2,3.3,3.1,1.7,12.1])
-        trazas = [t for t in self.T if t['fila'].isdigit() and 2871<=int(t['fila'])<=2891]
-        self.assertEqual(len(trazas), 21)
-        self.assertTrue(all(t['estado']=='puntual' and t['modulo']=='PBA · medición puntual' for t in trazas))
+    def test_corte_29dic_pba_solo_territorio(self):
+        territorio=json.loads((ROOT/'data/provincias_data.json').read_text(encoding='utf-8'))
+        pba=[g for g in territorio['tarjetas'] if g['provincia_canonica']=='Buenos Aires']
+        items=[r for g in pba for r in g['items']]
+        self.assertEqual(len(items),197)
+        self.assertEqual(len({i['id_registro'] for i in items}),197)
+        self.assertEqual(len([r for r in items if 3172<=r['fila']<=3223]),52)
+        self.assertEqual(len([r for r in items if 2871<=r['fila']<=2891]),21)
+        self.assertEqual(len([r for r in items if 3003<=r['fila']<=3026]),24)
+        self.assertNotIn('PBA_PUNTUAL', self.D)
+        self.assertEqual(self.D['META']['puntuales'], 107 + 8)
+        pba_ids={r['id_registro'] for r in items}
+        pba_rows={r['fila'] for r in items}
+        self.assertTrue(pba_ids.isdisjoint({i['id_registro'] for g in self.D['LOTE_27DIC'] for i in g['items']}))
+        self.assertFalse(any(t['fila'].isdigit() and int(t['fila']) in pba_rows for t in self.T))
         self.assertNotIn('ZUBANCORDOBA_2026_12_PBA', json.dumps(self.D['PARES']))
         self.assertNotIn('ZUBANCORDOBA_2026_12_PBA', json.dumps(self.D['EVOL']))
+        self.assertNotIn('DCCONSULTORES_2026_11_PBA', json.dumps(self.D))
         html=(ROOT/'index.html').read_text(encoding='utf-8')
-        self.assertIn('id="votoPBA"', html)
-        self.assertIn('renderPBA(D.PBA_PUNTUAL)', html)
+        self.assertNotIn('votoPBA', html)
+        self.assertNotIn('renderPBA', html)
+        self.assertNotIn('pba_puntual_22dic', (ROOT/'data/radar_mapping.json').read_text())
+
+    def test_voto_nacional_jurisdiccion_en_n2(self):
+        with (ROOT/'data/bases/nivel2_identidades.tsv').open(encoding='utf-8') as f:
+            identities={int(r['fila']):r for r in csv.DictReader(f,delimiter='\t')}
+        for g in self.D['EVOL']['voto']:
+            for f in g['filas']:
+                for c in f['celdas'].values():
+                    if c.get('base')=='nivel2_indicadores':
+                        self.assertEqual(identities[int(c['fila'])]['jurisdiccion'],'Nacional')
 
     def test_icc_noviembre_primario(self):
         self.assertEqual(self.D['KPI']['ICC']['valor'], 42.95)
