@@ -335,3 +335,10 @@ PR #111 fusionado en main (`bd94f0b547bf16af25a33c8ad46043f719f107fd`). Se prese
 ### 29/12/2026 — Autorización de publicación del candidato acumulado
 - Ivanna instruye «publica» tras la previsualización de doble lectura en Territorio. Base remota comprobada en 093fa57, sin PR abiertos ni rama remota homónima; candidato local f56e256 (integraciones dafeb4f, f6c2449 y f56e256), preservado en bundle. No se agregan estudios ni se alteran fuentes o master N1/N2.
 - Se autoriza un único PR y Deploy Preview del lote acumulado, con build y revisión de la versión candidata antes de fusionar. Se consolidan los cambios técnicos en una única entrega remota. La comprobación posterior de CI, Deploy Preview y producción se documentará en el mismo PR, sin commit adicional que dispare otro despliegue. Persisten las reservas y pendientes documentales y externos asentados arriba.
+
+## 29/12/2026 — ICG automático desde ArgentinaDatos (Claude, preparado para revisión)
+
+- Pedido de Ivanna: el ICG de diciembre no se actualizó solo. Causa: la tarea leía Monitor Argy, que seguía en noviembre, y no avisaba.
+- El nivel del ICG pasa a ArgentinaDatos; se renueva el respaldo del gráfico histórico y se avisa por issue cuando falta un mes cerrado. Detalle y límites en [indicadores automáticos](INDICADORES_AUTOMATICOS.md).
+- Las pruebas de indicadores dejan de fijar el último mes: con el primer dato nuevo de enero habrían frenado la publicación automática.
+- Sin cambios en N1/N2 ni en `data/radar_data.json`. Publicación pendiente de autorización de Ivanna.

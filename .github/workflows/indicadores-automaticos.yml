@@ -4,7 +4,7 @@ on:
     - cron: '15 12,18,22 * * *'
   workflow_dispatch:
   pull_request:
-    paths: ['scripts/actualizar_indicadores.py','scripts/extract_inflacion.py','.github/workflows/indicadores-automaticos.yml','data/indicadores_incrementales.json']
+    paths: ['scripts/actualizar_indicadores.py','scripts/extract_inflacion.py','scripts/renovar_respaldo_api.js','scripts/indicadores_api.js','.github/workflows/indicadores-automaticos.yml','data/indicadores_incrementales.json','data/indicadores_api.json']
 permissions:
   contents: read
 concurrency:
@@ -22,6 +22,8 @@ jobs:
       - run: python -m pip install openpyxl==3.1.5
       - run: python scripts/extract_inflacion.py
       - run: python scripts/actualizar_indicadores.py --refresh --inflation artifacts/inflacion/inflacion_oficial.json --confidence
+      - run: node scripts/renovar_respaldo_api.js
+      - run: python scripts/actualizar_indicadores.py --missing-icg aviso_icg.md && cat aviso_icg.md
       - run: bash scripts/build_site.sh
       - uses: actions/upload-artifact@v4
         with:
@@ -33,6 +35,7 @@ jobs:
     permissions:
       contents: write
       actions: write
+      issues: write
     steps:
       - uses: actions/checkout@v4
         with:
@@ -45,6 +48,8 @@ jobs:
         run: python scripts/extract_inflacion.py
       - name: Integrar nuevas métricas oficiales y confianza UTDT
         run: python scripts/actualizar_indicadores.py --refresh --inflation artifacts/inflacion/inflacion_oficial.json --confidence
+      - name: Renovar respaldo del gráfico histórico
+        run: node scripts/renovar_respaldo_api.js
       - name: Validar producto completo
         run: bash scripts/build_site.sh
       - name: Guardar cambios y activar publicación aprobada
@@ -52,13 +57,13 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           NETLIFY_BUILD_HOOK: ${{ secrets.NETLIFY_BUILD_HOOK }}
         run: |
-          if git diff --quiet -- data/indicadores_incrementales.json; then
+          if git diff --quiet -- data/indicadores_incrementales.json data/indicadores_api.json; then
             echo "Sin nuevas observaciones."
             exit 0
           fi
           git config user.name "Monitor AR"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/indicadores_incrementales.json
+          git add data/indicadores_incrementales.json data/indicadores_api.json
           git commit -m "datos: actualizar indicadores periódicos verificados"
           git push origin HEAD:main
           gh workflow run pages.yml --ref main
@@ -69,6 +74,23 @@ jobs:
           fi
           # El éxito de Git no basta: comprobar los datos efectivamente servidos.
           python scripts/verificar_indicadores_publicados.py _site/data/radar_data.json
+      - name: Avisar si falta el ICG del último mes cerrado
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # Un solo issue abierto por vez; se cierra cuando el dato aparece.
+          titulo="ICG sin actualizar"
+          python scripts/actualizar_indicadores.py --missing-icg aviso_icg.md
+          abierto=$(gh issue list --state open --limit 200 --json number,title --jq "[.[] | select(.title == \"$titulo\") | .number][0] // empty")
+          if [ -s aviso_icg.md ]; then
+            cat aviso_icg.md
+            if [ -z "$abierto" ]; then
+              gh issue create --title "$titulo" --body-file aviso_icg.md --assignee "$GITHUB_REPOSITORY_OWNER"
+            fi
+          elif [ -n "$abierto" ]; then
+            gh issue close "$abierto" --comment "El ICG ya está al día."
+          fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:

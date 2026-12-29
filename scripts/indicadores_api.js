@@ -206,11 +206,11 @@ function useSaved(data,stored=false){
   if(!data)return;
   try{
     const series=parseICG(data.icg),terms=parseMandatos(data.mandatos);
-    if(fits(state.icg,series,x=>x.fecha)){state.icg=series;state.mandatos=terms;state.checked.icg=stored?data.checked?.icg:data.consulta;}
+    if(fits(state.icg,series,x=>x.fecha)){state.icg=series;state.mandatos=terms;state.checked.icg=stored?data.checked?.icg:data.consultas?.icg||data.consulta;}
   }catch(_){}
   try{
     const series=parseFiscal(data.fiscal,false);
-    if(fits(state.fiscal,series,x=>x[0])){state.fiscal=series;state.checked.fiscal=stored?data.checked?.fiscal:data.consulta;}
+    if(fits(state.fiscal,series,x=>x[0])){state.fiscal=series;state.checked.fiscal=stored?data.checked?.fiscal:data.consultas?.fiscal||data.consulta;}
   }catch(_){}
 }
 async function init(){
