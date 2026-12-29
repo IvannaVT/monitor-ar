@@ -37,11 +37,13 @@ class VotoPresentacion(unittest.TestCase):
         html=(ROOT/'index.html').read_text()
         d=json.loads((ROOT/'data/radar_data.json').read_text())
         self.assertNotIn('votoPBA',html)
-        script=html[html.index('function renderLote27('):html.index('function renderVotoSecciones(')]
+        script=html[html.index('let lote27Economia=[];'):html.index('function renderVotoSecciones(')]
         js="""const assert=require('node:assert/strict');
 const hosts=Object.fromEntries(['indicadores','imagen','voto','agenda'].map(t=>['lote27-'+t,{innerHTML:'',hidden:true}]));
 const document={getElementById:id=>hosts[id]},esc=v=>String(v??''),fmt=v=>String(v);\n"""+script+"\nrenderLote27("+json.dumps(d['LOTE_27DIC'],ensure_ascii=False)+""");
 const voto=hosts['lote27-voto'].innerHTML;
+assert(!hosts['lote27-indicadores'].innerHTML);
+assert.equal(lote27Economia.length,7);
 assert(voto.includes('Zentrix'));
 for(const nombre of ['Santa Fe','Gran Mendoza','Doxa Data','Siri & Ortega','PBA','CB Global Data'])assert(!voto.includes(nombre));
 assert(!hosts['lote27-imagen'].innerHTML.includes('CB Global Data'));

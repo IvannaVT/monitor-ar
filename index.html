@@ -700,10 +700,9 @@ footer a{color:var(--accent)}
     <button type="button" onclick="irImagen('indicadoresEconomia')">Economía percibida</button>
     <button type="button" onclick="irImagen('indicadoresIPE')">IPE</button>
     <button type="button" onclick="irImagen('indicadoresEconomiaDiciembre')">Bolsillo y situación económica</button>
-    <button type="button" onclick="irImagen('lote27-indicadores')">Nuevas mediciones</button>
-    <button type="button" onclick="irImagen('fuentes-indicadores')">Fuentes</button>
     <button type="button" onclick="irImagen('resultadoFiscal')">Resultado fiscal</button>
     <button type="button" onclick="irImagen('presidenciaHistorica')">ICG histórico</button>
+    <button type="button" onclick="irImagen('fuentes-indicadores')">Fuentes</button>
   </nav>
   <p class="sec" id="indicadoresPanorama" tabindex="-1">Panorama económico · Argentina</p>
   <div class="kpi-grid" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr))">
@@ -753,12 +752,6 @@ footer a{color:var(--accent)}
     <p class="source" id="srcEconoPaisQmon"></p>
   </div>
   <div class="evolc-box" data-evolc="indicadores"></div>
-  <div id="lote27-indicadores" tabindex="-1" class="lote27" hidden></div>
-  <details class="det-fin" id="fuentes-indicadores" tabindex="-1" data-fin="indicadores"><summary>Fuentes y origen de los datos · <span class="det-fin-n" data-finn="indicadores"></span></summary>
-    <p class="source" id="fuentesCp">C-P Consultora es una consultora económica; informe propio sobre series oficiales de empleo e ingresos · medición única por serie (sin corte anterior comparable) · miles de puestos · no se promedian ni se comparan entre consultoras. La unidad miles de puestos corresponde a las series de empleo que la declaran; las demás mantienen su unidad original. <a href="https://c-pconsultora.com.ar/" target="_blank" rel="noopener">C-P Consultora ↗</a></p>
-    <div class="upd-box" data-upd="indicadores"></div>
-    <div class="evol-box" data-evol="indicadores"></div>
-  </details>
   <div class="chart-wrap" id="resultadoFiscal">
     <div class="chart-head api-header"><div><h3>Resultado fiscal nacional · base caja</h3><p>Sector Público Nacional No Financiero · desde diciembre 2023 · valores nominales</p></div><button type="button" class="api-refresh" id="fiscalApiRefresh" title="Actualizar resultado fiscal desde datos.gob.ar"><span class="api-icon" aria-hidden="true">↻</span> Actualizar datos</button></div>
     <p class="api-status" id="fiscalApiStatus" role="status" aria-live="polite">Cargando último corte validado…</p>
@@ -773,6 +766,11 @@ footer a{color:var(--accent)}
     <div id="icgMandateLegend" class="api-mandates"></div>
     <p class="source">UTDT vía <a href="https://argentinadatos.com/docs/operations/get-politica-indices-confianza-gobierno" target="_blank" rel="noopener">Serie ICG</a> · <a href="https://argentinadatos.com/docs/operations/get-presidentes" target="_blank" rel="noopener">Mandatos presidenciales</a> · <a href="https://dashboard.argentinadatos.com/gobierno/presidencia" target="_blank" rel="noopener">referencia Presidencia</a>. Complemento histórico separado del radar; no modifica las cifras de las bases. Las bandas asignan meses calendario completos, no fechas de campo; los meses de transición siguen visibles en la serie cronológica y no se alinean. Primer mes completo = 1; sin promedios ni imputaciones. Los tramos consecutivos de Néstor Kirchner de 2003 se representan como una gestión.</p>
   </div>
+  <details class="det-fin" id="fuentes-indicadores" tabindex="-1" data-fin="indicadores"><summary>Fuentes y origen de los datos · <span class="det-fin-n" data-finn="indicadores"></span></summary>
+    <p class="source" id="fuentesCp">C-P Consultora es una consultora económica; informe propio sobre series oficiales de empleo e ingresos · medición única por serie (sin corte anterior comparable) · miles de puestos · no se promedian ni se comparan entre consultoras. La unidad miles de puestos corresponde a las series de empleo que la declaran; las demás mantienen su unidad original. <a href="https://c-pconsultora.com.ar/" target="_blank" rel="noopener">C-P Consultora ↗</a></p>
+    <div class="upd-box" data-upd="indicadores"></div>
+    <div class="evol-box" data-evol="indicadores"></div>
+  </details>
   <div class="panel-end"><button type="button" class="back-top-ar" onclick="volverArriba()">↑ Volver arriba</button></div>
 </section>
 
@@ -1723,6 +1721,10 @@ footer a{color:var(--accent)}
 .dirigentes-valor { font-family: 'IBM Plex Mono',monospace; font-size: 21px; margin-top: 4px; }
 .dirigentes-valor .evol-pdf { margin-left: 4px; }
 .dirigentes-pulso-par{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:4px}
+.economia-mes{min-width:0;padding:8px 10px;margin-bottom:8px}
+.economia-mes>summary{font-size:13px;padding:3px 0}
+.economia-mes[open]>summary{margin-bottom:8px}
+.economia-mes>.lote27-grid{margin-bottom:2px}
 .econ-dic-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:6px;align-items:stretch}
 .econ-dic-grid>.chart-wrap{padding:12px}
 .econ-dic-metricas{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin:6px 0}
@@ -3200,28 +3202,31 @@ function renderICGDetalle(g){
   host.hidden=false;
 }
 
+let lote27Economia=[];
 function renderLote27(grupos){
   for(const tab of ['indicadores','imagen','voto','agenda']){
-    const host=document.getElementById('lote27-'+tab);if(!host)continue;
     // Santa Fe y Gran Mendoza se presentan solo en Territorio, sin duplicar tarjetas.
-    const gs=(grupos||[]).filter(g=>g.tab===tab&&!(g.items?.length&&g.items.every(r=>r.fila>=3035&&r.fila<=3053))&&(tab!=='voto'||g.items.every(r=>r.jurisdiccion==='Nacional')));if(!gs.length)continue;
-    const tarjeta=g=>{
-      let items=g.items.map(x=>{
-        const etiqueta=[x.dirigente_actor,x.categoria_respuesta].filter((v,i,a)=>v&&a.indexOf(v)===i).join(' · ');
-        const extra=[x.escenario_electoral&&x.escenario_electoral!=='N/A'?x.escenario_electoral:'',x.jurisdiccion!=='Nacional'?x.jurisdiccion:'',x.unidad==='pp'&&x.muestra?'n='+x.muestra:''].filter(Boolean).join(' · ');
-        return '<tr><td>'+esc(etiqueta)+(extra?'<small>'+esc(extra)+'</small>':'')+'</td><td>'+esc(fmt(x.valor))+(x.unidad==='%'?'%':' '+esc(x.unidad))+'</td></tr>';
-      }).join('');
-      const pregunta=[...new Set(g.items.map(x=>x.pregunta_original))].filter(Boolean).join(' · ');
-      const comparabilidad=[...new Set(g.items.map(x=>x.nivel_comparabilidad))].join(' · ');
-      const universos=[...new Set(g.items.map(x=>x.universo))].filter(Boolean);
-      const universo=universos.length===1?universos[0]:'Universos municipales específicos, ver jurisdicción de cada observación.';
-      return '<details class="chart-wrap"><summary><strong>'+esc(g.titulo)+'</strong> · '+esc(g.mes)+'</summary><p class="source">'+esc(pregunta)+'</p><table class="lote27-list"><tbody>'+items+'</tbody></table>'+
-        (g.nota?'<p class="source">'+esc(g.nota)+'</p>':'')+
-        '<p class="source">'+esc(comparabilidad)+' · '+esc(universo)+' · '+esc(g.campo_inicio)+'–'+esc(g.campo_fin)+' · '+esc(g.muestra)+' · '+esc(g.tecnica)+' · <a href="'+esc(g.fuente)+'" target="_blank" rel="noopener">Fuente · N1 '+esc(g.fila_n1)+' ↗</a></p></details>';
-    };
-    host.innerHTML='<h2 class="sec">Mediciones puntuales incorporadas al 27/12</h2><div class="lote27-grid">'+gs.map(tarjeta).join('')+'</div>';
+    const gs=(grupos||[]).filter(g=>g.tab===tab&&!(g.items?.length&&g.items.every(r=>r.fila>=3035&&r.fila<=3053))&&(tab!=='voto'||g.items.every(r=>r.jurisdiccion==='Nacional')));
+    // Economía se integra por mes nominal en Bolsillo; el resto conserva sus tarjetas.
+    if(tab==='indicadores'){lote27Economia=gs;continue;}
+    const host=document.getElementById('lote27-'+tab);if(!host||!gs.length)continue;
+    host.innerHTML='<h2 class="sec">Mediciones puntuales incorporadas al 27/12</h2><div class="lote27-grid">'+gs.map(g=>tarjetaLote27(g)).join('')+'</div>';
     host.hidden=false;
   }
+}
+function tarjetaLote27(g,agrupada=false){
+  let items=g.items.map(x=>{
+    const etiqueta=[x.dirigente_actor,x.categoria_respuesta].filter((v,i,a)=>v&&a.indexOf(v)===i).join(' · ');
+    const extra=[x.escenario_electoral&&x.escenario_electoral!=='N/A'?x.escenario_electoral:'',x.jurisdiccion!=='Nacional'?x.jurisdiccion:'',x.unidad==='pp'&&x.muestra?'n='+x.muestra:''].filter(Boolean).join(' · ');
+    return '<tr><td>'+esc(etiqueta)+(extra?'<small>'+esc(extra)+'</small>':'')+'</td><td>'+esc(fmt(x.valor))+(x.unidad==='%'?'%':' '+esc(x.unidad))+'</td></tr>';
+  }).join('');
+  const pregunta=[...new Set(g.items.map(x=>x.pregunta_original))].filter(Boolean).join(' · ');
+  const comparabilidad=[...new Set(g.items.map(x=>x.nivel_comparabilidad))].join(' · ');
+  const universos=[...new Set(g.items.map(x=>x.universo))].filter(Boolean);
+  const universo=universos.length===1?universos[0]:'Universos municipales específicos, ver jurisdicción de cada observación.';
+  return '<details class="chart-wrap"'+(agrupada?' open':'')+'><summary><strong>'+esc(g.titulo)+'</strong>'+(agrupada?'':' · '+esc(g.mes))+'</summary><p class="source">'+esc(pregunta)+'</p><table class="lote27-list"><tbody>'+items+'</tbody></table>'+
+    (g.nota?'<p class="source">'+esc(g.nota)+'</p>':'')+
+    '<p class="source">'+esc(comparabilidad)+' · '+esc(universo)+' · '+esc(g.campo_inicio)+'–'+esc(g.campo_fin)+' · '+esc(g.muestra)+' · '+esc(g.tecnica)+' · <a href="'+esc(g.fuente)+'" target="_blank" rel="noopener">Fuente · N1 '+esc(g.fila_n1)+' ↗</a></p></details>';
 }
 
 function renderVotoSecciones(){
@@ -3319,7 +3324,7 @@ const ECON_DIC_TITULOS = new Map([
   ['Pulso Research · ajuste diciembre','Impacto del ajuste fiscal'],
   ['Pulso Research · responsabilidad económica diciembre','Responsabilidad de los problemas económicos']
 ]);
-function renderEconomiaDiciembre(box, grupos){
+function renderEconomiaDiciembre(box, grupos, otros){
   const tarjetas=grupos.map(g=>{
     const mes='Dic-26', filas=g.filas.filter(f=>f.celdas[mes]?.v!=null);
     const enlaces=[...new Set(filas.map(f=>{const c=f.celdas[mes];return c.url_fuente||(c.file_id?'https://drive.google.com/file/d/'+c.file_id+'/view':'');}).filter(Boolean))];
@@ -3329,7 +3334,29 @@ function renderEconomiaDiciembre(box, grupos){
     }).join('');
     return '<article class="chart-wrap"><div class="chart-head"><div><h3>'+esc(ECON_DIC_TITULOS.get(g.titulo))+'</h3><p>'+esc(filas[0]?.consultora||'')+' · diciembre 2026</p></div></div><div class="dirigentes-mosaico econ-dic-metricas">'+metricas+'</div><p class="source">'+enlaces.map(u=>'<a href="'+esc(u)+'" target="_blank" rel="noopener">Informe original ↗</a>').join(' · ')+'</p></article>';
   }).join('');
-  box.insertAdjacentHTML('beforeend','<div class="evolc-full" id="indicadoresEconomiaDiciembre" tabindex="-1"><h2 class="sec">Economía percibida · diciembre 2026</h2><div class="mosaic econ-dic-grid">'+tarjetas+'</div><p class="source">Encuestas nacionales · porcentaje de personas encuestadas. Cada tarjeta conserva su pregunta y categorías; cortes puntuales, no se promedian ni se calculan variaciones sin comparabilidad.</p></div>');
+  // Agrupar por mes nominal de los insumos, no por fecha de incorporación.
+  const meses=new Map();
+  if(tarjetas)meses.set('Dic-26',{mosaico:tarjetas,otros:[]});
+  for(const g of otros||[]){
+    if(!meses.has(g.mes))meses.set(g.mes,{mosaico:'',otros:[]});
+    meses.get(g.mes).otros.push(g);
+  }
+  const abreviaturas=['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'];
+  const nombres=['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'];
+  const clave=mes=>{
+    const m=/^([A-Za-z]{3})-(\d{2})$/.exec(mes), i=m?abreviaturas.indexOf(m[1]):-1;
+    return i<0?-1:Number(m[2])*12+i;
+  };
+  const rotulo=mes=>clave(mes)<0?mes:nombres[clave(mes)%12]+' '+(2000+Math.floor(clave(mes)/12));
+  let anclaHistorica=false;
+  const bloques=[...meses].sort((a,b)=>clave(b[0])-clave(a[0])).map(([mes,g],i)=>{
+    const ancla=g.otros.length&&!anclaHistorica?' id="lote27-indicadores" tabindex="-1"':'';
+    if(ancla)anclaHistorica=true;
+    return '<details class="det-tab economia-mes" data-mes="'+esc(mes)+'"'+ancla+(i===0?' open':'')+'><summary><b>'+esc(rotulo(mes))+'</b></summary>'+
+      (g.mosaico?'<div class="mosaic econ-dic-grid">'+g.mosaico+'</div>':'')+
+      (g.otros.length?'<div class="lote27-grid">'+g.otros.map(x=>tarjetaLote27(x,true)).join('')+'</div>':'')+'</details>';
+  }).join('');
+  box.insertAdjacentHTML('beforeend','<div class="evolc-full" id="indicadoresEconomiaDiciembre" tabindex="-1"><h2 class="sec">Bolsillo y situación económica</h2>'+bloques+'<p class="source">Encuestas nacionales · porcentaje de personas encuestadas. Cada tarjeta conserva su pregunta y categorías; cortes puntuales, no se promedian ni se calculan variaciones sin comparabilidad.</p></div>');
 }
 function renderEvolCharts(tab){
   const box=document.querySelector(`[data-evolc="${tab}"]`);if(!box)return;
@@ -3342,7 +3369,7 @@ function renderEvolCharts(tab){
   let mosaicoEconomia=false;
   grupos.filter(g=>!g.titulo.includes(' · C-P Consultora · ')).forEach((g,gi)=>{
     if(tab==='indicadores'&&ECON_DIC_TITULOS.has(g.titulo)){
-      if(!mosaicoEconomia){renderEconomiaDiciembre(box,grupos.filter(x=>ECON_DIC_TITULOS.has(x.titulo)));mosaicoEconomia=true;}
+      if(!mosaicoEconomia){renderEconomiaDiciembre(box,grupos.filter(x=>ECON_DIC_TITULOS.has(x.titulo)),lote27Economia);mosaicoEconomia=true;}
       return;
     }
     const dirigentes = g.modulo === 'Imagen otros dirigentes';
