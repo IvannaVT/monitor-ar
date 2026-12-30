@@ -404,3 +404,12 @@ Tras la revisión GPT y la transferencia Claude → GPT, esta PR se limita a red
 - Excluidas por decisión pendiente: LASASTRERIA N2 2623–2644 (22, sin ficha técnica); QSOCIAL BALANCE N2 2612–2614 (3, campo y universo no informados). No integradas otras observaciones de informes fuera del alcance o sin filas N2. La reubicación de Territorio dentro de Voto queda en PR separada; CABA entra al selector actual sin cambios a sus otros filtros.
 - Una sola PR de datos/presentación y una Deploy Preview. No fusionar ni publicar sin «Publicá». Quedan pendientes de Claude elegibilidad de series, resto/corrección de DC nacional e informes sin filas N2. No aplicar el parche del 29/12 sobre una base anterior.
 - Control local completo: comandos y copia de archivos de build_site.sh ejecutados en orden mediante Python en Windows (Bash no disponible en el sandbox), 86 pruebas Python y controles Node aprobados, generación de 18 archivos públicos sin indicadores.json. Regeneración determinista, 1.346 trazas totales (391 puntuales); 48 tarjetas provinciales anteriores sin modificación. Pendiente corroborar el build real Linux en CI y la vista previa.
+
+### 29/12/2026 — Titulares: Perfil y La Política Online (candidato, sin publicar)
+- Ivanna pide revisar los RSS faltantes con bondterminal.com/2027 como ejemplo (declara La Nación, Clarín, El Cronista, Infobae y Ámbito). Diagnóstico Netlify en producción, 18:12 ART: Clarín 2/2 OK; Ámbito 0/3, Letra P 0/2 y Los Andes 0/2, HTTP 403.
+- Se agregan política y economía de Perfil (licencia para mostrar títulos y enlaces: https://perfil.com/paginas-estaticas/canales-rss-aRyGO0y2C3cJ) y La Política Online (https://www.lapoliticaonline.com/institucionales/77763/). Solo título, medio, fecha y enlace original. Límites, deduplicación y caché sin cambios.
+- La Nación, Infobae y elDiarioAR siguen solo en diagnóstico, sin permiso acreditado. El Cronista: feed no comprobado y términos que exigen autorización previa; no se incorpora. Publicación sujeta a «Publicá» de Ivanna.
+
+## 30/12/2026 — Consolidación de PR #140 y #141 en una sola publicación
+
+Autorizado por Ivanna. Titulares (Perfil y La Política Online) y peso poblacional por jurisdicción se integran sobre main 75924b2 en un único merge, para consumir un solo despliegue de producción en Netlify. Conflictos resueltos en `scripts/build_site.sh` (vigencias y población) y en esta bitácora. Sin cambios en bases N1/N2. `scripts/build_site.sh` completo aprobado en local.

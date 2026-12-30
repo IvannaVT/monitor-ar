@@ -1,0 +1,23 @@
+'use strict';
+const assert=require('node:assert/strict'),fs=require('node:fs');
+const api=require('../scripts/poblacion_api.js'),d=require('../data/poblacion_censo2022.json');
+const canon=new Set(Object.values(require('../data/jurisdiccion_canon.json').equivalencias).map(x=>x.provincia_canonica));
+const p=api.parsePoblacion(d);
+assert.equal(p.filas.length,24);assert.equal(p.total,45892285);
+assert.equal(p.filas[0].nombre,'Buenos Aires');assert.equal(p.filas[0].peso.toFixed(1),'38.2');
+assert(Math.abs(p.filas.reduce((a,r)=>a+r.peso,0)-100)<1e-9);
+// El resaltado depende de que los nombres coincidan con los del selector.
+for(const t of require('../data/provincias_data.json').tarjetas)assert(p.filas.some(r=>r.nombre===t.provincia_canonica),t.provincia_canonica);
+for(const c of canon)assert(p.filas.some(r=>r.nombre===c),c);
+const con=f=>{const x=structuredClone(d);f(x);return x;};
+assert.throws(()=>api.parsePoblacion(con(x=>x.provincias.pop())),/incompleta/);
+assert.throws(()=>api.parsePoblacion(con(x=>{x.provincias[1]=x.provincias[0];})),/repetida/);
+assert.throws(()=>api.parsePoblacion(con(x=>{x.provincias[0].poblacion++;})),/suma/);
+assert.throws(()=>api.parsePoblacion(con(x=>{x.provincias[0].poblacion=null;})),/inválida/);
+assert.throws(()=>api.parsePoblacion(null),/incompleta/);
+assert.equal((api.html(p,'Chubut').match(/aria-current/g)||[]).length,1);
+const html=fs.readFileSync('index.html','utf8');
+assert(html.indexOf('id="provinciasCards"')<html.indexOf('id="poblacionJurisdicciones"'));
+assert(html.indexOf('id="poblacionJurisdicciones"')<html.indexOf('id="tab-2027"'));
+assert(html.includes('No es el padrón electoral'));
+console.log('Población por jurisdicción: OK');
