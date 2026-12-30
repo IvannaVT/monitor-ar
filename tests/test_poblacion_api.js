@@ -18,6 +18,6 @@ assert.throws(()=>api.parsePoblacion(null),/incompleta/);
 assert.equal((api.html(p,'Chubut').match(/aria-current/g)||[]).length,1);
 const html=fs.readFileSync('index.html','utf8');
 assert(html.indexOf('id="provinciasCards"')<html.indexOf('id="poblacionJurisdicciones"'));
-assert(html.indexOf('id="poblacionJurisdicciones"')<html.indexOf('id="tab-2027"'));
+assert(html.indexOf('id="poblacionJurisdicciones"')>html.indexOf('id="tab-voto"')&&html.indexOf('id="poblacionJurisdicciones"')<html.indexOf('id="tab-imagen"'));
 assert(html.includes('No es el padrón electoral'));
 console.log('Población por jurisdicción: OK');

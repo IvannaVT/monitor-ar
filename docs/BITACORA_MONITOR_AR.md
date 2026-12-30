@@ -2,6 +2,11 @@
 
 Registro incremental. No sustituye las bases maestras ni las bitácoras de auditoría de origen. Esta síntesis distingue hechos constatados en el repositorio de resultados reportados por otros responsables. Los antecedentes versionados se conservan intactos.
 
+## 30/12/2026 — Territorio dentro de Intención de voto y verificación de prioridad 1 (candidato, sin publicar)
+
+- Territorio deja de ser pestaña y pasa a ser sección de «Intención de voto»; el enlace #territorio sigue llevando a la sección.
+- Prioridad 1 de la hoja de ruta, verificada en el código. Resueltas: filtro de duplicados en los generadores que leen N2 (Pulso 2377 → 1950) y altas de diciembre con IPC de noviembre. Parciales: filas con inconsistencia temporal (fuera de pares, siguen en actualizaciones mensuales y series); umbral de tres olas y contrato de fuentes periodísticas (controlados solo en el lote del 17/12).
+
 ## 14/12/2026 — Cierre documental y control de escritura (informado por Claude)
 
 - Auditoría de imagen y pares, recuperación complementaria y altas/correcciones de N1 y N2 completadas según el informe de ejecución. Últimas ocho altas informadas; no se modificó el generador ni el sitio.

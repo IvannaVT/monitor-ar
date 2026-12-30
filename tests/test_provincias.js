@@ -59,7 +59,10 @@ assert.equal(pba.flatMap(c=>c.items).find(r=>r.fila===77).categoria,'Andrés "Cu
 assert(pba.filter(c=>c.fila_n1===413).every(c=>c.mes==='11'&&c.comparabilidad==='MEDIA'));
 assert(pba.filter(c=>c.fila_n1===210).some(c=>c.pregunta.includes('elecciones a presidente')));
 const html=fs.readFileSync(path.join(__dirname,'../index.html'),'utf8');
-assert(html.includes('data-tab="territorio"')&&html.includes('id="tab-territorio"'));
+// Territorio va dentro de Intención de voto, sin pestaña propia.
+assert(!html.includes('data-tab="territorio"'));
+const voto=html.slice(html.indexOf('id="tab-voto"'),html.indexOf('id="tab-imagen"'));
+assert(voto.includes('id="tab-territorio"')&&voto.includes('id="provinciaSelect"'));
 const render=html.slice(html.indexOf('function votoEscala(){'),html.indexOf('function renderLote27('));
 const host={innerHTML:''},status={textContent:''},doc={getElementById:id=>id==='provinciasCards'?host:status};
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

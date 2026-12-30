@@ -29,8 +29,8 @@ assert.throws(()=>api.parseFiscal({...payload,meta:[...payload.meta].reverse()})
 assert.equal(api.fits(fiscal,fiscal.slice(0,-1),r=>r[0]),false);
 const withGap=api.monthly([icg[0],icg[2]],r=>r.fecha);assert.equal(withGap[1].row,null);
 const html=fs.readFileSync('index.html','utf8');
-assert.equal((html.match(/class="panel(?: active)?" id="tab-/g)||[]).length,10);
-assert.equal((html.match(/class="back-top-ar"/g)||[]).length,10);
+assert.equal((html.match(/class="panel(?: active)?" id="tab-/g)||[]).length,9);
+assert.equal((html.match(/class="back-top-ar"/g)||[]).length,9);
 assert(html.indexOf('id="indicadoresConfianza"') < html.indexOf('id="indicadoresEconomia"'));
 assert(html.indexOf('id="indicadoresEconomia"') < html.indexOf('data-evolc="indicadores"'));
 assert(html.indexOf('id="presidenciaHistorica"') < html.indexOf('id="fuentes-indicadores"'));
