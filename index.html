@@ -313,6 +313,18 @@ footer a{color:var(--accent)}
 .lote27-list td{padding:5px 3px;border-bottom:1px solid var(--border);vertical-align:top;overflow-wrap:anywhere}
 .lote27-list td:last-child{text-align:right;font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
 .lote27-list small{display:block;color:var(--fg-dim)}
+.lote30-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:10px;align-items:start;margin:8px 0 14px}
+.lote30-grid>.chart-wrap{margin:0;min-width:0;overflow-wrap:anywhere}
+.lote30-card summary{cursor:pointer;font-size:13px;overflow-wrap:anywhere}
+.lote30-card .source{overflow-wrap:anywhere}
+.lote30-card .lote27-list td:last-child{white-space:normal;min-width:70px}
+.lote30-pregunta{border-top:1px solid var(--border);padding-top:8px;margin-top:12px}
+.lote30-mes{margin-top:8px}
+.sl-catalogo-barras{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;align-items:end;margin:12px 0}
+.sl-catalogo-barras>div{display:grid;grid-template-rows:18px 78px 20px;gap:3px;text-align:center;font:11px 'IBM Plex Mono',monospace;color:var(--fg-dim)}
+.sl-catalogo-barras .sl-catalogo-pista{display:flex;align-items:flex-end;justify-content:center;background:var(--surface);border-bottom:1px solid var(--border)}
+.sl-catalogo-barras .sl-catalogo-pista>span{display:block;width:65%;background:var(--accent);border-radius:3px 3px 0 0}
+@media(max-width:420px){.sl-catalogo-barras{grid-template-columns:repeat(6,minmax(0,1fr));gap:8px 4px}}
 .mosaic.mos-sm{grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
 /* ── MOBILE ─────────────────────────────────── */
 @media(max-width:640px){
@@ -755,6 +767,8 @@ footer a{color:var(--accent)}
     <p class="source" id="srcEconoPaisQmon"></p>
   </div>
   <div class="evolc-box" data-evolc="indicadores"></div>
+  <div id="lote30-indicadores" hidden></div>
+  <div id="lote30-indicadores-tem" hidden></div>
   <div class="chart-wrap" id="resultadoFiscal">
     <div class="chart-head api-header"><div><h3>Resultado fiscal nacional · base caja</h3><p>Sector Público Nacional No Financiero · desde diciembre 2023 · valores nominales</p></div><button type="button" class="api-refresh" id="fiscalApiRefresh" title="Actualizar resultado fiscal desde datos.gob.ar"><span class="api-icon" aria-hidden="true">↻</span> Actualizar datos</button></div>
     <p class="api-status" id="fiscalApiStatus" role="status" aria-live="polite">Cargando último corte validado…</p>
@@ -786,7 +800,7 @@ footer a{color:var(--accent)}
     <button type="button" onclick="irImagen('votoEspacio')">Por espacio</button>
     <button type="button" onclick="irImagen('votoHistorico')">Histórico</button>
     <button type="button" onclick="irImagen('votoContexto')">PASO y otras preguntas</button>
-    <button type="button" onclick="irImagen('lote27-voto')">Nuevas mediciones</button>
+    <button type="button" onclick="irImagen('lote30-voto')">Mediciones puntuales</button>
     <button type="button" onclick="irImagen('votoFuentes')">Fuentes</button>
   </nav>
   <div class="notice">Barras en escala común de 0 a 100%. Cada cuadro corresponde a una consultora, pregunta y mes nominal. Las diferencias son descriptivas dentro de la misma medición, no una ventaja estadística. No se promedian ni se completan categorías faltantes.</div>
@@ -906,6 +920,7 @@ footer a{color:var(--accent)}
     <p class="source" style="margin-top:10px">SL = Social Listening · ISN = Índice de Sentimiento Neto · Proxy: señal complementaria, no equivalente a CONV · Ver metodología completa en la pestaña «Encuestas y redes»</p>
   </details>
   <div id="lote27-voto" tabindex="-1" class="lote27" hidden></div>
+  <div id="lote30-voto" tabindex="-1" hidden></div>
   <details class="det-fin" data-fin="voto" id="votoFuentes" tabindex="-1"><summary>Fuentes y origen de los datos<span data-sep="antes" class="det-fin-n" data-finn="voto"></span></summary>
     <div class="upd-box" data-upd="voto"></div>
     <div class="evol-box" data-evol="voto"></div>
@@ -927,7 +942,7 @@ footer a{color:var(--accent)}
     <button type="button" onclick="irImagen('imagenHallazgos')">Hallazgos</button>
     <button type="button" onclick="irImagen('imagenOtrosDirigentes')">Otros dirigentes</button>
     <button type="button" onclick="irImagen('imagenFuentes')">Fuentes</button>
-    <button type="button" onclick="irImagen('lote27-imagen')">Mediciones puntuales</button>
+    <button type="button" onclick="irImagen('lote30-imagen')">Mediciones puntuales</button>
   </nav>
   <div class="imagen-nav" style="align-items:center;margin:0 0 8px">
     <label for="imagenFiltro" style="font-size:12px;font-weight:600">Consultora</label>
@@ -1099,6 +1114,7 @@ footer a{color:var(--accent)}
   <button type="button" class="imagen-volver" onclick="irImagen('imagenInicio')">Volver al inicio de Imagen y gestión</button>
   <details class="det-fin" id="imagenAntecedentes"><summary>Antecedentes · mediciones fuera de las series comparables</summary><div id="imagenAntecedentesBody"></div><p class="source">Mediciones de archivo: no alcanzan tres olas consecutivas comparables; no forman rango ni tendencia. La excepción de Zuban Córdoba de diciembre corresponde solamente a gestión. Vozna PBA no integra gestión nacional.</p></details>
   <div id="lote27-imagen" tabindex="-1" class="lote27" hidden></div>
+  <div id="lote30-imagen" tabindex="-1" hidden></div>
 <div class="panel-end"><button type="button" class="back-top-ar" onclick="volverArriba()">↑ Volver arriba</button></div>
 </section>
 
@@ -1107,12 +1123,15 @@ footer a{color:var(--accent)}
 <section class="panel" id="tab-sl">
   <nav class="imagen-nav" aria-label="Navegación de conversación digital">
     <button type="button" onclick="irImagen('slNovedades')">Novedades</button>
-    <button type="button" onclick="irImagen('slHistEstudios')">Estudios puntuales</button>
+    <button type="button" onclick="irImagen('lote30-sl')">Estudios puntuales</button>
+    <button type="button" onclick="irImagen('slCatalogo30')">Informes por mes</button>
     <button type="button" onclick="irImagen('slHistHallazgos')">Hallazgos</button>
     <button type="button" onclick="irImagen('slHistIndices')">Índices</button>
     <button type="button" onclick="irImagen('fuentes-sl')">Fuentes</button>
   </nav>
-  <p class="sec">Conversación en redes (social listening) · corte 19/12/2026</p>
+  <p class="sec">Conversación en redes (social listening) · corte 30/12/2026</p>
+  <div id="lote30-sl" tabindex="-1" hidden></div>
+  <div id="slCatalogo30" tabindex="-1"></div>
   
 
   <!-- Novedades documentales: evidencia periodística, separada del Nivel 2 y del semáforo. Los períodos y denominadores son propios de cada estudio. -->
@@ -1487,6 +1506,8 @@ footer a{color:var(--accent)}
 
   <h2 class="sec">Hallazgos de las últimas mediciones</h2>
   <div class="mosaic" id="alertasActuales"></div>
+  <div id="hallazgosExplorar30"></div>
+  <div id="lote30-semaforo" hidden></div>
   <div id="semaforoTablas"></div>
 
   <p class="sec" style="margin-top:22px">Diferencias entre consultoras, tema por tema</p>
@@ -1568,7 +1589,7 @@ footer a{color:var(--accent)}
 <section class="panel" id="tab-agenda">
   <nav class="imagen-nav" aria-label="Navegación de preocupaciones">
     <button type="button" onclick="irImagen('agendaActualKpis')">Último corte</button>
-    <button type="button" onclick="irImagen('lote27-agenda')">Nuevas mediciones</button>
+    <button type="button" onclick="irImagen('lote30-agenda')">Mediciones puntuales</button>
     <button type="button" onclick="irImagen('fuentes-agenda')">Fuentes</button>
   </nav>
   <p class="sec">Agenda pública · principales problemas</p>
@@ -1665,6 +1686,7 @@ footer a{color:var(--accent)}
 
   <p class="source" style="margin-top:16px">Fuentes: Realle Dalla Torre, M&amp;F, Isasi-Burdman, UDESA, Explanans, OPSA · may–sep 2026 · Proyección, CELAG · oct-26 · respuesta espontánea y guiada: no comparar porcentajes como equivalentes</p>
   <div id="lote27-agenda" tabindex="-1" class="lote27" hidden></div>
+  <div id="lote30-agenda" tabindex="-1" hidden></div>
   <details class="det-fin" id="fuentes-agenda" tabindex="-1" data-fin="agenda"><summary>Fuentes y origen de los datos<span data-sep="antes" class="det-fin-n" data-finn="agenda"></span></summary>
     <div class="upd-box" data-upd="agenda"></div>
     <div class="evol-box" data-evol="agenda"></div>
@@ -3144,6 +3166,11 @@ function tarjetaProvincia(g){
     '<details class="det-txt"><summary>Ficha técnica y fuente</summary><p class="source">Universo: '+esc(dato(g.universo))+' · Campo: '+esc(campo)+' · Publicación: '+esc(dato(g.fecha_publicacion))+' · Muestra: '+esc(dato(g.muestra))+' · Técnica: '+esc(dato(g.tecnica))+' · Tipo de muestra: '+esc(dato(g.tipo_muestra))+' · Margen declarado: '+esc(dato(g.margen_error))+' · Confianza declarada: '+esc(dato(g.nivel_confianza))+'. '+(circuito?'Muestra no probabilística; el margen declarado es referencial. ':'')+fuente+' · N1 fila '+esc(g.fila_n1)+'</p>'+compDetalle+'</details></article>';
 }
 function renderProvincias(data,provincia){
+  if(provincia==='CABA'&&lote30Territorio.length){
+    document.getElementById('provinciasCards').innerHTML='<h3 class="sec">CABA · intención de voto local</h3><p class="source">Escenarios porteños; no integran el voto nacional. Solo categorías registradas.</p><div class="lote30-grid">'+lote30Territorio.map(tarjetaLote30).join('')+'</div>';
+    document.getElementById('provinciasEstado').textContent='Diciembre 2026 · fuente secundaria · mediciones puntuales';
+    return;
+  }
   const cards=data.tarjetas.filter(g=>g.provincia_canonica===provincia);
   const mes=g=>Number(g.anio)*12+Number(g.mes);
   const orden=gs=>[...gs].sort((a,b)=>mes(b)-mes(a));
@@ -3181,7 +3208,7 @@ function initProvincias(){
   const select=document.getElementById('provinciaSelect'),status=document.getElementById('provinciasEstado');
   provinciasCarga=fetch('./data/provincias_data.json').then(r=>{if(!r.ok)throw Error('Datos no disponibles');return r.json();}).then(data=>{
     if(!Array.isArray(data.tarjetas)||!data.tarjetas.length)throw Error('Sin mediciones disponibles');
-    const provincias=[...new Set(data.tarjetas.map(g=>g.provincia_canonica))];
+    const provincias=[...new Set([...data.tarjetas.map(g=>g.provincia_canonica),...(lote30Territorio.length?['CABA']:[])])];
     select.replaceChildren(...provincias.map(p=>{const option=document.createElement('option');option.value=p;option.textContent=p;return option;}));
     select.disabled=false;select.value=provincias.includes('Chubut')?'Chubut':provincias[0];
     select.onchange=()=>renderProvincias(data,select.value);renderProvincias(data,select.value);
@@ -3207,6 +3234,67 @@ function renderICGDetalle(g){
   host.hidden=false;
 }
 
+let lote30Territorio=[];
+function tarjetaLote30(g){
+  const scope=g.jurisdiccion==='CABA'?'CABA':'Nacional';
+  const todos=g.preguntas.flatMap(p=>p.items);
+  const cuenta=todos.length;
+  const valor=x=>{
+    const dec=(x.valor_literal.match(/[.,](\d+)$/)||['',''])[1].length;
+    return Number(x.valor).toLocaleString('es-AR',{minimumFractionDigits:dec,maximumFractionDigits:dec})+(x.unidad==='%'?'%':' '+x.unidad);
+  };
+  const links=xs=>[...new Set(xs.flatMap(x=>x.fuentes))].map((url,i)=>'<a href="'+esc(url)+'" target="_blank" rel="noopener">Fuente'+(i?' '+(i+1):'')+' ↗</a>').join(' · ');
+  const ficha=xs=>[...new Set(xs.map(x=>'Universo: '+(x.universo||'No informado')+' · Muestra: '+(x.muestra||'No informada')+' · Técnica: '+(x.tecnica||'No informada')))].map(t=>'<p class="source">'+esc(t)+'</p>').join('');
+  const preguntas=g.preguntas.map(p=>{
+    const filas=p.items.map(x=>{
+      const categoria=[x.dirigente_actor===p.actor?'':x.dirigente_actor,x.categoria_respuesta].filter((a,i,all)=>a&&all.indexOf(a)===i).join(' · ');
+      return '<tr data-id-registro="'+esc(x.id_registro)+'"><td>'+esc(categoria)+(x.proyeccion?' <small>Proyección del informe; no es conteo observado.</small>':'')+'<small>'+esc(x.nivel_comparabilidad)+'</small></td><td>'+esc(valor(x))+'</td></tr>';
+    }).join('');
+    const notas=[...new Set(p.items.map(x=>quitarRefN2(x.observaciones).replace(/https:\/\/[^\s·]+/g,'').trim()).filter(Boolean))];
+    return '<div class="lote30-pregunta"><p class="source"><strong>'+esc([p.actor,p.subtema].filter(Boolean).join(' · ')||g.dimension)+'</strong></p><p class="source">'+esc(p.pregunta||'Pregunta no informada')+'</p>'+
+      (p.escenario&&p.escenario!=='N/A'?'<p class="source">Escenario: '+esc(p.escenario)+'</p>':'')+
+      '<table class="lote27-list"><tbody>'+filas+'</tbody></table><details class="det-txt"><summary>Universo, método y fuente</summary>'+ficha(p.items)+
+      '<p class="source">'+links(p.items)+'</p>'+notas.map(n=>'<p class="source">'+esc(n)+'</p>').join('')+'</details></div>';
+  }).join('');
+  const nota=g.capa==='SL'?'Social listening: posteos y menciones; no mide imagen, aprobación ni voto poblacional.':
+    g.capa==='TEM'?'Indicador económico técnico, no es una encuesta. Variaciones según la fuente.':
+    g.id_informe==='DCCONSULTORES_2026_12_NAC'?'Muestreo no probabilístico; oferta propia no comparable entre consultoras.':
+    g.id_informe==='DCCONSULTORES_2026_12_CABA'&&g.dimension==='Imagen de dirigentes'?'Sensaciones e imagen son preguntas distintas; en sensaciones la base de cálculo no está publicada. No sumar ni comparar categorías.':
+    'Lectura puntual; solo categorías disponibles, sin completar ni calcular variaciones.';
+  return '<details class="chart-wrap lote30-card" data-capa="'+esc(g.capa)+'" data-jurisdiccion="'+esc(g.jurisdiccion)+'" data-informe="'+esc(g.id_informe)+'"><summary><strong>'+esc(g.consultora)+' · '+esc(g.dimension)+' · '+esc(scope)+'</strong> <span class="source">'+esc(g.mes)+' · '+cuenta+' observaciones</span></summary>'+
+    '<p class="source">'+esc(g.titulo)+' · '+esc(g.capa)+' · '+(g.secundaria?'FUENTE SECUNDARIA':'Fuente primaria registrada')+'</p><p class="notice">'+esc(nota)+'</p>'+preguntas+'</details>';
+}
+function renderLote30(grupos){
+  lote30Territorio=(grupos||[]).filter(g=>g.tab==='territorio');
+  const select=document.getElementById('provinciaSelect');
+  if(select&&!select.disabled&&lote30Territorio.length&&![...select.options].some(x=>x.value==='CABA')){
+    const op=document.createElement('option');op.value='CABA';op.textContent='CABA';select.append(op);
+  }
+  const titulos={indicadores:'Bolsillo y situación económica · diciembre 2026','indicadores-tem':'Contexto económico · noviembre 2026 (TEM)',imagen:'Mediciones puntuales · diciembre 2026',voto:'Mediciones puntuales nacionales · diciembre 2026',agenda:'Mediciones puntuales · diciembre 2026',semaforo:'Clima social · diciembre 2026',sl:'Entrevista en Gelatina · diciembre 2026 (SL)'};
+  for(const [tab,titulo] of Object.entries(titulos)){
+    const host=document.getElementById('lote30-'+tab),gs=(grupos||[]).filter(g=>g.tab===tab);
+    if(!host||!gs.length)continue;
+    host.innerHTML='<h2 class="sec">'+esc(titulo)+'</h2><div class="lote30-grid">'+gs.map(tarjetaLote30).join('')+'</div>';
+    host.hidden=false;
+  }
+  const h=document.getElementById('hallazgosExplorar30');
+  if(h&&grupos?.length)h.innerHTML='<h2 class="sec">Hallazgos para explorar</h2><div class="mosaic"><article class="chart-wrap"><h3>Encuestas (CONV)</h3><p class="source">Explorar bolsillo, fin de año, expectativas y escenarios electorales sin inferir tendencias a partir de una sola medición.</p><a href="#indicadores">Bolsillo y situación económica</a> · <a href="#voto">Voto nacional</a></article><article class="chart-wrap"><h3>Conversación digital (SL)</h3><p class="source">Explorar la entrevista de Milei con Rosemblat en Gelatina en dos estudios con universos y métodos propios. El sentimiento digital no mide opinión poblacional.</p><a href="#sl">Ver estudios</a></article></div>';
+}
+function renderCatalogoSL30(D){
+  const host=document.getElementById('slCatalogo30');if(!host)return;
+  const entradas=[...(D.SL_INFORMES||[])];
+  for(const g of (D.LOTE_30DIC||[]).filter(x=>x.capa==='SL')){
+    const f=g.preguntas[0].items[0];
+    if(!entradas.some(x=>x.file_id===f.archivo_fuente_file_id))entradas.push({mes:g.mes,consultora:g.consultora,titulo:g.titulo,tipo:'Estudio puntual incorporado desde N2',file_id:f.archivo_fuente_file_id});
+  }
+  const meses=['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'].map(m=>m+'-26');
+  const porMes=meses.map(m=>entradas.filter(x=>x.mes===m));
+  const max=Math.max(1,...porMes.map(x=>x.length));
+  host.innerHTML='<div class="chart-wrap"><div class="chart-head"><div><h3>Informes de conversación digital registrados por mes</h3><p>2026 · cobertura documental, no volumen de conversación ni serie de opinión.</p></div></div><div class="sl-catalogo-barras" role="img" aria-label="'+esc(meses.map((m,i)=>m+': '+porMes[i].length).join('; '))+'">'+meses.map((m,i)=>'<div><strong>'+porMes[i].length+'</strong><div class="sl-catalogo-pista"><span style="height:'+(porMes[i].length/max*100)+'%"></span></div><span>'+m.slice(0,3)+'</span></div>').join('')+'</div>'+
+    '<details class="det-txt"><summary>Listado de informes registrados</summary>'+meses.slice().reverse().map(m=>{
+      const items=entradas.filter(x=>x.mes===m);return items.length?'<h4 class="sec">'+esc(m)+'</h4><ul>'+items.map(x=>'<li class="source">'+esc(x.consultora)+' · '+esc(x.titulo)+' · '+esc(x.tipo)+(x.file_id?' · <a href="https://drive.google.com/file/d/'+esc(x.file_id)+'/view" target="_blank" rel="noopener">Informe ↗</a>':'')+'</li>').join('')+'</ul>':'';
+    }).join('')+'</details><p class="source">Catálogo histórico y los dos informes de diciembre incorporados desde N2. N1 no se volvió a verificar en este corte; ausencia de registros no significa ausencia de estudios.</p></div>';
+}
 let lote27Economia=[];
 function renderLote27(grupos){
   for(const tab of ['indicadores','imagen','voto','agenda']){
@@ -3504,7 +3592,7 @@ document.querySelectorAll('.mes-btn').forEach(b=>b.addEventListener('click',()=>
 applyHash();
 fetch('./data/radar_data.json',{cache:'no-store'})
   .then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json();})
-  .then(D=>{applyData(D);renderAntecedentes(D);renderLote27(D.LOTE_27DIC);renderICGDetalle(D.ICG_DIC);window.__ipcNucleo=D.IPC_NUCLEO||[];window.__ipcRegulados=D.IPC_REGULADOS||[];renderOficiales();renderStaticTables();renderKPIs();renderEncabezado();renderRangos();renderTablaVar();renderSLEstudios();renderEvol();renderUpd();renderSec();renderNotaSec();renderCobertura();renderDestacados();renderCifras();renderOfiOpo();datosMonitorListos=true;initTab(document.querySelector('.panel.active')?.id.slice(4)||'indicadores');})
+  .then(D=>{applyData(D);renderAntecedentes(D);renderLote27(D.LOTE_27DIC);renderLote30(D.LOTE_30DIC);renderICGDetalle(D.ICG_DIC);window.__ipcNucleo=D.IPC_NUCLEO||[];window.__ipcRegulados=D.IPC_REGULADOS||[];renderOficiales();renderStaticTables();renderKPIs();renderEncabezado();renderRangos();renderTablaVar();renderSLEstudios();renderCatalogoSL30(D);renderEvol();renderUpd();renderSec();renderNotaSec();renderCobertura();renderDestacados();renderCifras();renderOfiOpo();datosMonitorListos=true;initTab(document.querySelector('.panel.active')?.id.slice(4)||'indicadores');})
   .catch(err=>{console.error('Error cargando radar_data.json:',err);
     document.querySelector('.main-content').insertAdjacentHTML('afterbegin',`<p class="notice" style="color:var(--neg)">No se pudieron cargar los datos (data/radar_data.json): ${esc(err.message)}. Abrir el sitio desde un servidor (no como archivo local).</p>`);});
 

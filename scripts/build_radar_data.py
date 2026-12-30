@@ -842,6 +842,10 @@ def construir():
     D['ICG_DIC'], trazas_icg = construir_icg(BASES / ICG_EXTRACTO, estado_n2,
         {r['fila']: r for r in cargar_identidades()}, D['ICG'], D['MESI'], cfg['icg_variacion_oficial'], num)
     traza.extend(trazas_icg)
+    from lote_puntual_30dic import construir as construir_lote30, EXTRACTO as LOTE30_EXTRACTO
+    D['LOTE_30DIC'], trazas30 = construir_lote30(BASES, estado_n2,
+        {r['fila']: r for r in cargar_identidades()}, etiqueta_mes, num)
+    traza.extend(trazas30)
     D['META'] = {'corte': cfg['corte'], 'generado_por': 'scripts/build_radar_data.py',
                  'entradas': ['data/bases/radar_historico_publicado_b43fcb8.json', 'data/bases/nivel2_extracto_radar.tsv',
                               'data/bases/base_maestra_extracto_oct_nov.tsv', 'data/bases/base_maestra_resultados_clave.tsv', 'data/bases/radar_fuentes_complementarias.tsv',
@@ -853,6 +857,7 @@ def construir():
     if lote27:
         D['META']['entradas'].extend(['data/bases/' + lote27['extracto'], 'data/bases/' + lote27['fichas']])
     D['META']['entradas'].append('data/bases/' + ICG_EXTRACTO)
+    D['META']['entradas'].append('data/bases/' + LOTE30_EXTRACTO)
     filas_pares = pares.cargar(BASES / 'nivel2_extracto_pares.tsv', estado_n2)
     # No eliminar del maestro; conservar olas excepcionales como auditoría, sin habilitar par.
     exclusiones = set(map(str, cfg.get('lote_opinion', {}).get('bloqueo_pares', []))) - set(map(str, cfg.get('pares_desbloqueo_19dic', [])))

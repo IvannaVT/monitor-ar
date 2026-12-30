@@ -40,7 +40,7 @@ echo "── Sitio público ──"
 rm -rf _site
 mkdir -p _site/data _site/scripts
 cp index.html monitor_ar.html monitor_leg.html radar_eeuu_2026.html espana_29n.html g20.html 404.html _site/
-cp data/indicadores.json data/radar_data.json data/caba_data.json data/espana_29n.json data/congreso_2027.json data/congreso_2027_mapa.json data/indicadores_api.json _site/data/
+cp data/radar_data.json data/caba_data.json data/espana_29n.json data/congreso_2027.json data/congreso_2027_mapa.json data/indicadores_api.json _site/data/
 cp data/provincias_data.json _site/data/
 cp scripts/elecciones_2027.js scripts/indicadores_api.js scripts/vigencias.js _site/scripts/
 
