@@ -1437,6 +1437,7 @@
   "nota": "Corte documental de respaldo de la consulta del 19/12/2026. Fiscal en millones de pesos corrientes, redondeo a décima por precisión de publicación. No se completan faltantes.",
   "consultas": {
     "icg": "2026-12-29",
-    "fiscal": "2026-12-29"
-  }
+    "fiscal": "2026-12-30"
+  },
+ "fiscal_comunicados": [{"periodo": "2026-10-01", "primario": 1931156, "financiero": 1578627, "publicado": "2026-11-16", "url": "https://www.argentina.gob.ar/node/521334"}, {"periodo": "2026-11-01", "primario": 2025404, "financiero": 33148, "publicado": "2026-12-17", "url": "https://www.argentina.gob.ar/noticias/en-noviembre-el-sector-publico-nacional-continuo-registrando-superavit-financiero-33148"}]
 }

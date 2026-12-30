@@ -6,7 +6,7 @@
   "paso": {
     "fecha_revision": "2026-12-30",
     "estado": "sin_constatar",
-    "bo_consultado": false,
-    "texto_publico": "promulgación, publicación en el Boletín Oficial y cronograma oficial sin constatar"
+    "bo_consultado": true,
+    "texto_publico": "sin publicación de la promulgación en el Boletín Oficial y sin cronograma oficial"
   }
 }

@@ -4,9 +4,9 @@
   "revision": {
     "estado": "aprobado",
     "fecha": "2026-12-30",
-    "responsable": "Contenido del corte 30/12: publicado con la PR #147 por indicación de la titular; fuentes cotejadas por Claude, sin cotejo propio de la titular. Diseño (acople a Monitor AR): PROPUESTA de Claude, pendiente de aprobación",
+    "responsable": "Corte 30/12 publicado con la PR #147 y diseño (acople a Monitor AR) publicado con la PR #148. Fuentes de los cambios del corte cotejadas por Claude y vueltas a cotejar el 30/12 a pedido de la titular; sin cotejo propio de la titular.",
     "css_sha256": "9d469d281c78766384edcf1848c746c3f0b4436b8d53af96fe57c853208fdc41",
-    "contenido_sha256": "d6dc035ceaf3ba4722853f72ab39ab1b1c5e9659c727f56a2ab209a08e01c63a"
+    "contenido_sha256": "a4acebc711480d901e7bf66521f074de45c7d434051128f34a612cfb3698b5f4"
   },
   "fuentes": {
     "bloques": {
@@ -522,6 +522,11 @@
     "ley7042bo": {
       "etiqueta": "BO CABA · Ley 7042 (promulgación y publicación)",
       "url": "https://boletinoficial.buenosaires.gob.ar/normativaba/norma/893138",
+      "consultada": "2026-12-30"
+    },
+    "ley7044bo": {
+      "etiqueta": "BO CABA 7519 · 22/12/2026 · Ley 7044",
+      "url": "https://documentosboletinoficial.buenosaires.gob.ar/publico/20261222.pdf",
       "consultada": "2026-12-30"
     }
   },
@@ -1665,11 +1670,12 @@
     {
       "id": "N-DIC14-07",
       "titulo": "Régimen procesal penal juvenil · Ley 7044",
-      "texto": "Exp. 249-D-2026. Reforma de Ley 2451; 57–2 en general y en el resto del articulado; arts. 1, 20 y 36: 37–22; art. 41: 31–28. JURISTECA informa su publicación en el Boletín Oficial del 22/12.",
+      "texto": "Exp. 249-D-2026. Reforma de Ley 2451; 57–2 en general y en el resto del articulado; arts. 1, 20 y 36: 37–22; art. 41: 31–28. Publicada en el Boletín Oficial N.º 7519 del 22/12.",
       "fuentes": [
         "cierre10dic",
         "sesion10dic",
-        "juristeca23"
+        "juristeca23",
+        "ley7044bo"
       ],
       "estado": "verificado",
       "tipo": "blue",
@@ -2349,11 +2355,12 @@
     },
     {
       "titulo": "Régimen procesal penal juvenil · Ley 7044",
-      "texto": "Exp. 249-D-2026. Reforma de Ley 2451; 57–2 en general y en el resto del articulado; arts. 1, 20 y 36: 37–22; art. 41: 31–28. JURISTECA informa su publicación en el Boletín Oficial del 22/12.",
+      "texto": "Exp. 249-D-2026. Reforma de Ley 2451; 57–2 en general y en el resto del articulado; arts. 1, 20 y 36: 37–22; art. 41: 31–28. Publicada en el Boletín Oficial N.º 7519 del 22/12.",
       "fuentes": [
         "cierre10dic",
         "sesion10dic",
-        "juristeca23"
+        "juristeca23",
+        "ley7044bo"
       ],
       "tipo": "green",
       "etapa": "Publicado",
@@ -2565,7 +2572,7 @@
   "resumen": [
     "Presupuesto 2027 y paquete fiscal: leyes 7019–7022 publicadas el 16/12; gastos aprobados por $24.094.340.599.263.",
     "Belgrano Sur: Ley 7039 sancionada por 37–0–22, autorización de crédito hasta USD 75 millones; publicación y desembolso no acreditados.",
-    "Última ordinaria del 10/12: reformas judiciales y de faltas; electromovilidad y regularización de obras en primera lectura. Ley 7042 publicada el 23/12 (BO 7520); JURISTECA informa la 7044 el 22/12.",
+    "Última ordinaria del 10/12: reformas judiciales y de faltas; electromovilidad y regularización de obras en primera lectura. Ley 7042 publicada el 23/12 (BO 7520); la 7044, el 22/12 (BO 7519).",
     "Agenda pendiente: Ley de Ministerios, IVC y seguimiento de publicación y puesta en marcha de las normas sancionadas.",
     "Transporte: tarifa de subte de enero aprobada; febrero es propuesta. Línea F: preadjudicación, no adjudicación definitiva. Higiene urbana: apertura prevista 11/1/2027."
   ],

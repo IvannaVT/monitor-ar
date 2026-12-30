@@ -19,6 +19,9 @@ RANGOS = {
     'ENTER_2026_12_SL_ROSEMBLAT': (3138, 3141),
     'SUSTANTIVA_2026_12_SL_GELATINA': (3134, 3137),
     'CIF_2026_11_NAC_INDICELIDER': (3142, 3145),
+    # Incorporadas por decisión de Ivanna (30/12): sin ficha técnica; fecha por publicación.
+    'QSOCIAL_2026_12_NAC_BALANCE': (2612, 2614),
+    'LASASTRERIA_2026_12_NAC': (2623, 2644),
 }
 SECUNDARIAS = {'HAIME_2026_12_NAC', 'ISASIBURDMAN_2026_12_NAC',
                'OPSA_2026_12_NAC', 'CBGLOBALDATA_2026_12_NAC', 'DCCONSULTORES_2026_12_CABA'}
@@ -96,6 +99,8 @@ def construir(bases, estado, identidades, etiqueta_mes, num):
             clave_pregunta += (r['id_indicador'],)
         if informe=='DCCONSULTORES_2026_12_CABA' and tab=='territorio':
             clave_pregunta += (r['id_indicador'],)
+        if informe=='LASASTRERIA_2026_12_NAC' and tab=='voto':
+            clave_pregunta += (r['dirigente_actor'],)
         if dimension=='Imagen de dirigentes':
             clave_pregunta += (r['dirigente_actor'],)
         key = (informe, tab, dimension)
@@ -103,7 +108,7 @@ def construir(bases, estado, identidades, etiqueta_mes, num):
             consultora=r['consultora'], titulo=r['informe_titulo'], mes=mes, jurisdiccion=r['jurisdiccion'],
             secundaria=secundaria, preguntas={}))
         p = g['preguntas'].setdefault(clave_pregunta, dict(pregunta=pregunta, subtema=r['subtema'],
-            escenario=r['escenario_electoral'], actor=r['dirigente_actor'] if dimension=='Imagen de dirigentes' else '', items=[]))
+            escenario=r['escenario_electoral'], actor=r['dirigente_actor'] if dimension=='Imagen de dirigentes' or informe=='LASASTRERIA_2026_12_NAC' else '', items=[]))
         p['items'].append(item)
         traza.append(dict(modulo=dimension,ruta='LOTE_30DIC.'+tab,mes=mes,estado='puntual',valor=v,
             base='nivel2_indicadores',fila=int(f),id_informe=informe,id_indicador=r['id_indicador'],

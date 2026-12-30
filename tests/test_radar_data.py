@@ -50,7 +50,7 @@ class RadarDataTests(unittest.TestCase):
         self.assertEqual(len([r for r in items if 2871<=r['fila']<=2891]),21)
         self.assertEqual(len([r for r in items if 3003<=r['fila']<=3026]),24)
         self.assertNotIn('PBA_PUNTUAL', self.D)
-        self.assertEqual(self.D['META']['puntuales'], 107 + 8 + 276)
+        self.assertEqual(self.D['META']['puntuales'], 107 + 8 + 301)
         pba_ids={r['id_registro'] for r in items}
         pba_rows={r['fila'] for r in items}
         self.assertTrue(pba_ids.isdisjoint({i['id_registro'] for g in self.D['LOTE_27DIC'] for i in g['items']}))
@@ -74,15 +74,15 @@ class RadarDataTests(unittest.TestCase):
 
     def test_lote_30dic_solo_n2_puntual(self):
         grupos=self.D['LOTE_30DIC']
-        self.assertEqual(len(grupos),25)
+        self.assertEqual(len(grupos),29)
         with (ROOT/'data/bases/nivel2_lote_2026-12-30.tsv').open(encoding='utf-8') as f:
             origen={int(r['fila']):r for r in csv.DictReader(f,delimiter='\t')}
         items=[(g,p,r) for g in grupos for p in g['preguntas'] for r in p['items']]
-        self.assertEqual(len(items),276)
-        self.assertEqual(len({r['id_registro'] for g,p,r in items}),276)
+        self.assertEqual(len(items),301)
+        self.assertEqual(len({r['id_registro'] for g,p,r in items}),301)
         self.assertEqual({r['fila'] for g,p,r in items},set(origen))
         self.assertEqual({g['id_informe'] for g in grupos},set(r['id_informe'] for r in origen.values()))
-        self.assertEqual(len({g['id_informe'] for g in grupos}),13)
+        self.assertEqual(len({g['id_informe'] for g in grupos}),15)
         self.assertEqual({r['fila'] for g,p,r in items if r['proyeccion']},{2700,2701})
         self.assertEqual({r['fila'] for g,p,r in items if g['capa']=='SL'},set(range(3134,3142)))
         self.assertEqual({r['fila'] for g,p,r in items if g['capa']=='TEM'},set(range(3142,3146)))
@@ -101,7 +101,7 @@ class RadarDataTests(unittest.TestCase):
             if r['fila'] in range(3309,3313):
                 self.assertTrue(r['id_indicador'].endswith('_DC'))
         trazas=[t for t in self.T if t['ruta'].startswith('LOTE_30DIC.')]
-        self.assertEqual(len(trazas),276)
+        self.assertEqual(len(trazas),301)
         self.assertEqual({int(t['fila']) for t in trazas},set(origen))
         self.assertTrue(all(t['estado']=='puntual' for t in trazas))
         self.assertFalse(any(t['fila'].isdigit() and int(t['fila']) in origen
