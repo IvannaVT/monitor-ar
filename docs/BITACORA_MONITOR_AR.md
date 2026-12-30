@@ -365,3 +365,17 @@ PR #111 fusionado en main (`bd94f0b547bf16af25a33c8ad46043f719f107fd`). Se prese
 - Sin cambios en N1/N2, Drive, extractos, mapping, generadores, JSON ni cifras; se conservan categorías, unidades, enlaces N1/originales, notas y fichas existentes. No se crean series, agregaciones ni variaciones.
 - Controles: build_site.sh completo OK (72 pruebas Python, controles Node y 17 archivos públicos); prueba mensual y conservación de las 11 tarjetas/46 observaciones, filtros de voto sin cambios. Chromium local a 320/390/768/1280 px: orden de meses, estado inicial, apertura/cierre, 7 tarjetas de noviembre visibles, sin desborde horizontal global o interno ni errores JS; capturas móvil/escritorio revisadas. Recursos externos sustituidos por Chart.js 4.4.1/IBM Plex locales y respuestas de error controladas para comprobar el respaldo sin desplegar ni consultar APIs. Main permanece intacto.
 - Pendiente: único PR/Deploy Preview del lote, comprobación del despliegue y autorización expresa «Publicá» antes de fusionar. PR #140 y #141 y reservas anteriores sin cambios.
+
+## 30/12/2026 — Correcciones de la auditoría, bloque A (propuesta en PR)
+
+Autorizado por Ivanna: Claude integra como excepción a la distribución V7; GPT revisa. Sin fusión ni publicación hasta «Publicá».
+
+- Isasi-Burdman ago-26: se agregan Milei–Bullrich 40 y Milei–Pettovello 34 (informe original, N2-000027/28) y se retira «LLA no publicado desagregado».
+- PASO: fecha de constatación 30/12; promulgación y publicación en el Boletín Oficial sin constatar (no se consultó el Boletín Oficial).
+- Referencias N1/N2 ocultas en pantalla mediante `quitarRefN2`; se conservan en los datos y en `data-n2`. Se retira la columna «Base» de la nota de fuentes secundarias.
+- Volumen Milei: período de campo 5/9–4/11. PASO: preguntas literales, «no publicado» en Trends y «(antecedente)» en Con PASO. Isasi: junio y julio en el texto. Separadores vacíos y «0 filas».
+- Pendiente de decisión: datos de diciembre sin publicar y destino de `monitor_ar.html`.
+
+### Consolidación técnica GPT — 30/12/2026 (candidato, no publicado)
+
+Ivanna autorizó consolidar PR #144 y #145 tras revisión independiente. Se preserva la integración documental de Claude sin reauditar originales ni escribir bases N1/N2. Se añaden cobertura de identificadores canónicos N1/N2 con guion en texto y atributos visibles, preservando trazas internas y enlaces de evidencia; retiro de atributos de ayuda que quedan vacíos. Vigencias: aviso fiscal reconciliado únicamente con el período completo validado por API/fallback en navegador; umbral operativo día 25 del mes esperado, no calendario oficial. La revisión PASO (30/12/2026; BO no consultado, sin constatación oficial) pasa a configuración estructurada y se utiliza tanto para la nota pública como para el plazo. Se mantiene issue diario sobre el corte publicado/respaldo. Se agregan pruebas de regresión. No hay cambios de datos, series, fuentes originales ni N1/N2. Un único candidato conjunto en PR #144, que incorpora la PR #145; no fusionar ni publicar hasta autorización expresa de Ivanna sobre el candidato revisado.

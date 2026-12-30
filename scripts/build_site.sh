@@ -23,6 +23,7 @@ python3 scripts/check_sintaxis.py
 node scripts/build_provincias.js --check
 node tests/test_provincias.js
 node tests/test_visualizacion.js
+node tests/test_sin_refs_n2.js
 python3 -m unittest discover -s tests -p 'test_colisiones_n2.py'
 python3 -m unittest discover -s tests -p 'test_radar_data.py'
 python3 -m unittest discover -s tests -p 'test_*19dic*.py'
@@ -30,6 +31,8 @@ node tests/test_elecciones_2027.js
 node tests/test_indicadores_api.js
 node tests/test_caba_render.js
 node tests/test_titulares.js
+node tests/test_vigencias.js
+python3 -m unittest discover -s tests -p 'test_vigencias.py'
 python3 -m unittest discover -s tests -p 'test_indicadores_incrementales.py'
 
 echo "── Sitio público ──"
@@ -38,8 +41,9 @@ mkdir -p _site/data _site/scripts
 cp index.html monitor_ar.html monitor_leg.html radar_eeuu_2026.html espana_29n.html g20.html 404.html _site/
 cp data/indicadores.json data/radar_data.json data/caba_data.json data/espana_29n.json data/congreso_2027.json data/congreso_2027_mapa.json data/indicadores_api.json _site/data/
 cp data/provincias_data.json _site/data/
-cp scripts/elecciones_2027.js scripts/indicadores_api.js _site/scripts/
+cp scripts/elecciones_2027.js scripts/indicadores_api.js scripts/vigencias.js _site/scripts/
 
 python3 scripts/actualizar_indicadores.py --output _site/data/radar_data.json
+python3 scripts/vigencias.py --publicar _site/data/vigencias.json
 
 echo "_site/ generado con $(find _site -type f | wc -l) archivos"
