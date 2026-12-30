@@ -23,6 +23,7 @@ python3 scripts/check_sintaxis.py
 node scripts/build_provincias.js --check
 node tests/test_provincias.js
 node tests/test_visualizacion.js
+node tests/test_sin_refs_n2.js
 python3 -m unittest discover -s tests -p 'test_colisiones_n2.py'
 python3 -m unittest discover -s tests -p 'test_radar_data.py'
 python3 -m unittest discover -s tests -p 'test_*19dic*.py'
