@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "corte": "2026-12-23",
+  "corte": "2026-12-30",
   "revision": {
     "estado": "aprobado",
-    "fecha": "2026-12-23",
-    "responsable": "ChatGPT · cotejo de documentos oficiales y lecturas atribuidas 23/12; revisión humana del candidato y publicación pendientes",
+    "fecha": "2026-12-30",
+    "responsable": "PROPUESTA automática de Claude (corrida semanal 30/12): cotejo de fuentes oficiales hecho por Claude; pendiente de cotejo editorial humano. No es aprobación de la titular",
     "css_sha256": "a21a0380daf50fdf57bcf12ab9e48594233e2fd152f02454b7eddf5a53a7b391",
-    "contenido_sha256": "02568a5f7671c8117d2982537402df8f1ea626d8c09c2af18409d541bdccb544"
+    "contenido_sha256": "d6dc035ceaf3ba4722853f72ab39ab1b1c5e9659c727f56a2ab209a08e01c63a"
   },
   "fuentes": {
     "bloques": {
@@ -177,7 +177,7 @@
     "exp3084": {
       "etiqueta": "Expediente 3084-J-2026 · financiamiento Belgrano Sur",
       "url": "https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=142696",
-      "consultada": "2026-12-14"
+      "consultada": "2026-12-30"
     },
     "uia_gcba": {
       "etiqueta": "GCBA · Jorge Macri ante la UIA · 3/11",
@@ -324,7 +324,7 @@
     "sesion10dic": {
       "etiqueta": "Legislatura · sesión ordinaria 10/12",
       "url": "https://www.legislatura.gob.ar/InfoSesion/1356",
-      "consultada": "2026-12-19"
+      "consultada": "2026-12-30"
     },
     "cierre10dic": {
       "etiqueta": "Legislatura · balance de sesión 10/12",
@@ -483,6 +483,46 @@
       "consultada": "2026-12-23",
       "clase": "prensa",
       "publicada": "2026-12-21"
+    },
+    "juristeca23": {
+      "etiqueta": "JURISTECA · publicaciones del 22 y 23/12",
+      "url": "https://juristeca.jusbaires.gob.ar/novedades-del-dia-23-de-diciembre-de-2026/",
+      "consultada": "2026-12-30"
+    },
+    "audcolec": {
+      "etiqueta": "GCBA · audiencia del transporte automotor, Dec. 400/26",
+      "url": "https://buenosaires.gob.ar/gobierno-y-vinculo-ciudadano/tratamiento-la-adecuacion-tarifaria-del-servicio-publico-de-transporte",
+      "consultada": "2026-12-30"
+    },
+    "dec454": {
+      "etiqueta": "BO CABA 7519 · Decreto 454/26",
+      "url": "https://documentosboletinoficial.buenosaires.gob.ar/publico/ck_PE-DEC-AJG-AJG-454-26-7519.pdf",
+      "consultada": "2026-12-30"
+    },
+    "exp3814": {
+      "etiqueta": "Exp. 3814-O-2026 · ficha legislativa",
+      "url": "https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=143460",
+      "consultada": "2026-12-30"
+    },
+    "exp3817": {
+      "etiqueta": "Exp. 3817-D-2026 · ficha legislativa",
+      "url": "https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=143463",
+      "consultada": "2026-12-30"
+    },
+    "exp3812": {
+      "etiqueta": "Exp. 3812-D-2026 · ficha legislativa",
+      "url": "https://parlamentaria.legislatura.gob.ar/pages/expediente.aspx?id=143458",
+      "consultada": "2026-12-30"
+    },
+    "bo7520": {
+      "etiqueta": "BO CABA 7520 · 23/12/2026 · Ley 7042",
+      "url": "https://documentosboletinoficial.buenosaires.gob.ar/publico/20261223.pdf",
+      "consultada": "2026-12-30"
+    },
+    "ley7042bo": {
+      "etiqueta": "BO CABA · Ley 7042 (promulgación y publicación)",
+      "url": "https://boletinoficial.buenosaires.gob.ar/normativaba/norma/893138",
+      "consultada": "2026-12-30"
     }
   },
   "rondas": [
@@ -1032,7 +1072,7 @@
     {
       "id": "A-10",
       "titulo": "Última sesión ordinaria del año",
-      "texto": "10/12: última sesión ordinaria, asistencia 60/60; registro nominal y lista de sanciones disponibles. Jura de María Rosa Muiños y otras autoridades; reformas judiciales y administrativas.",
+      "texto": "10/12: última sesión ordinaria, presidida por Clara Muzzio, asistencia 60/60; 14 leyes sancionadas (7037 a 7050) y seis proyectos con sanción inicial; registro nominal y lista de sanciones disponibles. Jura de María Rosa Muiños y otras autoridades; reformas judiciales y administrativas.",
       "fuentes": [
         "sesion10dic",
         "cierre10dic"
@@ -1205,6 +1245,28 @@
       "estado": "verificado",
       "tipo": "yellow",
       "fecha": "2027-01-11"
+    },
+    {
+      "id": "A-16",
+      "titulo": "Colectivos · convocatoria de audiencia",
+      "texto": "Convocada a las 12 h, modalidad virtual (Decreto 400/26, EX-2026-45349902-GCABA-DGGEF), sobre la adecuación tarifaria del transporte automotor de pasajeros. Realización y resultado no acreditados.",
+      "fuentes": [
+        "audcolec"
+      ],
+      "estado": "verificado",
+      "tipo": "yellow",
+      "fecha": "2026-12-29"
+    },
+    {
+      "id": "A-17",
+      "titulo": "Días inhábiles administrativos del GCBA",
+      "texto": "El Decreto 454/26 (21/12, publicado el 22/12) declara inhábiles el 24 y el 31/12, con garantía de los servicios esenciales. Considerar en plazos de respuestas y actuaciones.",
+      "fuentes": [
+        "dec454"
+      ],
+      "estado": "verificado",
+      "tipo": "blue",
+      "fecha": "2026-12-31"
     }
   ],
   "preguntas_bloques": [
@@ -1603,10 +1665,11 @@
     {
       "id": "N-DIC14-07",
       "titulo": "Régimen procesal penal juvenil · Ley 7044",
-      "texto": "Exp. 249-D-2026. Reforma de Ley 2451; 57–2 en general y particular salvo arts. 1, 20, 36 y 41, con votaciones diferenciadas. Publicación no acreditada.",
+      "texto": "Exp. 249-D-2026. Reforma de Ley 2451; 57–2 en general y en el resto del articulado; arts. 1, 20 y 36: 37–22; art. 41: 31–28. JURISTECA informa su publicación en el Boletín Oficial del 22/12.",
       "fuentes": [
         "cierre10dic",
-        "sesion10dic"
+        "sesion10dic",
+        "juristeca23"
       ],
       "estado": "verificado",
       "tipo": "blue",
@@ -1615,10 +1678,13 @@
     {
       "id": "N-DIC14-06",
       "titulo": "Justicia Laboral · Ley 7042",
-      "texto": "Exp. 1748-J-2026. 56 afirmativos y 2 negativos. Ampliación gradual: Cámara inicial de 15 jueces en 5 salas (hasta 30 en 10) y 40 juzgados de primera instancia (hasta 80); fiscales iniciales 4 (hasta 8). No implica cargos cubiertos. Publicación no acreditada.",
+      "texto": "Exp. 1748-J-2026. 56 afirmativos y 2 negativos. Ampliación gradual: Cámara inicial de 15 jueces en 5 salas (hasta 30 en 10) y 40 juzgados de primera instancia (hasta 80); fiscales iniciales 4 (hasta 8). No implica cargos cubiertos. Promulgada el 22/12 y publicada en el Boletín Oficial N.º 7520 del 23/12.",
       "fuentes": [
         "cierre10dic",
-        "sesion10dic"
+        "sesion10dic",
+        "juristeca23",
+        "bo7520",
+        "ley7042bo"
       ],
       "estado": "verificado",
       "tipo": "blue",
@@ -1674,7 +1740,7 @@
     {
       "id": "N-DIC14-01",
       "titulo": "Belgrano Sur · Ley 7039",
-      "texto": "Exp. 3084-J-2026 · despacho 922/26. La sesión oficial del 10/12 registra 37 votos afirmativos, 0 negativos y 22 abstenciones. Autoriza hasta USD 75 millones; no acredita contratación ni desembolso. La ficha anterior consignaba 9/12; prevalece la sesión. Publicación no acreditada al corte.",
+      "texto": "Exp. 3084-J-2026 · despacho 922/26. La sesión oficial del 10/12 registra 37 votos afirmativos, 0 negativos y 22 abstenciones. Autoriza hasta USD 75 millones; no acredita contratación ni desembolso. La ficha anterior consignaba 9/12; prevalece la sesión. La ficha legislativa al 30/12 registra como último movimiento el del 14/12 («sancionado», a la espera de comunicación) y un documento de sanción fechado el 21/12; no registra promulgación ni publicación. Publicación no acreditada al corte.",
       "fuentes": [
         "exp3084",
         "amb10dic",
@@ -2155,7 +2221,7 @@
   "seguimiento_sesion": [
     {
       "titulo": "Belgrano Sur · Ley 7039",
-      "texto": "Exp. 3084-J-2026 · despacho 922/26. La sesión oficial del 10/12 registra 37 votos afirmativos, 0 negativos y 22 abstenciones. Autoriza hasta USD 75 millones; no acredita contratación ni desembolso. La ficha anterior consignaba 9/12; prevalece la sesión. Publicación no acreditada al corte.",
+      "texto": "Exp. 3084-J-2026 · despacho 922/26. La sesión oficial del 10/12 registra 37 votos afirmativos, 0 negativos y 22 abstenciones. Autoriza hasta USD 75 millones; no acredita contratación ni desembolso. La ficha anterior consignaba 9/12; prevalece la sesión. La ficha legislativa al 30/12 registra como último movimiento el del 14/12 («sancionado», a la espera de comunicación) y un documento de sanción fechado el 21/12; no registra promulgación ni publicación. Publicación no acreditada al corte.",
       "fuentes": [
         "exp3084",
         "amb10dic",
@@ -2163,7 +2229,7 @@
       ],
       "tipo": "blue",
       "etapa": "Sancionado",
-      "fecha_verificada": "2026-12-19",
+      "fecha_verificada": "2026-12-30",
       "fecha_hito": "2026-12-10"
     },
     {
@@ -2268,26 +2334,30 @@
     },
     {
       "titulo": "Justicia Laboral · Ley 7042",
-      "texto": "Exp. 1748-J-2026. 56 afirmativos y 2 negativos. Ampliación gradual: Cámara inicial de 15 jueces en 5 salas (hasta 30 en 10) y 40 juzgados de primera instancia (hasta 80); fiscales iniciales 4 (hasta 8). No implica cargos cubiertos. Publicación no acreditada.",
+      "texto": "Exp. 1748-J-2026. 56 afirmativos y 2 negativos. Ampliación gradual: Cámara inicial de 15 jueces en 5 salas (hasta 30 en 10) y 40 juzgados de primera instancia (hasta 80); fiscales iniciales 4 (hasta 8). No implica cargos cubiertos. Promulgada el 22/12 y publicada en el Boletín Oficial N.º 7520 del 23/12.",
       "fuentes": [
         "cierre10dic",
-        "sesion10dic"
+        "sesion10dic",
+        "juristeca23",
+        "bo7520",
+        "ley7042bo"
       ],
-      "tipo": "blue",
-      "etapa": "Sancionado",
-      "fecha_verificada": "2026-12-19",
+      "tipo": "green",
+      "etapa": "Publicado",
+      "fecha_verificada": "2026-12-30",
       "fecha_hito": "2026-12-10"
     },
     {
       "titulo": "Régimen procesal penal juvenil · Ley 7044",
-      "texto": "Exp. 249-D-2026. Reforma de Ley 2451; 57–2 en general y particular salvo arts. 1, 20, 36 y 41, con votaciones diferenciadas. Publicación no acreditada.",
+      "texto": "Exp. 249-D-2026. Reforma de Ley 2451; 57–2 en general y en el resto del articulado; arts. 1, 20 y 36: 37–22; art. 41: 31–28. JURISTECA informa su publicación en el Boletín Oficial del 22/12.",
       "fuentes": [
         "cierre10dic",
-        "sesion10dic"
+        "sesion10dic",
+        "juristeca23"
       ],
-      "tipo": "blue",
-      "etapa": "Sancionado",
-      "fecha_verificada": "2026-12-19",
+      "tipo": "green",
+      "etapa": "Publicado",
+      "fecha_verificada": "2026-12-30",
       "fecha_hito": "2026-12-10"
     },
     {
@@ -2427,6 +2497,61 @@
       "fecha_hito": "2026-11-05",
       "etapa": "Sancionado",
       "fecha_verificada": "2026-12-23"
+    },
+    {
+      "titulo": "Transparencia presupuestaria · informe final de la AGCBA",
+      "texto": "Exp. 3814-O-2026, ingresado el 15/12: informe final «Ley 6.114 – Transparencia presupuestaria – Cumplimiento de plazos» (proyecto 4.26.14). Giro a la Junta de Ética, Acuerdos y Organismos de Control. Último movimiento 21/12: en comisión, esperando recepción. No se analiza aquí el contenido del informe.",
+      "fuentes": [
+        "exp3814"
+      ],
+      "tipo": "blue",
+      "etapa": "En comisión",
+      "fecha_verificada": "2026-12-30",
+      "fecha_hito": "2026-12-15"
+    },
+    {
+      "titulo": "Medianas inversiones · modificación de la Ley 6950",
+      "texto": "Exp. 3817-D-2026, ingresado el 16/12: proyecto de ley que modifica la Ley 6950 para ampliar el régimen de incentivo para medianas inversiones. Giro a Desarrollo Económico y Mercosur y luego a Presupuesto, Hacienda, Administración Financiera y Política Tributaria. Último movimiento 22/12: en comisión. Sin dictamen.",
+      "fuentes": [
+        "exp3817"
+      ],
+      "tipo": "yellow",
+      "etapa": "En comisión",
+      "fecha_verificada": "2026-12-30",
+      "fecha_hito": "2026-12-16"
+    },
+    {
+      "titulo": "Trambús · pedido de informes",
+      "texto": "Exp. 3812-D-2026, ingresado el 15/12: pedido de informes sobre el Trambús y los accidentes ocurridos el día de la inauguración del servicio. Giro a Tránsito y Transporte. Último movimiento 28/12: en comisión. Sin dictamen.",
+      "fuentes": [
+        "exp3812"
+      ],
+      "tipo": "yellow",
+      "etapa": "En comisión",
+      "fecha_verificada": "2026-12-30",
+      "fecha_hito": "2026-12-15"
+    },
+    {
+      "titulo": "Leyes 7037 y 7038 · sesión del 10/12",
+      "texto": "Exp. 2266-D-2026 y 2931-D-2025. La ficha de sesión las registra con sanción definitiva el 10/12, entre las 14 leyes numeradas 7037 a 7050. Esta ficha no consigna el tema de cada una. Publicación no acreditada.",
+      "fuentes": [
+        "sesion10dic"
+      ],
+      "tipo": "blue",
+      "etapa": "Sancionado",
+      "fecha_verificada": "2026-12-30",
+      "fecha_hito": "2026-12-10"
+    },
+    {
+      "titulo": "Proyectos con sanción inicial · sesión del 10/12",
+      "texto": "Además de electromovilidad (56-D-2025) y regularización de obras (1346-J-2026), la ficha de sesión registra sanción inicial de los exp. 2702-D-2026 (despacho 941), 903-D-2026 (942), 3098-D-2026 (968) y 824-D-2026 (969). Total: seis. La ficha no consigna su tema ni su votación.",
+      "fuentes": [
+        "sesion10dic"
+      ],
+      "tipo": "yellow",
+      "etapa": "Primera lectura",
+      "fecha_verificada": "2026-12-30",
+      "fecha_hito": "2026-12-10"
     }
   ],
   "posiciones_sesion": {
@@ -2440,11 +2565,11 @@
   "resumen": [
     "Presupuesto 2027 y paquete fiscal: leyes 7019–7022 publicadas el 16/12; gastos aprobados por $24.094.340.599.263.",
     "Belgrano Sur: Ley 7039 sancionada por 37–0–22, autorización de crédito hasta USD 75 millones; publicación y desembolso no acreditados.",
-    "Última ordinaria del 10/12: reformas judiciales y de faltas; electromovilidad y regularización de obras en primera lectura.",
+    "Última ordinaria del 10/12: reformas judiciales y de faltas; electromovilidad y regularización de obras en primera lectura. Ley 7042 publicada el 23/12 (BO 7520); JURISTECA informa la 7044 el 22/12.",
     "Agenda pendiente: Ley de Ministerios, IVC y seguimiento de publicación y puesta en marcha de las normas sancionadas.",
     "Transporte: tarifa de subte de enero aprobada; febrero es propuesta. Línea F: preadjudicación, no adjudicación definitiva. Higiene urbana: apertura prevista 11/1/2027."
   ],
-  "hora_corte": "12:45",
+  "hora_corte": "10:30",
   "posturas": [
     [
       "Vamos por Más",

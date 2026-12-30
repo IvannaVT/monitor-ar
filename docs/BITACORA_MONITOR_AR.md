@@ -384,3 +384,11 @@ Ivanna autorizó consolidar PR #144 y #145 tras revisión independiente. Se pres
 ## 30/12/2026 — `monitor_ar.html` redirige a `index.html` (propuesta en PR)
 
 Autorizado por Ivanna. La versión anterior queda en el historial de git (commit ba239e3). La comparación fue por títulos e identificadores, no dato por dato.
+
+### Cierre de alcance de la PR #149 — decisión de Ivanna (30/12/2026)
+
+Tras la revisión GPT y la transferencia Claude → GPT, esta PR se limita a redirección, documentación y pruebas. Se actualiza `PUBLICACION.md` con la lista real de `_site/`, se incorporan controles de alternativa sin JavaScript, ausencia del tablero anterior y destinos de sus siete pestañas, y se ejecuta `test_monitor_ar.py` en el build común. Se conserva `data/indicadores.json` en el repositorio y en la salida de esta PR. Sin cambios en `index.html`, indicadores ni bases N1/N2; no fusionar ni publicar sin «Publicá».
+
+**Para una PR posterior:** recuperar el gráfico mensual y el listado de informes de conversación digital desde `data/radar_data.json`; recuperar «Hallazgos para explorar» sin cifras antiguas y con CONV y SL separados; evaluar dejar de copiar `data/indicadores.json` a `_site/`, conservándolo en el repositorio porque lo usa `test_monitor_ar.py`.
+
+**No recuperar:** la antigua serie «Inflación como problema» (según transferencia Claude, cuatro valores cotejados no coinciden con N2 y para los otros seis no se halló fila), los promedios GAP ni las alertas retiradas. No se repite el cotejo de fuentes originales ni se incorporan nuevos datos en esta PR.
