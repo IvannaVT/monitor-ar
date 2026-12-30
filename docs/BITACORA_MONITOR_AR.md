@@ -409,3 +409,7 @@ Tras la revisión GPT y la transferencia Claude → GPT, esta PR se limita a red
 - Ivanna pide revisar los RSS faltantes con bondterminal.com/2027 como ejemplo (declara La Nación, Clarín, El Cronista, Infobae y Ámbito). Diagnóstico Netlify en producción, 18:12 ART: Clarín 2/2 OK; Ámbito 0/3, Letra P 0/2 y Los Andes 0/2, HTTP 403.
 - Se agregan política y economía de Perfil (licencia para mostrar títulos y enlaces: https://perfil.com/paginas-estaticas/canales-rss-aRyGO0y2C3cJ) y La Política Online (https://www.lapoliticaonline.com/institucionales/77763/). Solo título, medio, fecha y enlace original. Límites, deduplicación y caché sin cambios.
 - La Nación, Infobae y elDiarioAR siguen solo en diagnóstico, sin permiso acreditado. El Cronista: feed no comprobado y términos que exigen autorización previa; no se incorpora. Publicación sujeta a «Publicá» de Ivanna.
+
+## 30/12/2026 — Consolidación de PR #140 y #141 en una sola publicación
+
+Autorizado por Ivanna. Titulares (Perfil y La Política Online) y peso poblacional por jurisdicción se integran sobre main 75924b2 en un único merge, para consumir un solo despliegue de producción en Netlify. Conflictos resueltos en `scripts/build_site.sh` (vigencias y población) y en esta bitácora. Sin cambios en bases N1/N2. `scripts/build_site.sh` completo aprobado en local.
