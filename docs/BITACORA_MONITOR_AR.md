@@ -7,6 +7,7 @@ Registro incremental. No sustituye las bases maestras ni las bitácoras de audit
 - Pedido de Ivanna: usar en Territorio lo relevado en el documento «Encuestas para aprobar» y las fuentes secundarias. Sin códigos indicados, se tomaron las 12 de noviembre y diciembre: C1–C8 (Córdoba), T1–T2 (Tucumán), E1–E2 (Entre Ríos).
 - Claude abrió las 12 publicaciones de @_EncuestAR_ en X: los valores coinciden con el relevamiento. No se vieron los informes originales.
 - Van en `data/provincias_secundarias.json`, comparabilidad MEDIA, con fecha de difusión, sin series ni variaciones. No se escribió en N1/N2.
+- Ampliación («suma las tres»): C9–C11, T3, K1 y 9 nacionales (N1, N2, N4–N10), cotejadas en X. N3 no se carga: repite la ola de Isasi-Burdman del 11–17/12 ya publicada. Se incorpora el detector semanal de encuestas secundarias (antes en rama aparte).
 
 ## 30/12/2026 — Territorio dentro de Intención de voto y verificación de prioridad 1 (candidato, sin publicar)
 

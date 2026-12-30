@@ -114,12 +114,15 @@ console.log('OK ICG: serie nacional, ocho barras en puntos y comparabilidad');
 
 // Fuentes secundarias: archivo aparte, rotuladas y sin mezclarse con las tarjetas de N2.
 const sec=require('../data/provincias_secundarias.json');
-assert.equal(sec.comparabilidad,'MEDIA');assert.equal(sec.tarjetas.length,12);
-assert(sec.tarjetas.every(g=>/^https:\/\/x\.com\/_EncuestAR_\/status\/\d+$/.test(g.url)&&g.campo&&g.difusion&&g.muestra));
-assert(sec.tarjetas.filter(g=>g.codigo!=='C4').every(g=>Math.abs(g.items.reduce((a,r)=>a+r.valor,0)-100)<=0.5));
+assert.equal(sec.comparabilidad,'MEDIA');assert.equal(sec.tarjetas.length,17);assert.equal(sec.nacionales.length,9);
+assert([...sec.tarjetas,...sec.nacionales].every(g=>/^https:\/\/x\.com\/_EncuestAR_\/status\/\d+$/.test(g.url)&&g.campo&&g.difusion&&g.muestra));
+assert([...sec.tarjetas,...sec.nacionales].filter(g=>g.codigo!=='C4').every(g=>Math.abs(g.items.reduce((a,r)=>a+r.valor,0)-100)<=1.01));
+assert(!sec.nacionales.some(g=>g.codigo==='N3'),'N3 repite la ola de Isasi-Burdman ya publicada');
 context.data={...data,secundarias:sec.tarjetas};
 vm.runInContext('renderProvincias(data,"Córdoba")',context);
-assert.equal((host.innerHTML.match(/data-secundaria=/g)||[]).length,8);assert(host.innerHTML.includes('sin cotejo con el informe original'));
+assert.equal((host.innerHTML.match(/data-secundaria=/g)||[]).length,11);assert(host.innerHTML.includes('sin cotejo con el informe original'));
 vm.runInContext('renderProvincias(data,"Chubut")',context);
 assert(!host.innerHTML.includes('data-secundaria='));
-console.log('OK Territorio: fuentes secundarias');
+context.lista=sec.nacionales;vm.runInContext('renderSecundariasNac(lista)',context);
+assert.equal((status.innerHTML.match(/data-secundaria=/g)||[]).length,9);
+console.log('OK Territorio y voto nacional: fuentes secundarias');

@@ -917,7 +917,8 @@ footer a{color:var(--accent)}
   </details>
   <div id="lote27-voto" tabindex="-1" class="lote27" hidden></div>
   <div id="lote30-voto" tabindex="-1" hidden></div>
-  <div id="tab-territorio">
+  <div id="votoSecNac" hidden></div>
+<div id="tab-territorio">
   <h2 class="sec" id="votoTerritorio" tabindex="-1">Territorio · provincias</h2>
   <p class="source">Mediciones territoriales puntuales · sin series ni variaciones; solo categorías registradas. No comparables entre provincias. Se conserva el ámbito original de cada ficha.</p>
   <div class="chart-wrap">
@@ -3189,14 +3190,19 @@ function tarjetaSecundaria(g){
   const fecha=v=>v.split('-').reverse().join('/');
   return '<article class="chart-wrap voto-card" data-secundaria="'+esc(g.codigo)+'"><div class="chart-head"><div><h3>'+esc(g.titulo)+'</h3><p>'+esc([g.provincia,g.consultora,'difusión '+fecha(g.difusion),g.muestra].join(' · '))+'</p></div></div>'+
     '<p class="notice">Fuente secundaria · comparabilidad MEDIA · sin cotejo con el informe original.'+(g.nota?' '+esc(g.nota):'')+'</p>'+votoEscala()+g.items.map(r=>votoBarra(r.categoria,r.valor)).join('')+
-    '<details class="det-txt"><summary>Ficha técnica y fuente</summary><p class="source">Campo: '+esc(g.campo)+' · Difusión: '+esc(fecha(g.difusion))+' · Muestra: '+esc(g.muestra)+' · Margen: '+esc(g.margen||'No informado')+' · Universo, técnica y pregunta textual: no informados.'+(g.via?' Vía '+esc(g.via)+'.':'')+' <a href="'+esc(g.url)+'" target="_blank" rel="noopener">Publicación de @_EncuestAR_ ↗</a></p></details></article>';
+    '<details class="det-txt"><summary>Ficha técnica y fuente</summary><p class="source">Campo: '+esc(g.campo)+' · Difusión: '+esc(fecha(g.difusion))+' · Muestra: '+esc(g.muestra)+' · Margen: '+esc(g.margen||'No informado')+' · Técnica: '+esc(g.tecnica||'No informada')+' · Universo: no informado · Pregunta: '+esc(g.pregunta||'no informada')+'.'+(g.via?' Vía '+esc(g.via)+'.':'')+' <a href="'+esc(g.url)+'" target="_blank" rel="noopener">Publicación de @_EncuestAR_ ↗</a></p></details></article>';
+}
+function renderSecundariasNac(lista){
+  const host=document.getElementById('votoSecNac');
+  host.innerHTML='<details class="territorio-fold"><summary><span>Voto nacional · fuentes secundarias</span><span class="territorio-count">'+lista.length+' mediciones</span></summary><div class="territorio-fold-body"><p class="source">Difundidas por terceros; no integran series ni promedios. No comparar entre escenarios ni consultoras.</p><div class="voto-grid">'+[...lista].sort((a,b)=>b.difusion.localeCompare(a.difusion)).map(tarjetaSecundaria).join('')+'</div></div></details>';
+  host.hidden=!lista.length;
 }
 function renderProvincias(data,provincia){
-  const sec=(data.secundarias||[]).filter(g=>g.provincia===provincia);
+  const sec=(data.secundarias||[]).filter(g=>g.provincia===provincia).sort((a,b)=>b.difusion.localeCompare(a.difusion));
   const bloqueSec=sec.length?'<h3 class="sec">Fuentes secundarias</h3><p class="source">Difundidas por terceros. No comparar entre escenarios, universos ni consultoras.</p><div class="voto-grid">'+sec.map(tarjetaSecundaria).join('')+'</div>':'';
   if(sec.length&&!data.tarjetas.some(g=>g.provincia_canonica===provincia)){
     document.getElementById('provinciasCards').innerHTML='<h3 class="sec">'+esc(provincia)+'</h3>'+bloqueSec;
-    document.getElementById('provinciasEstado').textContent=sec.length+' mediciones · fuente secundaria · comparabilidad MEDIA';
+    document.getElementById('provinciasEstado').textContent=sec.length+(sec.length===1?' medición':' mediciones')+' · fuente secundaria · comparabilidad MEDIA';
     return;
   }
   if(provincia==='CABA'&&lote30Territorio.length){
@@ -3240,6 +3246,7 @@ function initProvincias(){
   if(provinciasCarga)return provinciasCarga;
   const select=document.getElementById('provinciaSelect'),status=document.getElementById('provinciasEstado');
   const secundarias=fetch('./data/provincias_secundarias.json').then(r=>r.ok?r.json():null).catch(()=>null);
+  secundarias.then(s=>renderSecundariasNac(s?.nacionales||[]));
   provinciasCarga=fetch('./data/provincias_data.json').then(r=>{if(!r.ok)throw Error('Datos no disponibles');return r.json();}).then(async data=>{
     data.secundarias=(await secundarias)?.tarjetas||[];
     if(!Array.isArray(data.tarjetas)||!data.tarjetas.length)throw Error('Sin mediciones disponibles');

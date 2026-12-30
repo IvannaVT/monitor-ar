@@ -271,7 +271,7 @@
       "consultora": "Maya Comunicación-Acierto",
       "titulo": "Gobernador",
       "campo": "16 al 25/11/2026",
-      "difusion": "2026-12-05",
+      "difusion": "2026-12-04",
       "muestra": "1.000 casos",
       "margen": "±3,5%",
       "via": "Letra P",
@@ -369,7 +369,7 @@
       "consultora": "Isasi-Burdman",
       "titulo": "Gobernador · por candidato",
       "campo": "5 al 11/11/2026",
-      "difusion": "2026-11-14",
+      "difusion": "2026-11-13",
       "muestra": "974 casos",
       "margen": "",
       "via": "",
@@ -416,7 +416,7 @@
       "consultora": "Isasi-Burdman",
       "titulo": "Gobernador · por fuerza",
       "campo": "5 al 11/11/2026",
-      "difusion": "2026-11-14",
+      "difusion": "2026-11-13",
       "muestra": "974 casos",
       "margen": "",
       "via": "",
@@ -554,6 +554,618 @@
           "valor": 14.4
         }
       ]
+    },
+    {
+      "codigo": "C9",
+      "provincia": "Córdoba",
+      "consultora": "Consultora Sicchar",
+      "titulo": "Gobernador",
+      "campo": "16 al 19/10/2026",
+      "difusion": "2026-10-29",
+      "muestra": "1.048 casos",
+      "margen": "±3%",
+      "via": "Letra P",
+      "url": "https://x.com/_EncuestAR_/status/2115895696872313297",
+      "nota": "",
+      "items": [
+        {
+          "categoria": "Llaryora",
+          "valor": 34.1
+        },
+        {
+          "categoria": "Juez",
+          "valor": 15.6
+        },
+        {
+          "categoria": "Bornoroni",
+          "valor": 9.4
+        },
+        {
+          "categoria": "De Loredo",
+          "valor": 6.8
+        },
+        {
+          "categoria": "De la Sota",
+          "valor": 6.3
+        },
+        {
+          "categoria": "García Elorrio",
+          "valor": 4.8
+        },
+        {
+          "categoria": "Candidato de izquierda",
+          "valor": 4.5
+        },
+        {
+          "categoria": "En blanco",
+          "valor": 2.1
+        },
+        {
+          "categoria": "No votaría",
+          "valor": 3.2
+        },
+        {
+          "categoria": "No sabe / no contesta",
+          "valor": 13.1
+        }
+      ],
+      "pregunta": "Si la elección a gobernador fuera hoy, ¿a cuál de estas personas votaría?"
+    },
+    {
+      "codigo": "C10",
+      "provincia": "Córdoba",
+      "consultora": "Grupo Feedback",
+      "titulo": "Presidente",
+      "campo": "13 al 16/10/2026",
+      "difusion": "2026-10-21",
+      "muestra": "924 casos",
+      "margen": "",
+      "via": "Perfil Córdoba",
+      "url": "https://x.com/_EncuestAR_/status/2113028421798314006",
+      "nota": "",
+      "items": [
+        {
+          "categoria": "Milei",
+          "valor": 29.3
+        },
+        {
+          "categoria": "Kicillof",
+          "valor": 9.8
+        },
+        {
+          "categoria": "Bregman",
+          "valor": 5.6
+        },
+        {
+          "categoria": "Macri",
+          "valor": 5.5
+        },
+        {
+          "categoria": "Villarruel",
+          "valor": 5.4
+        },
+        {
+          "categoria": "Otro",
+          "valor": 7.7
+        },
+        {
+          "categoria": "En blanco / ninguno",
+          "valor": 13.3
+        },
+        {
+          "categoria": "Indecisos",
+          "valor": 23.4
+        }
+      ],
+      "tecnica": "Presencial"
+    },
+    {
+      "codigo": "C11",
+      "provincia": "Córdoba",
+      "consultora": "Consultora de Matías Gvozdenovich",
+      "titulo": "Presidente",
+      "campo": "4 al 9/6/2026",
+      "difusion": "2026-06-26",
+      "muestra": "1.664 casos",
+      "margen": "±2,4%",
+      "via": "Letra P",
+      "url": "https://x.com/_EncuestAR_/status/2070574816348762245",
+      "nota": "La publicación identifica a Gvozdenovich como jefe del bloque UCR en la Legislatura de Córdoba.",
+      "items": [
+        {
+          "categoria": "Milei",
+          "valor": 38.2
+        },
+        {
+          "categoria": "Kicillof",
+          "valor": 20.3
+        },
+        {
+          "categoria": "Macri",
+          "valor": 16.2
+        },
+        {
+          "categoria": "Bregman",
+          "valor": 7.3
+        },
+        {
+          "categoria": "Otro",
+          "valor": 5.5
+        },
+        {
+          "categoria": "No sabe / no contesta",
+          "valor": 7.4
+        },
+        {
+          "categoria": "En blanco",
+          "valor": 5.1
+        }
+      ],
+      "tecnica": "Online (CAWI)"
+    },
+    {
+      "codigo": "T3",
+      "provincia": "Tucumán",
+      "consultora": "CB Global Data",
+      "titulo": "Gobernador",
+      "campo": "11 al 15/10/2026",
+      "difusion": "2026-10-21",
+      "muestra": "1.038 casos",
+      "margen": "±3,1%",
+      "via": "",
+      "url": "https://x.com/_EncuestAR_/status/2112911525501432263",
+      "nota": "",
+      "items": [
+        {
+          "categoria": "Jaldo",
+          "valor": 33.3
+        },
+        {
+          "categoria": "Catalán",
+          "valor": 29.4
+        },
+        {
+          "categoria": "Manzur",
+          "valor": 14.9
+        },
+        {
+          "categoria": "Argañaraz",
+          "valor": 2.7
+        },
+        {
+          "categoria": "Colombres Garmendia",
+          "valor": 1.3
+        },
+        {
+          "categoria": "Bussi",
+          "valor": 0.9
+        },
+        {
+          "categoria": "Otro",
+          "valor": 4.5
+        },
+        {
+          "categoria": "En blanco",
+          "valor": 3.7
+        },
+        {
+          "categoria": "No sabe",
+          "valor": 9.3
+        }
+      ],
+      "tecnica": "Online (CAWI), muestreo por cuotas"
+    },
+    {
+      "codigo": "K1",
+      "provincia": "Catamarca",
+      "consultora": "Zuban Córdoba",
+      "titulo": "Gobernador · por espacio",
+      "campo": "13 al 16/8/2026",
+      "difusion": "2026-09-01",
+      "muestra": "640 casos",
+      "margen": "±3,87%",
+      "via": "LPO",
+      "url": "https://x.com/_EncuestAR_/status/2094973023619055687",
+      "nota": "",
+      "items": [
+        {
+          "categoria": "Peronismo",
+          "valor": 38.2
+        },
+        {
+          "categoria": "La Libertad Avanza",
+          "valor": 15.5
+        },
+        {
+          "categoria": "Radicalismo",
+          "valor": 6.4
+        },
+        {
+          "categoria": "Provincias Unidas",
+          "valor": 0.8
+        },
+        {
+          "categoria": "FIT",
+          "valor": 0.7
+        },
+        {
+          "categoria": "Vecinalismo",
+          "valor": 0.2
+        },
+        {
+          "categoria": "No sabe",
+          "valor": 38.3
+        }
+      ],
+      "tecnica": "Mixta (70% domiciliaria, 30% online)",
+      "pregunta": "¿Por cuál de los siguientes espacios políticos votaría en la próxima elección a gobernador?"
+    }
+  ],
+  "nacionales": [
+    {
+      "codigo": "N1",
+      "provincia": "Nacional",
+      "consultora": "Synopsis",
+      "titulo": "Voto por espacio",
+      "campo": "Diciembre 2026 (días no informados)",
+      "difusion": "2026-12-27",
+      "muestra": "1.332 casos",
+      "margen": "±2,7%",
+      "via": "Clarín",
+      "url": "https://x.com/_EncuestAR_/status/2137370218015973557",
+      "nota": "",
+      "items": [
+        {
+          "categoria": "La Libertad Avanza",
+          "valor": 35.4
+        },
+        {
+          "categoria": "Peronismo",
+          "valor": 34.0
+        },
+        {
+          "categoria": "PRO",
+          "valor": 7.8
+        },
+        {
+          "categoria": "Frente de Izquierda",
+          "valor": 6.7
+        },
+        {
+          "categoria": "Provincias Unidas",
+          "valor": 2.5
+        },
+        {
+          "categoria": "Otro",
+          "valor": 8.9
+        },
+        {
+          "categoria": "No sabe / no contesta",
+          "valor": 4.7
+        }
+      ]
+    },
+    {
+      "codigo": "N2",
+      "provincia": "Nacional",
+      "consultora": "ESPOP (UdeSA)",
+      "titulo": "Voto por espacio",
+      "campo": "3 al 10/12/2026",
+      "difusion": "2026-12-25",
+      "muestra": "1.010 casos",
+      "margen": "±3,15%",
+      "via": "",
+      "url": "https://x.com/_EncuestAR_/status/2136601329397354819",
+      "nota": "Suma 99% por redondeo.",
+      "items": [
+        {
+          "categoria": "Peronismo",
+          "valor": 26.0
+        },
+        {
+          "categoria": "La Libertad Avanza",
+          "valor": 25.0
+        },
+        {
+          "categoria": "Frente de Izquierda",
+          "valor": 5.0
+        },
+        {
+          "categoria": "PRO",
+          "valor": 4.0
+        },
+        {
+          "categoria": "Provincias Unidas",
+          "valor": 3.0
+        },
+        {
+          "categoria": "UCR",
+          "valor": 2.0
+        },
+        {
+          "categoria": "Partido provincial",
+          "valor": 1.0
+        },
+        {
+          "categoria": "Otro",
+          "valor": 2.0
+        },
+        {
+          "categoria": "En blanco",
+          "valor": 5.0
+        },
+        {
+          "categoria": "No votaría",
+          "valor": 3.0
+        },
+        {
+          "categoria": "No sabe",
+          "valor": 19.0
+        },
+        {
+          "categoria": "Prefiere no responder",
+          "valor": 4.0
+        }
+      ]
+    },
+    {
+      "codigo": "N4",
+      "provincia": "Nacional",
+      "consultora": "Zuban Córdoba",
+      "titulo": "Voto por espacio · escenario I",
+      "campo": "1 al 5/12/2026",
+      "difusion": "2026-12-09",
+      "muestra": "2.000 casos",
+      "margen": "±2,19%",
+      "via": "",
+      "url": "https://x.com/_EncuestAR_/status/2130741084066095129",
+      "nota": "",
+      "items": [
+        {
+          "categoria": "Peronismo",
+          "valor": 36.4
+        },
+        {
+          "categoria": "La Libertad Avanza",
+          "valor": 30.8
+        },
+        {
+          "categoria": "Frente de Izquierda",
+          "valor": 5.1
+        },
+        {
+          "categoria": "PRO",
+          "valor": 5.0
+        },
+        {
+          "categoria": "Otros",
+          "valor": 8.9
+        },
+        {
+          "categoria": "No sabe",
+          "valor": 13.8
+        }
+      ]
+    },
+    {
+      "codigo": "N5",
+      "provincia": "Nacional",
+      "consultora": "Zuban Córdoba",
+      "titulo": "Voto por espacio · escenario II",
+      "campo": "1 al 5/12/2026",
+      "difusion": "2026-12-10",
+      "muestra": "2.000 casos",
+      "margen": "±2,19%",
+      "via": "",
+      "url": "https://x.com/_EncuestAR_/status/2131033743137632478",
+      "nota": "Otro escenario: no comparar con el I.",
+      "items": [
+        {
+          "categoria": "Peronismo",
+          "valor": 40.6
+        },
+        {
+          "categoria": "La Libertad Avanza",
+          "valor": 37.6
+        },
+        {
+          "categoria": "Frente de Izquierda",
+          "valor": 6.6
+        },
+        {
+          "categoria": "No sabe",
+          "valor": 15.2
+        }
+      ],
+      "pregunta": "Y si estas fueran las opciones, ¿a qué espacio votarías para las elecciones presidenciales?"
+    },
+    {
+      "codigo": "N6",
+      "provincia": "Nacional",
+      "consultora": "OPSA (Facultad de Psicología, UBA)",
+      "titulo": "Voto por espacio",
+      "campo": "No informado (publicado el 18/11/2026)",
+      "difusion": "2026-11-18",
+      "muestra": "2.098 casos",
+      "margen": "±2,1%",
+      "via": "Clarín",
+      "url": "https://x.com/_EncuestAR_/status/2123189003398652085",
+      "nota": "",
+      "items": [
+        {
+          "categoria": "La Libertad Avanza",
+          "valor": 33.0
+        },
+        {
+          "categoria": "Peronismo kirchnerista",
+          "valor": 17.0
+        },
+        {
+          "categoria": "Peronismo no kirchnerista",
+          "valor": 14.0
+        },
+        {
+          "categoria": "PRO",
+          "valor": 10.0
+        },
+        {
+          "categoria": "Frente de Izquierda",
+          "valor": 10.0
+        },
+        {
+          "categoria": "Otro",
+          "valor": 9.0
+        },
+        {
+          "categoria": "No sé",
+          "valor": 7.0
+        }
+      ]
+    },
+    {
+      "codigo": "N7",
+      "provincia": "Nacional",
+      "consultora": "Hugo Haime & Asociados",
+      "titulo": "Voto por espacio",
+      "campo": "17 al 25/10/2026",
+      "difusion": "2026-11-11",
+      "muestra": "1.200 casos",
+      "margen": "±2,9%",
+      "via": "Clarín",
+      "url": "https://x.com/_EncuestAR_/status/2120571069195223232",
+      "nota": "",
+      "items": [
+        {
+          "categoria": "Peronismo",
+          "valor": 35.1
+        },
+        {
+          "categoria": "La Libertad Avanza",
+          "valor": 33.2
+        },
+        {
+          "categoria": "Izquierda",
+          "valor": 7.1
+        },
+        {
+          "categoria": "UCR y partidos de centro",
+          "valor": 5.0
+        },
+        {
+          "categoria": "Ninguno / blanco / nulo",
+          "valor": 7.7
+        },
+        {
+          "categoria": "No sabe / no contesta",
+          "valor": 11.9
+        }
+      ]
+    },
+    {
+      "codigo": "N8",
+      "provincia": "Nacional",
+      "consultora": "Reale Dalla Torre",
+      "titulo": "Balotaje Kicillof - Milei",
+      "campo": "Octubre 2026 (días no informados)",
+      "difusion": "2026-11-02",
+      "muestra": "No informada",
+      "margen": "",
+      "via": "",
+      "url": "https://x.com/_EncuestAR_/status/2117338250671005869",
+      "nota": "",
+      "items": [
+        {
+          "categoria": "Kicillof",
+          "valor": 37.2
+        },
+        {
+          "categoria": "Milei",
+          "valor": 36.2
+        },
+        {
+          "categoria": "En blanco / no vota",
+          "valor": 15.9
+        },
+        {
+          "categoria": "No sabe",
+          "valor": 10.7
+        }
+      ]
+    },
+    {
+      "codigo": "N9",
+      "provincia": "Nacional",
+      "consultora": "Synopsis",
+      "titulo": "Voto por espacio",
+      "campo": "12 al 17/10/2026",
+      "difusion": "2026-10-31",
+      "muestra": "1.259 casos",
+      "margen": "±2,8%",
+      "via": "Clarín",
+      "url": "https://x.com/_EncuestAR_/status/2116669248479047801",
+      "nota": "",
+      "items": [
+        {
+          "categoria": "Peronismo",
+          "valor": 35.0
+        },
+        {
+          "categoria": "La Libertad Avanza",
+          "valor": 33.6
+        },
+        {
+          "categoria": "Izquierda",
+          "valor": 10.0
+        },
+        {
+          "categoria": "Otro",
+          "valor": 8.2
+        },
+        {
+          "categoria": "PRO",
+          "valor": 5.8
+        },
+        {
+          "categoria": "No sabe / no contesta",
+          "valor": 4.6
+        },
+        {
+          "categoria": "Provincias Unidas",
+          "valor": 2.7
+        }
+      ]
+    },
+    {
+      "codigo": "N10",
+      "provincia": "Nacional",
+      "consultora": "CB Global Data",
+      "titulo": "Balotaje Milei - Kicillof",
+      "campo": "21 al 25/10/2026",
+      "difusion": "2026-10-27",
+      "muestra": "1.151 casos",
+      "margen": "±2,9%",
+      "via": "",
+      "url": "https://x.com/_EncuestAR_/status/2115099450779553888",
+      "nota": "",
+      "items": [
+        {
+          "categoria": "Milei",
+          "valor": 43.0
+        },
+        {
+          "categoria": "Kicillof",
+          "valor": 40.6
+        },
+        {
+          "categoria": "En blanco / nulo",
+          "valor": 8.6
+        },
+        {
+          "categoria": "No sabe",
+          "valor": 7.8
+        }
+      ],
+      "tecnica": "Online (CAWI)"
     }
   ]
 }
