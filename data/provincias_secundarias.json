@@ -1,0 +1,559 @@
+{
+  "cotejo": "2026-12-30",
+  "fuente": "Publicaciones de @_EncuestAR_ en X (fuente secundaria)",
+  "comparabilidad": "MEDIA",
+  "tarjetas": [
+    {
+      "codigo": "C1",
+      "provincia": "Córdoba",
+      "consultora": "CB Global Data",
+      "titulo": "Gobernador · escenario 1",
+      "campo": "1 al 6/12/2026",
+      "difusion": "2026-12-13",
+      "muestra": "1.253 casos",
+      "margen": "±2,8%",
+      "via": "Clarín",
+      "url": "https://x.com/_EncuestAR_/status/2132156544032657774",
+      "nota": "«Otros» incluye a Pablo Carro (1,4%).",
+      "items": [
+        {
+          "categoria": "Llaryora",
+          "valor": 27.2
+        },
+        {
+          "categoria": "Juez",
+          "valor": 16.4
+        },
+        {
+          "categoria": "Bornoroni",
+          "valor": 15.8
+        },
+        {
+          "categoria": "De Loredo",
+          "valor": 12.1
+        },
+        {
+          "categoria": "De la Sota",
+          "valor": 6.9
+        },
+        {
+          "categoria": "Olivero",
+          "valor": 5.1
+        },
+        {
+          "categoria": "Otros",
+          "valor": 4.9
+        },
+        {
+          "categoria": "En blanco",
+          "valor": 4.8
+        },
+        {
+          "categoria": "No sabe",
+          "valor": 6.8
+        }
+      ]
+    },
+    {
+      "codigo": "C2",
+      "provincia": "Córdoba",
+      "consultora": "CB Global Data",
+      "titulo": "Gobernador · escenario 2",
+      "campo": "1 al 6/12/2026",
+      "difusion": "2026-12-13",
+      "muestra": "1.253 casos",
+      "margen": "±2,8%",
+      "via": "Clarín",
+      "url": "https://x.com/_EncuestAR_/status/2132157966967001433",
+      "nota": "",
+      "items": [
+        {
+          "categoria": "Llaryora",
+          "valor": 30.2
+        },
+        {
+          "categoria": "Bornoroni",
+          "valor": 25.5
+        },
+        {
+          "categoria": "De Loredo",
+          "valor": 17.1
+        },
+        {
+          "categoria": "Olivero",
+          "valor": 6.3
+        },
+        {
+          "categoria": "Carro",
+          "valor": 4.0
+        },
+        {
+          "categoria": "En blanco",
+          "valor": 6.1
+        },
+        {
+          "categoria": "No sabe",
+          "valor": 10.8
+        }
+      ]
+    },
+    {
+      "codigo": "C3",
+      "provincia": "Córdoba",
+      "consultora": "CB Global Data",
+      "titulo": "Gobernador · escenario 3",
+      "campo": "1 al 6/12/2026",
+      "difusion": "2026-12-13",
+      "muestra": "1.253 casos",
+      "margen": "±2,8%",
+      "via": "Clarín",
+      "url": "https://x.com/_EncuestAR_/status/2132159734870577571",
+      "nota": "",
+      "items": [
+        {
+          "categoria": "Llaryora",
+          "valor": 30.8
+        },
+        {
+          "categoria": "Juez",
+          "valor": 27.4
+        },
+        {
+          "categoria": "De Loredo",
+          "valor": 18.6
+        },
+        {
+          "categoria": "Olivero",
+          "valor": 6.6
+        },
+        {
+          "categoria": "Carro",
+          "valor": 3.0
+        },
+        {
+          "categoria": "En blanco",
+          "valor": 5.2
+        },
+        {
+          "categoria": "No sabe",
+          "valor": 8.4
+        }
+      ]
+    },
+    {
+      "codigo": "C4",
+      "provincia": "Córdoba",
+      "consultora": "Consultora Sicchar",
+      "titulo": "Gobernador",
+      "campo": "29/11 al 1/12/2026",
+      "difusion": "2026-12-08",
+      "muestra": "1.000 casos",
+      "margen": "",
+      "via": "Letra P",
+      "url": "https://x.com/_EncuestAR_/status/2130407762278359418",
+      "nota": "Solo los cuatro candidatos difundidos; el resto y los indecisos no están informados.",
+      "items": [
+        {
+          "categoria": "Llaryora",
+          "valor": 31.7
+        },
+        {
+          "categoria": "Bornoroni",
+          "valor": 20.7
+        },
+        {
+          "categoria": "De Loredo",
+          "valor": 12.8
+        },
+        {
+          "categoria": "Juez",
+          "valor": 8.9
+        }
+      ]
+    },
+    {
+      "codigo": "C5",
+      "provincia": "Córdoba",
+      "consultora": "Consultora Sicchar",
+      "titulo": "Presidente",
+      "campo": "29/11 al 1/12/2026",
+      "difusion": "2026-12-08",
+      "muestra": "1.000 casos",
+      "margen": "",
+      "via": "Letra P",
+      "url": "https://x.com/_EncuestAR_/status/2130418025547415776",
+      "nota": "",
+      "items": [
+        {
+          "categoria": "Milei",
+          "valor": 37.4
+        },
+        {
+          "categoria": "Schiaretti",
+          "valor": 27.3
+        },
+        {
+          "categoria": "Bullrich",
+          "valor": 10.8
+        },
+        {
+          "categoria": "Kicillof",
+          "valor": 10.2
+        },
+        {
+          "categoria": "Bregman",
+          "valor": 5.1
+        },
+        {
+          "categoria": "En blanco o impugnado",
+          "valor": 2.8
+        },
+        {
+          "categoria": "No iría a votar",
+          "valor": 2.6
+        },
+        {
+          "categoria": "No sabe / no contesta",
+          "valor": 3.8
+        }
+      ]
+    },
+    {
+      "codigo": "C6",
+      "provincia": "Córdoba",
+      "consultora": "Consultora Sicchar",
+      "titulo": "Presidente · escenario con Massa",
+      "campo": "29/11 al 1/12/2026",
+      "difusion": "2026-12-08",
+      "muestra": "1.000 casos",
+      "margen": "",
+      "via": "Letra P",
+      "url": "https://x.com/_EncuestAR_/status/2130433265123094534",
+      "nota": "",
+      "items": [
+        {
+          "categoria": "Milei",
+          "valor": 37.0
+        },
+        {
+          "categoria": "Schiaretti",
+          "valor": 27.1
+        },
+        {
+          "categoria": "Massa",
+          "valor": 12.7
+        },
+        {
+          "categoria": "Bullrich",
+          "valor": 8.6
+        },
+        {
+          "categoria": "Bregman",
+          "valor": 6.3
+        },
+        {
+          "categoria": "En blanco o impugnado",
+          "valor": 2.5
+        },
+        {
+          "categoria": "No iría a votar",
+          "valor": 2.5
+        },
+        {
+          "categoria": "No sabe / no contesta",
+          "valor": 3.3
+        }
+      ]
+    },
+    {
+      "codigo": "C7",
+      "provincia": "Córdoba",
+      "consultora": "Maya Comunicación-Acierto",
+      "titulo": "Gobernador",
+      "campo": "16 al 25/11/2026",
+      "difusion": "2026-12-05",
+      "muestra": "1.000 casos",
+      "margen": "±3,5%",
+      "via": "Letra P",
+      "url": "https://x.com/_EncuestAR_/status/2129020127425220697",
+      "nota": "",
+      "items": [
+        {
+          "categoria": "Llaryora",
+          "valor": 22.3
+        },
+        {
+          "categoria": "De la Sota",
+          "valor": 11.4
+        },
+        {
+          "categoria": "Bornoroni",
+          "valor": 10.6
+        },
+        {
+          "categoria": "De Loredo",
+          "valor": 10.4
+        },
+        {
+          "categoria": "Juez",
+          "valor": 8.0
+        },
+        {
+          "categoria": "Otros",
+          "valor": 0.9
+        },
+        {
+          "categoria": "En blanco / ninguno",
+          "valor": 14.8
+        },
+        {
+          "categoria": "No sabe",
+          "valor": 21.7
+        }
+      ]
+    },
+    {
+      "codigo": "C8",
+      "provincia": "Córdoba",
+      "consultora": "Maya Comunicación-Acierto",
+      "titulo": "Presidente · por espacio",
+      "campo": "16 al 25/11/2026",
+      "difusion": "2026-12-04",
+      "muestra": "1.000 casos",
+      "margen": "±3,5%",
+      "via": "Letra P",
+      "url": "https://x.com/_EncuestAR_/status/2128954819687694375",
+      "nota": "",
+      "items": [
+        {
+          "categoria": "La Libertad Avanza",
+          "valor": 36.7
+        },
+        {
+          "categoria": "Provincias Unidas",
+          "valor": 13.7
+        },
+        {
+          "categoria": "Peronismo kirchnerista",
+          "valor": 9.2
+        },
+        {
+          "categoria": "Izquierda",
+          "valor": 4.0
+        },
+        {
+          "categoria": "PRO",
+          "valor": 3.6
+        },
+        {
+          "categoria": "UCR",
+          "valor": 2.9
+        },
+        {
+          "categoria": "Otros",
+          "valor": 1.2
+        },
+        {
+          "categoria": "En blanco / ninguno",
+          "valor": 10.9
+        },
+        {
+          "categoria": "No sabe",
+          "valor": 17.8
+        }
+      ]
+    },
+    {
+      "codigo": "T1",
+      "provincia": "Tucumán",
+      "consultora": "Isasi-Burdman",
+      "titulo": "Gobernador · por candidato",
+      "campo": "5 al 11/11/2026",
+      "difusion": "2026-11-14",
+      "muestra": "974 casos",
+      "margen": "",
+      "via": "",
+      "url": "https://x.com/_EncuestAR_/status/2121409434987446610",
+      "nota": "Relevamiento en 8 localidades de Tucumán.",
+      "items": [
+        {
+          "categoria": "Jaldo",
+          "valor": 31.3
+        },
+        {
+          "categoria": "Catalán",
+          "valor": 30.5
+        },
+        {
+          "categoria": "Manzur",
+          "valor": 9.4
+        },
+        {
+          "categoria": "Arreguez",
+          "valor": 4.8
+        },
+        {
+          "categoria": "Campero",
+          "valor": 3.4
+        },
+        {
+          "categoria": "Bussi",
+          "valor": 3.1
+        },
+        {
+          "categoria": "Otro / blanco",
+          "valor": 1.8
+        },
+        {
+          "categoria": "No sabe / no contesta",
+          "valor": 15.7
+        }
+      ]
+    },
+    {
+      "codigo": "T2",
+      "provincia": "Tucumán",
+      "consultora": "Isasi-Burdman",
+      "titulo": "Gobernador · por fuerza",
+      "campo": "5 al 11/11/2026",
+      "difusion": "2026-11-14",
+      "muestra": "974 casos",
+      "margen": "",
+      "via": "",
+      "url": "https://x.com/_EncuestAR_/status/2121424381620719878",
+      "nota": "Relevamiento en 8 localidades de Tucumán.",
+      "items": [
+        {
+          "categoria": "La Libertad Avanza",
+          "valor": 32.4
+        },
+        {
+          "categoria": "Tucumán Primero (Jaldo)",
+          "valor": 27.9
+        },
+        {
+          "categoria": "Fuerza Patria (Manzur)",
+          "valor": 8.3
+        },
+        {
+          "categoria": "Frente de Izquierda",
+          "valor": 5.3
+        },
+        {
+          "categoria": "Cambia Tucumán",
+          "valor": 2.9
+        },
+        {
+          "categoria": "Fuerza Republicana",
+          "valor": 2.9
+        },
+        {
+          "categoria": "Otro / blanco",
+          "valor": 1.8
+        },
+        {
+          "categoria": "No sabe / no contesta",
+          "valor": 18.5
+        }
+      ]
+    },
+    {
+      "codigo": "E1",
+      "provincia": "Entre Ríos",
+      "consultora": "Pulso Research",
+      "titulo": "Gobernador · escenario 1",
+      "campo": "2 al 5/11/2026",
+      "difusion": "2026-12-12",
+      "muestra": "800 casos",
+      "margen": "±3,5%",
+      "via": "Letra P",
+      "url": "https://x.com/_EncuestAR_/status/2131809449102672375",
+      "nota": "",
+      "items": [
+        {
+          "categoria": "Frigerio",
+          "valor": 34.2
+        },
+        {
+          "categoria": "Bahillo",
+          "valor": 9.8
+        },
+        {
+          "categoria": "Rossi",
+          "valor": 7.0
+        },
+        {
+          "categoria": "Benegas Lynch",
+          "valor": 7.0
+        },
+        {
+          "categoria": "Cáceres Sforza",
+          "valor": 4.2
+        },
+        {
+          "categoria": "Otro",
+          "valor": 14.3
+        },
+        {
+          "categoria": "En blanco",
+          "valor": 4.9
+        },
+        {
+          "categoria": "No iría a votar",
+          "valor": 4.2
+        },
+        {
+          "categoria": "No sabe",
+          "valor": 14.4
+        }
+      ]
+    },
+    {
+      "codigo": "E2",
+      "provincia": "Entre Ríos",
+      "consultora": "Pulso Research",
+      "titulo": "Gobernador · escenario 2",
+      "campo": "2 al 5/11/2026",
+      "difusion": "2026-12-12",
+      "muestra": "800 casos",
+      "margen": "±3,5%",
+      "via": "Letra P",
+      "url": "https://x.com/_EncuestAR_/status/2131811190431006768",
+      "nota": "",
+      "items": [
+        {
+          "categoria": "Frigerio",
+          "valor": 38.2
+        },
+        {
+          "categoria": "Michel",
+          "valor": 12.0
+        },
+        {
+          "categoria": "Rossi",
+          "valor": 6.7
+        },
+        {
+          "categoria": "Cáceres Sforza",
+          "valor": 3.8
+        },
+        {
+          "categoria": "Otro",
+          "valor": 14.1
+        },
+        {
+          "categoria": "En blanco",
+          "valor": 6.6
+        },
+        {
+          "categoria": "No iría a votar",
+          "valor": 4.2
+        },
+        {
+          "categoria": "No sabe",
+          "valor": 14.4
+        }
+      ]
+    }
+  ]
+}

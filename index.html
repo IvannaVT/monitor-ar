@@ -3185,7 +3185,20 @@ function tarjetaProvincia(g){
     (pba?'<p class="source">'+fuente+'</p>':'')+
     '<details class="det-txt"><summary>Ficha técnica y fuente</summary><p class="source">Universo: '+esc(dato(g.universo))+' · Campo: '+esc(campo)+' · Publicación: '+esc(dato(g.fecha_publicacion))+' · Muestra: '+esc(dato(g.muestra))+' · Técnica: '+esc(dato(g.tecnica))+' · Tipo de muestra: '+esc(dato(g.tipo_muestra))+' · Margen declarado: '+esc(dato(g.margen_error))+' · Confianza declarada: '+esc(dato(g.nivel_confianza))+'. '+(circuito?'Muestra no probabilística; el margen declarado es referencial. ':'')+fuente+' · N1 fila '+esc(g.fila_n1)+'</p>'+compDetalle+'</details></article>';
 }
+function tarjetaSecundaria(g){
+  const fecha=v=>v.split('-').reverse().join('/');
+  return '<article class="chart-wrap voto-card" data-secundaria="'+esc(g.codigo)+'"><div class="chart-head"><div><h3>'+esc(g.titulo)+'</h3><p>'+esc([g.provincia,g.consultora,'difusión '+fecha(g.difusion),g.muestra].join(' · '))+'</p></div></div>'+
+    '<p class="notice">Fuente secundaria · comparabilidad MEDIA · sin cotejo con el informe original.'+(g.nota?' '+esc(g.nota):'')+'</p>'+votoEscala()+g.items.map(r=>votoBarra(r.categoria,r.valor)).join('')+
+    '<details class="det-txt"><summary>Ficha técnica y fuente</summary><p class="source">Campo: '+esc(g.campo)+' · Difusión: '+esc(fecha(g.difusion))+' · Muestra: '+esc(g.muestra)+' · Margen: '+esc(g.margen||'No informado')+' · Universo, técnica y pregunta textual: no informados.'+(g.via?' Vía '+esc(g.via)+'.':'')+' <a href="'+esc(g.url)+'" target="_blank" rel="noopener">Publicación de @_EncuestAR_ ↗</a></p></details></article>';
+}
 function renderProvincias(data,provincia){
+  const sec=(data.secundarias||[]).filter(g=>g.provincia===provincia);
+  const bloqueSec=sec.length?'<h3 class="sec">Fuentes secundarias</h3><p class="source">Difundidas por terceros. No comparar entre escenarios, universos ni consultoras.</p><div class="voto-grid">'+sec.map(tarjetaSecundaria).join('')+'</div>':'';
+  if(sec.length&&!data.tarjetas.some(g=>g.provincia_canonica===provincia)){
+    document.getElementById('provinciasCards').innerHTML='<h3 class="sec">'+esc(provincia)+'</h3>'+bloqueSec;
+    document.getElementById('provinciasEstado').textContent=sec.length+' mediciones · fuente secundaria · comparabilidad MEDIA';
+    return;
+  }
   if(provincia==='CABA'&&lote30Territorio.length){
     document.getElementById('provinciasCards').innerHTML='<h3 class="sec">CABA · intención de voto local</h3><p class="source">Escenarios porteños; no integran el voto nacional. Solo categorías registradas.</p><div class="lote30-grid">'+lote30Territorio.map(tarjetaLote30).join('')+'</div>';
     document.getElementById('provinciasEstado').textContent='Diciembre 2026 · fuente secundaria · mediciones puntuales';
@@ -3220,15 +3233,17 @@ function renderProvincias(data,provincia){
     fold('Evaluación de gestión',[...gestionProv,...gestionNac],grupo('Gestión provincial',gestionProv)+grupo('Gestión nacional · universo territorial',gestionNac))+
     fold('Municipios',municipios,grupo('Perspectiva municipal · universo provincial',visionMunicipal)+grupo('Intención de voto y continuidad local',votoMunicipal)+grupo('Imagen · estudios municipales',imagenMunicipal)+grupo('Gestión municipal',gestionMunicipal)+grupo('Agenda municipal',agendaMunicipal))+
     fold('Agenda y percepciones',agenda,grid(agenda));
-  document.getElementById('provinciasCards').innerHTML='<h3 class="sec">'+esc(provincia)+'</h3>'+body;
+  document.getElementById('provinciasCards').innerHTML='<h3 class="sec">'+esc(provincia)+'</h3>'+body+bloqueSec;
   document.getElementById('provinciasEstado').textContent='Corte '+data.corte.split('-').reverse().join('/')+' · '+cards.length+' tarjetas · '+new Set(cards.map(g=>g.fila_n1)).size+' estudios';
 }
 function initProvincias(){
   if(provinciasCarga)return provinciasCarga;
   const select=document.getElementById('provinciaSelect'),status=document.getElementById('provinciasEstado');
-  provinciasCarga=fetch('./data/provincias_data.json').then(r=>{if(!r.ok)throw Error('Datos no disponibles');return r.json();}).then(data=>{
+  const secundarias=fetch('./data/provincias_secundarias.json').then(r=>r.ok?r.json():null).catch(()=>null);
+  provinciasCarga=fetch('./data/provincias_data.json').then(r=>{if(!r.ok)throw Error('Datos no disponibles');return r.json();}).then(async data=>{
+    data.secundarias=(await secundarias)?.tarjetas||[];
     if(!Array.isArray(data.tarjetas)||!data.tarjetas.length)throw Error('Sin mediciones disponibles');
-    const provincias=[...new Set([...data.tarjetas.map(g=>g.provincia_canonica),...(lote30Territorio.length?['CABA']:[])])];
+    const provincias=[...new Set([...data.tarjetas.map(g=>g.provincia_canonica),...data.secundarias.map(g=>g.provincia),...(lote30Territorio.length?['CABA']:[])])];
     select.replaceChildren(...provincias.map(p=>{const option=document.createElement('option');option.value=p;option.textContent=p;return option;}));
     select.disabled=false;select.value=provincias.includes('Chubut')?'Chubut':provincias[0];
     const mostrar=()=>{renderProvincias(data,select.value);PoblacionAPI.elegir(select.value);};

@@ -2,6 +2,12 @@
 
 Registro incremental. No sustituye las bases maestras ni las bitácoras de auditoría de origen. Esta síntesis distingue hechos constatados en el repositorio de resultados reportados por otros responsables. Los antecedentes versionados se conservan intactos.
 
+## 30/12/2026 — Territorio: 12 mediciones de fuentes secundarias (candidato, sin publicar)
+
+- Pedido de Ivanna: usar en Territorio lo relevado en el documento «Encuestas para aprobar» y las fuentes secundarias. Sin códigos indicados, se tomaron las 12 de noviembre y diciembre: C1–C8 (Córdoba), T1–T2 (Tucumán), E1–E2 (Entre Ríos).
+- Claude abrió las 12 publicaciones de @_EncuestAR_ en X: los valores coinciden con el relevamiento. No se vieron los informes originales.
+- Van en `data/provincias_secundarias.json`, comparabilidad MEDIA, con fecha de difusión, sin series ni variaciones. No se escribió en N1/N2.
+
 ## 30/12/2026 — Territorio dentro de Intención de voto y verificación de prioridad 1 (candidato, sin publicar)
 
 - Territorio deja de ser pestaña y pasa a ser sección de «Intención de voto»; el enlace #territorio sigue llevando a la sección.
