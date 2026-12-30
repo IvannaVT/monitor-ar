@@ -1,0 +1,12 @@
+{
+  "fiscal": {
+    "meses_desde_ultimo": 2,
+    "dia": 25
+  },
+  "paso": {
+    "fecha_revision": "2026-12-30",
+    "estado": "sin_constatar",
+    "bo_consultado": false,
+    "texto_publico": "promulgación, publicación en el Boletín Oficial y cronograma oficial sin constatar"
+  }
+}

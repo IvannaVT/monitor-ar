@@ -647,6 +647,8 @@ footer a{color:var(--accent)}
   <div class="tl-inner" id="tlInner"></div>
 </div>
 
+<script src="./scripts/vigencias.js" defer></script>
+
 <nav class="nav-tabs">
   <div class="nav-inner">
     <button class="tab-btn active" data-tab="indicadores">Economía y confianza</button>
@@ -863,7 +865,7 @@ footer a{color:var(--accent)}
     <div id="pasoActores" class="chart-wrap" style="border-color:var(--accent)">
     <p class="sec">PASO sí o PASO no: ¿quién gana y quién arriesga?</p>
     <style>#pasoActores .pi-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-width:420px;margin:12px 0}#pasoActores .pi-tabs button{min-height:44px;border:1px solid var(--border);border-radius:var(--r);background:var(--surface);color:var(--fg);font:600 13px inherit;cursor:pointer}#pasoActores .pi-tabs button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}#pasoActores .pi-actor{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:12px 14px;font-size:13px;align-self:start}#pasoActores .pi-actor strong{display:block}#pasoActores summary{cursor:pointer;display:flex;justify-content:space-between;gap:10px;list-style:none}#pasoActores summary::after{content:"+";font-size:18px}#pasoActores details[open] summary::after{content:"−"}#pasoActores details p{margin-top:8px}#pasoActores .pi-g{color:var(--pos)}#pasoActores .pi-r{color:var(--warn)}#pasoActores ul{list-style:none;padding:0;margin:8px 0 0;font-size:13px}#pasoActores li{border-left:3px solid var(--accent);padding:0 0 10px 10px}#pasoActores [hidden]{display:none}</style>
-    <p style="font-size:14px;margin:0">Suspensión de las PASO nacionales sancionada el 16/12 según prensa; promulgación, publicación en el Boletín Oficial y cronograma oficial sin constatar al 30/12/2026. Se muestra primero el escenario sin PASO; las fechas son proyecciones del informe, no calendario oficial.</p>
+    <p style="font-size:14px;margin:0">Suspensión de las PASO nacionales sancionada el 16/12 según prensa; <span id="pasoEstadoCorte">promulgación, publicación en el Boletín Oficial y cronograma oficial sin constatar.</span> Se muestra primero el escenario sin PASO; las fechas son proyecciones del informe, no calendario oficial.</p>
     <div class="pi-tabs" role="group" aria-label="Escenario"><button type="button" data-paso="con" aria-pressed="false">Con PASO (antecedente)</button><button type="button" data-paso="sin" aria-pressed="true">Sin PASO</button></div>
     <div class="mosaic" style="margin-bottom:12px"><div class="pi-actor pi-fijo"><strong>Electores</strong><span class="pi-con" hidden>Las urnas ordenan la oferta</span><span class="pi-sin">Deciden antes los dirigentes</span></div><details class="pi-actor"><summary><span><strong>Gobierno</strong><span class="pi-con" hidden>Más incertidumbre al empezar 2027</span><span class="pi-sin">Más control, menos flexibilidad</span></span></summary><p><b class="pi-g">Gana</b> Sin PASO: controla sus candidaturas y evita una medición previa.</p><p><b class="pi-r">Arriesga</b> Sin PASO: le puede costar contener disidencias.</p></details><details class="pi-actor"><summary><span><strong>Gobernadores</strong><span class="pi-con" hidden>Riesgo de competir con el oficialismo</span><span class="pi-sin">Más margen para fijar su calendario</span></span></summary><p><b class="pi-g">Gana</b> Sin PASO: más margen para fijar su calendario.</p><p><b class="pi-r">Arriesga</b> Con PASO: competir con el oficialismo.</p></details><details class="pi-actor"><summary><span><strong>Peronismo</strong><span class="pi-con" hidden>Puede medir liderazgos con votos</span><span class="pi-sin">Unidad de cúpula, con riesgo de rupturas</span></span></summary><p><b class="pi-g">Gana</b> Con PASO: medir liderazgos con votos.</p><p><b class="pi-r">Arriesga</b> Sin PASO: rupturas.</p></details><details class="pi-actor"><summary><span><strong>Resto de la oposición</strong><span class="pi-con" hidden>Se abre lugar a un frente o al centro</span><span class="pi-sin">Riesgo de fragmentación</span></span></summary><p><b class="pi-g">Gana</b> Con PASO: lugar para un frente o el centro.</p><p><b class="pi-r">Arriesga</b> Sin PASO: fragmentación.</p></details><div class="pi-actor pi-fijo"><strong>Provincia de Buenos Aires</strong><span class="pi-con" hidden>Probablemente sigan las PASO provinciales y el límite a la reelección de intendentes</span><span class="pi-sin">La suspensión provincial podría negociarse a cambio de habilitar esa reelección</span></div><div class="pi-actor pi-fijo"><strong>Los «ningunos» (sin espacio)</strong><span class="pi-con" hidden>Ausentismo probable en las PASO y margen para activar votantes</span><span class="pi-sin">El ausentismo podría influir en el resultado final</span></div></div>
     <div class="chart-wrap"><div class="chart-head"><div><h3>Calendario 2027 · escenarios de La Sastrería</h3><p><span class="pi-con" hidden>El calendario nacional arranca en mayo</span><span class="pi-sin">El calendario nacional arranca recién en agosto</span></p></div></div><ul class="pi-con" hidden><li><strong>23/5</strong> Cierre de alianzas</li><li><strong>7/6</strong> Cierre de listas</li><li><strong>1/8</strong> PASO (fecha según Ley 27.781, como la cita el informe)</li><li><strong>24/10</strong> Generales</li><li><strong>21/11</strong> Segunda vuelta</li></ul><ul class="pi-sin"><li><strong>Antes de agosto</strong> Posibles internas y elecciones provinciales</li><li><strong>5/8</strong> Cierre de alianzas</li><li><strong>15/8</strong> Cierre de listas</li><li><strong>24/10</strong> Generales</li><li><strong>21/11</strong> Segunda vuelta</li></ul></div>
@@ -1979,7 +1981,7 @@ function parAudit(){
     const lk=(u,t)=>u?`<a href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`:t;
     tb.innerHTML='<table style="min-width:820px"><thead><tr><th>Consultora</th><th>Mes</th><th>Comp.</th><th>Estado</th><th>Imagen %</th><th>Gestión %</th><th>Brecha</th><th>Campo</th><th>Motivo / fuente</th></tr></thead><tbody>'+rows.map(a=>{
       const det=`<details><summary style="cursor:pointer;font-size:11px">preguntas y universo</summary><div style="font-size:11px;color:var(--fg-dim)">${a.img_pregunta?'Imagen: '+esc(a.img_pregunta)+' · '+esc(a.img_cat)+' · universo: '+esc(a.img_universo)+'<br>':''}${a.ges_pregunta?'Gestión: '+esc(a.ges_pregunta)+' · '+esc(a.ges_cat)+' · universo: '+esc(a.ges_universo):''}</div></details>`;
-      const src=[a.img_fila?lk(a.img_link,'imagen N2·'+a.img_fila):'',a.ges_fila?lk(a.ges_link,'gestión N2·'+a.ges_fila):''].filter(Boolean).join(' · ');
+      const src=[a.img_fila?lk(a.img_link,'imagen ↗'):'',a.ges_fila?lk(a.ges_link,'gestión ↗'):''].filter(Boolean).join(' · ');
       return`<tr class="par-aud-row"><td>${esc(a.cons)}</td><td class="num">${esc(a.mes)}</td><td>${a.panel==='fav'?'fav.':'desfav.'}</td><td>${a.estado==='incluido'?'<span class="signal conv">incluido</span>':a.estado==='excluido'?'<span class="signal div">excluido</span>':'<span class="badge-pend">incompleto</span>'}</td><td class="num">${parN(a.img_valor)}</td><td class="num">${parN(a.ges_valor)}</td><td class="num">${a.gap!=null?parS(a.gap):'—'}</td><td class="num">${esc(a.campo_ini?a.campo_ini+' → '+a.campo_fin:'sin fecha')}</td><td style="font-size:11px;min-width:260px">${a.motivo?esc(a.motivo)+'<br>':''}${src}${a.img_pregunta||a.ges_pregunta?'<br>'+det:''}</td></tr>`;}).join('')+'</tbody></table>';
   };
   pan.onchange=draw;est.onchange=draw;draw();
@@ -3133,7 +3135,7 @@ function tarjetaProvincia(g){
   const parcial=g.items.length===1&&!g.tabla_municipal?'<p class="notice">Solo una categoría registrada en N2; no representa la distribución completa de respuestas.</p>':'';
   const compDetalle=pba&&comparabilidades.length>1?'<ul class="source comparabilidad-det">'+comparabilidades.map(c=>'<li>'+esc(g.items.filter(r=>r.comparabilidad===c).map(etiqueta).join('; '))+': '+esc(dato(c))+'</li>').join('')+'</ul>':'';
   const agregados=(g.agregados_derivados||[]).map(a=>'<b>'+esc(a.etiqueta)+': '+esc(fmt(a.valor,a.unidad))+'</b> <span title="'+esc(a.componentes.map(r=>'N2 fila '+r.fila+' · '+r.id_registro+' · '+r.valor+'%').join(' + '))+'">(N2 '+esc(a.componentes.map(r=>r.fila).join(' + '))+')</span>').join(' · ');
-  const traza=r=>'N2 fila '+r.fila+' · '+r.id_registro+' · '+r.observaciones+(pba?' · Comparabilidad N2: '+dato(r.comparabilidad):'');
+  const traza=r=>'N2 fila '+r.fila+' · '+r.id_registro+' · '+r.observaciones+(pba?' · Comparabilidad: '+dato(r.comparabilidad):'');
   const cuerpo=g.tabla_municipal?'<table class="lote27-list"><thead><tr><th scope="col">Municipio · intendente/a · ficha</th><th scope="col">Dif. (pp)</th></tr></thead><tbody>'+g.items.map(r=>'<tr data-id-registro="'+esc(r.id_registro)+'"><td><b>'+esc(r.jurisdiccion.replace(/ \(PBA\)$/,''))+'</b><small>'+esc(r.actor)+'</small><small>'+esc(dato(r.universo))+' · n='+esc(dato(r.muestra))+' · '+esc(dato(r.tecnica))+'</small></td><td title="'+esc('N2 fila '+r.fila+' · '+r.id_registro)+'">'+esc(fmt(r.valor))+' pp</td></tr>').join('')+'</tbody></table>':votoEscala()+g.items.map(r=>votoBarra(pba?etiqueta(r):r.categoria,r.valor,'var(--accent)',traza(r))).join('');
   return '<article class="chart-wrap voto-card'+(g.tabla_municipal?' tabla-municipal':'')+'" data-provincia="'+esc(g.provincia_canonica)+'" data-n1="'+esc(g.fila_n1)+'"><div class="chart-head"><div><h3>'+esc(g.titulo)+'</h3><p>'+esc(rotulo)+'</p></div></div><p class="source">'+esc(alcance)+'</p>'+(!pba||g.tabla_municipal||g.estado_ficha==='Parcial'?'<p class="notice">'+esc(reserva)+'</p>':'')+
     (g.pregunta!==g.titulo?'<p class="source">'+esc(g.pregunta)+'</p>':'')+(g.escenario&&g.escenario!=='N/A'?'<p class="source">Escenario: '+esc(g.escenario)+'</p>':'')+comp+parcial+cuerpo+
@@ -3559,22 +3561,24 @@ document.addEventListener('DOMContentLoaded',()=>{
 <script>
 // Las referencias internas a filas de la base no se muestran: quedan en data-n2 y en los datos.
 function quitarRefN2(s){
-  const num='\\d+(?!\\d|[.,]\\d|\\s*%)';
-  const ref=new RegExp('\\(?\\s*(?:(?:imagen|gestión)\\s+)?(?:filas?\\s+)?\\bN[12](?:\\s*·\\s*|\\s+)(?:filas?\\s+)?'+num+'(?:\\s*(?:–|-|,|\\+|y)\\s*(?:N[12]\\s+filas?\\s+)?'+num+')*\\s*\\)?','g');
-  if(!ref.test(s))return s;
-  ref.lastIndex=0;
-  return s.replace(ref,'').replace(/·(\s*·)+/g,'·').replace(/\(\s*\)/g,'').replace(/ {2,}/g,' ').replace(/ ([.,;:])/g,'$1').replace(/^\s*[·:,;]\s*/,'').replace(/\s*[·:,;]\s*$/,'');
+  // Solo rótulos de trazabilidad, no porcentajes ni fechas de campo.
+  const num='\\d+(?!\\d|[.,/]\\d|\\s*%)';
+  const canon=/\bN[12]\s*-\s*\d{6}\b/gi;
+  const ref=new RegExp('\\(?\\s*(?:(?:imagen|gestión)\\s+)?(?:filas?\\s+)?\\bN[12](?:\\s*[·:]\\s*|\\s+)(?:filas?\\s+)?'+num+'(?:\\s*(?:–|-|,|\\+|y)\\s*(?:N[12]\\s+filas?\\s+)?'+num+')*\\s*\\)?','gi');
+  const limpio=s.replace(ref,'').replace(canon,'');
+  if(limpio===s)return s;
+  return limpio.replace(/·(\s*·)+/g,'·').replace(/\(\s*\)/g,'').replace(/ {2,}/g,' ').replace(/ ([.,;:])/g,'$1').replace(/^\s*[·:,;]\s*/,'').replace(/\s*[·:,;]\s*$/,'');
 }
 (function(){
   const limpiarTexto=n=>{
     if(!n.parentElement||n.parentElement.closest('script,style'))return;
     const v=quitarRefN2(n.nodeValue);
-    if(v!==n.nodeValue){n.parentElement.dataset.n2=n.nodeValue.trim();n.nodeValue=v;}
+    if(v!==n.nodeValue){if(!n.parentElement.hasAttribute('data-n2'))n.parentElement.dataset.n2=n.nodeValue.trim();n.nodeValue=v;}
   };
   const limpiarAttr=el=>['title','aria-label'].forEach(a=>{
     const o=el.getAttribute(a);if(!o)return;
     const v=quitarRefN2(o);
-    if(v!==o){el.dataset.n2=o;el.setAttribute(a,v);}
+    if(v!==o){el.setAttribute('data-n2-'+a,o);if(!el.hasAttribute('data-n2'))el.dataset.n2=o;if(v.trim())el.setAttribute(a,v);else el.removeAttribute(a);}
   });
   const limpiar=n=>{
     if(n.nodeType===3){limpiarTexto(n);return;}

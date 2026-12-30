@@ -72,6 +72,14 @@ function parseFiscal(payload,checkMeta=true){
   if(out.length<12||out[0][0]!=='2023-12-01'||!out.some(r=>r[1]!==null&&r[2]!==null))throw Error('cobertura fiscal insuficiente');
   return out;
 }
+// El período fiscal acreditado exige ambos resultados informados, no una fila vacía.
+function periodoFiscal(rows){
+  const completas=(rows||[]).filter(r=>isMonth(r[0])&&finite(r[1])&&finite(r[2]));
+  return completas.reduce((ultimo,r)=>!ultimo||r[0]>ultimo?r[0]:ultimo,null);
+}
+function avisarPeriodoFiscal(){
+  if(typeof root.dispatchEvent==='function'&&typeof root.CustomEvent==='function')root.dispatchEvent(new root.CustomEvent('monitor-ar:fiscal-periodo'));
+}
 function monthly(rows,dateFn){
   const by=new Map(rows.map(r=>[dateFn(r),r]));const lo=monthIndex(dateFn(rows[0])),hi=monthIndex(dateFn(rows.at(-1)));
   return Array.from({length:hi-lo+1},(_,i)=>{const date=monthAt(lo+i);return {date,row:by.get(date)||null};});
@@ -110,7 +118,7 @@ function showStatus(k,message){
 }
 function updateStatus(k,extra=''){
   const d=state[k];if(!d){showStatus(k,'Datos no disponibles. '+extra);return;}
-  const last=k==='icg'?d.at(-1).fecha:d.at(-1)[0];
+  const last=k==='icg'?d.at(-1).fecha:periodoFiscal(d);if(!last){showStatus(k,'Datos no disponibles. '+extra);return;}
   const c=state.checked[k];
   showStatus(k,'Último dato: '+period(last)+' · '+(c?(c.length===10?'Corte de respaldo al '+c.split('-').reverse().join('/'):'Corte al '+consultation.format(new Date(c))+' ART'):'Corte de respaldo')+(extra?' · '+extra:''));
 }
@@ -198,7 +206,7 @@ async function refresh(k){
       state.fiscal=series;
     }
     state.checked[k]=new Date().toISOString();
-    save();updateStatus(k);
+    save();updateStatus(k);if(k==='fiscal')avisarPeriodoFiscal();
   }catch(e){updateStatus(k,'No se pudo actualizar ('+(e.name==='AbortError'?'tiempo de espera':e.message)+')');}
   finally{b.disabled=false;b.removeAttribute('aria-busy');state.busy[k]=false;draw(k);}
 }
@@ -223,9 +231,9 @@ async function init(){
   });
   try{useSaved(await get('./data/indicadores_api.json'));}catch(_){}
   try{useSaved(JSON.parse(localStorage.getItem(storageKey)||'null'),true);}catch(_){}
-  updateStatus('icg');updateStatus('fiscal');redraw();
+  updateStatus('icg');updateStatus('fiscal');avisarPeriodoFiscal();redraw();
   await Promise.all([refresh('icg'),refresh('fiscal')]);
 }
-const api={API,IDS,parseICG,parseMandatos,parseFiscal,monthly,fullMandate,monthOfMandate,aligned,fits,init,redraw};
+const api={API,IDS,parseICG,parseMandatos,parseFiscal,periodoFiscal:()=>periodoFiscal(state.fiscal),ultimoFiscalCompleto:periodoFiscal,monthly,fullMandate,monthOfMandate,aligned,fits,init,redraw};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.IndicadoresAPI=api;
 })(typeof window!=='undefined'?window:globalThis);
