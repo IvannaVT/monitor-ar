@@ -4,8 +4,8 @@
   "revision": {
     "estado": "aprobado",
     "fecha": "2026-12-30",
-    "responsable": "PROPUESTA automática de Claude (corrida semanal 30/12): cotejo de fuentes oficiales hecho por Claude; pendiente de cotejo editorial humano. No es aprobación de la titular",
-    "css_sha256": "a21a0380daf50fdf57bcf12ab9e48594233e2fd152f02454b7eddf5a53a7b391",
+    "responsable": "Contenido del corte 30/12: publicado con la PR #147 por indicación de la titular; fuentes cotejadas por Claude, sin cotejo propio de la titular. Diseño (acople a Monitor AR): PROPUESTA de Claude, pendiente de aprobación",
+    "css_sha256": "9d469d281c78766384edcf1848c746c3f0b4436b8d53af96fe57c853208fdc41",
     "contenido_sha256": "d6dc035ceaf3ba4722853f72ab39ab1b1c5e9659c727f56a2ab209a08e01c63a"
   },
   "fuentes": {
