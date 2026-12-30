@@ -436,3 +436,5 @@ Decisiones de Ivanna (30/12): integrar La Sastrería y QSocial Balance; la fecha
 - Ley 7044: constatada en BO CABA 7519 del 22/12. Fuentes de los cambios del corte 30/12 de Monitor LEG cotejadas por Claude; sin cotejo propio de la titular. Nota de revisión actualizada.
 - Chequeo visual de Monitor LEG adaptado a la página vigente.
 - Siguen abiertos: Conversación digital (el informe de noviembre de Reputación Digital mide sep–nov y no es un corte mensual comparable), elegibilidad de series, informes sin filas N2 y tareas de la hoja de ruta asignadas a GPT.
+
+- 30/12/2026 — Cotejo previo a publicar: N2 (ESPOP dic) coincide en 12/12 valores con el informe original (pág. 44); la tarjeta suma pregunta, universo y técnica. Sigue en fuentes secundarias, comparabilidad MEDIA. N1 (Synopsis): sin informe original; valores coinciden con reproducciones de la nota de Clarín. Publicación aprobada por Ivanna.

@@ -125,4 +125,5 @@ vm.runInContext('renderProvincias(data,"Chubut")',context);
 assert(!host.innerHTML.includes('data-secundaria='));
 context.lista=sec.nacionales;vm.runInContext('renderSecundariasNac(lista)',context);
 assert.equal((status.innerHTML.match(/data-secundaria=/g)||[]).length,9);
+assert.equal((status.innerHTML.match(/Valores cotejados con el informe original/g)||[]).length,1);assert(status.innerHTML.includes('departamento-de-ciencias-sociales/espop')&&status.innerHTML.includes('sin cotejo con el informe original'));
 console.log('OK Territorio y voto nacional: fuentes secundarias');

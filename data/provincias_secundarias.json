@@ -849,7 +849,7 @@
       "codigo": "N2",
       "provincia": "Nacional",
       "consultora": "ESPOP (UdeSA)",
-      "titulo": "Voto por espacio",
+      "titulo": "Intención de voto genérica 2027 · por partido",
       "campo": "3 al 10/12/2026",
       "difusion": "2026-12-25",
       "muestra": "1.010 casos",
@@ -906,7 +906,12 @@
           "categoria": "Prefiere no responder",
           "valor": 4.0
         }
-      ]
+      ],
+      "tecnica": "Muestra estratificada por región con cuotas de nivel socioeconómico y edad; ponderada según voto 2025",
+      "universo": "Mayores de 18 años conectados a internet en Argentina",
+      "pregunta": "«Si hoy fueran las elecciones presidenciales del 2027, ¿a qué partido votarías?»",
+      "cotejo": "Valores cotejados con el informe original de ESPOP (diciembre 2026, pág. 44). El margen proviene de la publicación; no se localizó en el informe.",
+      "informe_url": "https://www.udesa.edu.ar/departamento-de-ciencias-sociales/espop"
     },
     {
       "codigo": "N4",

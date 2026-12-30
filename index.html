@@ -3189,8 +3189,8 @@ function tarjetaProvincia(g){
 function tarjetaSecundaria(g){
   const fecha=v=>v.split('-').reverse().join('/');
   return '<article class="chart-wrap voto-card" data-secundaria="'+esc(g.codigo)+'"><div class="chart-head"><div><h3>'+esc(g.titulo)+'</h3><p>'+esc([g.provincia,g.consultora,'difusión '+fecha(g.difusion),g.muestra].join(' · '))+'</p></div></div>'+
-    '<p class="notice">Fuente secundaria · comparabilidad MEDIA · sin cotejo con el informe original.'+(g.nota?' '+esc(g.nota):'')+'</p>'+votoEscala()+g.items.map(r=>votoBarra(r.categoria,r.valor)).join('')+
-    '<details class="det-txt"><summary>Ficha técnica y fuente</summary><p class="source">Campo: '+esc(g.campo)+' · Difusión: '+esc(fecha(g.difusion))+' · Muestra: '+esc(g.muestra)+' · Margen: '+esc(g.margen||'No informado')+' · Técnica: '+esc(g.tecnica||'No informada')+' · Universo: no informado · Pregunta: '+esc(g.pregunta||'no informada')+'.'+(g.via?' Vía '+esc(g.via)+'.':'')+' <a href="'+esc(g.url)+'" target="_blank" rel="noopener">Publicación de @_EncuestAR_ ↗</a></p></details></article>';
+    '<p class="notice">Fuente secundaria · comparabilidad MEDIA · '+(g.cotejo?esc(g.cotejo):'sin cotejo con el informe original.')+(g.nota?' '+esc(g.nota):'')+'</p>'+votoEscala()+g.items.map(r=>votoBarra(r.categoria,r.valor)).join('')+
+    '<details class="det-txt"><summary>Ficha técnica y fuente</summary><p class="source">Campo: '+esc(g.campo)+' · Difusión: '+esc(fecha(g.difusion))+' · Muestra: '+esc(g.muestra)+' · Margen: '+esc(g.margen||'No informado')+' · Técnica: '+esc(g.tecnica||'No informada')+' · Universo: '+esc(g.universo||'no informado')+' · Pregunta: '+esc(g.pregunta||'no informada')+'.'+(g.via?' Vía '+esc(g.via)+'.':'')+(g.informe_url?' <a href="'+esc(g.informe_url)+'" target="_blank" rel="noopener">ESPOP · UdeSA ↗</a> ·':'')+' <a href="'+esc(g.url)+'" target="_blank" rel="noopener">Publicación de @_EncuestAR_ ↗</a></p></details></article>';
 }
 function renderSecundariasNac(lista){
   const host=document.getElementById('votoSecNac');
