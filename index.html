@@ -594,7 +594,7 @@ footer a{color:var(--accent)}
     try{
       const u=new URL(row.url);
       const stamp=Date.parse(row.publishedAt);
-      return row.title&&typeof row.title==='string'&&typeof row.source==='string'&&u.protocol==='https:'&&['clarin.com','www.clarin.com','ambito.com','www.ambito.com','letrap.com.ar','www.letrap.com.ar','losandes.com.ar','www.losandes.com.ar'].includes(u.hostname)&&Number.isFinite(stamp)&&Date.now()-stamp<=72*3600000&&stamp<=Date.now()+300000;
+      return row.title&&typeof row.title==='string'&&typeof row.source==='string'&&u.protocol==='https:'&&['clarin.com','www.clarin.com','ambito.com','www.ambito.com','letrap.com.ar','www.letrap.com.ar','losandes.com.ar','www.losandes.com.ar','perfil.com','www.perfil.com','lapoliticaonline.com','www.lapoliticaonline.com'].includes(u.hostname)&&Number.isFinite(stamp)&&Date.now()-stamp<=72*3600000&&stamp<=Date.now()+300000;
     }catch{return false;}
   }
   function render(payload, cached){
