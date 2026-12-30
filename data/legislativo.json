@@ -6,7 +6,7 @@
     "fecha": "2026-12-30",
     "responsable": "PROPUESTA automática de Claude (corrida semanal 30/12): cotejo de fuentes oficiales hecho por Claude; pendiente de cotejo editorial humano. No es aprobación de la titular",
     "css_sha256": "a21a0380daf50fdf57bcf12ab9e48594233e2fd152f02454b7eddf5a53a7b391",
-    "contenido_sha256": "b10d45e6ff3b7a41f3fbb6c15f594caeef40911e868232ad2a79fcda0a51150e"
+    "contenido_sha256": "d6dc035ceaf3ba4722853f72ab39ab1b1c5e9659c727f56a2ab209a08e01c63a"
   },
   "fuentes": {
     "bloques": {
@@ -324,7 +324,7 @@
     "sesion10dic": {
       "etiqueta": "Legislatura · sesión ordinaria 10/12",
       "url": "https://www.legislatura.gob.ar/InfoSesion/1356",
-      "consultada": "2026-12-19"
+      "consultada": "2026-12-30"
     },
     "cierre10dic": {
       "etiqueta": "Legislatura · balance de sesión 10/12",
@@ -517,6 +517,11 @@
     "bo7520": {
       "etiqueta": "BO CABA 7520 · 23/12/2026 · Ley 7042",
       "url": "https://documentosboletinoficial.buenosaires.gob.ar/publico/20261223.pdf",
+      "consultada": "2026-12-30"
+    },
+    "ley7042bo": {
+      "etiqueta": "BO CABA · Ley 7042 (promulgación y publicación)",
+      "url": "https://boletinoficial.buenosaires.gob.ar/normativaba/norma/893138",
       "consultada": "2026-12-30"
     }
   },
@@ -1067,7 +1072,7 @@
     {
       "id": "A-10",
       "titulo": "Última sesión ordinaria del año",
-      "texto": "10/12: última sesión ordinaria, asistencia 60/60; registro nominal y lista de sanciones disponibles. Jura de María Rosa Muiños y otras autoridades; reformas judiciales y administrativas.",
+      "texto": "10/12: última sesión ordinaria, presidida por Clara Muzzio, asistencia 60/60; 14 leyes sancionadas (7037 a 7050) y seis proyectos con sanción inicial; registro nominal y lista de sanciones disponibles. Jura de María Rosa Muiños y otras autoridades; reformas judiciales y administrativas.",
       "fuentes": [
         "sesion10dic",
         "cierre10dic"
@@ -1660,7 +1665,7 @@
     {
       "id": "N-DIC14-07",
       "titulo": "Régimen procesal penal juvenil · Ley 7044",
-      "texto": "Exp. 249-D-2026. Reforma de Ley 2451; 57–2 en general y particular salvo arts. 1, 20, 36 y 41, con votaciones diferenciadas. JURISTECA informa su publicación en el Boletín Oficial del 22/12.",
+      "texto": "Exp. 249-D-2026. Reforma de Ley 2451; 57–2 en general y en el resto del articulado; arts. 1, 20 y 36: 37–22; art. 41: 31–28. JURISTECA informa su publicación en el Boletín Oficial del 22/12.",
       "fuentes": [
         "cierre10dic",
         "sesion10dic",
@@ -1673,12 +1678,13 @@
     {
       "id": "N-DIC14-06",
       "titulo": "Justicia Laboral · Ley 7042",
-      "texto": "Exp. 1748-J-2026. 56 afirmativos y 2 negativos. Ampliación gradual: Cámara inicial de 15 jueces en 5 salas (hasta 30 en 10) y 40 juzgados de primera instancia (hasta 80); fiscales iniciales 4 (hasta 8). No implica cargos cubiertos. Publicada en el Boletín Oficial N.º 7520 del 23/12, con la promulgación en la misma edición.",
+      "texto": "Exp. 1748-J-2026. 56 afirmativos y 2 negativos. Ampliación gradual: Cámara inicial de 15 jueces en 5 salas (hasta 30 en 10) y 40 juzgados de primera instancia (hasta 80); fiscales iniciales 4 (hasta 8). No implica cargos cubiertos. Promulgada el 22/12 y publicada en el Boletín Oficial N.º 7520 del 23/12.",
       "fuentes": [
         "cierre10dic",
         "sesion10dic",
         "juristeca23",
-        "bo7520"
+        "bo7520",
+        "ley7042bo"
       ],
       "estado": "verificado",
       "tipo": "blue",
@@ -2328,12 +2334,13 @@
     },
     {
       "titulo": "Justicia Laboral · Ley 7042",
-      "texto": "Exp. 1748-J-2026. 56 afirmativos y 2 negativos. Ampliación gradual: Cámara inicial de 15 jueces en 5 salas (hasta 30 en 10) y 40 juzgados de primera instancia (hasta 80); fiscales iniciales 4 (hasta 8). No implica cargos cubiertos. Publicada en el Boletín Oficial N.º 7520 del 23/12, con la promulgación en la misma edición.",
+      "texto": "Exp. 1748-J-2026. 56 afirmativos y 2 negativos. Ampliación gradual: Cámara inicial de 15 jueces en 5 salas (hasta 30 en 10) y 40 juzgados de primera instancia (hasta 80); fiscales iniciales 4 (hasta 8). No implica cargos cubiertos. Promulgada el 22/12 y publicada en el Boletín Oficial N.º 7520 del 23/12.",
       "fuentes": [
         "cierre10dic",
         "sesion10dic",
         "juristeca23",
-        "bo7520"
+        "bo7520",
+        "ley7042bo"
       ],
       "tipo": "green",
       "etapa": "Publicado",
@@ -2342,7 +2349,7 @@
     },
     {
       "titulo": "Régimen procesal penal juvenil · Ley 7044",
-      "texto": "Exp. 249-D-2026. Reforma de Ley 2451; 57–2 en general y particular salvo arts. 1, 20, 36 y 41, con votaciones diferenciadas. JURISTECA informa su publicación en el Boletín Oficial del 22/12.",
+      "texto": "Exp. 249-D-2026. Reforma de Ley 2451; 57–2 en general y en el resto del articulado; arts. 1, 20 y 36: 37–22; art. 41: 31–28. JURISTECA informa su publicación en el Boletín Oficial del 22/12.",
       "fuentes": [
         "cierre10dic",
         "sesion10dic",
@@ -2523,6 +2530,28 @@
       "etapa": "En comisión",
       "fecha_verificada": "2026-12-30",
       "fecha_hito": "2026-12-15"
+    },
+    {
+      "titulo": "Leyes 7037 y 7038 · sesión del 10/12",
+      "texto": "Exp. 2266-D-2026 y 2931-D-2025. La ficha de sesión las registra con sanción definitiva el 10/12, entre las 14 leyes numeradas 7037 a 7050. Esta ficha no consigna el tema de cada una. Publicación no acreditada.",
+      "fuentes": [
+        "sesion10dic"
+      ],
+      "tipo": "blue",
+      "etapa": "Sancionado",
+      "fecha_verificada": "2026-12-30",
+      "fecha_hito": "2026-12-10"
+    },
+    {
+      "titulo": "Proyectos con sanción inicial · sesión del 10/12",
+      "texto": "Además de electromovilidad (56-D-2025) y regularización de obras (1346-J-2026), la ficha de sesión registra sanción inicial de los exp. 2702-D-2026 (despacho 941), 903-D-2026 (942), 3098-D-2026 (968) y 824-D-2026 (969). Total: seis. La ficha no consigna su tema ni su votación.",
+      "fuentes": [
+        "sesion10dic"
+      ],
+      "tipo": "yellow",
+      "etapa": "Primera lectura",
+      "fecha_verificada": "2026-12-30",
+      "fecha_hito": "2026-12-10"
     }
   ],
   "posiciones_sesion": {
