@@ -25,3 +25,26 @@ assert(html.includes('Δ mes = variación mensual informada.'));
 assert.equal((html.match(/onResize:resizeHorizontalBars/g)||[]).length,3);
 assert.equal((html.match(/callback:horizontalBarTick/g)||[]).length,3);
 console.log('OK visualización: separación de etiquetas, extremos, texto íntegro y reutilización de barras');
+
+const D=require('../data/radar_data.json');
+const destinos=['indicadores','indicadores-tem','imagen','voto','agenda','semaforo','sl'];
+const hosts=Object.fromEntries([...destinos.map(t=>'lote30-'+t),'hallazgosExplorar30','slCatalogo30','provinciasCards','provinciasEstado'].map(id=>[id,{innerHTML:'',textContent:'',hidden:true}]));
+const ctx30=vm.createContext({assert,D,hosts,document:{getElementById:id=>hosts[id]||null},esc:s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))});
+vm.runInContext(html.match(/function quitarRefN2\(s\)\{[\s\S]*?\n\}/)[0]+html.slice(html.indexOf('let lote30Territorio='),html.indexOf('let lote27Economia='))+html.slice(html.indexOf('function renderProvincias('),html.indexOf('function initProvincias('))+`
+  renderLote30(D.LOTE_30DIC);
+  renderCatalogoSL30(D);
+  renderProvincias({},'CABA');
+  const rows=Object.values(hosts).flatMap(h=>[...h.innerHTML.matchAll(/data-id-registro="(N2-[0-9]+)"/g)].map(m=>m[1]));
+  assert.equal(rows.length,276);
+  assert.equal(new Set(rows).size,276);
+  assert(!hosts['lote30-voto'].innerHTML.includes('data-jurisdiccion="CABA"'));
+  assert(hosts['provinciasCards'].innerHTML.includes('CABA · intención de voto local'));
+  assert.equal((hosts['provinciasCards'].innerHTML.match(/data-id-registro=/g)||[]).length,16);
+  assert(hosts['lote30-sl'].innerHTML.includes('131.800'));
+  assert(hosts['lote30-indicadores-tem'].innerHTML.includes('TEM'));
+  assert(hosts['lote30-agenda'].innerHTML.includes('Proyección del informe'));
+  assert(hosts['lote30-imagen'].innerHTML.includes('base de cálculo no publicada'));
+  assert(hosts.slCatalogo30.innerHTML.includes('Listado de informes registrados')&&hosts.slCatalogo30.innerHTML.includes('SUSTANTIVA')&&hosts.slCatalogo30.innerHTML.includes('Data to Decide'));
+  assert(hosts.hallazgosExplorar30.innerHTML.includes('Encuestas (CONV)')&&hosts.hallazgosExplorar30.innerHTML.includes('Conversación digital (SL)'));
+`,ctx30);
+console.log('OK lote 30/12: 276 filas visibles sin duplicar, voto CABA separado, SL y TEM aislados');

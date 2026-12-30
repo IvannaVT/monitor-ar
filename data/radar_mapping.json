@@ -1,11 +1,11 @@
 {
   "_descripcion": "Especificación de qué fila de las bases alimenta cada celda del Radar. No contiene valores: build_radar_data.py los lee de data/bases/*.tsv (extractos de base_maestra_2026 y nivel2_indicadores). Las filas son números de fila de Google Sheets.",
   "corte": {
-    "fecha": "2026-12-28",
+    "fecha": "2026-12-30",
     "mes_parcial": "Dic-26",
-    "etiqueta": "Actualizado al 28 de diciembre de 2026 · corte al 28/12/2026",
+    "etiqueta": "Actualizado al 30 de diciembre de 2026 · corte al 30/12/2026",
     "base_publicada": "b43fcb8 (index.html publicado en ivannavt.github.io/monitor-ar)",
-    "alcance": "Corte maestro N1 fila 534 y N2 fila 3171; nuevas lecturas puntuales de Chubut e ICG Di Tella diciembre, con el lote 27/12 conservado. Las observaciones SL/CIF 3134–3145 solo forman parte del control de identidades de este lote."
+    "alcance": "N2 reexportada el 30/12 (última fila 3405; modificación 29/12/2026). 276 observaciones de 13 informes, solo lecturas puntuales; series y pares sin cambios. N1 no verificada en este corte; se conservan fichas previas."
   },
   "extender_ejes_diciembre": {
     "MI": {

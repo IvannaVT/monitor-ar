@@ -50,7 +50,7 @@ class RadarDataTests(unittest.TestCase):
         self.assertEqual(len([r for r in items if 2871<=r['fila']<=2891]),21)
         self.assertEqual(len([r for r in items if 3003<=r['fila']<=3026]),24)
         self.assertNotIn('PBA_PUNTUAL', self.D)
-        self.assertEqual(self.D['META']['puntuales'], 107 + 8)
+        self.assertEqual(self.D['META']['puntuales'], 107 + 8 + 276)
         pba_ids={r['id_registro'] for r in items}
         pba_rows={r['fila'] for r in items}
         self.assertTrue(pba_ids.isdisjoint({i['id_registro'] for g in self.D['LOTE_27DIC'] for i in g['items']}))
@@ -71,6 +71,44 @@ class RadarDataTests(unittest.TestCase):
                 for c in f['celdas'].values():
                     if c.get('base')=='nivel2_indicadores':
                         self.assertEqual(identities[int(c['fila'])]['jurisdiccion'],'Nacional')
+
+    def test_lote_30dic_solo_n2_puntual(self):
+        grupos=self.D['LOTE_30DIC']
+        self.assertEqual(len(grupos),25)
+        with (ROOT/'data/bases/nivel2_lote_2026-12-30.tsv').open(encoding='utf-8') as f:
+            origen={int(r['fila']):r for r in csv.DictReader(f,delimiter='\t')}
+        items=[(g,p,r) for g in grupos for p in g['preguntas'] for r in p['items']]
+        self.assertEqual(len(items),276)
+        self.assertEqual(len({r['id_registro'] for g,p,r in items}),276)
+        self.assertEqual({r['fila'] for g,p,r in items},set(origen))
+        self.assertEqual({g['id_informe'] for g in grupos},set(r['id_informe'] for r in origen.values()))
+        self.assertEqual(len({g['id_informe'] for g in grupos}),13)
+        self.assertEqual({r['fila'] for g,p,r in items if r['proyeccion']},{2700,2701})
+        self.assertEqual({r['fila'] for g,p,r in items if g['capa']=='SL'},set(range(3134,3142)))
+        self.assertEqual({r['fila'] for g,p,r in items if g['capa']=='TEM'},set(range(3142,3146)))
+        self.assertEqual({r['fila'] for g,p,r in items if g['tab']=='territorio'},set(range(3384,3400)))
+        for g,p,r in items:
+            o=origen[r['fila']]
+            self.assertEqual(o['estado_fila'],'ok')
+            self.assertEqual(r['valor'],float(o['resultado'].replace(',','.')))
+            for k in ('id_indicador','id_registro','pregunta_original','categoria_respuesta','universo','jurisdiccion','unidad'):
+                self.assertEqual(r[k],o[k])
+            self.assertEqual(p['pregunta'],o['pregunta_original'])
+            if g['tab']=='voto':
+                self.assertEqual(r['jurisdiccion'],'Nacional')
+            if r['secundaria']:
+                self.assertTrue(all(u in o['observaciones'] for u in r['fuentes']))
+            if r['fila'] in range(3309,3313):
+                self.assertTrue(r['id_indicador'].endswith('_DC'))
+        trazas=[t for t in self.T if t['ruta'].startswith('LOTE_30DIC.')]
+        self.assertEqual(len(trazas),276)
+        self.assertEqual({int(t['fila']) for t in trazas},set(origen))
+        self.assertTrue(all(t['estado']=='puntual' for t in trazas))
+        self.assertFalse(any(t['fila'].isdigit() and int(t['fila']) in origen
+                             for t in self.T if not t['ruta'].startswith('LOTE_30DIC.')))
+        for g in grupos:
+            self.assertNotIn(g['id_informe'],json.dumps(self.D['PARES']))
+            self.assertNotIn(g['id_informe'],json.dumps(self.D['EVOL']))
 
     def test_icc_noviembre_primario(self):
         self.assertEqual(self.D['KPI']['ICC']['valor'], 42.95)
