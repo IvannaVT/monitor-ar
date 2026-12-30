@@ -35,8 +35,8 @@ vm.runInContext(html.match(/function quitarRefN2\(s\)\{[\s\S]*?\n\}/)[0]+html.sl
   renderCatalogoSL30(D);
   renderProvincias({},'CABA');
   const rows=Object.values(hosts).flatMap(h=>[...h.innerHTML.matchAll(/data-id-registro="(N2-[0-9]+)"/g)].map(m=>m[1]));
-  assert.equal(rows.length,276);
-  assert.equal(new Set(rows).size,276);
+  assert.equal(rows.length,301);
+  assert.equal(new Set(rows).size,301);
   assert(!hosts['lote30-voto'].innerHTML.includes('data-jurisdiccion="CABA"'));
   assert(hosts['provinciasCards'].innerHTML.includes('CABA · intención de voto local'));
   assert.equal((hosts['provinciasCards'].innerHTML.match(/data-id-registro=/g)||[]).length,16);
@@ -47,4 +47,4 @@ vm.runInContext(html.match(/function quitarRefN2\(s\)\{[\s\S]*?\n\}/)[0]+html.sl
   assert(hosts.slCatalogo30.innerHTML.includes('Listado de informes registrados')&&hosts.slCatalogo30.innerHTML.includes('SUSTANTIVA')&&hosts.slCatalogo30.innerHTML.includes('Data to Decide'));
   assert(hosts.hallazgosExplorar30.innerHTML.includes('Encuestas (CONV)')&&hosts.hallazgosExplorar30.innerHTML.includes('Conversación digital (SL)'));
 `,ctx30);
-console.log('OK lote 30/12: 276 filas visibles sin duplicar, voto CABA separado, SL y TEM aislados');
+console.log('OK lote 30/12: 301 filas visibles sin duplicar, voto CABA separado, SL y TEM aislados');

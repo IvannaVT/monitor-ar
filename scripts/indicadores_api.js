@@ -77,6 +77,12 @@ function periodoFiscal(rows){
   const completas=(rows||[]).filter(r=>isMonth(r[0])&&finite(r[1])&&finite(r[2]));
   return completas.reduce((ultimo,r)=>!ultimo||r[0]>ultimo?r[0]:ultimo,null);
 }
+// Meses ya difundidos por Economía que la serie de datos.gob.ar todavía no incorpora.
+// La serie manda: cada comunicado se agrega solo si es posterior a su último período.
+function conComunicados(series,comunicados){
+  const ultimo=series.at(-1)[0];
+  return series.concat((comunicados||[]).filter(c=>isMonth(c.periodo)&&c.periodo>ultimo&&finite(c.primario)&&finite(c.financiero)).map(c=>[c.periodo,c.primario,c.financiero]).sort((a,b)=>a[0].localeCompare(b[0])));
+}
 function avisarPeriodoFiscal(){
   if(typeof root.dispatchEvent==='function'&&typeof root.CustomEvent==='function')root.dispatchEvent(new root.CustomEvent('monitor-ar:fiscal-periodo'));
 }
@@ -201,7 +207,7 @@ async function refresh(k){
       if(!fits(state.icg,series,x=>x.fecha))throw Error('respuesta más corta o anterior al corte guardado');
       state.icg=series;state.mandatos=terms;
     }else{
-      const series=parseFiscal(await get(API.fiscal));
+      const series=conComunicados(parseFiscal(await get(API.fiscal)),state.comunicados);
       if(!fits(state.fiscal,series,x=>x[0]))throw Error('respuesta más corta o anterior al corte guardado');
       state.fiscal=series;
     }
@@ -217,7 +223,8 @@ function useSaved(data,stored=false){
     if(fits(state.icg,series,x=>x.fecha)){state.icg=series;state.mandatos=terms;state.checked.icg=stored?data.checked?.icg:data.consultas?.icg||data.consulta;}
   }catch(_){}
   try{
-    const series=parseFiscal(data.fiscal,false);
+    if(data.fiscal_comunicados)state.comunicados=data.fiscal_comunicados;
+    const series=conComunicados(parseFiscal(data.fiscal,false),state.comunicados);
     if(fits(state.fiscal,series,x=>x[0])){state.fiscal=series;state.checked.fiscal=stored?data.checked?.fiscal:data.consultas?.fiscal||data.consulta;}
   }catch(_){}
 }
@@ -234,6 +241,6 @@ async function init(){
   updateStatus('icg');updateStatus('fiscal');avisarPeriodoFiscal();redraw();
   await Promise.all([refresh('icg'),refresh('fiscal')]);
 }
-const api={API,IDS,parseICG,parseMandatos,parseFiscal,periodoFiscal:()=>periodoFiscal(state.fiscal),ultimoFiscalCompleto:periodoFiscal,monthly,fullMandate,monthOfMandate,aligned,fits,init,redraw};
+const api={API,IDS,parseICG,parseMandatos,parseFiscal,conComunicados,periodoFiscal:()=>periodoFiscal(state.fiscal),ultimoFiscalCompleto:periodoFiscal,monthly,fullMandate,monthOfMandate,aligned,fits,init,redraw};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.IndicadoresAPI=api;
 })(typeof window!=='undefined'?window:globalThis);

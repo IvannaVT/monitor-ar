@@ -2,6 +2,18 @@
 
 Registro incremental. No sustituye las bases maestras ni las bitácoras de auditoría de origen. Esta síntesis distingue hechos constatados en el repositorio de resultados reportados por otros responsables. Los antecedentes versionados se conservan intactos.
 
+## 30/12/2026 — Territorio: 12 mediciones de fuentes secundarias (candidato, sin publicar)
+
+- Pedido de Ivanna: usar en Territorio lo relevado en el documento «Encuestas para aprobar» y las fuentes secundarias. Sin códigos indicados, se tomaron las 12 de noviembre y diciembre: C1–C8 (Córdoba), T1–T2 (Tucumán), E1–E2 (Entre Ríos).
+- Claude abrió las 12 publicaciones de @_EncuestAR_ en X: los valores coinciden con el relevamiento. No se vieron los informes originales.
+- Van en `data/provincias_secundarias.json`, comparabilidad MEDIA, con fecha de difusión, sin series ni variaciones. No se escribió en N1/N2.
+- Ampliación («suma las tres»): C9–C11, T3, K1 y 9 nacionales (N1, N2, N4–N10), cotejadas en X. N3 no se carga: repite la ola de Isasi-Burdman del 11–17/12 ya publicada. Se incorpora el detector semanal de encuestas secundarias (antes en rama aparte).
+
+## 30/12/2026 — Territorio dentro de Intención de voto y verificación de prioridad 1 (candidato, sin publicar)
+
+- Territorio deja de ser pestaña y pasa a ser sección de «Intención de voto»; el enlace #territorio sigue llevando a la sección.
+- Prioridad 1 de la hoja de ruta, verificada en el código. Resueltas: filtro de duplicados en los generadores que leen N2 (Pulso 2377 → 1950) y altas de diciembre con IPC de noviembre. Parciales: filas con inconsistencia temporal (fuera de pares, siguen en actualizaciones mensuales y series); umbral de tres olas y contrato de fuentes periodísticas (controlados solo en el lote del 17/12).
+
 ## 14/12/2026 — Cierre documental y control de escritura (informado por Claude)
 
 - Auditoría de imagen y pares, recuperación complementaria y altas/correcciones de N1 y N2 completadas según el informe de ejecución. Últimas ocho altas informadas; no se modificó el generador ni el sitio.
@@ -413,3 +425,16 @@ Tras la revisión GPT y la transferencia Claude → GPT, esta PR se limita a red
 ## 30/12/2026 — Consolidación de PR #140 y #141 en una sola publicación
 
 Autorizado por Ivanna. Titulares (Perfil y La Política Online) y peso poblacional por jurisdicción se integran sobre main 75924b2 en un único merge, para consumir un solo despliegue de producción en Netlify. Conflictos resueltos en `scripts/build_site.sh` (vigencias y población) y en esta bitácora. Sin cambios en bases N1/N2. `scripts/build_site.sh` completo aprobado en local.
+
+## 30/12/2026 — Pendientes resueltos (candidato, sin publicar)
+
+Decisiones de Ivanna (30/12): integrar La Sastrería y QSocial Balance; la fecha de publicación prevalece sobre la de campo; DC nacional es diciembre.
+- N2 2623–2644 (La Sastrería, sin ficha técnica) y 2612–2614 (QSocial Balance, campo y universo no informados): integradas como lecturas puntuales de diciembre. Las bases maestras no se modificaron.
+- DC nacional diciembre: N2 3287–3312 ya estaban publicadas; no hay otras filas de DC nacional en N2.
+- Resultado fiscal: octubre (primario 1.931.156; financiero 1.578.627) y noviembre (2.025.404; 33.148), millones de pesos, desde comunicados del Ministerio de Economía del 16/11 y 17/12. La serie de datos.gob.ar llega a septiembre.
+- PASO: el buscador del Boletín Oficial nacional (primera sección, desde el 16/12) no devolvió la promulgación al 30/12. Sigue sin constatar.
+- Ley 7044: constatada en BO CABA 7519 del 22/12. Fuentes de los cambios del corte 30/12 de Monitor LEG cotejadas por Claude; sin cotejo propio de la titular. Nota de revisión actualizada.
+- Chequeo visual de Monitor LEG adaptado a la página vigente.
+- Siguen abiertos: Conversación digital (el informe de noviembre de Reputación Digital mide sep–nov y no es un corte mensual comparable), elegibilidad de series, informes sin filas N2 y tareas de la hoja de ruta asignadas a GPT.
+
+- 30/12/2026 — Cotejo previo a publicar: N2 (ESPOP dic) coincide en 12/12 valores con el informe original (pág. 44); la tarjeta suma pregunta, universo y técnica. Sigue en fuentes secundarias, comparabilidad MEDIA. N1 (Synopsis): sin informe original; valores coinciden con reproducciones de la nota de Clarín. Publicación aprobada por Ivanna.

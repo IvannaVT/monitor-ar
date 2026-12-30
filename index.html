@@ -679,33 +679,11 @@ footer a{color:var(--accent)}
     <button class="tab-btn" data-tab="semaforo">Señales clave</button>
     <button class="tab-btn" data-tab="gap">Encuestas y redes</button>
     <button class="tab-btn" data-tab="voto">Intención de voto</button>
-    <button class="tab-btn" data-tab="territorio">Territorio</button>
   </div>
 </nav>
 
 
 <main class="main-content">
-
-<section class="panel" id="tab-territorio">
-  <h2 class="sec" tabindex="-1">Provincias</h2>
-  <p class="source">Mediciones territoriales puntuales · sin series ni variaciones; solo categorías registradas. No comparables entre provincias. Se conserva el ámbito original de cada ficha.</p>
-  <div class="chart-wrap">
-    <label for="provinciaSelect"><b>Provincia o distrito</b></label>
-    <select id="provinciaSelect" aria-label="Elegir provincia" disabled style="font:inherit;margin:0 8px;padding:6px;max-width:100%"></select>
-    <p class="source" id="provinciasEstado" role="status" aria-live="polite">Cargando mediciones…</p>
-  </div>
-  <div id="provinciasCards"></div>
-  <p class="source">Sin series ni variaciones: se requieren tres mediciones consecutivas equivalentes de la misma consultora, producto, pregunta y universo. Solo se muestran sumas expresamente autorizadas y trazables; no se calculan promedios ni categorías faltantes.</p>
-  <section id="poblacionJurisdicciones" aria-labelledby="poblacionTitulo">
-    <h3 class="sec" id="poblacionTitulo">Peso poblacional de cada jurisdicción</h3>
-    <div class="chart-wrap">
-      <p class="source" id="poblacionEstado" role="status" aria-live="polite">Cargando población…</p>
-      <div id="poblacionLista"></div>
-      <p class="source">Porcentaje sobre la población total del país. No es el padrón electoral: incluye menores y personas no habilitadas para votar. Fuente: INDEC, Censo 2022, resultados definitivos, vía <a href="https://argentinadatos.com/" target="_blank" rel="noopener">ArgentinaDatos</a>.</p>
-    </div>
-  </section>
-  <div class="panel-end"><button type="button" class="back-top-ar" onclick="volverArriba()">↑ Volver arriba</button></div>
-</section>
 
 <section class="panel" id="tab-2027">
   <div class="e27-top"><div><p class="sec">Elecciones nacionales</p><h2>2027 · Congreso y renovación de bancas</h2></div><button id="elec2027Refresh" type="button" class="api-refresh" title="Actualizar composición de Diputados y Senado"><span class="api-icon" aria-hidden="true">↻</span> Actualizar datos</button></div>
@@ -790,7 +768,7 @@ footer a{color:var(--accent)}
     <div class="chart-head api-header"><div><h3>Resultado fiscal nacional · base caja</h3><p>Sector Público Nacional No Financiero · desde diciembre 2023 · valores nominales</p></div><button type="button" class="api-refresh" id="fiscalApiRefresh" title="Actualizar resultado fiscal desde datos.gob.ar"><span class="api-icon" aria-hidden="true">↻</span> Actualizar datos</button></div>
     <p class="api-status" id="fiscalApiStatus" role="status" aria-live="polite">Cargando último corte validado…</p>
     <div class="chart-box med"><canvas id="fiscalApiCanvas" role="img" aria-label="Resultado primario y financiero mensual del Sector Público Nacional No Financiero"></canvas></div>
-    <p class="source">Fuente: Secretaría de Hacienda, IMIG · <a href="https://datos.gob.ar/es/dataset/sspm-informe-mensual-ingresos-gastos-sector-publico-nacional-no-financiero-imig" target="_blank" rel="noopener">serie oficial</a> · <a href="https://dashboard.argentinadatos.com/gobierno" target="_blank" rel="noopener">referencia Gobierno</a>. Serie en millones de pesos corrientes; eje en billones (un millón de millones). No es ejecución CABA ni variación real.</p>
+    <p class="source">Fuente: Secretaría de Hacienda, IMIG · <a href="https://datos.gob.ar/es/dataset/sspm-informe-mensual-ingresos-gastos-sector-publico-nacional-no-financiero-imig" target="_blank" rel="noopener">serie oficial</a> · <a href="https://dashboard.argentinadatos.com/gobierno" target="_blank" rel="noopener">referencia Gobierno</a>. Serie en millones de pesos corrientes; eje en billones (un millón de millones). No es ejecución CABA ni variación real. Octubre y noviembre de 2026, mientras la serie no los incorpore, salen de los comunicados del Ministerio de Economía (<a href="https://www.argentina.gob.ar/node/521334" target="_blank" rel="noopener">16/11</a> y <a href="https://www.argentina.gob.ar/noticias/en-noviembre-el-sector-publico-nacional-continuo-registrando-superavit-financiero-33148" target="_blank" rel="noopener">17/12</a>).</p>
   </div>
   <div class="chart-wrap" id="presidenciaHistorica">
     <div class="chart-head api-header"><div><h3>Presidencia · ICG histórico por mandato</h3><p>Universidad Torcuato Di Tella · serie mensual nacional · escala 0–5</p></div><button type="button" class="api-refresh" id="icgApiRefresh" title="Actualizar serie y mandatos desde ArgentinaDatos"><span class="api-icon" aria-hidden="true">↻</span> Actualizar datos</button></div>
@@ -818,6 +796,7 @@ footer a{color:var(--accent)}
     <button type="button" onclick="irImagen('votoHistorico')">Histórico</button>
     <button type="button" onclick="irImagen('votoContexto')">PASO y otras preguntas</button>
     <button type="button" onclick="irImagen('lote30-voto')">Mediciones puntuales</button>
+    <button type="button" onclick="irImagen('votoTerritorio')">Territorio</button>
     <button type="button" onclick="irImagen('votoFuentes')">Fuentes</button>
   </nav>
   <div class="notice">Barras en escala común de 0 a 100%. Cada cuadro corresponde a una consultora, pregunta y mes nominal. Las diferencias son descriptivas dentro de la misma medición, no una ventaja estadística. No se promedian ni se completan categorías faltantes.</div>
@@ -896,7 +875,7 @@ footer a{color:var(--accent)}
     <div id="pasoActores" class="chart-wrap" style="border-color:var(--accent)">
     <p class="sec">PASO sí o PASO no: ¿quién gana y quién arriesga?</p>
     <style>#pasoActores .pi-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-width:420px;margin:12px 0}#pasoActores .pi-tabs button{min-height:44px;border:1px solid var(--border);border-radius:var(--r);background:var(--surface);color:var(--fg);font:600 13px inherit;cursor:pointer}#pasoActores .pi-tabs button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}#pasoActores .pi-actor{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:12px 14px;font-size:13px;align-self:start}#pasoActores .pi-actor strong{display:block}#pasoActores summary{cursor:pointer;display:flex;justify-content:space-between;gap:10px;list-style:none}#pasoActores summary::after{content:"+";font-size:18px}#pasoActores details[open] summary::after{content:"−"}#pasoActores details p{margin-top:8px}#pasoActores .pi-g{color:var(--pos)}#pasoActores .pi-r{color:var(--warn)}#pasoActores ul{list-style:none;padding:0;margin:8px 0 0;font-size:13px}#pasoActores li{border-left:3px solid var(--accent);padding:0 0 10px 10px}#pasoActores [hidden]{display:none}</style>
-    <p style="font-size:14px;margin:0">Suspensión de las PASO nacionales sancionada el 16/12 según prensa; <span id="pasoEstadoCorte">promulgación, publicación en el Boletín Oficial y cronograma oficial sin constatar.</span> Se muestra primero el escenario sin PASO; las fechas son proyecciones del informe, no calendario oficial.</p>
+    <p style="font-size:14px;margin:0">Suspensión de las PASO nacionales sancionada el 16/12 según prensa; <span id="pasoEstadoCorte">sin publicación de la promulgación en el Boletín Oficial y sin cronograma oficial al 30/12/2026.</span> Se muestra primero el escenario sin PASO; las fechas son proyecciones del informe, no calendario oficial.</p>
     <div class="pi-tabs" role="group" aria-label="Escenario"><button type="button" data-paso="con" aria-pressed="false">Con PASO (antecedente)</button><button type="button" data-paso="sin" aria-pressed="true">Sin PASO</button></div>
     <div class="mosaic" style="margin-bottom:12px"><div class="pi-actor pi-fijo"><strong>Electores</strong><span class="pi-con" hidden>Las urnas ordenan la oferta</span><span class="pi-sin">Deciden antes los dirigentes</span></div><details class="pi-actor"><summary><span><strong>Gobierno</strong><span class="pi-con" hidden>Más incertidumbre al empezar 2027</span><span class="pi-sin">Más control, menos flexibilidad</span></span></summary><p><b class="pi-g">Gana</b> Sin PASO: controla sus candidaturas y evita una medición previa.</p><p><b class="pi-r">Arriesga</b> Sin PASO: le puede costar contener disidencias.</p></details><details class="pi-actor"><summary><span><strong>Gobernadores</strong><span class="pi-con" hidden>Riesgo de competir con el oficialismo</span><span class="pi-sin">Más margen para fijar su calendario</span></span></summary><p><b class="pi-g">Gana</b> Sin PASO: más margen para fijar su calendario.</p><p><b class="pi-r">Arriesga</b> Con PASO: competir con el oficialismo.</p></details><details class="pi-actor"><summary><span><strong>Peronismo</strong><span class="pi-con" hidden>Puede medir liderazgos con votos</span><span class="pi-sin">Unidad de cúpula, con riesgo de rupturas</span></span></summary><p><b class="pi-g">Gana</b> Con PASO: medir liderazgos con votos.</p><p><b class="pi-r">Arriesga</b> Sin PASO: rupturas.</p></details><details class="pi-actor"><summary><span><strong>Resto de la oposición</strong><span class="pi-con" hidden>Se abre lugar a un frente o al centro</span><span class="pi-sin">Riesgo de fragmentación</span></span></summary><p><b class="pi-g">Gana</b> Con PASO: lugar para un frente o el centro.</p><p><b class="pi-r">Arriesga</b> Sin PASO: fragmentación.</p></details><div class="pi-actor pi-fijo"><strong>Provincia de Buenos Aires</strong><span class="pi-con" hidden>Probablemente sigan las PASO provinciales y el límite a la reelección de intendentes</span><span class="pi-sin">La suspensión provincial podría negociarse a cambio de habilitar esa reelección</span></div><div class="pi-actor pi-fijo"><strong>Los «ningunos» (sin espacio)</strong><span class="pi-con" hidden>Ausentismo probable en las PASO y margen para activar votantes</span><span class="pi-sin">El ausentismo podría influir en el resultado final</span></div></div>
     <div class="chart-wrap"><div class="chart-head"><div><h3>Calendario 2027 · escenarios de La Sastrería</h3><p><span class="pi-con" hidden>El calendario nacional arranca en mayo</span><span class="pi-sin">El calendario nacional arranca recién en agosto</span></p></div></div><ul class="pi-con" hidden><li><strong>23/5</strong> Cierre de alianzas</li><li><strong>7/6</strong> Cierre de listas</li><li><strong>1/8</strong> PASO (fecha según Ley 27.781, como la cita el informe)</li><li><strong>24/10</strong> Generales</li><li><strong>21/11</strong> Segunda vuelta</li></ul><ul class="pi-sin"><li><strong>Antes de agosto</strong> Posibles internas y elecciones provinciales</li><li><strong>5/8</strong> Cierre de alianzas</li><li><strong>15/8</strong> Cierre de listas</li><li><strong>24/10</strong> Generales</li><li><strong>21/11</strong> Segunda vuelta</li></ul></div>
@@ -938,6 +917,26 @@ footer a{color:var(--accent)}
   </details>
   <div id="lote27-voto" tabindex="-1" class="lote27" hidden></div>
   <div id="lote30-voto" tabindex="-1" hidden></div>
+  <div id="votoSecNac" hidden></div>
+<div id="tab-territorio">
+  <h2 class="sec" id="votoTerritorio" tabindex="-1">Territorio · provincias</h2>
+  <p class="source">Mediciones territoriales puntuales · sin series ni variaciones; solo categorías registradas. No comparables entre provincias. Se conserva el ámbito original de cada ficha.</p>
+  <div class="chart-wrap">
+    <label for="provinciaSelect"><b>Provincia o distrito</b></label>
+    <select id="provinciaSelect" aria-label="Elegir provincia" disabled style="font:inherit;margin:0 8px;padding:6px;max-width:100%"></select>
+    <p class="source" id="provinciasEstado" role="status" aria-live="polite">Cargando mediciones…</p>
+  </div>
+  <div id="provinciasCards"></div>
+  <p class="source">Sin series ni variaciones: se requieren tres mediciones consecutivas equivalentes de la misma consultora, producto, pregunta y universo. Solo se muestran sumas expresamente autorizadas y trazables; no se calculan promedios ni categorías faltantes.</p>
+  <div id="poblacionJurisdicciones" role="region" aria-labelledby="poblacionTitulo">
+    <h3 class="sec" id="poblacionTitulo">Peso poblacional de cada jurisdicción</h3>
+    <div class="chart-wrap">
+      <p class="source" id="poblacionEstado" role="status" aria-live="polite">Cargando población…</p>
+      <div id="poblacionLista"></div>
+      <p class="source">Porcentaje sobre la población total del país. No es el padrón electoral: incluye menores y personas no habilitadas para votar. Fuente: INDEC, Censo 2022, resultados definitivos, vía <a href="https://argentinadatos.com/" target="_blank" rel="noopener">ArgentinaDatos</a>.</p>
+    </div>
+  </div>
+</div>
   <details class="det-fin" data-fin="voto" id="votoFuentes" tabindex="-1"><summary>Fuentes y origen de los datos<span data-sep="antes" class="det-fin-n" data-finn="voto"></span></summary>
     <div class="upd-box" data-upd="voto"></div>
     <div class="evol-box" data-evol="voto"></div>
@@ -1824,6 +1823,8 @@ const tabInited={};
 let datosMonitorListos=false;
 document.querySelectorAll('.tab-btn').forEach(btn=>btn.addEventListener('click',()=>abrirTab(btn.dataset.tab)));
 function abrirTab(t){
+  // Territorio es una sección de Intención de voto; los enlaces anteriores (#territorio) siguen funcionando.
+  if(t==='territorio'){irATerritorio=true;abrirTab('voto');irImagen('votoTerritorio');return true;}
   const panel=document.getElementById('tab-'+t);if(!panel?.classList.contains('panel'))return false;
   document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
   document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));
@@ -1857,6 +1858,8 @@ function irImagen(id){
   const offset=(header?.getBoundingClientRect().height||0)+12;
   window.scrollTo({top:window.scrollY+target.getBoundingClientRect().top-offset,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
 }
+// Se repite el desplazamiento cuando terminan de cargar los datos, que cambian la altura de la sección.
+let irATerritorio=false;
 function applyHash(){const h=location.hash.slice(1);if(!h)return false;return abrirTab(h);}
 window.addEventListener('hashchange',applyHash);
 
@@ -2168,7 +2171,7 @@ function brechaColor(v){
 function initTab(tab){
   if(tab==='indicadores')window.IndicadoresAPI?.init();
   if(tab==='2027'){window.Elecciones2027?.init();return;}
-  if(tab==='territorio'){initProvincias();PoblacionAPI.init();return;}
+  if(tab==='voto'){initProvincias();PoblacionAPI.init();}
   if(!datosMonitorListos||tabInited[tab])return;
   tabInited[tab]=true;
   try{if(tab==='voto')renderVotoSecciones();else renderEvolCharts(tab);}catch(e){console.error(e);}
@@ -3183,7 +3186,25 @@ function tarjetaProvincia(g){
     (pba?'<p class="source">'+fuente+'</p>':'')+
     '<details class="det-txt"><summary>Ficha técnica y fuente</summary><p class="source">Universo: '+esc(dato(g.universo))+' · Campo: '+esc(campo)+' · Publicación: '+esc(dato(g.fecha_publicacion))+' · Muestra: '+esc(dato(g.muestra))+' · Técnica: '+esc(dato(g.tecnica))+' · Tipo de muestra: '+esc(dato(g.tipo_muestra))+' · Margen declarado: '+esc(dato(g.margen_error))+' · Confianza declarada: '+esc(dato(g.nivel_confianza))+'. '+(circuito?'Muestra no probabilística; el margen declarado es referencial. ':'')+fuente+' · N1 fila '+esc(g.fila_n1)+'</p>'+compDetalle+'</details></article>';
 }
+function tarjetaSecundaria(g){
+  const fecha=v=>v.split('-').reverse().join('/');
+  return '<article class="chart-wrap voto-card" data-secundaria="'+esc(g.codigo)+'"><div class="chart-head"><div><h3>'+esc(g.titulo)+'</h3><p>'+esc([g.provincia,g.consultora,'difusión '+fecha(g.difusion),g.muestra].join(' · '))+'</p></div></div>'+
+    '<p class="notice">Fuente secundaria · comparabilidad MEDIA · '+(g.cotejo?esc(g.cotejo):'sin cotejo con el informe original.')+(g.nota?' '+esc(g.nota):'')+'</p>'+votoEscala()+g.items.map(r=>votoBarra(r.categoria,r.valor)).join('')+
+    '<details class="det-txt"><summary>Ficha técnica y fuente</summary><p class="source">Campo: '+esc(g.campo)+' · Difusión: '+esc(fecha(g.difusion))+' · Muestra: '+esc(g.muestra)+' · Margen: '+esc(g.margen||'No informado')+' · Técnica: '+esc(g.tecnica||'No informada')+' · Universo: '+esc(g.universo||'no informado')+' · Pregunta: '+esc(g.pregunta||'no informada')+'.'+(g.via?' Vía '+esc(g.via)+'.':'')+(g.informe_url?' <a href="'+esc(g.informe_url)+'" target="_blank" rel="noopener">ESPOP · UdeSA ↗</a> ·':'')+' <a href="'+esc(g.url)+'" target="_blank" rel="noopener">Publicación de @_EncuestAR_ ↗</a></p></details></article>';
+}
+function renderSecundariasNac(lista){
+  const host=document.getElementById('votoSecNac');
+  host.innerHTML='<details class="territorio-fold"><summary><span>Voto nacional · fuentes secundarias</span><span class="territorio-count">'+lista.length+' mediciones</span></summary><div class="territorio-fold-body"><p class="source">Difundidas por terceros; no integran series ni promedios. No comparar entre escenarios ni consultoras.</p><div class="voto-grid">'+[...lista].sort((a,b)=>b.difusion.localeCompare(a.difusion)).map(tarjetaSecundaria).join('')+'</div></div></details>';
+  host.hidden=!lista.length;
+}
 function renderProvincias(data,provincia){
+  const sec=(data.secundarias||[]).filter(g=>g.provincia===provincia).sort((a,b)=>b.difusion.localeCompare(a.difusion));
+  const bloqueSec=sec.length?'<h3 class="sec">Fuentes secundarias</h3><p class="source">Difundidas por terceros. No comparar entre escenarios, universos ni consultoras.</p><div class="voto-grid">'+sec.map(tarjetaSecundaria).join('')+'</div>':'';
+  if(sec.length&&!data.tarjetas.some(g=>g.provincia_canonica===provincia)){
+    document.getElementById('provinciasCards').innerHTML='<h3 class="sec">'+esc(provincia)+'</h3>'+bloqueSec;
+    document.getElementById('provinciasEstado').textContent=sec.length+(sec.length===1?' medición':' mediciones')+' · fuente secundaria · comparabilidad MEDIA';
+    return;
+  }
   if(provincia==='CABA'&&lote30Territorio.length){
     document.getElementById('provinciasCards').innerHTML='<h3 class="sec">CABA · intención de voto local</h3><p class="source">Escenarios porteños; no integran el voto nacional. Solo categorías registradas.</p><div class="lote30-grid">'+lote30Territorio.map(tarjetaLote30).join('')+'</div>';
     document.getElementById('provinciasEstado').textContent='Diciembre 2026 · fuente secundaria · mediciones puntuales';
@@ -3218,20 +3239,23 @@ function renderProvincias(data,provincia){
     fold('Evaluación de gestión',[...gestionProv,...gestionNac],grupo('Gestión provincial',gestionProv)+grupo('Gestión nacional · universo territorial',gestionNac))+
     fold('Municipios',municipios,grupo('Perspectiva municipal · universo provincial',visionMunicipal)+grupo('Intención de voto y continuidad local',votoMunicipal)+grupo('Imagen · estudios municipales',imagenMunicipal)+grupo('Gestión municipal',gestionMunicipal)+grupo('Agenda municipal',agendaMunicipal))+
     fold('Agenda y percepciones',agenda,grid(agenda));
-  document.getElementById('provinciasCards').innerHTML='<h3 class="sec">'+esc(provincia)+'</h3>'+body;
+  document.getElementById('provinciasCards').innerHTML='<h3 class="sec">'+esc(provincia)+'</h3>'+body+bloqueSec;
   document.getElementById('provinciasEstado').textContent='Corte '+data.corte.split('-').reverse().join('/')+' · '+cards.length+' tarjetas · '+new Set(cards.map(g=>g.fila_n1)).size+' estudios';
 }
 function initProvincias(){
   if(provinciasCarga)return provinciasCarga;
   const select=document.getElementById('provinciaSelect'),status=document.getElementById('provinciasEstado');
-  provinciasCarga=fetch('./data/provincias_data.json').then(r=>{if(!r.ok)throw Error('Datos no disponibles');return r.json();}).then(data=>{
+  const secundarias=fetch('./data/provincias_secundarias.json').then(r=>r.ok?r.json():null).catch(()=>null);
+  secundarias.then(s=>renderSecundariasNac(s?.nacionales||[]));
+  provinciasCarga=fetch('./data/provincias_data.json').then(r=>{if(!r.ok)throw Error('Datos no disponibles');return r.json();}).then(async data=>{
+    data.secundarias=(await secundarias)?.tarjetas||[];
     if(!Array.isArray(data.tarjetas)||!data.tarjetas.length)throw Error('Sin mediciones disponibles');
-    const provincias=[...new Set([...data.tarjetas.map(g=>g.provincia_canonica),...(lote30Territorio.length?['CABA']:[])])];
+    const provincias=[...new Set([...data.tarjetas.map(g=>g.provincia_canonica),...data.secundarias.map(g=>g.provincia),...(lote30Territorio.length?['CABA']:[])])];
     select.replaceChildren(...provincias.map(p=>{const option=document.createElement('option');option.value=p;option.textContent=p;return option;}));
     select.disabled=false;select.value=provincias.includes('Chubut')?'Chubut':provincias[0];
     const mostrar=()=>{renderProvincias(data,select.value);PoblacionAPI.elegir(select.value);};
     select.onchange=mostrar;mostrar();
-  }).catch(()=>{status.textContent='No se pudo cargar Provincias. Volvé a abrir Territorio para reintentar.';provinciasCarga=null;});
+  }).catch(()=>{status.textContent='No se pudo cargar Provincias. Volvé a abrir Intención de voto para reintentar.';provinciasCarga=null;});
   return provinciasCarga;
 }
 
@@ -3279,6 +3303,8 @@ function tarjetaLote30(g){
     g.capa==='TEM'?'Indicador económico técnico, no es una encuesta. Variaciones según la fuente.':
     g.id_informe==='DCCONSULTORES_2026_12_NAC'?'Muestreo no probabilístico; oferta propia no comparable entre consultoras.':
     g.id_informe==='DCCONSULTORES_2026_12_CABA'&&g.dimension==='Imagen de dirigentes'?'Sensaciones e imagen son preguntas distintas; en sensaciones la base de cálculo no está publicada. No sumar ni comparar categorías.':
+    g.id_informe==='LASASTRERIA_2026_12_NAC'?'Sin ficha técnica. Se fecha por publicación (diciembre 2026); los gráficos están rotulados 10/26 y 11/26.':
+    g.id_informe==='QSOCIAL_2026_12_NAC_BALANCE'?'Se fecha por publicación (diciembre 2026). Los valores corresponden a la medición de noviembre del informe; universo y fechas de campo no informados.':
     'Lectura puntual; solo categorías disponibles, sin completar ni calcular variaciones.';
   return '<details class="chart-wrap lote30-card" data-capa="'+esc(g.capa)+'" data-jurisdiccion="'+esc(g.jurisdiccion)+'" data-informe="'+esc(g.id_informe)+'"><summary><strong>'+esc(g.consultora)+' · '+esc(g.dimension)+' · '+esc(scope)+'</strong> <span class="source">'+esc(g.mes)+' · '+cuenta+' observaciones</span></summary>'+
     '<p class="source">'+esc(g.titulo)+' · '+esc(g.capa)+' · '+(g.secundaria?'FUENTE SECUNDARIA':'Fuente primaria registrada')+'</p><p class="notice">'+esc(nota)+'</p>'+preguntas+'</details>';
@@ -3611,7 +3637,7 @@ document.querySelectorAll('.mes-btn').forEach(b=>b.addEventListener('click',()=>
 applyHash();
 fetch('./data/radar_data.json',{cache:'no-store'})
   .then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json();})
-  .then(D=>{applyData(D);renderAntecedentes(D);renderLote27(D.LOTE_27DIC);renderLote30(D.LOTE_30DIC);renderICGDetalle(D.ICG_DIC);window.__ipcNucleo=D.IPC_NUCLEO||[];window.__ipcRegulados=D.IPC_REGULADOS||[];renderOficiales();renderStaticTables();renderKPIs();renderEncabezado();renderRangos();renderTablaVar();renderSLEstudios();renderCatalogoSL30(D);renderEvol();renderUpd();renderSec();renderNotaSec();renderCobertura();renderDestacados();renderCifras();renderOfiOpo();datosMonitorListos=true;initTab(document.querySelector('.panel.active')?.id.slice(4)||'indicadores');})
+  .then(D=>{applyData(D);renderAntecedentes(D);renderLote27(D.LOTE_27DIC);renderLote30(D.LOTE_30DIC);renderICGDetalle(D.ICG_DIC);window.__ipcNucleo=D.IPC_NUCLEO||[];window.__ipcRegulados=D.IPC_REGULADOS||[];renderOficiales();renderStaticTables();renderKPIs();renderEncabezado();renderRangos();renderTablaVar();renderSLEstudios();renderCatalogoSL30(D);renderEvol();renderUpd();renderSec();renderNotaSec();renderCobertura();renderDestacados();renderCifras();renderOfiOpo();datosMonitorListos=true;initTab(document.querySelector('.panel.active')?.id.slice(4)||'indicadores');if(irATerritorio){irATerritorio=false;initProvincias().then(()=>setTimeout(()=>irImagen('votoTerritorio'),400));}})
   .catch(err=>{console.error('Error cargando radar_data.json:',err);
     document.querySelector('.main-content').insertAdjacentHTML('afterbegin',`<p class="notice" style="color:var(--neg)">No se pudieron cargar los datos (data/radar_data.json): ${esc(err.message)}. Abrir el sitio desde un servidor (no como archivo local).</p>`);});
 

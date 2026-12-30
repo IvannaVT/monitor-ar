@@ -45,7 +45,7 @@ def items(radar, api, config):
     add('ipcba', 'IPCBA CABA', etiqueta(enc['IPCBA_FULL']), proxima('IPCBA_FULL', 2, 15), 'mes siguiente, publicado hacia el 15')
     add('icc', 'ICC UTDT', etiqueta(enc['ICC']), proxima('ICC', 1, 28), 'mes siguiente, publicado antes del 28')
     add('icg', 'ICG UTDT', etiqueta(enc['ICG']), proxima('ICG', 2, 3), 'mes siguiente, publicado antes del 3 posterior')
-    fiscal = ultimo_fiscal(api['fiscal'])
+    fiscal = ultimo_fiscal(api['fiscal'] + [[c['periodo'], c['primario'], c['financiero']] for c in api.get('fiscal_comunicados', [])])
     p = (fiscal.year, fiscal.month)
     plazo = config['fiscal']
     a, m = sumar(p, plazo['meses_desde_ultimo'])

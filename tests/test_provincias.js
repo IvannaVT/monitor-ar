@@ -59,7 +59,10 @@ assert.equal(pba.flatMap(c=>c.items).find(r=>r.fila===77).categoria,'Andrés "Cu
 assert(pba.filter(c=>c.fila_n1===413).every(c=>c.mes==='11'&&c.comparabilidad==='MEDIA'));
 assert(pba.filter(c=>c.fila_n1===210).some(c=>c.pregunta.includes('elecciones a presidente')));
 const html=fs.readFileSync(path.join(__dirname,'../index.html'),'utf8');
-assert(html.includes('data-tab="territorio"')&&html.includes('id="tab-territorio"'));
+// Territorio va dentro de Intención de voto, sin pestaña propia.
+assert(!html.includes('data-tab="territorio"'));
+const voto=html.slice(html.indexOf('id="tab-voto"'),html.indexOf('id="tab-imagen"'));
+assert(voto.includes('id="tab-territorio"')&&voto.includes('id="provinciaSelect"'));
 const render=html.slice(html.indexOf('function votoEscala(){'),html.indexOf('function renderLote27('));
 const host={innerHTML:''},status={textContent:''},doc={getElementById:id=>id==='provinciasCards'?host:status};
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -108,3 +111,19 @@ for(const value of ['1,95','2,04','1,94','comparabilidad ALTA','comparabilidad M
 assert(icgHost.innerHTML.includes('ICG · UTDT · Poliarquía · dic-26 · n=1.000 · telefónica'));
 assert(!icgHost.innerHTML.includes('N2 fila 1219'));
 console.log('OK ICG: serie nacional, ocho barras en puntos y comparabilidad');
+
+// Fuentes secundarias: archivo aparte, rotuladas y sin mezclarse con las tarjetas de N2.
+const sec=require('../data/provincias_secundarias.json');
+assert.equal(sec.comparabilidad,'MEDIA');assert.equal(sec.tarjetas.length,17);assert.equal(sec.nacionales.length,9);
+assert([...sec.tarjetas,...sec.nacionales].every(g=>/^https:\/\/x\.com\/_EncuestAR_\/status\/\d+$/.test(g.url)&&g.campo&&g.difusion&&g.muestra));
+assert([...sec.tarjetas,...sec.nacionales].filter(g=>g.codigo!=='C4').every(g=>Math.abs(g.items.reduce((a,r)=>a+r.valor,0)-100)<=1.01));
+assert(!sec.nacionales.some(g=>g.codigo==='N3'),'N3 repite la ola de Isasi-Burdman ya publicada');
+context.data={...data,secundarias:sec.tarjetas};
+vm.runInContext('renderProvincias(data,"Córdoba")',context);
+assert.equal((host.innerHTML.match(/data-secundaria=/g)||[]).length,11);assert(host.innerHTML.includes('sin cotejo con el informe original'));
+vm.runInContext('renderProvincias(data,"Chubut")',context);
+assert(!host.innerHTML.includes('data-secundaria='));
+context.lista=sec.nacionales;vm.runInContext('renderSecundariasNac(lista)',context);
+assert.equal((status.innerHTML.match(/data-secundaria=/g)||[]).length,9);
+assert.equal((status.innerHTML.match(/Valores cotejados con el informe original/g)||[]).length,1);assert(status.innerHTML.includes('departamento-de-ciencias-sociales/espop')&&status.innerHTML.includes('sin cotejo con el informe original'));
+console.log('OK Territorio y voto nacional: fuentes secundarias');
