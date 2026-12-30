@@ -26,6 +26,7 @@ node tests/test_visualizacion.js
 node tests/test_sin_refs_n2.js
 python3 -m unittest discover -s tests -p 'test_colisiones_n2.py'
 python3 -m unittest discover -s tests -p 'test_radar_data.py'
+python3 -m unittest discover -s tests -p 'test_monitor_ar.py'
 python3 -m unittest discover -s tests -p 'test_*19dic*.py'
 node tests/test_elecciones_2027.js
 node tests/test_indicadores_api.js

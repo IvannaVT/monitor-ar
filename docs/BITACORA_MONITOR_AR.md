@@ -379,3 +379,16 @@ Autorizado por Ivanna: Claude integra como excepción a la distribución V7; GPT
 ### Consolidación técnica GPT — 30/12/2026 (candidato, no publicado)
 
 Ivanna autorizó consolidar PR #144 y #145 tras revisión independiente. Se preserva la integración documental de Claude sin reauditar originales ni escribir bases N1/N2. Se añaden cobertura de identificadores canónicos N1/N2 con guion en texto y atributos visibles, preservando trazas internas y enlaces de evidencia; retiro de atributos de ayuda que quedan vacíos. Vigencias: aviso fiscal reconciliado únicamente con el período completo validado por API/fallback en navegador; umbral operativo día 25 del mes esperado, no calendario oficial. La revisión PASO (30/12/2026; BO no consultado, sin constatación oficial) pasa a configuración estructurada y se utiliza tanto para la nota pública como para el plazo. Se mantiene issue diario sobre el corte publicado/respaldo. Se agregan pruebas de regresión. No hay cambios de datos, series, fuentes originales ni N1/N2. Un único candidato conjunto en PR #144, que incorpora la PR #145; no fusionar ni publicar hasta autorización expresa de Ivanna sobre el candidato revisado.
+
+
+## 30/12/2026 — `monitor_ar.html` redirige a `index.html` (propuesta en PR)
+
+Autorizado por Ivanna. La versión anterior queda en el historial de git (commit ba239e3). La comparación fue por títulos e identificadores, no dato por dato.
+
+### Cierre de alcance de la PR #149 — decisión de Ivanna (30/12/2026)
+
+Tras la revisión GPT y la transferencia Claude → GPT, esta PR se limita a redirección, documentación y pruebas. Se actualiza `PUBLICACION.md` con la lista real de `_site/`, se incorporan controles de alternativa sin JavaScript, ausencia del tablero anterior y destinos de sus siete pestañas, y se ejecuta `test_monitor_ar.py` en el build común. Se conserva `data/indicadores.json` en el repositorio y en la salida de esta PR. Sin cambios en `index.html`, indicadores ni bases N1/N2; no fusionar ni publicar sin «Publicá».
+
+**Para una PR posterior:** recuperar el gráfico mensual y el listado de informes de conversación digital desde `data/radar_data.json`; recuperar «Hallazgos para explorar» sin cifras antiguas y con CONV y SL separados; evaluar dejar de copiar `data/indicadores.json` a `_site/`, conservándolo en el repositorio porque lo usa `test_monitor_ar.py`.
+
+**No recuperar:** la antigua serie «Inflación como problema» (según transferencia Claude, cuatro valores cotejados no coinciden con N2 y para los otros seis no se halló fila), los promedios GAP ni las alertas retiradas. No se repite el cotejo de fuentes originales ni se incorporan nuevos datos en esta PR.
