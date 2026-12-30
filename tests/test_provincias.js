@@ -14,7 +14,7 @@ assert(cards.every(c=>c.items.every(r=>r.unidad==='%'&&r.valor>=(c.tabla_municip
 assert.equal(new Set(cards.flatMap(c=>c.items.map(r=>r.id_registro))).size,233);
 assert(cards.filter(c=>c.provincia_canonica==='Mendoza').every(c=>c.ambito==='aglomerado'&&c.comparabilidad==='BAJA'&&c.nota.includes('Excluye indecisos, blanco e impugnado')));
 assert(cards.filter(c=>c.provincia_canonica==='Santa Fe').every(c=>c.ambito==='provincia'&&c.comparabilidad==='BAJA'));
-assert.equal(report.filas_n2,3222);assert.equal(Object.keys(report.sin_mapear).length,2);assert.equal(Object.values(report.sin_mapear).reduce((a,b)=>a+b,0),12);assert(report.sin_mapear['Otra provincia']);
+assert.equal(report.filas_n2,3404);assert.equal(Object.keys(report.sin_mapear).length,2);assert.equal(Object.values(report.sin_mapear).reduce((a,b)=>a+b,0),12);assert(report.sin_mapear['Otra provincia']);
 assert.equal(classifyIdentity({id_indicador:'ICG_DITELLA_TOTAL',categoria_respuesta:'Índice total - corte CABA',jurisdiccion:'CABA'},cfg),null);
 assert.equal(classifyIdentity({id_indicador:'ICC_CIF_GBA',categoria_respuesta:'valor mensual',jurisdiccion:'PBA (GBA)'},cfg),null);
 assert.equal(classify('Nacional — electorado de Córdoba Capital',cfg),null);

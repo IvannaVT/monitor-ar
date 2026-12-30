@@ -36,7 +36,15 @@ Claude es opcional: recibe solo registros que cambian y extractos oficiales sufi
 6. GitHub Pages usa como origen GitHub Actions. El workflow `.github/workflows/pages.yml` vuelve a comprobar los archivos del commit de main y publica solo si pasa. El job de despliegue depende del job de chequeo; las PR no despliegan. Una edición de contenido sin nueva revisión o un HTML desactualizado bloquea la publicación de esa versión.
 7. Tras el despliegue, comprobar ejecución, URL pública, fecha de corte y filtros. Si falla, revertir el commit de merge y comprobar de nuevo. No usar otra ruta de publicación que omita el chequeo.
 
-El workflow publica únicamente index.html, monitor_ar.html, monitor_leg.html y data/indicadores.json. La documentación interna, la plantilla y el generador no se incorporan al sitio. El control específico implementado cubre Monitor LEG; no certifica los indicadores de Monitor AR.
+GitHub Pages y Netlify construyen el sitio público en `_site/` mediante `scripts/build_site.sh`. La lista de archivos publicados es:
+
+- Páginas: `index.html` (único tablero vigente de Monitor AR), `monitor_ar.html` (redirección de la dirección anterior a `./`, no un tablero), `monitor_leg.html`, `radar_eeuu_2026.html`, `espana_29n.html`, `g20.html` y `404.html`.
+- Datos: `data/radar_data.json`, `data/caba_data.json`, `data/espana_29n.json`, `data/congreso_2027.json`, `data/congreso_2027_mapa.json`, `data/indicadores_api.json`, `data/provincias_data.json` y `data/vigencias.json`. El build actualiza `_site/data/radar_data.json` y genera `_site/data/vigencias.json`. `data/indicadores.json` se conserva en el repositorio para la prueba de regresión, pero no se publica: ninguna página vigente lo consume.
+- JavaScript: `scripts/elecciones_2027.js`, `scripts/indicadores_api.js` y `scripts/vigencias.js`.
+
+La documentación interna, la plantilla, los generadores y las bases de trabajo no se incorporan a `_site/`. El build común incluye controles de Monitor LEG y Monitor AR, incluida la regresión de la redirección anterior; los chequeos automáticos no certifican por sí solos la veracidad ni la comparabilidad metodológica de los indicadores.
+
+La redirección conserva la consulta y el fragmento con JavaScript. Sin JavaScript, el `meta refresh` conduce a la página principal sin preservar explícitamente la consulta ni el fragmento; queda también un enlace directo. No habilita la navegación interactiva sin JavaScript. Las PR generan vistas de revisión, no despliegan GitHub Pages; la fusión y publicación requieren autorización expresa de Ivanna («Publicá»).
 
 ## Versión del 26/10/2026
 

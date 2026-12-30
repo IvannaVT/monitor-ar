@@ -1,0 +1,37 @@
+name: Control de vigencias
+on:
+  schedule:
+    - cron: '45 12 * * *'   # 09:45 en Buenos Aires
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: vigencias-monitor-ar
+  cancel-in-progress: false
+jobs:
+  revisar:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: bash scripts/build_site.sh
+      - name: Abrir, actualizar o cerrar el aviso
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python scripts/vigencias.py --aviso aviso_vigencias.md
+          titulo="Datos fuera de plazo"
+          abierto=$(gh issue list --state open --limit 200 --json number,title --jq "[.[] | select(.title == \"$titulo\") | .number][0] // empty")
+          if [ -s aviso_vigencias.md ]; then
+            if [ -z "$abierto" ]; then
+              gh issue create --title "$titulo" --body-file aviso_vigencias.md --assignee "$GITHUB_REPOSITORY_OWNER"
+            else
+              gh issue edit "$abierto" --body-file aviso_vigencias.md
+            fi
+          elif [ -n "$abierto" ]; then
+            gh issue close "$abierto" --comment "Todo dentro de plazo."
+          fi

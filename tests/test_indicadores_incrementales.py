@@ -5,7 +5,11 @@ import actualizar_indicadores as a
 
 class Automaticos(unittest.TestCase):
     def setUp(self):
-        self.d=a.load(a.BASE);self.s=a.load(a.SNAP)
+        # Snapshot fijo: el real cambia con cada corrida automática y no debe frenar el build.
+        self.d=a.load(a.BASE)
+        self.s={'rows':[{'metric':k,'period':'2026-11','value':v,'observed':'2026-12-16'}
+                        for k,v in (('IPC_NUCLEO',1.4),('IPC_REGULADOS',2.6))],
+                'calendar':[{'modulo':'IPC Nación','mes':'Dic-26'},{'modulo':'ICC','mes':'Ene-27'}]}
     def test_preview_nov(self):
         d=a.overlay(self.d,self.s)
         self.assertEqual(d['IPC'][-1],1.5)
@@ -52,3 +56,37 @@ class Automaticos(unittest.TestCase):
         incoming=[{'metric':'IPC_IA','period':'2026-12','value':30}]
         snap=a.merge_snapshot(self.d,self.s,incoming,'2027-01-14')
         self.assertEqual(a.overlay(self.d,snap)['IPC_IA_9'][-1],30)
+    def test_icg_argentinadatos(self):
+        raw=b'[{"fecha":"2026-11-01","valor":2.035244},{"fecha":"2026-12-01","valor":1.94}]'
+        self.assertEqual(a.parse_icg(raw),{'2026-11':2.04,'2026-12':1.94})
+        for bad in (b'[]',b'{}',b'[{"fecha":"2026-12-01","valor":9}]',b'[{"fecha":"2026-12-15","valor":2}]',
+                    b'[{"fecha":"2026-12-01","valor":2},{"fecha":"2026-12-01","valor":2}]'):
+            with self.assertRaises(ValueError):a.parse_icg(bad)
+    def confidence(self,icg,next_date):
+        page=('<p>Próximo dato</p><p>'+next_date+'</p>').encode()
+        def fetch(url):
+            if url==a.ICG_API:return icg
+            return page if '/serie/' in url else b'fecha,valor\n2026-11-01,2.0\n'
+        real,a.fetch=a.fetch,fetch
+        try:return a.confidence()
+        finally:a.fetch=real
+    def test_icg_new_month_then_official_variation(self):
+        # Llega el nivel con Monitor Argy atrasado; después cambia el redondeo y llega la variación.
+        icg=lambda v:('[{"fecha":"2026-12-01","valor":1.94},{"fecha":"2027-01-01","valor":%s}]'%v).encode()
+        rows,cal=self.confidence(icg(2.01),'22 de febrero de 2027')
+        s=a.merge_snapshot(self.d,self.s,[r for r in rows if r['metric'].startswith('ICG')],'2027-01-28')
+        q=a.overlay(self.d,s)['KPI']['ICG']
+        self.assertEqual((q['mes'],q['valor'],q['anterior'],q['var_oficial']),('Ene-27',2.01,1.94,None))
+        self.assertEqual([c['mes'] for c in cal if c['modulo']=='ICG'],['Feb-27'])
+        rows,cal=self.confidence(icg(2.012345),'22 de enero de 2027')
+        self.assertEqual([c for c in cal if c['modulo']=='ICG'],[])
+        rows=[r for r in rows if r['metric']=='ICG']+[{'metric':'ICG_VAR','period':'2027-01','value':3.6}]
+        s=a.merge_snapshot(self.d,s,rows,'2027-02-03')
+        self.assertEqual(a.overlay(self.d,s)['KPI']['ICG']['var_oficial']['valor'],3.6)
+    def test_missing_icg(self):
+        d=a.overlay(self.d,self.s);old={'icg':[{'fecha':'2026-11-01'}]};new={'icg':[{'fecha':'2026-12-01'}]}
+        self.assertEqual(a.missing_icg(d,old,'2026-12-29'),('2026-11',[]))
+        expected,where=a.missing_icg(d,old,'2027-01-01')
+        self.assertEqual((expected,len(where)),('2026-12',1))
+        self.assertEqual(a.missing_icg(d,new,'2027-01-31')[1],[])
+        self.assertEqual(len(a.missing_icg(d,new,'2027-02-01')[1]),2)

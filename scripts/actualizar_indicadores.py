@@ -10,6 +10,11 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parent.parent
 BASE = ROOT / 'data/radar_data.json'
 SNAP = ROOT / 'data/indicadores_incrementales.json'
+RESPALDO = ROOT / 'data/indicadores_api.json'
+# Mismo origen que el gráfico histórico (scripts/indicadores_api.js).
+ICG_API = 'https://api.argentinadatos.com/v1/politica/indices/confianza-gobierno'
+HOSTS = {'monitorargy.com':('monitorargy.com','www.monitorargy.com'),
+         'api.argentinadatos.com':('api.argentinadatos.com',)}
 MONTHS = 'Ene Feb Mar Abr May Jun Jul Ago Sep Oct Nov Dic'.split()
 SPANISH = 'enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split()
 SLUGS = {'ICC':'confianza_consumidor','ICC_VAR':'confianza_consumidor_mensual',
@@ -56,7 +61,7 @@ def valid_value(k,v):
 
 def fetch(url):
     with urlopen(Request(url,headers={'User-Agent':'MonitorAR/1.0'}),timeout=45) as r:
-        if urlparse(r.url).hostname not in ('monitorargy.com','www.monitorargy.com'):
+        if urlparse(r.url).hostname not in HOSTS[urlparse(url).hostname]:
             raise ValueError('Redirección ajena a fuente autorizada')
         b=r.read(10_000_001)
         if len(b)>10_000_000: raise ValueError('Respuesta excesiva')
@@ -78,6 +83,19 @@ def parse_csv(raw):
         if p in out: raise ValueError('Mes duplicado '+p)
         out[p]=float(r[vk].strip().replace(',','.'))
     if not out: raise ValueError('CSV vacío')
+    return out
+
+def parse_icg(raw):
+    # Dos decimales, la precisión del informe de UTDT: la API publica primero el valor
+    # redondeado y después lo reemplaza por el extendido, y eso no es una revisión.
+    data=json.loads(raw.decode('utf-8'))
+    if not isinstance(data,list) or not data:raise ValueError('ICG: respuesta inesperada')
+    out={}
+    for r in data:
+        if date.fromisoformat(r['fecha']).day!=1:raise ValueError('ICG: período inválido '+r['fecha'])
+        p=r['fecha'][:7]
+        if p in out:raise ValueError('Mes duplicado '+p)
+        out[p]=round(valid_value('ICG',r['valor']),2)
     return out
 
 class Text(HTMLParser):
@@ -104,18 +122,22 @@ def metadata(raw):
 def confidence():
     result=[];calendar=[]
     for k,slug in SLUGS.items():
-        url='https://monitorargy.com/data/csv/'+slug+'.csv'
+        # Nivel del ICG: ArgentinaDatos. La variación oficial sólo está en Monitor Argy.
+        url=ICG_API if k=='ICG' else 'https://monitorargy.com/data/csv/'+slug+'.csv'
         raw=fetch(url)
-        values=parse_csv(raw)
+        values=parse_icg(raw) if k=='ICG' else parse_csv(raw)
         meta=metadata(fetch('https://monitorargy.com/serie/'+slug)) if k in ('ICC','ICG') else {}
         latest=max(values)
         for p,v in values.items():
             if p>='2026-01':
                 result.append({'metric':k,'period':p,'value':valid_value(k,v),'source_url':url,
                                'sha256':hashlib.sha256(raw).hexdigest(),'quality':'MEDIA','producer':SOURCE[k[:3]],
-                               'source_updated':meta.get('source_updated') if p==latest else None})
+                               # Es la fecha de Monitor Argy: no describe a ArgentinaDatos.
+                               'source_updated':meta.get('source_updated') if p==latest and k!='ICG' else None})
         if meta.get('next_date'):
             p=next_month(latest);dt=meta['next_date']
+            # Período y fecha estimada vienen de fuentes distintas: deben corresponderse.
+            if k=='ICG' and dt[:7]!=p:continue
             calendar.append({'modulo':k,'mes':label(p),'icono':'🎯' if k=='ICC' else '🏛️',
                              'nombre':k+' UTDT','periodo':label(p).lower(),'fecha':dt+' · estimado',
                              'date_iso':dt,'fuente':SOURCE[k],'metodo':'Fecha estimada, no confirmada',
@@ -252,6 +274,14 @@ def overlay(base,snapshot):
             item['ultima'].update(valor=d['ICC_CABA_13'][i],mes=d['MESI'][i])
     return d
 
+def missing_icg(d,respaldo,today):
+    # UTDT difunde el ICG dentro del mismo mes: al cerrar el mes, tiene que estar.
+    y,m=map(int,today[:7].split('-'))
+    expected='%04d-%02d'%(y-(m==1),(m-2)%12+1)
+    last={'el panel principal':max(iso(m) for m,v in zip(d['MESI'],d['ICG']) if v is not None),
+          'la copia de respaldo del gráfico histórico':max(r['fecha'] for r in respaldo['icg'])[:7]}
+    return expected,[k+' (último dato: '+label(p)+')' for k,p in last.items() if p<expected]
+
 def load(path):return json.loads(Path(path).read_text(encoding='utf-8'))
 def save(path,obj):Path(path).write_text(json.dumps(obj,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 
@@ -261,6 +291,7 @@ def main():
     ap.add_argument('--inflation')
     ap.add_argument('--confidence',action='store_true')
     ap.add_argument('--output')
+    ap.add_argument('--missing-icg',metavar='ARCHIVO',help='escribe el aviso de ICG faltante; vacío si está al día')
     a=ap.parse_args();base=load(BASE);snap=load(SNAP)
     if a.refresh:
         rows=inflation(a.inflation) if a.inflation else []
@@ -273,5 +304,10 @@ def main():
             snap['calendar']=[c for c in snap['calendar'] if c['modulo'] not in {x['modulo'] for x in cal}]+cal
         save(SNAP,snap)
     if a.output:save(a.output,overlay(base,snap))
+    if a.missing_icg:
+        today=datetime.now(ZoneInfo('America/Argentina/Buenos_Aires')).date().isoformat()
+        p,where=missing_icg(overlay(base,snap),load(RESPALDO),today)
+        Path(a.missing_icg).write_text('Falta el ICG de '+label(p)+' en:\n\n'+''.join('- '+w+'\n' for w in where)
+            +'\nFuente consultada: '+ICG_API+'\n' if where else '',encoding='utf-8')
 
 if __name__=='__main__':main()

@@ -7,7 +7,7 @@ Repositorio de los tableros de seguimiento: opinión pública, monitor legislati
 | Archivo | Tablero | Origen del HTML |
 | --- | --- | --- |
 | `index.html` | Sitio principal — indicadores de opinión pública | Edición directa |
-| `monitor_ar.html` | Monitor AR — dashboard de indicadores | Edición directa |
+| `monitor_ar.html` | Redirige a `index.html` (dirección anterior del Monitor AR) | Edición directa |
 | `monitor_leg.html` | Monitor LEG — Presupuesto CABA | **Generado. No editar a mano** |
 | `radar_eeuu_2026.html` | Radar Elecciones EEUU 2026 | Edición directa |
 

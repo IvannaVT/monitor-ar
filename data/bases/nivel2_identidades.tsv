@@ -3221,3 +3221,185 @@ fila	id_informe	jurisdiccion	universo	id_indicador	categoria_respuesta	dirigente
 3221	DCCONSULTORES_2026_11_PBA	PBA	Ciudadanos de la provincia de Buenos Aires en condiciones de votar	DC_PBA_INTENDENCIA_CAMBIO_CONTINUIDAD	Cambio de rumbo total		Intendencias PBA - continuidad/cambio	ok		2026	11	1F8fC8TT-PfYUiE0P9w-Q6ae7ziHVnRN2	N2-003221
 3222	DCCONSULTORES_2026_11_PBA	PBA	Ciudadanos de la provincia de Buenos Aires en condiciones de votar	DC_PBA_INTENDENCIA_CAMBIO_CONTINUIDAD	Continuidad MDF (Kicillof)		Intendencias PBA - continuidad/cambio	ok		2026	11	1F8fC8TT-PfYUiE0P9w-Q6ae7ziHVnRN2	N2-003222
 3223	DCCONSULTORES_2026_11_PBA	PBA	Ciudadanos de la provincia de Buenos Aires en condiciones de votar	DC_PBA_INTENDENCIA_CAMBIO_CONTINUIDAD	Continuidad Peronista (Massa-Cristina)		Intendencias PBA - continuidad/cambio	ok		2026	11	1F8fC8TT-PfYUiE0P9w-Q6ae7ziHVnRN2	N2-003223
+3224	ICG_DITELLA_2026_11_NAC	Nacional	Mayores de 18 años, ciudades >10.000 hab.	ICG_DITELLA_HONESTIDAD	Honestidad	Javier Milei		ok		2026	11	1B1U8TC2nSgI-2x1c1OfuVn_pfxyNpNrg	N2-003224
+3225	ICG_DITELLA_2026_11_NAC	Nacional	Mayores de 18 años, ciudades >10.000 hab.	ICG_DITELLA_CAPACIDAD	Capacidad para resolver problemas	Javier Milei		ok		2026	11	1B1U8TC2nSgI-2x1c1OfuVn_pfxyNpNrg	N2-003225
+3226	ICG_DITELLA_2026_11_NAC	Nacional	Mayores de 18 años, ciudades >10.000 hab.	ICG_DITELLA_EFICIENCIA	Eficiencia	Javier Milei		ok		2026	11	1B1U8TC2nSgI-2x1c1OfuVn_pfxyNpNrg	N2-003226
+3227	ICG_DITELLA_2026_11_NAC	Nacional	Mayores de 18 años, ciudades >10.000 hab.	ICG_DITELLA_EVAL_GOBIERNO	Evaluación general del gobierno	Javier Milei		ok		2026	11	1B1U8TC2nSgI-2x1c1OfuVn_pfxyNpNrg	N2-003227
+3228	ICG_DITELLA_2026_11_NAC	Nacional	Mayores de 18 años, ciudades >10.000 hab.	ICG_DITELLA_INTERES_GENERAL	Preocupación por el interés general	Javier Milei		ok		2026	11	1B1U8TC2nSgI-2x1c1OfuVn_pfxyNpNrg	N2-003228
+3229	ICC_UTDT_2025_09	CABA	Población general de grandes centros urbanos mayor de 18 años	ICC_CIF_CABA	CABA			ok		2025	9	1c2oqDDS3JbP-288ST5bG6ycL0Y_6lfLaH9QnTLFfJbQ	N2-003229
+3230	ICC_UTDT_2025_09	GBA	Población general de grandes centros urbanos mayor de 18 años	ICC_CIF_GBA	GBA			ok		2025	9	1c2oqDDS3JbP-288ST5bG6ycL0Y_6lfLaH9QnTLFfJbQ	N2-003230
+3231	ICC_UTDT_2025_09	Interior	Población general de grandes centros urbanos mayor de 18 años	ICC_CIF_INTERIOR	Interior			ok		2025	9	1c2oqDDS3JbP-288ST5bG6ycL0Y_6lfLaH9QnTLFfJbQ	N2-003231
+3232	ICC_UTDT_2025_11	CABA	Población general de grandes centros urbanos mayor de 18 años	ICC_CIF_CABA	CABA			ok		2025	11	1c2oqDDS3JbP-288ST5bG6ycL0Y_6lfLaH9QnTLFfJbQ	N2-003232
+3233	ICC_UTDT_2025_11	GBA	Población general de grandes centros urbanos mayor de 18 años	ICC_CIF_GBA	GBA			ok		2025	11	1c2oqDDS3JbP-288ST5bG6ycL0Y_6lfLaH9QnTLFfJbQ	N2-003233
+3234	ICC_UTDT_2025_11	Interior	Población general de grandes centros urbanos mayor de 18 años	ICC_CIF_INTERIOR	Interior			ok		2025	11	1c2oqDDS3JbP-288ST5bG6ycL0Y_6lfLaH9QnTLFfJbQ	N2-003234
+3235	ICC_UTDT_2025_12	CABA	Población general de grandes centros urbanos mayor de 18 años	ICC_CIF_CABA	CABA			ok		2025	12	1c2oqDDS3JbP-288ST5bG6ycL0Y_6lfLaH9QnTLFfJbQ	N2-003235
+3236	ICC_UTDT_2025_12	GBA	Población general de grandes centros urbanos mayor de 18 años	ICC_CIF_GBA	GBA			ok		2025	12	1c2oqDDS3JbP-288ST5bG6ycL0Y_6lfLaH9QnTLFfJbQ	N2-003236
+3237	ICC_UTDT_2025_12	Interior	Población general de grandes centros urbanos mayor de 18 años	ICC_CIF_INTERIOR	Interior			ok		2025	12	1c2oqDDS3JbP-288ST5bG6ycL0Y_6lfLaH9QnTLFfJbQ	N2-003237
+3238	ICC_UTDT_2026_01	CABA	Población general de grandes centros urbanos mayor de 18 años	ICC_CIF_CABA	CABA			ok		2026	1	1c2oqDDS3JbP-288ST5bG6ycL0Y_6lfLaH9QnTLFfJbQ	N2-003238
+3239	ICC_UTDT_2026_01	GBA	Población general de grandes centros urbanos mayor de 18 años	ICC_CIF_GBA	GBA			ok		2026	1	1c2oqDDS3JbP-288ST5bG6ycL0Y_6lfLaH9QnTLFfJbQ	N2-003239
+3240	ICC_UTDT_2026_01	Interior	Población general de grandes centros urbanos mayor de 18 años	ICC_CIF_INTERIOR	Interior			ok		2026	1	1c2oqDDS3JbP-288ST5bG6ycL0Y_6lfLaH9QnTLFfJbQ	N2-003240
+3241	ICC_UTDT_2026_02	CABA	Población general de grandes centros urbanos mayor de 18 años	ICC_CIF_CABA	CABA			ok		2026	2	1c2oqDDS3JbP-288ST5bG6ycL0Y_6lfLaH9QnTLFfJbQ	N2-003241
+3242	ICC_UTDT_2026_02	GBA	Población general de grandes centros urbanos mayor de 18 años	ICC_CIF_GBA	GBA			ok		2026	2	1c2oqDDS3JbP-288ST5bG6ycL0Y_6lfLaH9QnTLFfJbQ	N2-003242
+3243	ICC_UTDT_2026_02	Interior	Población general de grandes centros urbanos mayor de 18 años	ICC_CIF_INTERIOR	Interior			ok		2026	2	1c2oqDDS3JbP-288ST5bG6ycL0Y_6lfLaH9QnTLFfJbQ	N2-003243
+3244	ICC_UTDT_2026_03	CABA	Población general de grandes centros urbanos mayor de 18 años	ICC_CIF_CABA	CABA			ok		2026	3	1c2oqDDS3JbP-288ST5bG6ycL0Y_6lfLaH9QnTLFfJbQ	N2-003244
+3245	ICC_UTDT_2026_03	GBA	Población general de grandes centros urbanos mayor de 18 años	ICC_CIF_GBA	GBA			ok		2026	3	1c2oqDDS3JbP-288ST5bG6ycL0Y_6lfLaH9QnTLFfJbQ	N2-003245
+3246	ICC_UTDT_2026_03	Interior	Población general de grandes centros urbanos mayor de 18 años	ICC_CIF_INTERIOR	Interior			ok		2026	3	1c2oqDDS3JbP-288ST5bG6ycL0Y_6lfLaH9QnTLFfJbQ	N2-003246
+3247	ICC_UTDT_2026_04	CABA	Población general de grandes centros urbanos mayor de 18 años	ICC_CIF_CABA	CABA			ok		2026	4	1c2oqDDS3JbP-288ST5bG6ycL0Y_6lfLaH9QnTLFfJbQ	N2-003247
+3248	ICC_UTDT_2026_04	GBA	Población general de grandes centros urbanos mayor de 18 años	ICC_CIF_GBA	GBA			ok		2026	4	1c2oqDDS3JbP-288ST5bG6ycL0Y_6lfLaH9QnTLFfJbQ	N2-003248
+3249	ICC_UTDT_2026_04	Interior	Población general de grandes centros urbanos mayor de 18 años	ICC_CIF_INTERIOR	Interior			ok		2026	4	1c2oqDDS3JbP-288ST5bG6ycL0Y_6lfLaH9QnTLFfJbQ	N2-003249
+3250	ICC_UTDT_2026_05	CABA	Población general de grandes centros urbanos mayor de 18 años	ICC_CIF_CABA	CABA			ok		2026	5	1c2oqDDS3JbP-288ST5bG6ycL0Y_6lfLaH9QnTLFfJbQ	N2-003250
+3251	ICC_UTDT_2026_05	GBA	Población general de grandes centros urbanos mayor de 18 años	ICC_CIF_GBA	GBA			ok		2026	5	1c2oqDDS3JbP-288ST5bG6ycL0Y_6lfLaH9QnTLFfJbQ	N2-003251
+3252	ICC_UTDT_2026_05	Interior	Población general de grandes centros urbanos mayor de 18 años	ICC_CIF_INTERIOR	Interior			ok		2026	5	1c2oqDDS3JbP-288ST5bG6ycL0Y_6lfLaH9QnTLFfJbQ	N2-003252
+3253	ICC_UTDT_2026_06	CABA	Población general de grandes centros urbanos mayor de 18 años	ICC_CIF_CABA	CABA			ok		2026	6	1c2oqDDS3JbP-288ST5bG6ycL0Y_6lfLaH9QnTLFfJbQ	N2-003253
+3254	ICC_UTDT_2026_06	GBA	Población general de grandes centros urbanos mayor de 18 años	ICC_CIF_GBA	GBA			ok		2026	6	1c2oqDDS3JbP-288ST5bG6ycL0Y_6lfLaH9QnTLFfJbQ	N2-003254
+3255	ICC_UTDT_2026_06	Interior	Población general de grandes centros urbanos mayor de 18 años	ICC_CIF_INTERIOR	Interior			ok		2026	6	1c2oqDDS3JbP-288ST5bG6ycL0Y_6lfLaH9QnTLFfJbQ	N2-003255
+3256	HAIME_2026_12_NAC	Nacional	Nacional (según la nota)	VOTO_ESPACIO_PERONISMO_HAIME	Peronismo			ok		2026	12		N2-003256
+3257	HAIME_2026_12_NAC	Nacional	Nacional (según la nota)	VOTO_ESPACIO_LLA_HAIME	La Libertad Avanza			ok		2026	12		N2-003257
+3258	CBGLOBALDATA_2026_12_NAC	Nacional	Nacional (según la nota)	IMG_MILEI_POSITIVA	Positiva	Javier Milei		ok		2026	12		N2-003258
+3259	CBGLOBALDATA_2026_12_NAC	Nacional	Nacional (según la nota)	IMG_MILEI_NEGATIVA	Negativa	Javier Milei		ok		2026	12		N2-003259
+3260	CBGLOBALDATA_2026_12_NAC	Nacional	Nacional (según la nota)	IMG_MILEI_NSNC	Ns/Nc	Javier Milei		ok		2026	12		N2-003260
+3261	ISASIBURDMAN_2026_12_NAC	Nacional	Nacional (según la nota)	VOTO_PRESIDENTE_2027_PARTIDO	La Libertad Avanza			ok		2026	12		N2-003261
+3262	ISASIBURDMAN_2026_12_NAC	Nacional	Nacional (según la nota)	VOTO_PRESIDENTE_2027_PARTIDO	Peronismo			ok		2026	12		N2-003262
+3263	ISASIBURDMAN_2026_12_NAC	Nacional	Nacional (según la nota)	VOTO_PRESIDENTE_2027_PARTIDO	Kirchnerismo			ok		2026	12		N2-003263
+3264	OPSA_2026_12_NAC	Nacional	Nacional (según la nota)	GESTION_NACIONAL_APROBACION	Apruebo	Javier Milei		ok		2026	12		N2-003264
+3265	OPSA_2026_12_NAC	Nacional	Nacional (según la nota)	GESTION_NACIONAL_DESAPROBACION	Desapruebo	Javier Milei		ok		2026	12		N2-003265
+3266	OPSA_2026_12_NAC	Nacional	Nacional (según la nota)	VOTO_PRESIDENTE_2027_BALOTAJE_MILEI_KICILLOF_OPSA	Javier Milei			ok		2026	12		N2-003266
+3267	OPSA_2026_12_NAC	Nacional	Nacional (según la nota)	VOTO_PRESIDENTE_2027_BALOTAJE_MILEI_KICILLOF_OPSA	Axel Kicillof			ok		2026	12		N2-003267
+3268	OPSA_2026_12_NAC	Nacional	Nacional (según la nota)	VOTO_CONTINUIDAD_CAMBIO_2027	Cambio de gobierno			ok		2026	12		N2-003268
+3269	OPSA_2026_12_NAC	Nacional	Nacional (según la nota)	VOTO_CONTINUIDAD_CAMBIO_2027	Continuidad del gobierno			ok		2026	12		N2-003269
+3270	ANALOGIAS_2026_12_NAC	Nacional	No informado en el documento (segmentos de 16 a 74 años; 24 provincias)	IMG_MILEI_POSITIVA	Positiva (muy buena + buena)	Javier Milei		ok		2026	12	16hnSCcrctBhoCrMSaTx9B6JKXUVwmp0r	N2-003270
+3271	ANALOGIAS_2026_12_NAC	Nacional	No informado en el documento (segmentos de 16 a 74 años; 24 provincias)	IMG_MILEI_NEGATIVA	Negativa (mala + muy mala)	Javier Milei		ok		2026	12	16hnSCcrctBhoCrMSaTx9B6JKXUVwmp0r	N2-003271
+3272	ANALOGIAS_2026_12_NAC	Nacional	No informado en el documento (segmentos de 16 a 74 años; 24 provincias)	GESTION_NAC_POSITIVA_MILEI	Positiva (calificaciones 4 y 5)	Javier Milei		ok		2026	12	16hnSCcrctBhoCrMSaTx9B6JKXUVwmp0r	N2-003272
+3273	ANALOGIAS_2026_12_NAC	Nacional	No informado en el documento (segmentos de 16 a 74 años; 24 provincias)	GESTION_NAC_NEGATIVA_MILEI	Negativa (calificaciones 1 y 2)	Javier Milei		ok		2026	12	16hnSCcrctBhoCrMSaTx9B6JKXUVwmp0r	N2-003273
+3274	ANALOGIAS_2026_12_NAC	Nacional	No informado en el documento (segmentos de 16 a 74 años; 24 provincias)	CLIMA_OPOSITOR_AUTOPOSIC	Opositor			ok		2026	12	16hnSCcrctBhoCrMSaTx9B6JKXUVwmp0r	N2-003274
+3275	ANALOGIAS_2026_12_NAC	Nacional	No informado en el documento (segmentos de 16 a 74 años; 24 provincias)	ECONO_SITUACION_PERS_PEOR	Peor			ok		2026	12	16hnSCcrctBhoCrMSaTx9B6JKXUVwmp0r	N2-003275
+3276	ANALOGIAS_2026_12_NAC	Nacional	No informado en el documento (segmentos de 16 a 74 años; 24 provincias)	ECONO_SITUACION_PERS_MEJOR	Mejor			ok		2026	12	16hnSCcrctBhoCrMSaTx9B6JKXUVwmp0r	N2-003276
+3277	ANALOGIAS_2026_12_NAC	Nacional	No informado en el documento (segmentos de 16 a 74 años; 24 provincias)	ECONO_EXPECT_PERS_12M_PEOR	Peor			ok		2026	12	16hnSCcrctBhoCrMSaTx9B6JKXUVwmp0r	N2-003277
+3278	ANALOGIAS_2026_12_NAC	Nacional	No informado en el documento (segmentos de 16 a 74 años; 24 provincias)	ECONO_EXPECT_PERS_12M_MEJOR	Mejor			ok		2026	12	16hnSCcrctBhoCrMSaTx9B6JKXUVwmp0r	N2-003278
+3279	ANALOGIAS_2026_12_NAC	Nacional	No informado en el documento (segmentos de 16 a 74 años; 24 provincias)	ECONO_EXPECT_PAIS_2A_MEJOR	Mejor			ok		2026	12	16hnSCcrctBhoCrMSaTx9B6JKXUVwmp0r	N2-003279
+3280	ANALOGIAS_2026_12_NAC	Nacional	No informado en el documento (segmentos de 16 a 74 años; 24 provincias)	ECONO_EXPECT_PAIS_2A_PEOR	Peor			ok		2026	12	16hnSCcrctBhoCrMSaTx9B6JKXUVwmp0r	N2-003280
+3281	ANALOGIAS_2026_12_NAC	Nacional	No informado en el documento (segmentos de 16 a 74 años; 24 provincias)	VOTO_PRES_ESC1_PERONISMO	Peronismo Unido		ANALOGIAS_ESC1_PRES_2027	ok		2026	12	16hnSCcrctBhoCrMSaTx9B6JKXUVwmp0r	N2-003281
+3282	ANALOGIAS_2026_12_NAC	Nacional	No informado en el documento (segmentos de 16 a 74 años; 24 provincias)	VOTO_PRES_ESC1_LLA	Milei / LLA	Javier Milei	ANALOGIAS_ESC1_PRES_2027	ok		2026	12	16hnSCcrctBhoCrMSaTx9B6JKXUVwmp0r	N2-003282
+3283	ANALOGIAS_2026_12_NAC	Nacional	No informado en el documento (segmentos de 16 a 74 años; 24 provincias)	VOTO_BALOTAJE_CAMBIO	Cambio de Gobierno		ANALOGIAS_BALOTAJE_CONTINUIDAD_CAMBIO	ok		2026	12	16hnSCcrctBhoCrMSaTx9B6JKXUVwmp0r	N2-003283
+3284	ANALOGIAS_2026_12_NAC	Nacional	No informado en el documento (segmentos de 16 a 74 años; 24 provincias)	VOTO_BALOTAJE_MILEI_PERONISMO_UNIDAD	Unidad del Peronismo		ANALOGIAS_ESC1_PRES_2027	ok		2026	12	16hnSCcrctBhoCrMSaTx9B6JKXUVwmp0r	N2-003284
+3285	ANALOGIAS_2026_12_NAC	Nacional	No informado en el documento (segmentos de 16 a 74 años; 24 provincias)	VOTO_BALOTAJE_MILEI_PERONISMO_UNIDAD	Javier Milei	Javier Milei	ANALOGIAS_ESC1_PRES_2027	ok		2026	12	16hnSCcrctBhoCrMSaTx9B6JKXUVwmp0r	N2-003285
+3286	ANALOGIAS_2026_12_NAC	Nacional	No informado en el documento (segmentos de 16 a 74 años; 24 provincias)	VOTO_BALOTAJE_CAMBIO	Continuidad de Milei		ANALOGIAS_BALOTAJE_CONTINUIDAD_CAMBIO	ok		2026	12	16hnSCcrctBhoCrMSaTx9B6JKXUVwmp0r	N2-003286
+3287	DCCONSULTORES_2026_12_NAC	Nacional	Poblacion en condiciones de votar	VOTO_ESPACIO_LLA_DC	La Libertad Avanza			ok		2026	12	1sIWNw0RHnIyAhq2adMS3-f6HM9rFTXzo	N2-003287
+3288	DCCONSULTORES_2026_12_NAC	Nacional	Poblacion en condiciones de votar	VOTO_ESPACIO_PERONISMO_DC	Peronismo			ok		2026	12	1sIWNw0RHnIyAhq2adMS3-f6HM9rFTXzo	N2-003288
+3289	DCCONSULTORES_2026_12_NAC	Nacional	Poblacion en condiciones de votar	VOTO_ESPACIO_CENTRODERECHA_DC	Centro-derecha nueva			ok		2026	12	1sIWNw0RHnIyAhq2adMS3-f6HM9rFTXzo	N2-003289
+3290	DCCONSULTORES_2026_12_NAC	Nacional	Poblacion en condiciones de votar	VOTO_ESPACIO_KIRCHNERISMO_DC	Kirchnerismo			ok		2026	12	1sIWNw0RHnIyAhq2adMS3-f6HM9rFTXzo	N2-003290
+3291	DCCONSULTORES_2026_12_NAC	Nacional	Poblacion en condiciones de votar	IMG_MILEI_POSITIVA_DC	Positiva	Javier Milei		ok		2026	12	1sIWNw0RHnIyAhq2adMS3-f6HM9rFTXzo	N2-003291
+3292	DCCONSULTORES_2026_12_NAC	Nacional	Poblacion en condiciones de votar	IMG_MILEI_NEGATIVA_DC	Negativa	Javier Milei		ok		2026	12	1sIWNw0RHnIyAhq2adMS3-f6HM9rFTXzo	N2-003292
+3293	DCCONSULTORES_2026_12_NAC	Nacional	Poblacion en condiciones de votar	IMG_KICILLOF_POSITIVA_DC	Positiva	Axel Kicillof		ok		2026	12	1sIWNw0RHnIyAhq2adMS3-f6HM9rFTXzo	N2-003293
+3294	DCCONSULTORES_2026_12_NAC	Nacional	Poblacion en condiciones de votar	IMG_KICILLOF_NEGATIVA_DC	Negativa	Axel Kicillof		ok		2026	12	1sIWNw0RHnIyAhq2adMS3-f6HM9rFTXzo	N2-003294
+3295	DCCONSULTORES_2026_12_NAC	Nacional	Poblacion en condiciones de votar	IMG_MASSA_POSITIVA_DC	Positiva	Sergio Massa		ok		2026	12	1sIWNw0RHnIyAhq2adMS3-f6HM9rFTXzo	N2-003295
+3296	DCCONSULTORES_2026_12_NAC	Nacional	Poblacion en condiciones de votar	IMG_MASSA_NEGATIVA_DC	Negativa	Sergio Massa		ok		2026	12	1sIWNw0RHnIyAhq2adMS3-f6HM9rFTXzo	N2-003296
+3297	DCCONSULTORES_2026_12_NAC	Nacional	Poblacion en condiciones de votar	IMG_BULLRICH_POSITIVA_DC	Positiva	Patricia Bullrich		ok		2026	12	1sIWNw0RHnIyAhq2adMS3-f6HM9rFTXzo	N2-003297
+3298	DCCONSULTORES_2026_12_NAC	Nacional	Poblacion en condiciones de votar	IMG_BULLRICH_NEGATIVA_DC	Negativa	Patricia Bullrich		ok		2026	12	1sIWNw0RHnIyAhq2adMS3-f6HM9rFTXzo	N2-003298
+3299	DCCONSULTORES_2026_12_NAC	Nacional	Poblacion en condiciones de votar	IMG_MACRI_POSITIVA_DC	Positiva	Mauricio Macri		ok		2026	12	1sIWNw0RHnIyAhq2adMS3-f6HM9rFTXzo	N2-003299
+3300	DCCONSULTORES_2026_12_NAC	Nacional	Poblacion en condiciones de votar	IMG_MACRI_NEGATIVA_DC	Negativa	Mauricio Macri		ok		2026	12	1sIWNw0RHnIyAhq2adMS3-f6HM9rFTXzo	N2-003300
+3301	DCCONSULTORES_2026_12_NAC	Nacional	Poblacion en condiciones de votar	IMG_BREGMAN_POSITIVA_DC	Positiva	Myriam Bregman		ok		2026	12	1sIWNw0RHnIyAhq2adMS3-f6HM9rFTXzo	N2-003301
+3302	DCCONSULTORES_2026_12_NAC	Nacional	Poblacion en condiciones de votar	IMG_BREGMAN_NEGATIVA_DC	Negativa	Myriam Bregman		ok		2026	12	1sIWNw0RHnIyAhq2adMS3-f6HM9rFTXzo	N2-003302
+3303	DCCONSULTORES_2026_12_NAC	Nacional	Poblacion en condiciones de votar	IMG_VILLARRUEL_POSITIVA_DC	Positiva	Victoria Villarruel		ok		2026	12	1sIWNw0RHnIyAhq2adMS3-f6HM9rFTXzo	N2-003303
+3304	DCCONSULTORES_2026_12_NAC	Nacional	Poblacion en condiciones de votar	IMG_VILLARRUEL_NEGATIVA_DC	Negativa	Victoria Villarruel		ok		2026	12	1sIWNw0RHnIyAhq2adMS3-f6HM9rFTXzo	N2-003304
+3305	DCCONSULTORES_2026_12_NAC	Nacional	Poblacion en condiciones de votar	IMG_CFK_POSITIVA_DC	Positiva	Cristina Kirchner		ok		2026	12	1sIWNw0RHnIyAhq2adMS3-f6HM9rFTXzo	N2-003305
+3306	DCCONSULTORES_2026_12_NAC	Nacional	Poblacion en condiciones de votar	IMG_CFK_NEGATIVA_DC	Negativa	Cristina Kirchner		ok		2026	12	1sIWNw0RHnIyAhq2adMS3-f6HM9rFTXzo	N2-003306
+3307	DCCONSULTORES_2026_12_NAC	Nacional	Poblacion en condiciones de votar	IMG_SANTILLI_POSITIVA_DC	Positiva	Diego Santilli		ok		2026	12	1sIWNw0RHnIyAhq2adMS3-f6HM9rFTXzo	N2-003307
+3308	DCCONSULTORES_2026_12_NAC	Nacional	Poblacion en condiciones de votar	IMG_SANTILLI_NEGATIVA_DC	Negativa	Diego Santilli		ok		2026	12	1sIWNw0RHnIyAhq2adMS3-f6HM9rFTXzo	N2-003308
+3309	DCCONSULTORES_2026_12_NAC	Nacional	Poblacion en condiciones de votar	VOTO_BALOTAJE_MILEI_KICILLOF_DC	Javier Milei	Javier Milei		ok		2026	12	1sIWNw0RHnIyAhq2adMS3-f6HM9rFTXzo	N2-003309
+3310	DCCONSULTORES_2026_12_NAC	Nacional	Poblacion en condiciones de votar	VOTO_BALOTAJE_MILEI_KICILLOF_DC	Axel Kicillof	Axel Kicillof		ok		2026	12	1sIWNw0RHnIyAhq2adMS3-f6HM9rFTXzo	N2-003310
+3311	DCCONSULTORES_2026_12_NAC	Nacional	Poblacion en condiciones de votar	VOTO_BALOTAJE_BULLRICH_KICILLOF_DC	Patricia Bullrich	Patricia Bullrich		ok		2026	12	1sIWNw0RHnIyAhq2adMS3-f6HM9rFTXzo	N2-003311
+3312	DCCONSULTORES_2026_12_NAC	Nacional	Poblacion en condiciones de votar	VOTO_BALOTAJE_BULLRICH_KICILLOF_DC	Axel Kicillof	Axel Kicillof		ok		2026	12	1sIWNw0RHnIyAhq2adMS3-f6HM9rFTXzo	N2-003312
+3313	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	AGENDA_CABA_PROBLEMA_SIN_RESOLVER	Personas en situación de calle			ok		2026	12		N2-003313
+3314	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	AGENDA_CABA_PROBLEMA_SIN_RESOLVER	Estacionamiento y multas			ok		2026	12		N2-003314
+3315	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	AGENDA_CABA_PROBLEMA_SIN_RESOLVER	Ninguno: todo se está resolviendo			ok		2026	12		N2-003315
+3316	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	AGENDA_CABA_PROBLEMA_SIN_RESOLVER	Inseguridad y orden público			ok		2026	12		N2-003316
+3317	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	AGENDA_CABA_PROBLEMA_SIN_RESOLVER	ABL, impuestos y tasas			ok		2026	12		N2-003317
+3318	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	AGENDA_CABA_PROBLEMA_SIN_RESOLVER	Pozos y estado de las calles			ok		2026	12		N2-003318
+3319	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	AGENDA_CABA_PROBLEMA_SIN_RESOLVER	Desarrollo e inversión privada			ok		2026	12		N2-003319
+3320	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Alivio	Jorge Macri		ok		2026	12		N2-003320
+3321	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Alivio	Patricia Bullrich		ok		2026	12		N2-003321
+3322	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Alivio	Leandro Santoro		ok		2026	12		N2-003322
+3323	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Alivio	Victoria Villarruel		ok		2026	12		N2-003323
+3324	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Alivio	Horacio Rodríguez Larreta		ok		2026	12		N2-003324
+3325	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Gestión	Jorge Macri		ok		2026	12		N2-003325
+3326	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Gestión	Patricia Bullrich		ok		2026	12		N2-003326
+3327	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Gestión	Leandro Santoro		ok		2026	12		N2-003327
+3328	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Gestión	Victoria Villarruel		ok		2026	12		N2-003328
+3329	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Gestión	Horacio Rodríguez Larreta		ok		2026	12		N2-003329
+3330	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Curiosidad	Jorge Macri		ok		2026	12		N2-003330
+3331	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Curiosidad	Patricia Bullrich		ok		2026	12		N2-003331
+3332	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Curiosidad	Leandro Santoro		ok		2026	12		N2-003332
+3333	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Curiosidad	Victoria Villarruel		ok		2026	12		N2-003333
+3334	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Curiosidad	Horacio Rodríguez Larreta		ok		2026	12		N2-003334
+3335	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Freno	Jorge Macri		ok		2026	12		N2-003335
+3336	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Freno	Patricia Bullrich		ok		2026	12		N2-003336
+3337	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Freno	Leandro Santoro		ok		2026	12		N2-003337
+3338	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Freno	Victoria Villarruel		ok		2026	12		N2-003338
+3339	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Freno	Horacio Rodríguez Larreta		ok		2026	12		N2-003339
+3340	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Más de lo mismo	Jorge Macri		ok		2026	12		N2-003340
+3341	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Más de lo mismo	Patricia Bullrich		ok		2026	12		N2-003341
+3342	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Más de lo mismo	Leandro Santoro		ok		2026	12		N2-003342
+3343	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Más de lo mismo	Victoria Villarruel		ok		2026	12		N2-003343
+3344	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Más de lo mismo	Horacio Rodríguez Larreta		ok		2026	12		N2-003344
+3345	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Memoria de la decepción	Jorge Macri		ok		2026	12		N2-003345
+3346	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Memoria de la decepción	Patricia Bullrich		ok		2026	12		N2-003346
+3347	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Memoria de la decepción	Leandro Santoro		ok		2026	12		N2-003347
+3348	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Memoria de la decepción	Victoria Villarruel		ok		2026	12		N2-003348
+3349	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Memoria de la decepción	Horacio Rodríguez Larreta		ok		2026	12		N2-003349
+3350	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Entusiasmo	Jorge Macri		ok		2026	12		N2-003350
+3351	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Entusiasmo	Patricia Bullrich		ok		2026	12		N2-003351
+3352	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Entusiasmo	Leandro Santoro		ok		2026	12		N2-003352
+3353	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Entusiasmo	Victoria Villarruel		ok		2026	12		N2-003353
+3354	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Entusiasmo	Horacio Rodríguez Larreta		ok		2026	12		N2-003354
+3355	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Proyección	Jorge Macri		ok		2026	12		N2-003355
+3356	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Proyección	Patricia Bullrich		ok		2026	12		N2-003356
+3357	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Proyección	Leandro Santoro		ok		2026	12		N2-003357
+3358	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Proyección	Victoria Villarruel		ok		2026	12		N2-003358
+3359	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Proyección	Horacio Rodríguez Larreta		ok		2026	12		N2-003359
+3360	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Pesadillas	Jorge Macri		ok		2026	12		N2-003360
+3361	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Pesadillas	Patricia Bullrich		ok		2026	12		N2-003361
+3362	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Pesadillas	Leandro Santoro		ok		2026	12		N2-003362
+3363	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Pesadillas	Victoria Villarruel		ok		2026	12		N2-003363
+3364	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Pesadillas	Horacio Rodríguez Larreta		ok		2026	12		N2-003364
+3365	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Nada	Jorge Macri		ok		2026	12		N2-003365
+3366	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Nada	Patricia Bullrich		ok		2026	12		N2-003366
+3367	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Nada	Leandro Santoro		ok		2026	12		N2-003367
+3368	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Nada	Victoria Villarruel		ok		2026	12		N2-003368
+3369	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_SENSACION_DIRIGENTE	Nada	Horacio Rodríguez Larreta		ok		2026	12		N2-003369
+3370	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_ASOCIACION_SANTORO	Pasado	Leandro Santoro		ok		2026	12		N2-003370
+3371	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_ASOCIACION_SANTORO	Esperanza	Leandro Santoro		ok		2026	12		N2-003371
+3372	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_ASOCIACION_SANTORO	Teatro / Show	Leandro Santoro		ok		2026	12		N2-003372
+3373	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_ASOCIACION_SANTORO	Nada / más de lo mismo	Leandro Santoro		ok		2026	12		N2-003373
+3374	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_ASOCIACION_SANTORO	Confianza	Leandro Santoro		ok		2026	12		N2-003374
+3375	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_ASOCIACION_SANTORO	Desilusión	Leandro Santoro		ok		2026	12		N2-003375
+3376	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_ASOCIACION_SANTORO	Liderazgo	Leandro Santoro		ok		2026	12		N2-003376
+3377	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_CABA_ASOCIACION_SANTORO	Orden	Leandro Santoro		ok		2026	12		N2-003377
+3378	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	CLIMA_CABA_EMOCION_ANUAL	Con expectativas			ok		2026	12		N2-003378
+3379	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	CLIMA_CABA_EMOCION_ANUAL	Con enojo			ok		2026	12		N2-003379
+3380	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	CLIMA_CABA_EMOCION_ANUAL	Con preocupación			ok		2026	12		N2-003380
+3381	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	CLIMA_CABA_EMOCION_ANUAL	Con incertidumbre			ok		2026	12		N2-003381
+3382	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	CLIMA_CABA_EMOCION_ANUAL	Con orgullo			ok		2026	12		N2-003382
+3383	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	CLIMA_CABA_EMOCION_ANUAL	Con miedo y solo			ok		2026	12		N2-003383
+3384	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	VOTO_CABA_CONTINUIDAD_CAMBIO_2027	Cambio de rumbo total			ok		2026	12		N2-003384
+3385	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	VOTO_CABA_CONTINUIDAD_CAMBIO_2027	Continuidad de Jorge Macri y PRO			ok		2026	12		N2-003385
+3386	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	VOTO_CABA_CONTINUIDAD_CAMBIO_2027	Continuidad pero de la LLA (sin J. Macri)			ok		2026	12		N2-003386
+3387	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	VOTO_CABA_ESPACIO_2027_DC	PRO			ok		2026	12		N2-003387
+3388	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	VOTO_CABA_ESPACIO_2027_DC	La Libertad Avanza			ok		2026	12		N2-003388
+3389	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	VOTO_CABA_ESPACIO_2027_DC	Peronismo			ok		2026	12		N2-003389
+3390	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	VOTO_CABA_ESPACIO_2027_DC	Kirchnerismo			ok		2026	12		N2-003390
+3391	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	VOTO_CABA_ESPACIO_2027_DC	UCR			ok		2026	12		N2-003391
+3392	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	VOTO_CABA_ESPACIO_2027_DC	Otro			ok		2026	12		N2-003392
+3393	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	VOTO_CABA_JEFATURA_GOBIERNO_ESCENARIO_DIC_DC	Patricia Bullrich	Patricia Bullrich		ok		2026	12		N2-003393
+3394	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	VOTO_CABA_JEFATURA_GOBIERNO_ESCENARIO_DIC_DC	Jorge Macri	Jorge Macri		ok		2026	12		N2-003394
+3395	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	VOTO_CABA_JEFATURA_GOBIERNO_ESCENARIO_DIC_DC	Leandro Santoro	Leandro Santoro		ok		2026	12		N2-003395
+3396	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	VOTO_CABA_JEFATURA_GOBIERNO_ESCENARIO_DIC_DC	Horacio Rodríguez Larreta	Horacio Rodríguez Larreta		ok		2026	12		N2-003396
+3397	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	VOTO_CABA_QUIEN_PUEDE_GANARLE_JORGE_MACRI	Patricia Bullrich	Patricia Bullrich		ok		2026	12		N2-003397
+3398	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	VOTO_CABA_QUIEN_PUEDE_GANARLE_JORGE_MACRI	Horacio Rodríguez Larreta	Horacio Rodríguez Larreta		ok		2026	12		N2-003398
+3399	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	VOTO_CABA_QUIEN_PUEDE_GANARLE_JORGE_MACRI	Leandro Santoro	Leandro Santoro		ok		2026	12		N2-003399
+3400	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_JORGE_MACRI_POSITIVA_CABA_DC	Positiva	Jorge Macri		ok		2026	12		N2-003400
+3401	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_JORGE_MACRI_NEGATIVA_CABA_DC	Negativa	Jorge Macri		ok		2026	12		N2-003401
+3402	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_PATRICIA_BULLRICH_POSITIVA_CABA_DC	Positiva	Patricia Bullrich		ok		2026	12		N2-003402
+3403	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_JAVIER_MILEI_POSITIVA_CABA_DC	Positiva	Javier Milei		ok		2026	12		N2-003403
+3404	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_VICTORIA_VILLARRUEL_POSITIVA_CABA_DC	Positiva	Victoria Villarruel		ok		2026	12		N2-003404
+3405	DCCONSULTORES_2026_12_CABA	CABA	Residentes en CABA en condiciones de votar	IMG_FERNAN_QUIROS_POSITIVA_CABA_DC	Positiva	Fernán Quirós		ok		2026	12		N2-003405
