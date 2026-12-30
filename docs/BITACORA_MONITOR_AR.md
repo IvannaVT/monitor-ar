@@ -379,3 +379,8 @@ Autorizado por Ivanna: Claude integra como excepción a la distribución V7; GPT
 ### Consolidación técnica GPT — 30/12/2026 (candidato, no publicado)
 
 Ivanna autorizó consolidar PR #144 y #145 tras revisión independiente. Se preserva la integración documental de Claude sin reauditar originales ni escribir bases N1/N2. Se añaden cobertura de identificadores canónicos N1/N2 con guion en texto y atributos visibles, preservando trazas internas y enlaces de evidencia; retiro de atributos de ayuda que quedan vacíos. Vigencias: aviso fiscal reconciliado únicamente con el período completo validado por API/fallback en navegador; umbral operativo día 25 del mes esperado, no calendario oficial. La revisión PASO (30/12/2026; BO no consultado, sin constatación oficial) pasa a configuración estructurada y se utiliza tanto para la nota pública como para el plazo. Se mantiene issue diario sobre el corte publicado/respaldo. Se agregan pruebas de regresión. No hay cambios de datos, series, fuentes originales ni N1/N2. Un único candidato conjunto en PR #144, que incorpora la PR #145; no fusionar ni publicar hasta autorización expresa de Ivanna sobre el candidato revisado.
+
+
+## 30/12/2026 — `monitor_ar.html` redirige a `index.html` (propuesta en PR)
+
+Autorizado por Ivanna. La versión anterior queda en el historial de git (commit ba239e3). La comparación fue por títulos e identificadores, no dato por dato.

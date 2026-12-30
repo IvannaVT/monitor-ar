@@ -13,11 +13,15 @@ class MonitorARTests(unittest.TestCase):
         self.assertEqual(sum(d['GESTION']['Isasi'][k][i] for k in ('aprob','desaprob','ns')),100)
 
     def test_no_inverted_isasi_narrative(self):
-        for path in ('monitor_ar.html','index.html'):
+        for path in ('index.html',):
             text=Path(path).read_text(encoding='utf-8')
             self.assertNotIn('(45→48)',text)
             self.assertNotIn('sentidos opuestos</strong> dentro de la misma consultora',text)
             self.assertIn('42% aprueba, 48% desaprueba y 10% no sabe',text)
+
+    def test_old_page_redirects_to_index(self):
+        text=Path('monitor_ar.html').read_text(encoding='utf-8')
+        self.assertIn("location.replace('./'+location.search+location.hash)",text)
 
 if __name__ == '__main__':unittest.main()
 
